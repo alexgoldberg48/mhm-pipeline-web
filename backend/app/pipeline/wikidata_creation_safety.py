@@ -96,6 +96,26 @@ def reconcile_creation_identity(
         statements=[statement for statement in item.statements if statement.rank != "deprecated"],
     )
     qid, method = _reconcile_for_upload(reconciler, active_item, item.entity_type)
+    if not qid:
+        from app.pipeline.wikidata_own_duplicates import find_existing_identity
+        from converter.wikidata.reconciler import (
+            PersonIdentityUncertainError,
+            ReconciliationUnavailableError,
+            WorkIdentityUncertainError,
+        )
+
+        # WDQS can lag by hours; the search API and the CREATE memory do not (Rule W-406).
+        found = find_existing_identity(active_item)
+        if found.qid:
+            return found.qid, found.method
+        if found.candidates:
+            error = {
+                "person": PersonIdentityUncertainError,
+                "work": WorkIdentityUncertainError,
+            }.get(item.entity_type, ReconciliationUnavailableError)
+            raise error(
+                f"Existing items need identity review before CREATE: {', '.join(found.candidates)}."
+            )
     if not qid and item.entity_type == "person":
         from converter.wikidata.reconciler import PersonIdentityUncertainError
 

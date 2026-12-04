@@ -923,6 +923,10 @@ class CurrentWikidataBoundary:
             raise WikidataOutcomeUnknownError(
                 "Wikidata returned no QID after the write request"
             )
+        if mutation.action == "create" and not self._uploader._is_test:
+            from app.pipeline.wikidata_own_duplicates import remember_created  # noqa: PLC0415
+
+            remember_created(item, qid)
         return qid
 
     def _confirm_mutation_sync(

@@ -490,3 +490,26 @@ def _fresh_rate_limiter() -> None:
                     return
                 except Exception:  # noqa: S110 — best-effort wipe
                     pass
+
+
+# ── Helper: no live search in the CREATE identity check (Rule W-406) ──
+
+
+@pytest.fixture(autouse=True)
+def _no_live_identity_search(monkeypatch) -> Iterator[None]:
+    """Answer the search API in the CREATE identity check with no result.
+
+    A test of the check itself passes its own ``api_get``. The memory of
+    CREATE writes is process-wide, so each test starts with it empty.
+    """
+    from app.pipeline import wikidata_own_duplicates as own
+
+    def empty(params):
+        if params.get("list") == "search":
+            return {"query": {"search": [], "searchinfo": {"totalhits": 0}}}
+        return {"entities": {}}
+
+    monkeypatch.setattr(own, "_api_get", empty)
+    own.forget_created()
+    yield
+    own.forget_created()

@@ -4835,3 +4835,24 @@ A catalogue entry is a mention, not an independent source.
 Without corpus context (a single-item or Publication check), the gate cannot show the candidate evidence, and it still holds the person.
 The W-403 deletion block still applies to a person that passes.
 `scripts/person_notability_dry_run.py` runs all the checks on an evidence file without writes. The 13 deleted people: `docs/audits/geagea-13-dry-run-2026-12-02/`.
+
+## Rule W-406 — A public CREATE never makes a second copy of an existing item
+
+The audit of 2026-12-04 found 136 copies of items that the account created (`docs/audits/created-items-audit-2026-12-04.md`, section 3.4a).
+The edit summaries give three causes:
+
+- 108 copies: the retry loop in executions `9d18c5c3`, `c8bcb3f9` and `de4d7d72` (request keys `…:1`, `…:2`, …). The recovery of a CREATE read the item without its QID, found nothing and reported `confirmed_not_applied`, so the runner sent a new CREATE. Since 2026-11-09 the recovery reports `outcome_unknown` for an invisible CREATE. A test pins this.
+- 18 copies: a new Publication execution created the same `local_id` again. A person without identifiers had no duplicate check. W-272 and W-405 close this path.
+- 5 copies: the bulk upload path created the same authorless work again (2026-11-03…05). The guard of 2026-11-14 blocks a work without author evidence.
+- 5 copies: two `local_id` values for one entity (projection).
+
+Every check before CREATE read WDQS, which can lag by hours, so a second CREATE in one upload did not see the first item.
+`reconcile_creation_identity` is the last gate before every public CREATE in both paths. When the SPARQL checks find nothing, it now calls `app/pipeline/wikidata_own_duplicates.find_existing_identity`:
+
+1. The memory of the CREATE writes of this process (`remember_created`, recorded by the uploader and the Publication gateway after a live CREATE). It answers at once.
+2. The Wikidata search API, which updates within about a minute: `haswbstatement:"P2888=<HMO URI>"` for every item, `P3959` for a manuscript, `inlabel:` for each person name in its order, with the last word first and with the first word last, so that the NLI heading "בסן, חזקיה מרדכי בן שמואל חיים" matches "חזקיה מרדכי בן שמואל חיים בסן". A person hit counts only when a label or an alias has the same word set. A work hit needs the same title and the same English description.
+
+One P2888, P3959 or title-and-description hit returns the QID, and the CREATE stops (the uploader blocks; a Publication needs a fresh Plan, W-302).
+A name hit or several hits raise an identity-uncertain error for review.
+A search failure or more than 500 results also stop the CREATE (fail closed).
+The test wiki does not use the memory or the search.

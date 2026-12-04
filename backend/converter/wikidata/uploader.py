@@ -3897,6 +3897,10 @@ class WikidataUploader:
                 qid = result.id if result else None
                 if not qid:
                     raise ValueError("Wikidata returned no QID after the write request")
+                if not self._is_test and not item.existing_qid:
+                    from app.pipeline.wikidata_own_duplicates import remember_created  # noqa: PLC0415
+
+                    remember_created(item, qid)
 
                 from converter.wikidata.test_wiki_compat import (  # noqa: PLC0415
                     format_test_wiki_outcome_note,
