@@ -1,0 +1,123 @@
+# Audit: all Wikidata items that the project account created (2026-12-04)
+
+Geagea reported defects on 13 person items, and the community deleted them on 2026-12-02.
+This audit checks every item that `Alexander Goldberg IL` created for the same defects.
+The audit is read-only. It made no edit on Wikidata.
+
+- Script: `backend/scripts/audit_created_wikidata_items.py` (public API reads, cached).
+- Item list: `backend/scripts/list_created_wikidata_items.py`, `ucshow=new`.
+- J9U names: the local Mazal index (copy of 2026-06-25), compared as word sets so that "סגל, נתנאל" equals "נתנאל סגל".
+- Data: [created-items-audit-2026-12-04/](created-items-audit-2026-12-04/) — `report.json`, `j9u_check.json`, `affected_persons.csv`.
+
+## 1. Scope
+
+| Count | What |
+|---|---|
+| 2,658 | items created by the account |
+| 7 | of them are redirects after a merge |
+| 2,651 | live items: 288 persons, 2,363 other items |
+| 112 | live items that other editors also edited |
+
+## 2. Checks with no finding
+
+| Check | Rule | Result |
+|---|---|---|
+| NLI catalogue record (99…) in an authority property | W-404 | 0 |
+| P3959 value that is not a catalogue record | W-404 | 0 |
+| J9U ID from the known wrong-match table | W-397 | 0 |
+| Link to a deleted or missing item | — | 0 (the 3 links were repaired on 2026-12-02) |
+| Link to a redirect | — | 0 |
+| Item that another user created links to an affected person | — | 0 |
+
+## 3. Findings
+
+### 3.1 Persons with a wrong J9U ID (same defect as the 13 deleted items)
+
+Of the 101 persons with P8189, the J9U record names:
+
+| Result | Count | Meaning |
+|---|---|---|
+| exact | 52 | a name form of the record equals a label or alias |
+| mismatch | 25 | a different person, for example "שבתי מולכו" → "מולכו, שרה"; "אליהו דלפוגיט" → "אליהו-קאולי, דליה"; "אברהם עדאני" → "עדני, אברהם" (born 1938) |
+| partial | 16 | the names overlap only in part; most are a different person, for example "שמואל בן אברהם מונדולפו" → "פירקוביץ, אברהם בן שמואל" (1786–1874) |
+| not in the local copy | 8 | a record newer than the copy; a person must check it by hand |
+
+Almost every mismatch and partial person also has a P214 (VIAF) value with P887 ("based on heuristic"). DifoolBot added these from the J9U ID, so they belong to the wrong person too. Some also have P213, P244, P269 or P1006 from the same VIAF cluster.
+
+Three "duplicate" findings are this defect, not duplicates: Q141953242 (the ID of Q8055907), Q141953253 (the ID of Q118161349) and Q141953262 (the ID of Q2390259, Abraham Firkovich).
+
+### 3.2 Persons with no independent source (the notability objection)
+
+139 persons have no external identifier, no reference URL outside the project site and NLI, and no "stated in" other than Ktiv.
+138 of them have the description "person associated with Hebrew manuscripts". This is the profile of the 13 deleted items.
+
+With 3.1, 180 persons are affected (`affected_persons.csv`):
+
+- 156 have no link from any item: an item with a name only.
+- 24 are linked by 60 claims on 56 of our items (P11603 43, P3342 8, P50 7, P127 1, P170 1).
+
+### 3.3 A claim that an editor removed is on the item again (W-402)
+
+| Item | Claim | History | Result |
+|---|---|---|---|
+| Q141953226 | P8189 = 987007270155705171 (deprecated) | אביעדר removed it on 2026-11-10; the pipeline added it again on 2026-11-11 and deprecated it on 2026-11-23. The ID belongs to Rabbi Yitzhak Yosef (Q8053935) | defect |
+| Q139085657 | P973 Ktiv URL | Geagea removed and added the same URL himself | no defect |
+| Q141175654 | P21 = male | KrBot removed one of two equal values | no defect |
+| Q141175604 | P1889 | Difool changed it; our later edit changed only the Hebrew label | no defect |
+
+### 3.4 A true duplicate
+
+Q141757106 "חזקיה מרדכי בן שמואל חיים בסן" and Q118924043 "בסן, חזקיה מרדכי בן שמואל חיים" have the same VIAF ID 61512894. Q118924043 is older and another user created it.
+
+### 3.4a Copies of our own items
+
+The account created the same entity several times. 136 items are extra copies (finding `duplicate_of_own_item`; each group keeps its oldest QID):
+
+| Person | Copies |
+|---|---|
+| אהרן אמטו | 29 |
+| יום טוב ליפמן חזן בן וייבלמן | 27 |
+| חזקיה מרדכי בן שמואל חיים בסן | 23 (all duplicate Q118924043 too) |
+| דוד בן אהרן נשיא | 21 |
+| מאוריציו | 6 |
+| דוד סולל | 5 (a sixth copy, Q141412152, was one of the 13 deleted items) |
+| ויטוריו אמדיאו | 5 |
+| משה יהודה בן מהללאל | 3 |
+| יהודה שאול בן דוד איש קוסטליץ | 2 |
+
+Also 21 groups of work items (45 items) have the same label and the same English description, for example 3 × "שלחן ערוך (יורה דעה)" and 2 × "בשורת מרקוס" from record 990001011060205171.
+The edit summaries give the cause (Rule W-406). Each summary names the `local_id` and the request `<execution>:<local_id>:<attempt>`:
+
+| Copies | Cause | Status |
+|---|---|---|
+| 108 | The retry loop in executions `9d18c5c3` (54), `c8bcb3f9` (48) and `de4d7d72` (6): the recovery read the CREATE without its QID, reported "not applied", and the runner sent a new CREATE with the next attempt number. | closed on 2026-11-09; a W-406 test pins it |
+| 18 | A new Publication execution created the same `local_id` again. A person without identifiers had no duplicate check. | closed by W-272 (2026-10-18) and W-405 |
+| 5 | The bulk upload path created the same authorless work again (2026-11-03…05). | closed on 2026-11-14 (a work needs author evidence) |
+| 5 | Two `local_id` values for one entity (projection), in both paths. | the W-406 P2888 and title-and-description search |
+
+The alternate QIDs were not parallel shards: the runner went through the failed persons once for each attempt.
+All checks read WDQS, which can lag by hours. W-406 adds the search API and the CREATE memory of the process to the last gate before CREATE.
+
+Correction to the groups: Q141952983 "תוצאות חיים" (P2888 Q21988, author Q5362066) is a different work. Only Q141990357 and Q141990513 (both P2888 Q21990) are copies. The redirect plan groups by P2888 first.
+
+An exact-name search in the local Mazal index found exactly one NLI person record for 22 of the 180 affected persons. All 22 are copies of Bassani (987007305629605171, Q118924043). The other 158 persons have no NLI person record with the same name.
+
+### 3.5 Labels with a control number
+
+- 26 work items have a label of the form "תכלאל (MS 990000403660205171)". Most titles are generic genre names: תכלאל, תורה, דרושים, תפלות, פיוטים.
+- Q141950175 "סוד שם המפורש — 990000672460205171" and Q141953226 "יוסף יצחק עמר — 990001089360205171".
+- 3 manuscript labels contain a record number because the record has no shelfmark. W-269 allows this designation, so they are not defects.
+
+## 4. Fix plan
+
+Each fix is a live write on wikidata.org, or a deletion request that Alexander posts. Each needs explicit approval.
+Every edit goes only to an item that the account created (W-324), as an exact, revision-bound repair with creator proof (W-307).
+
+1. **Wrong IDs (3.1, 3.3):** remove each wrong P8189 claim and each VIAF, ISNI, LC, BnF or NKC value that a bot derived from it. Review the 16 partial matches first; keep a partial match only when the record agrees in name and period.
+2. **Links (3.2):** change the 60 claims to "unknown value" with P1932 (the name as stated) and the NLI record reference, like the 3 repaired links (W-400).
+3. **Persons with no source (3.2):** prepare one deletion request with the list. Alexander posts it.
+4. **Duplicates (3.4, 3.4a):** decision 2026-12-04: each copy becomes a redirect, and only our items change. For each copy: move the links on our items to the item that stays, clear the copy (`wbeditentity` with `clear`), then `wbcreateredirect`. Wikibase creates a redirect only from an empty item; the target does not change. The Bassani copies redirect to Q118924043. A group of a person with no source redirects to its oldest copy, and only that copy goes to the deletion request.
+   Before each step, check again that the account made the first revision of the edited item.
+   The pipeline must also stop the copies at the source: a shared person must be created once per upload, across all shards, and the check before CREATE must match inverted headings ("בסן, חזקיה …") and aliases.
+5. **Labels (3.5):** remove the control number from each label. The English descriptions already name the record, so English label and description stay unique. Where the Hebrew description equals the title (for example "דיואן"), Wikibase refuses a label that equals the description, so the Hebrew description must change too, for example to "חיבור בכתב יד 990001062450205171".
+6. **Pipeline:** a label must not contain a control number; add the audit to the release checks.

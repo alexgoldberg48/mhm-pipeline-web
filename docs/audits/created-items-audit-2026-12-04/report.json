@@ -1,0 +1,2007 @@
+{
+ "items": 2651,
+ "item_kinds": {
+  "other": 2363,
+  "person": 288
+ },
+ "persons": 288,
+ "persons_with_identifier": 103,
+ "edited_by_others": 112,
+ "finding_counts": {
+  "person_without_independent_source": 139,
+  "link_to_person_without_source": 12,
+  "removed_claim_is_back": 3,
+  "changed_property_edited_again": 1,
+  "duplicate_of_own_item": 136,
+  "identifier_shared_with_other_item": 6
+ },
+ "findings": [
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q139085277",
+   "label": "אשר בן נפתלי הכהן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q139085657",
+   "label": "אליעזר בן גדליה ליפשיץ",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q139168574",
+   "label": "יעקב בן זליקמן קוברק",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141175664",
+   "label": "חיים בן יחיא אלטירי",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141362084",
+   "label": "מאוריציו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141362085",
+   "label": "דוד סולל",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141362086",
+   "label": "ויטוריו אמדיאו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141362895",
+   "label": "מאוריציו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141362896",
+   "label": "דוד סולל",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141362897",
+   "label": "ויטוריו אמדיאו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141366526",
+   "label": "מאוריציו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141366527",
+   "label": "דוד סולל",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141366528",
+   "label": "ויטוריו אמדיאו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141384817",
+   "label": "מאוריציו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141384818",
+   "label": "משה יהודה בן מהללאל",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141384819",
+   "label": "דוד סולל",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141385021",
+   "label": "ויטוריו אמדיאו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141385035",
+   "label": "יהודה שאול בן דוד איש קוסטליץ",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141389709",
+   "label": "מאוריציו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141389718",
+   "label": "משה יהודה בן מהללאל",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141389731",
+   "label": "דוד סולל",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141412148",
+   "label": "מאוריציו",
+   "description": "Subject heading (person) from MARC 600 on manuscript 990001748970205171"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141412151",
+   "label": "משה יהודה בן מהללאל",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141412155",
+   "label": "ויטוריו אמדיאו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141412156",
+   "label": "יהודה שאול בן דוד איש קוסטליץ",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141748465",
+   "label": "סלימן בן סאלם",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141748472",
+   "label": "שמחה בן אהרן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141748474",
+   "label": "יחיא בן דוד אלחמדי",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141748475",
+   "label": "אלישע בן חיים רפאל אלטינו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141748478",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141748480",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141748501",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141748509",
+   "label": "משה בן מסעוד",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141748510",
+   "label": "דוד בן אהרן נשיא",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141749919",
+   "label": "גדליה שמואל בן אברהם",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754512",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754513",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754514",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754515",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754516",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754517",
+   "label": "דוד בן אהרן נשיא",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754518",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754519",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754520",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754521",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754523",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754524",
+   "label": "דוד בן אהרן נשיא",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754525",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754526",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754527",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754528",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754529",
+   "label": "דוד בן אהרן נשיא",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754531",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754532",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754533",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754534",
+   "label": "דוד בן אהרן נשיא",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754535",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754536",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754537",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754538",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754540",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754541",
+   "label": "דוד בן אהרן נשיא",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754542",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754567",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754571",
+   "label": "דוד בן אהרן נשיא",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754572",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754573",
+   "label": "דוד בן אהרן נשיא",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754582",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754584",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754586",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754587",
+   "label": "דוד בן אהרן נשיא",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754667",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141754711",
+   "label": "דוד בן אהרן נשיא",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141756843",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141756844",
+   "label": "דוד בן אהרן נשיא",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141756845",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141756846",
+   "label": "דוד בן אהרן נשיא",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141756847",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141756848",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141756849",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141756850",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141756851",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141756852",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141756853",
+   "label": "דוד בן אהרן נשיא",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141756855",
+   "label": "דוד בן אהרן נשיא",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141756856",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141756857",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141756859",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141756860",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141756862",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141756863",
+   "label": "דוד בן אהרן נשיא",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141756864",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141756865",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141756866",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141756867",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757019",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757020",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757021",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757022",
+   "label": "דוד בן אהרן נשיא",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757024",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757027",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757058",
+   "label": "דוד בן אהרן נשיא",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757059",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757060",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757061",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757062",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757063",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757064",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757065",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757066",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757067",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757068",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757069",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757070",
+   "label": "דוד בן אהרן נשיא",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757073",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757074",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757075",
+   "label": "דוד בן אהרן נשיא",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757076",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757077",
+   "label": "דוד בן אהרן נשיא",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757105",
+   "label": "דוד בן אהרן נשיא",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757108",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757109",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757262",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757270",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757272",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757277",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757512",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757514",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141757518",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141758222",
+   "label": "אהרן אמטו",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141953237",
+   "label": "שמואל קזני",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141953240",
+   "label": "יוסף ידידיה קרמי",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141953247",
+   "label": "יהודה בן יחיא אלתאם",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141953248",
+   "label": "יוסף בן שמואל אשנבי",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141953249",
+   "label": "נתן יהושע בן שלמה בידרידוש",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141953250",
+   "label": "אהרן בירב",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141953251",
+   "label": "טוביה בן חיים יצחק גבאי",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141953261",
+   "label": "יצחק אבן סיד",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "person_without_independent_source",
+   "qid": "Q141953264",
+   "label": "משה בן שמואל נאמן",
+   "description": "person associated with Hebrew manuscripts"
+  },
+  {
+   "kind": "link_to_person_without_source",
+   "qid": "Q139085943",
+   "label": "קובץ.",
+   "property": "P127",
+   "target": "Q139085277",
+   "claim_id": "Q139085943$0290247E-31DB-4EB4-A808-5CF2336C7A71"
+  },
+  {
+   "kind": "link_to_person_without_source",
+   "qid": "Q139098034",
+   "label": "Heb. 8° 2317",
+   "property": "P170",
+   "target": "Q139085657",
+   "claim_id": "Q139098034$553babd3-42a9-d445-c7e0-2bc9def5c076"
+  },
+  {
+   "kind": "link_to_person_without_source",
+   "qid": "Q139085943",
+   "label": "קובץ.",
+   "property": "P11603",
+   "target": "Q139168574",
+   "claim_id": "Q139085943$777c3365-48b1-f12d-1744-c9e778c83fe9"
+  },
+  {
+   "kind": "link_to_person_without_source",
+   "qid": "Q141175794",
+   "label": "כתב יד עברי, British Library, Or. 2228",
+   "property": "P3342",
+   "target": "Q141175664",
+   "claim_id": "Q141175794$F2BD6CD9-AEF4-42EB-97FA-76C7834909CC"
+  },
+  {
+   "kind": "link_to_person_without_source",
+   "qid": "Q141175769",
+   "label": "כתב יד עברי, Institute of Oriental Manuscripts of the Russian Academy of Sciences, Ms. B 248",
+   "property": "P3342",
+   "target": "Q141748472",
+   "claim_id": "Q141175769$5FF3525E-FFFD-4BC4-8EAD-37DF764ACB23"
+  },
+  {
+   "kind": "link_to_person_without_source",
+   "qid": "Q141175891",
+   "label": "כתב יד עברי, F 39766",
+   "property": "P3342",
+   "target": "Q141748474",
+   "claim_id": "Q141175891$B1A2D9F0-5D2C-4639-AC75-726F3FA25FDD"
+  },
+  {
+   "kind": "link_to_person_without_source",
+   "qid": "Q141175899",
+   "label": "כתב יד עברי, הספרייה הלאומית, Ms. Heb. 197/11=4",
+   "property": "P3342",
+   "target": "Q141748475",
+   "claim_id": "Q141175899$5668C51A-E21B-4E18-9A59-4A1D1E6EB30B"
+  },
+  {
+   "kind": "link_to_person_without_source",
+   "qid": "Q141175802",
+   "label": "כתב יד עברי, University Library Johann Christian Senckenberg, Ms. Fol. 8",
+   "property": "P11603",
+   "target": "Q141748501",
+   "claim_id": "Q141175802$8110EE31-7224-49E4-89B3-88D4EB6E90DD"
+  },
+  {
+   "kind": "link_to_person_without_source",
+   "qid": "Q141175769",
+   "label": "כתב יד עברי, Institute of Oriental Manuscripts of the Russian Academy of Sciences, Ms. B 248",
+   "property": "P11603",
+   "target": "Q141953248",
+   "claim_id": "Q141175769$013EA553-B122-4E06-9186-8C665F25EAF3"
+  },
+  {
+   "kind": "link_to_person_without_source",
+   "qid": "Q141175769",
+   "label": "כתב יד עברי, Institute of Oriental Manuscripts of the Russian Academy of Sciences, Ms. B 248",
+   "property": "P3342",
+   "target": "Q141953248",
+   "claim_id": "Q141175769$3B075092-EC14-437D-890E-70D57141EBC1"
+  },
+  {
+   "kind": "link_to_person_without_source",
+   "qid": "Q141175887",
+   "label": "כתב יד עברי, University of Leeds Libraries, Ms. 29",
+   "property": "P11603",
+   "target": "Q141953249",
+   "claim_id": "Q141175887$AFD6DF54-031B-4196-8FBB-BF2A9B39212E"
+  },
+  {
+   "kind": "link_to_person_without_source",
+   "qid": "Q141175798",
+   "label": "כתב יד עברי, British Library, Or. 10698",
+   "property": "P11603",
+   "target": "Q141953251",
+   "claim_id": "Q141175798$15DE42E1-B5AA-458E-9162-F099B90C8B44"
+  },
+  {
+   "kind": "removed_claim_is_back",
+   "qid": "Q139085657",
+   "label": "אליעזר בן גדליה ליפשיץ",
+   "property": "P973",
+   "value": "https://www.nli.org.il/he/discover/manuscripts/hebrew-manuscripts/itempage?vid=KTIV&scope=KTIV&docId=PNX_MANUSCRIPTS990001186270205171",
+   "claim_id": "Q139085657$33f15ed8-48c1-93b2-3894-a603ad6b325f",
+   "other_editors": [
+    "Geagea"
+   ]
+  },
+  {
+   "kind": "changed_property_edited_again",
+   "qid": "Q141175604",
+   "label": "נתנאל סגל",
+   "property": "P1889",
+   "other_editors": [
+    "Difool"
+   ],
+   "our_edits_after": 1
+  },
+  {
+   "kind": "removed_claim_is_back",
+   "qid": "Q141175654",
+   "label": "יוסף פינטו",
+   "property": "P21",
+   "value": "Q6581097",
+   "claim_id": "q141175654$7626625a-4f79-7a42-9d0c-ea32a3d5aa8b",
+   "other_editors": [
+    "DifoolBot",
+    "KrBot",
+    "LeoGe25"
+   ]
+  },
+  {
+   "kind": "removed_claim_is_back",
+   "qid": "Q141953226",
+   "label": "יוסף יצחק עמר — 990001089360205171",
+   "property": "P8189",
+   "value": "987007270155705171",
+   "claim_id": "Q141953226$166724D5-2138-493A-91CF-E2FA50551CD4",
+   "other_editors": [
+    "אביעדר"
+   ]
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141362895",
+   "label": "מאוריציו",
+   "keep": "Q141362084",
+   "group_size": 6
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141366526",
+   "label": "מאוריציו",
+   "keep": "Q141362084",
+   "group_size": 6
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141384817",
+   "label": "מאוריציו",
+   "keep": "Q141362084",
+   "group_size": 6
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141389709",
+   "label": "מאוריציו",
+   "keep": "Q141362084",
+   "group_size": 6
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141412148",
+   "label": "מאוריציו",
+   "keep": "Q141362084",
+   "group_size": 6
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141362896",
+   "label": "דוד סולל",
+   "keep": "Q141362085",
+   "group_size": 5
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141366527",
+   "label": "דוד סולל",
+   "keep": "Q141362085",
+   "group_size": 5
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141384819",
+   "label": "דוד סולל",
+   "keep": "Q141362085",
+   "group_size": 5
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141389731",
+   "label": "דוד סולל",
+   "keep": "Q141362085",
+   "group_size": 5
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141362897",
+   "label": "ויטוריו אמדיאו",
+   "keep": "Q141362086",
+   "group_size": 5
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141366528",
+   "label": "ויטוריו אמדיאו",
+   "keep": "Q141362086",
+   "group_size": 5
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141385021",
+   "label": "ויטוריו אמדיאו",
+   "keep": "Q141362086",
+   "group_size": 5
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141412155",
+   "label": "ויטוריו אמדיאו",
+   "keep": "Q141362086",
+   "group_size": 5
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141389718",
+   "label": "משה יהודה בן מהללאל",
+   "keep": "Q141384818",
+   "group_size": 3
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141412151",
+   "label": "משה יהודה בן מהללאל",
+   "keep": "Q141384818",
+   "group_size": 3
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141412156",
+   "label": "יהודה שאול בן דוד איש קוסטליץ",
+   "keep": "Q141385035",
+   "group_size": 2
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754512",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754515",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754519",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754526",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754528",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754532",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754536",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754540",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754582",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141756847",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141756851",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141756856",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141756857",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141756860",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141756864",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141756865",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141756867",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757067",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757073",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757109",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757262",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757270",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757272",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757277",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757512",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757514",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757518",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141758222",
+   "label": "אהרן אמטו",
+   "keep": "Q141748478",
+   "group_size": 29
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754514",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "keep": "Q141748480",
+   "group_size": 23
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754518",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "keep": "Q141748480",
+   "group_size": 23
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754520",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "keep": "Q141748480",
+   "group_size": 23
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754523",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "keep": "Q141748480",
+   "group_size": 23
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754527",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "keep": "Q141748480",
+   "group_size": 23
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754533",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "keep": "Q141748480",
+   "group_size": 23
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754537",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "keep": "Q141748480",
+   "group_size": 23
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754567",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "keep": "Q141748480",
+   "group_size": 23
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141756843",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "keep": "Q141748480",
+   "group_size": 23
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141756845",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "keep": "Q141748480",
+   "group_size": 23
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141756849",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "keep": "Q141748480",
+   "group_size": 23
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141756852",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "keep": "Q141748480",
+   "group_size": 23
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141756859",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "keep": "Q141748480",
+   "group_size": 23
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141756866",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "keep": "Q141748480",
+   "group_size": 23
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757019",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "keep": "Q141748480",
+   "group_size": 23
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757020",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "keep": "Q141748480",
+   "group_size": 23
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757021",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "keep": "Q141748480",
+   "group_size": 23
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757024",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "keep": "Q141748480",
+   "group_size": 23
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757027",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "keep": "Q141748480",
+   "group_size": 23
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757065",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "keep": "Q141748480",
+   "group_size": 23
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757074",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "keep": "Q141748480",
+   "group_size": 23
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757106",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "keep": "Q141748480",
+   "group_size": 23
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754513",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754516",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754521",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754525",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754531",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754535",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754538",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754542",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754572",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754584",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754586",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754667",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141756848",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141756850",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141756862",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757059",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757060",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757061",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757062",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757063",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757064",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757066",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757068",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757069",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757076",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757108",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "keep": "Q141748501",
+   "group_size": 27
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754517",
+   "label": "דוד בן אהרן נשיא",
+   "keep": "Q141748510",
+   "group_size": 21
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754524",
+   "label": "דוד בן אהרן נשיא",
+   "keep": "Q141748510",
+   "group_size": 21
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754529",
+   "label": "דוד בן אהרן נשיא",
+   "keep": "Q141748510",
+   "group_size": 21
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754534",
+   "label": "דוד בן אהרן נשיא",
+   "keep": "Q141748510",
+   "group_size": 21
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754541",
+   "label": "דוד בן אהרן נשיא",
+   "keep": "Q141748510",
+   "group_size": 21
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754571",
+   "label": "דוד בן אהרן נשיא",
+   "keep": "Q141748510",
+   "group_size": 21
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754573",
+   "label": "דוד בן אהרן נשיא",
+   "keep": "Q141748510",
+   "group_size": 21
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754587",
+   "label": "דוד בן אהרן נשיא",
+   "keep": "Q141748510",
+   "group_size": 21
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754711",
+   "label": "דוד בן אהרן נשיא",
+   "keep": "Q141748510",
+   "group_size": 21
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141756844",
+   "label": "דוד בן אהרן נשיא",
+   "keep": "Q141748510",
+   "group_size": 21
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141756846",
+   "label": "דוד בן אהרן נשיא",
+   "keep": "Q141748510",
+   "group_size": 21
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141756853",
+   "label": "דוד בן אהרן נשיא",
+   "keep": "Q141748510",
+   "group_size": 21
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141756855",
+   "label": "דוד בן אהרן נשיא",
+   "keep": "Q141748510",
+   "group_size": 21
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141756863",
+   "label": "דוד בן אהרן נשיא",
+   "keep": "Q141748510",
+   "group_size": 21
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757022",
+   "label": "דוד בן אהרן נשיא",
+   "keep": "Q141748510",
+   "group_size": 21
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757058",
+   "label": "דוד בן אהרן נשיא",
+   "keep": "Q141748510",
+   "group_size": 21
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757070",
+   "label": "דוד בן אהרן נשיא",
+   "keep": "Q141748510",
+   "group_size": 21
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757075",
+   "label": "דוד בן אהרן נשיא",
+   "keep": "Q141748510",
+   "group_size": 21
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757077",
+   "label": "דוד בן אהרן נשיא",
+   "keep": "Q141748510",
+   "group_size": 21
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141757105",
+   "label": "דוד בן אהרן נשיא",
+   "keep": "Q141748510",
+   "group_size": 21
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141950544",
+   "label": "ספר ברוך הנביא",
+   "keep": "Q141748768",
+   "group_size": 2
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754659",
+   "label": "תשובות בענין מעמדה של אלמנה מהאנוסים בעיר ליוורנו",
+   "keep": "Q141754649",
+   "group_size": 2
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754660",
+   "label": "צנצנת המן",
+   "keep": "Q141754654",
+   "group_size": 2
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754663",
+   "label": "תשובות על הלכות שחיטה, ושאלות",
+   "keep": "Q141754661",
+   "group_size": 2
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754674",
+   "label": "תשובת הארי\"ל ז\"ל להה\"ר שמואל פודיילא יצ\"ו, שאלתני על מה שבא בתקוני' שכתובי' רומזין לזרועות ונביאי' לשוקים",
+   "keep": "Q141754666",
+   "group_size": 2
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754679",
+   "label": "בשורת מרקוס",
+   "keep": "Q141754676",
+   "group_size": 2
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754699",
+   "label": "קונטרס בית כנסת",
+   "keep": "Q141754677",
+   "group_size": 2
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754687",
+   "label": "בשורת מתי",
+   "keep": "Q141754680",
+   "group_size": 2
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754705",
+   "label": "גייארולי",
+   "keep": "Q141754700",
+   "group_size": 2
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754837",
+   "label": "הגהות על פירוש רבינו שמשון שעל סדר זרעים",
+   "keep": "Q141754834",
+   "group_size": 2
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754938",
+   "label": "שלחן ערוך (יורה דעה)",
+   "keep": "Q141754925",
+   "group_size": 3
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754944",
+   "label": "שלחן ערוך (יורה דעה)",
+   "keep": "Q141754925",
+   "group_size": 3
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754932",
+   "label": "מנחה חדשה",
+   "keep": "Q141754928",
+   "group_size": 3
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754935",
+   "label": "מנחה חדשה",
+   "keep": "Q141754928",
+   "group_size": 3
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141754991",
+   "label": "בן אלישע",
+   "keep": "Q141754983",
+   "group_size": 2
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141755032",
+   "label": "שאלות ותשובות מאת מאיר בן ברוך מרוטנבורג",
+   "keep": "Q141755031",
+   "group_size": 2
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141755362",
+   "label": "חדושים על התלמוד (יבמות)",
+   "keep": "Q141755357",
+   "group_size": 2
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141755367",
+   "label": "חושבי שמו",
+   "keep": "Q141755364",
+   "group_size": 2
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141990357",
+   "label": "תוצאות חיים",
+   "keep": "Q141952983",
+   "group_size": 3
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141990513",
+   "label": "תוצאות חיים",
+   "keep": "Q141952983",
+   "group_size": 3
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141991810",
+   "label": "זהר (ספר בראשית) פרשנות: איסרליש, משה בן ישראל",
+   "keep": "Q141990848",
+   "group_size": 2
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q141991779",
+   "label": "כתובים (אסתר)",
+   "keep": "Q141990854",
+   "group_size": 2
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q142031659",
+   "label": "יראת שמים",
+   "keep": "Q141991644",
+   "group_size": 2
+  },
+  {
+   "kind": "duplicate_of_own_item",
+   "qid": "Q142034014",
+   "label": "תפלות",
+   "keep": "Q141992015",
+   "group_size": 2
+  },
+  {
+   "kind": "identifier_shared_with_other_item",
+   "qid": "Q141175604",
+   "label": "נתנאל סגל",
+   "property": "P214",
+   "value": "308274310",
+   "other_items": [
+    "Q95893544"
+   ]
+  },
+  {
+   "kind": "identifier_shared_with_other_item",
+   "qid": "Q141757106",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "property": "P214",
+   "value": "61512894",
+   "other_items": [
+    "Q118924043"
+   ]
+  },
+  {
+   "kind": "identifier_shared_with_other_item",
+   "qid": "Q141953226",
+   "label": "יוסף יצחק עמר — 990001089360205171",
+   "property": "P8189",
+   "value": "987007270155705171",
+   "other_items": [
+    "Q8053935"
+   ]
+  },
+  {
+   "kind": "identifier_shared_with_other_item",
+   "qid": "Q141953242",
+   "label": "חיים בן שלום בן דוד בן יצחק אלחגאג",
+   "property": "P8189",
+   "value": "987007312320105171",
+   "other_items": [
+    "Q8055907"
+   ]
+  },
+  {
+   "kind": "identifier_shared_with_other_item",
+   "qid": "Q141953253",
+   "label": "יהודה בן יצחק דדיניאה",
+   "property": "P8189",
+   "value": "987007270165205171",
+   "other_items": [
+    "Q118161349"
+   ]
+  },
+  {
+   "kind": "identifier_shared_with_other_item",
+   "qid": "Q141953262",
+   "label": "שמואל בן אברהם מונדולפו",
+   "property": "P8189",
+   "value": "987007261158205171",
+   "other_items": [
+    "Q2390259"
+   ]
+  }
+ ]
+}
