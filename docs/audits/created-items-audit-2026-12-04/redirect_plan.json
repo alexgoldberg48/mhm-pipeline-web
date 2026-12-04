@@ -1,0 +1,3671 @@
+{
+ "creator": "Alexander Goldberg IL",
+ "groups": [
+  {
+   "identity": "person",
+   "label": "אהרן אמטו",
+   "hmo_links": [
+    "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1187"
+   ],
+   "identifiers": [],
+   "members": [
+    "Q141748478",
+    "Q141754512",
+    "Q141754515",
+    "Q141754519",
+    "Q141754526",
+    "Q141754528",
+    "Q141754532",
+    "Q141754536",
+    "Q141754540",
+    "Q141754582",
+    "Q141756847",
+    "Q141756851",
+    "Q141756856",
+    "Q141756857",
+    "Q141756860",
+    "Q141756864",
+    "Q141756865",
+    "Q141756867",
+    "Q141757067",
+    "Q141757073",
+    "Q141757109",
+    "Q141757262",
+    "Q141757270",
+    "Q141757272",
+    "Q141757277",
+    "Q141757512",
+    "Q141757514",
+    "Q141757518",
+    "Q141758222"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141748478",
+   "target_is_ours": true,
+   "target_has_source": false,
+   "steps": [
+    {
+     "copy": "Q141754512",
+     "base_revision": 2557940535,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754512",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754512",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754515",
+     "base_revision": 2557940691,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754515",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754515",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754519",
+     "base_revision": 2557940821,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754519",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754519",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754526",
+     "base_revision": 2557940946,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754526",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754526",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754528",
+     "base_revision": 2557940977,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754528",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754528",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754532",
+     "base_revision": 2557941041,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754532",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754532",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754536",
+     "base_revision": 2557941097,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754536",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754536",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754540",
+     "base_revision": 2557941129,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754540",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754540",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754582",
+     "base_revision": 2557943231,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754582",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754582",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141756847",
+     "base_revision": 2558020967,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141756847",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141756847",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141756851",
+     "base_revision": 2558021026,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141756851",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141756851",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141756856",
+     "base_revision": 2558021065,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141756856",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141756856",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141756857",
+     "base_revision": 2558021066,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141756857",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141756857",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141756860",
+     "base_revision": 2558021072,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141756860",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141756860",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141756864",
+     "base_revision": 2558021101,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141756864",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141756864",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141756865",
+     "base_revision": 2558021105,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141756865",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141756865",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141756867",
+     "base_revision": 2558021108,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141756867",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141756867",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757067",
+     "base_revision": 2558030856,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757067",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757067",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757073",
+     "base_revision": 2558030906,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757073",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757073",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757109",
+     "base_revision": 2558033081,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757109",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757109",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757262",
+     "base_revision": 2558043963,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757262",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757262",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757270",
+     "base_revision": 2558044454,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757270",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757270",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757272",
+     "base_revision": 2558044560,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757272",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757272",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757277",
+     "base_revision": 2558044774,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757277",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757277",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757512",
+     "base_revision": 2558052904,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757512",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757512",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757514",
+     "base_revision": 2558053143,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757514",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757514",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757518",
+     "base_revision": 2558053278,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757518",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757518",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141758222",
+     "base_revision": 2558071393,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141758222",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141758222",
+      "to": "Q141748478"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    }
+   ]
+  },
+  {
+   "identity": "person",
+   "label": "יום טוב ליפמן חזן בן וייבלמן",
+   "hmo_links": [
+    "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1027"
+   ],
+   "identifiers": [],
+   "members": [
+    "Q141748501",
+    "Q141754513",
+    "Q141754516",
+    "Q141754521",
+    "Q141754525",
+    "Q141754531",
+    "Q141754535",
+    "Q141754538",
+    "Q141754542",
+    "Q141754572",
+    "Q141754584",
+    "Q141754586",
+    "Q141754667",
+    "Q141756848",
+    "Q141756850",
+    "Q141756862",
+    "Q141757059",
+    "Q141757060",
+    "Q141757061",
+    "Q141757062",
+    "Q141757063",
+    "Q141757064",
+    "Q141757066",
+    "Q141757068",
+    "Q141757069",
+    "Q141757076",
+    "Q141757108"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141748501",
+   "target_is_ours": true,
+   "target_has_source": false,
+   "steps": [
+    {
+     "copy": "Q141754513",
+     "base_revision": 2557940553,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754513",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754513",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754516",
+     "base_revision": 2557940697,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754516",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754516",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754521",
+     "base_revision": 2557940844,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754521",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754521",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754525",
+     "base_revision": 2557940926,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754525",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754525",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754531",
+     "base_revision": 2557941031,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754531",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754531",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754535",
+     "base_revision": 2557941089,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754535",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754535",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754538",
+     "base_revision": 2557941125,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754538",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754538",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754542",
+     "base_revision": 2557941223,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754542",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754542",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754572",
+     "base_revision": 2557942929,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754572",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754572",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754584",
+     "base_revision": 2557943247,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754584",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754584",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754586",
+     "base_revision": 2557943336,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754586",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754586",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754667",
+     "base_revision": 2557944402,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754667",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754667",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141756848",
+     "base_revision": 2558020977,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141756848",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141756848",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141756850",
+     "base_revision": 2558021025,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141756850",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141756850",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141756862",
+     "base_revision": 2558021093,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141756862",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141756862",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757059",
+     "base_revision": 2558030683,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757059",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757059",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757060",
+     "base_revision": 2558030685,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757060",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757060",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757061",
+     "base_revision": 2558030732,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757061",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757061",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757062",
+     "base_revision": 2558030803,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757062",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757062",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757063",
+     "base_revision": 2558030809,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757063",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757063",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757064",
+     "base_revision": 2558030817,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757064",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757064",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757066",
+     "base_revision": 2558030853,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757066",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757066",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757068",
+     "base_revision": 2558030861,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757068",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757068",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757069",
+     "base_revision": 2558030865,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757069",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757069",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757076",
+     "base_revision": 2558030933,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757076",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757076",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757108",
+     "base_revision": 2569597977,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757108",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757108",
+      "to": "Q141748501"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "אביעדר only removed claims; the redirect keeps them removed"
+     ]
+    }
+   ]
+  },
+  {
+   "identity": "person",
+   "label": "חזקיה מרדכי בן שמואל חיים בסן",
+   "hmo_links": [
+    "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1198"
+   ],
+   "identifiers": [
+    [
+     "P214",
+     "61512894"
+    ]
+   ],
+   "members": [
+    "Q141748480",
+    "Q141754514",
+    "Q141754518",
+    "Q141754520",
+    "Q141754523",
+    "Q141754527",
+    "Q141754533",
+    "Q141754537",
+    "Q141754567",
+    "Q141756843",
+    "Q141756845",
+    "Q141756849",
+    "Q141756852",
+    "Q141756859",
+    "Q141756866",
+    "Q141757019",
+    "Q141757020",
+    "Q141757021",
+    "Q141757024",
+    "Q141757027",
+    "Q141757065",
+    "Q141757074",
+    "Q141757106"
+   ],
+   "split_from_name_group": false,
+   "target": "Q118924043",
+   "target_is_ours": false,
+   "target_has_source": true,
+   "steps": [
+    {
+     "copy": "Q141748480",
+     "base_revision": 2557644340,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P1559",
+       "{\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141748480",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141748480",
+      "to": "Q118924043"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P1559 {\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+     ]
+    },
+    {
+     "copy": "Q141754514",
+     "base_revision": 2557940558,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P1559",
+       "{\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754514",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754514",
+      "to": "Q118924043"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P1559 {\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+     ]
+    },
+    {
+     "copy": "Q141754518",
+     "base_revision": 2557940713,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P1559",
+       "{\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754518",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754518",
+      "to": "Q118924043"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P1559 {\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+     ]
+    },
+    {
+     "copy": "Q141754520",
+     "base_revision": 2557940832,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P1559",
+       "{\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754520",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754520",
+      "to": "Q118924043"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P1559 {\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+     ]
+    },
+    {
+     "copy": "Q141754523",
+     "base_revision": 2557940866,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P1559",
+       "{\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754523",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754523",
+      "to": "Q118924043"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P1559 {\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+     ]
+    },
+    {
+     "copy": "Q141754527",
+     "base_revision": 2557940966,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P1559",
+       "{\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754527",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754527",
+      "to": "Q118924043"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P1559 {\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+     ]
+    },
+    {
+     "copy": "Q141754533",
+     "base_revision": 2557941054,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P1559",
+       "{\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754533",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754533",
+      "to": "Q118924043"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P1559 {\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+     ]
+    },
+    {
+     "copy": "Q141754537",
+     "base_revision": 2557941105,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P1559",
+       "{\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754537",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754537",
+      "to": "Q118924043"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P1559 {\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+     ]
+    },
+    {
+     "copy": "Q141754567",
+     "base_revision": 2557942884,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P1559",
+       "{\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754567",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754567",
+      "to": "Q118924043"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P1559 {\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+     ]
+    },
+    {
+     "copy": "Q141756843",
+     "base_revision": 2558020939,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P1559",
+       "{\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141756843",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141756843",
+      "to": "Q118924043"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P1559 {\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+     ]
+    },
+    {
+     "copy": "Q141756845",
+     "base_revision": 2558020947,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P1559",
+       "{\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141756845",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141756845",
+      "to": "Q118924043"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P1559 {\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+     ]
+    },
+    {
+     "copy": "Q141756849",
+     "base_revision": 2558021003,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P1559",
+       "{\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141756849",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141756849",
+      "to": "Q118924043"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P1559 {\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+     ]
+    },
+    {
+     "copy": "Q141756852",
+     "base_revision": 2558021033,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P1559",
+       "{\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141756852",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141756852",
+      "to": "Q118924043"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P1559 {\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+     ]
+    },
+    {
+     "copy": "Q141756859",
+     "base_revision": 2558021069,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P1559",
+       "{\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141756859",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141756859",
+      "to": "Q118924043"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P1559 {\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+     ]
+    },
+    {
+     "copy": "Q141756866",
+     "base_revision": 2558021106,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P1559",
+       "{\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141756866",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141756866",
+      "to": "Q118924043"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P1559 {\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+     ]
+    },
+    {
+     "copy": "Q141757019",
+     "base_revision": 2558028674,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P1559",
+       "{\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757019",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757019",
+      "to": "Q118924043"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P1559 {\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+     ]
+    },
+    {
+     "copy": "Q141757020",
+     "base_revision": 2558028692,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P1559",
+       "{\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757020",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757020",
+      "to": "Q118924043"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P1559 {\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+     ]
+    },
+    {
+     "copy": "Q141757021",
+     "base_revision": 2558028699,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P1559",
+       "{\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757021",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757021",
+      "to": "Q118924043"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P1559 {\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+     ]
+    },
+    {
+     "copy": "Q141757024",
+     "base_revision": 2558028796,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P1559",
+       "{\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757024",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757024",
+      "to": "Q118924043"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P1559 {\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+     ]
+    },
+    {
+     "copy": "Q141757027",
+     "base_revision": 2558028864,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P1559",
+       "{\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757027",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757027",
+      "to": "Q118924043"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P1559 {\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+     ]
+    },
+    {
+     "copy": "Q141757065",
+     "base_revision": 2558030841,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P1559",
+       "{\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757065",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757065",
+      "to": "Q118924043"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P1559 {\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+     ]
+    },
+    {
+     "copy": "Q141757074",
+     "base_revision": 2558030913,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P1559",
+       "{\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757074",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757074",
+      "to": "Q118924043"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P1559 {\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+     ]
+    },
+    {
+     "copy": "Q141757106",
+     "base_revision": 2568061804,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P1559",
+       "{\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757106",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757106",
+      "to": "Q118924043"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P1559 {\"language\": \"he\", \"text\": \"חזקיה מרדכי בן שמואל חיים בסן\"}"
+     ]
+    }
+   ]
+  },
+  {
+   "identity": "person",
+   "label": "דוד בן אהרן נשיא",
+   "hmo_links": [
+    "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1080"
+   ],
+   "identifiers": [],
+   "members": [
+    "Q141748510",
+    "Q141754517",
+    "Q141754524",
+    "Q141754529",
+    "Q141754534",
+    "Q141754541",
+    "Q141754571",
+    "Q141754573",
+    "Q141754587",
+    "Q141754711",
+    "Q141756844",
+    "Q141756846",
+    "Q141756853",
+    "Q141756855",
+    "Q141756863",
+    "Q141757022",
+    "Q141757058",
+    "Q141757070",
+    "Q141757075",
+    "Q141757077",
+    "Q141757105"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141748510",
+   "target_is_ours": true,
+   "target_has_source": false,
+   "steps": [
+    {
+     "copy": "Q141754517",
+     "base_revision": 2557940709,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754517",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754517",
+      "to": "Q141748510"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754524",
+     "base_revision": 2557940879,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754524",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754524",
+      "to": "Q141748510"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754529",
+     "base_revision": 2557940997,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754529",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754529",
+      "to": "Q141748510"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754534",
+     "base_revision": 2557941071,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754534",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754534",
+      "to": "Q141748510"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754541",
+     "base_revision": 2557941139,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754541",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754541",
+      "to": "Q141748510"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754571",
+     "base_revision": 2557942924,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754571",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754571",
+      "to": "Q141748510"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754573",
+     "base_revision": 2557942957,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754573",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754573",
+      "to": "Q141748510"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754587",
+     "base_revision": 2557943340,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754587",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754587",
+      "to": "Q141748510"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141754711",
+     "base_revision": 2557944865,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754711",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754711",
+      "to": "Q141748510"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141756844",
+     "base_revision": 2558020943,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141756844",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141756844",
+      "to": "Q141748510"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141756846",
+     "base_revision": 2558020961,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141756846",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141756846",
+      "to": "Q141748510"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141756853",
+     "base_revision": 2558021036,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141756853",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141756853",
+      "to": "Q141748510"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141756855",
+     "base_revision": 2558021062,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141756855",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141756855",
+      "to": "Q141748510"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141756863",
+     "base_revision": 2558021099,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141756863",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141756863",
+      "to": "Q141748510"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757022",
+     "base_revision": 2558028747,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757022",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757022",
+      "to": "Q141748510"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757058",
+     "base_revision": 2558030677,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757058",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757058",
+      "to": "Q141748510"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757070",
+     "base_revision": 2558030868,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757070",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757070",
+      "to": "Q141748510"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757075",
+     "base_revision": 2558030930,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757075",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757075",
+      "to": "Q141748510"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757077",
+     "base_revision": 2558030945,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757077",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757077",
+      "to": "Q141748510"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141757105",
+     "base_revision": 2569597607,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141757105",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141757105",
+      "to": "Q141748510"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "אביעדר only removed claims; the redirect keeps them removed"
+     ]
+    }
+   ]
+  },
+  {
+   "identity": "person",
+   "label": "מאוריציו",
+   "hmo_links": [
+    "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1051"
+   ],
+   "identifiers": [],
+   "members": [
+    "Q141362084",
+    "Q141362895",
+    "Q141366526",
+    "Q141384817",
+    "Q141389709",
+    "Q141412148"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141362084",
+   "target_is_ours": true,
+   "target_has_source": false,
+   "steps": [
+    {
+     "copy": "Q141362895",
+     "base_revision": 2542146009,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141362895",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141362895",
+      "to": "Q141362084"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141366526",
+     "base_revision": 2542225374,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141366526",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141366526",
+      "to": "Q141362084"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141384817",
+     "base_revision": 2542604513,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141384817",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141384817",
+      "to": "Q141362084"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141389709",
+     "base_revision": 2542715218,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141389709",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141389709",
+      "to": "Q141362084"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141412148",
+     "base_revision": 2568188654,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141412148",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141412148",
+      "to": "Q141362084"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "אביעדר only removed claims; the redirect keeps them removed"
+     ]
+    }
+   ]
+  },
+  {
+   "identity": "person",
+   "label": "דוד סולל",
+   "hmo_links": [
+    "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1085"
+   ],
+   "identifiers": [],
+   "members": [
+    "Q141362085",
+    "Q141362896",
+    "Q141366527",
+    "Q141384819",
+    "Q141389731"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141362085",
+   "target_is_ours": true,
+   "target_has_source": false,
+   "steps": [
+    {
+     "copy": "Q141362896",
+     "base_revision": 2542146013,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141362896",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141362896",
+      "to": "Q141362085"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141366527",
+     "base_revision": 2542225377,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141366527",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141366527",
+      "to": "Q141362085"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141384819",
+     "base_revision": 2542604541,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141384819",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141384819",
+      "to": "Q141362085"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141389731",
+     "base_revision": 2542715273,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141389731",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141389731",
+      "to": "Q141362085"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    }
+   ]
+  },
+  {
+   "identity": "person",
+   "label": "ויטוריו אמדיאו",
+   "hmo_links": [
+    "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1227"
+   ],
+   "identifiers": [],
+   "members": [
+    "Q141362086",
+    "Q141362897",
+    "Q141366528",
+    "Q141385021",
+    "Q141412155"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141362086",
+   "target_is_ours": true,
+   "target_has_source": false,
+   "steps": [
+    {
+     "copy": "Q141362897",
+     "base_revision": 2542146016,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141362897",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141362897",
+      "to": "Q141362086"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141366528",
+     "base_revision": 2542225381,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141366528",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141366528",
+      "to": "Q141362086"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141385021",
+     "base_revision": 2542608690,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141385021",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141385021",
+      "to": "Q141362086"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141412155",
+     "base_revision": 2543342111,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141412155",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141412155",
+      "to": "Q141362086"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    }
+   ]
+  },
+  {
+   "identity": "person",
+   "label": "משה יהודה בן מהללאל",
+   "hmo_links": [
+    "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1069"
+   ],
+   "identifiers": [],
+   "members": [
+    "Q141384818",
+    "Q141389718",
+    "Q141412151"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141384818",
+   "target_is_ours": true,
+   "target_has_source": false,
+   "steps": [
+    {
+     "copy": "Q141389718",
+     "base_revision": 2542715236,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141389718",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141389718",
+      "to": "Q141384818"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    },
+    {
+     "copy": "Q141412151",
+     "base_revision": 2568168073,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141412151",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141412151",
+      "to": "Q141384818"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "אביעדר only removed claims; the redirect keeps them removed"
+     ]
+    }
+   ]
+  },
+  {
+   "identity": "person",
+   "label": "יהודה שאול בן דוד איש קוסטליץ",
+   "hmo_links": [
+    "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1249"
+   ],
+   "identifiers": [],
+   "members": [
+    "Q141385035",
+    "Q141412156"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141385035",
+   "target_is_ours": true,
+   "target_has_source": false,
+   "steps": [
+    {
+     "copy": "Q141412156",
+     "base_revision": 2543342199,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141412156",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141412156",
+      "to": "Q141385035"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    }
+   ]
+  },
+  {
+   "identity": "other",
+   "label": "ספר ברוך הנביא",
+   "hmo_links": [
+    "https://mhm-hmo.wikibase.cloud/wiki/Item:Q24433"
+   ],
+   "identifiers": [],
+   "members": [
+    "Q141748768",
+    "Q141950544"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141748768",
+   "target_is_ours": true,
+   "target_has_source": null,
+   "steps": [
+    {
+     "copy": "Q141950544",
+     "base_revision": 2563043884,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141950544",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141950544",
+      "to": "Q141748768"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    }
+   ]
+  },
+  {
+   "identity": "other",
+   "label": "תשובות בענין מעמדה של אלמנה מהאנוסים בעיר ליוורנו",
+   "hmo_links": [
+    "https://mhm-hmo.wikibase.cloud/wiki/Item:Q24769"
+   ],
+   "identifiers": [],
+   "members": [
+    "Q141754649",
+    "Q141754659"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141754649",
+   "target_is_ours": true,
+   "target_has_source": null,
+   "steps": [
+    {
+     "copy": "Q141754659",
+     "base_revision": 2557944351,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754659",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754659",
+      "to": "Q141754649"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    }
+   ]
+  },
+  {
+   "identity": "other",
+   "label": "צנצנת המן",
+   "hmo_links": [
+    "https://mhm-hmo.wikibase.cloud/wiki/Item:Q24553"
+   ],
+   "identifiers": [],
+   "members": [
+    "Q141754654",
+    "Q141754660"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141754654",
+   "target_is_ours": true,
+   "target_has_source": null,
+   "steps": [
+    {
+     "copy": "Q141754660",
+     "base_revision": 2557944363,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754660",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754660",
+      "to": "Q141754654"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    }
+   ]
+  },
+  {
+   "identity": "other",
+   "label": "תשובות על הלכות שחיטה, ושאלות",
+   "hmo_links": [
+    "https://mhm-hmo.wikibase.cloud/wiki/Item:Q28045"
+   ],
+   "identifiers": [],
+   "members": [
+    "Q141754661",
+    "Q141754663"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141754661",
+   "target_is_ours": true,
+   "target_has_source": null,
+   "steps": [
+    {
+     "copy": "Q141754663",
+     "base_revision": 2557944383,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754663",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754663",
+      "to": "Q141754661"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    }
+   ]
+  },
+  {
+   "identity": "other",
+   "label": "תשובת הארי\"ל ז\"ל להה\"ר שמואל פודיילא יצ\"ו, שאלתני על מה שבא בתקוני' שכתובי' רומזין לזרועות ונביאי' לשוקים",
+   "hmo_links": [
+    "https://mhm-hmo.wikibase.cloud/wiki/Item:Q24777"
+   ],
+   "identifiers": [],
+   "members": [
+    "Q141754666",
+    "Q141754674"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141754666",
+   "target_is_ours": true,
+   "target_has_source": null,
+   "steps": [
+    {
+     "copy": "Q141754674",
+     "base_revision": 2557944420,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754674",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754674",
+      "to": "Q141754666"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    }
+   ]
+  },
+  {
+   "identity": "other",
+   "label": "בשורת מרקוס",
+   "hmo_links": [
+    "https://mhm-hmo.wikibase.cloud/wiki/Item:Q24785"
+   ],
+   "identifiers": [],
+   "members": [
+    "Q141754676",
+    "Q141754679"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141754676",
+   "target_is_ours": true,
+   "target_has_source": null,
+   "steps": [
+    {
+     "copy": "Q141754679",
+     "base_revision": 2557944565,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754679",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754679",
+      "to": "Q141754676"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    }
+   ]
+  },
+  {
+   "identity": "other",
+   "label": "קונטרס בית כנסת",
+   "hmo_links": [
+    "https://mhm-hmo.wikibase.cloud/wiki/Item:Q24571"
+   ],
+   "identifiers": [],
+   "members": [
+    "Q141754677",
+    "Q141754699"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141754677",
+   "target_is_ours": true,
+   "target_has_source": null,
+   "steps": [
+    {
+     "copy": "Q141754699",
+     "base_revision": 2557944834,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754699",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754699",
+      "to": "Q141754677"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    }
+   ]
+  },
+  {
+   "identity": "other",
+   "label": "בשורת מתי",
+   "hmo_links": [
+    "https://mhm-hmo.wikibase.cloud/wiki/Item:Q24787"
+   ],
+   "identifiers": [],
+   "members": [
+    "Q141754680",
+    "Q141754687"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141754680",
+   "target_is_ours": true,
+   "target_has_source": null,
+   "steps": [
+    {
+     "copy": "Q141754687",
+     "base_revision": 2557944797,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754687",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754687",
+      "to": "Q141754680"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    }
+   ]
+  },
+  {
+   "identity": "other",
+   "label": "גייארולי",
+   "hmo_links": [
+    "https://mhm-hmo.wikibase.cloud/wiki/Item:Q24793"
+   ],
+   "identifiers": [],
+   "members": [
+    "Q141754700",
+    "Q141754705"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141754700",
+   "target_is_ours": true,
+   "target_has_source": null,
+   "steps": [
+    {
+     "copy": "Q141754705",
+     "base_revision": 2557944851,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754705",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754705",
+      "to": "Q141754700"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    }
+   ]
+  },
+  {
+   "identity": "other",
+   "label": "הגהות על פירוש רבינו שמשון שעל סדר זרעים",
+   "hmo_links": [
+    "https://mhm-hmo.wikibase.cloud/wiki/Item:Q28067"
+   ],
+   "identifiers": [],
+   "members": [
+    "Q141754834",
+    "Q141754837"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141754834",
+   "target_is_ours": true,
+   "target_has_source": null,
+   "steps": [
+    {
+     "copy": "Q141754837",
+     "base_revision": 2557947963,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754837",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754837",
+      "to": "Q141754834"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    }
+   ]
+  },
+  {
+   "identity": "other",
+   "label": "מנחה חדשה",
+   "hmo_links": [
+    "https://mhm-hmo.wikibase.cloud/wiki/Item:Q22120"
+   ],
+   "identifiers": [],
+   "members": [
+    "Q141754928",
+    "Q141754932"
+   ],
+   "split_from_name_group": true,
+   "target": "Q141754928",
+   "target_is_ours": true,
+   "target_has_source": null,
+   "steps": [
+    {
+     "copy": "Q141754932",
+     "base_revision": 2557948371,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754932",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754932",
+      "to": "Q141754928"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "items of the same name with another HMO link stay separate"
+     ]
+    }
+   ]
+  },
+  {
+   "identity": "other",
+   "label": "שלחן ערוך (יורה דעה)",
+   "hmo_links": [
+    "https://mhm-hmo.wikibase.cloud/wiki/Item:Q21761"
+   ],
+   "identifiers": [],
+   "members": [
+    "Q141754938",
+    "Q141754944"
+   ],
+   "split_from_name_group": true,
+   "target": "Q141754938",
+   "target_is_ours": true,
+   "target_has_source": null,
+   "steps": [
+    {
+     "copy": "Q141754944",
+     "base_revision": 2557948439,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754944",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754944",
+      "to": "Q141754938"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "items of the same name with another HMO link stay separate"
+     ]
+    }
+   ]
+  },
+  {
+   "identity": "other",
+   "label": "בן אלישע",
+   "hmo_links": [
+    "https://mhm-hmo.wikibase.cloud/wiki/Item:Q22020"
+   ],
+   "identifiers": [],
+   "members": [
+    "Q141754983",
+    "Q141754991"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141754983",
+   "target_is_ours": true,
+   "target_has_source": null,
+   "steps": [
+    {
+     "copy": "Q141754991",
+     "base_revision": 2557948737,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141754991",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141754991",
+      "to": "Q141754983"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    }
+   ]
+  },
+  {
+   "identity": "other",
+   "label": "שאלות ותשובות מאת מאיר בן ברוך מרוטנבורג",
+   "hmo_links": [
+    "https://mhm-hmo.wikibase.cloud/wiki/Item:Q21609"
+   ],
+   "identifiers": [],
+   "members": [
+    "Q141755031",
+    "Q141755032"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141755031",
+   "target_is_ours": true,
+   "target_has_source": null,
+   "steps": [
+    {
+     "copy": "Q141755032",
+     "base_revision": 2557949167,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P2093",
+       "מאיר בן ברוך,"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141755032",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141755032",
+      "to": "Q141755031"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P2093 מאיר בן ברוך,"
+     ]
+    }
+   ]
+  },
+  {
+   "identity": "other",
+   "label": "חדושים על התלמוד (יבמות)",
+   "hmo_links": [],
+   "identifiers": [],
+   "members": [
+    "Q141755357",
+    "Q141755362"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141755357",
+   "target_is_ours": true,
+   "target_has_source": null,
+   "steps": [
+    {
+     "copy": "Q141755362",
+     "base_revision": 2557952522,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [
+      [
+       "P2093",
+       "בנימין בן חיים"
+      ]
+     ],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141755362",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141755362",
+      "to": "Q141755357"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "loses only a name form: P2093 בנימין בן חיים"
+     ]
+    }
+   ]
+  },
+  {
+   "identity": "other",
+   "label": "חושבי שמו",
+   "hmo_links": [],
+   "identifiers": [],
+   "members": [
+    "Q141755364",
+    "Q141755367"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141755364",
+   "target_is_ours": true,
+   "target_has_source": null,
+   "steps": [
+    {
+     "copy": "Q141755367",
+     "base_revision": 2557952541,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141755367",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141755367",
+      "to": "Q141755364"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    }
+   ]
+  },
+  {
+   "identity": "other",
+   "label": "תוצאות חיים",
+   "hmo_links": [
+    "https://mhm-hmo.wikibase.cloud/wiki/Item:Q21990"
+   ],
+   "identifiers": [],
+   "members": [
+    "Q141990357",
+    "Q141990513"
+   ],
+   "split_from_name_group": true,
+   "target": "Q141990513",
+   "target_is_ours": true,
+   "target_has_source": null,
+   "steps": [
+    {
+     "copy": "Q141990357",
+     "base_revision": 2564461188,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141990357",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141990357",
+      "to": "Q141990513"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": [
+      "items of the same name with another HMO link stay separate"
+     ]
+    }
+   ]
+  },
+  {
+   "identity": "other",
+   "label": "זהר (ספר בראשית) פרשנות: איסרליש, משה בן ישראל",
+   "hmo_links": [],
+   "identifiers": [],
+   "members": [
+    "Q141990848",
+    "Q141991810"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141990848",
+   "target_is_ours": true,
+   "target_has_source": null,
+   "steps": [
+    {
+     "copy": "Q141991810",
+     "base_revision": 2564503894,
+     "repoint_links": [],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141991810",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141991810",
+      "to": "Q141990848"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    }
+   ]
+  },
+  {
+   "identity": "other",
+   "label": "כתובים (אסתר)",
+   "hmo_links": [],
+   "identifiers": [],
+   "members": [
+    "Q141990854",
+    "Q141991779"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141990854",
+   "target_is_ours": true,
+   "target_has_source": null,
+   "steps": [
+    {
+     "copy": "Q141991779",
+     "base_revision": 2572091760,
+     "repoint_links": [
+      {
+       "item": "Q141746848",
+       "base_revision": 2574780704,
+       "claim_id": "Q141746848$BAAA9AC8-081E-4CB5-8B45-237E3416923C",
+       "property": "P1574",
+       "from": "Q141991779",
+       "to": "Q141990854"
+      }
+     ],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q141991779",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q141991779",
+      "to": "Q141990854"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    }
+   ]
+  },
+  {
+   "identity": "other",
+   "label": "יראת שמים",
+   "hmo_links": [],
+   "identifiers": [],
+   "members": [
+    "Q141991644",
+    "Q142031659"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141991644",
+   "target_is_ours": true,
+   "target_has_source": null,
+   "steps": [
+    {
+     "copy": "Q142031659",
+     "base_revision": 2572097883,
+     "repoint_links": [
+      {
+       "item": "Q141747237",
+       "base_revision": 2575843918,
+       "claim_id": "Q141747237$BB1364F7-6AFF-4387-9305-91436CAB32DB",
+       "property": "P1574",
+       "from": "Q142031659",
+       "to": "Q141991644"
+      }
+     ],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q142031659",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q142031659",
+      "to": "Q141991644"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    }
+   ]
+  },
+  {
+   "identity": "other",
+   "label": "תפלות",
+   "hmo_links": [],
+   "identifiers": [],
+   "members": [
+    "Q141992015",
+    "Q142034014"
+   ],
+   "split_from_name_group": false,
+   "target": "Q141992015",
+   "target_is_ours": true,
+   "target_has_source": null,
+   "steps": [
+    {
+     "copy": "Q142034014",
+     "base_revision": 2572097954,
+     "repoint_links": [
+      {
+       "item": "Q141747018",
+       "base_revision": 2571956705,
+       "claim_id": "Q141747018$A0505AA7-B5C3-4E57-9CA9-38DDE6B0E744",
+       "property": "P1574",
+       "from": "Q142034014",
+       "to": "Q141992015"
+      }
+     ],
+     "foreign_links": [],
+     "lost_claims": [],
+     "clear": {
+      "action": "wbeditentity",
+      "id": "Q142034014",
+      "clear": true,
+      "data": {}
+     },
+     "redirect": {
+      "action": "wbcreateredirect",
+      "from": "Q142034014",
+      "to": "Q141992015"
+     },
+     "status": "ready",
+     "review_reasons": [],
+     "notes": []
+    }
+   ]
+  }
+ ]
+}

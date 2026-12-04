@@ -121,3 +121,25 @@ Every edit goes only to an item that the account created (W-324), as an exact, r
    The pipeline must also stop the copies at the source: a shared person must be created once per upload, across all shards, and the check before CREATE must match inverted headings ("בסן, חזקיה …") and aliases.
 5. **Labels (3.5):** remove the control number from each label. The English descriptions already name the record, so English label and description stay unique. Where the Hebrew description equals the title (for example "דיואן"), Wikibase refuses a label that equals the description, so the Hebrew description must change too, for example to "חיבור בכתב יד 990001062450205171".
 6. **Pipeline:** a label must not contain a control number; add the audit to the release checks.
+
+## 5. Step 2 dry-run plan: redirects (2026-12-04)
+
+`backend/scripts/plan_own_duplicate_redirects.py` read the live items and wrote [redirect_plan.json](created-items-audit-2026-12-04/redirect_plan.json) and [redirect_plan.md](created-items-audit-2026-12-04/redirect_plan.md). It made no edit.
+
+| What | Count |
+|---|---|
+| copies to redirect | 134 (136 in the audit, less the 2 items that are different works) |
+| Bassani copies → Q118924043 (another user's item; it does not change) | 23 |
+| copies of 8 persons with no source | 90 (the 8 kept items go to the deletion request) |
+| copies of 21 works | 21 |
+| links on our items to repoint first | 3 (P1574 on Q141746848, Q141747237, Q141747018) |
+| links from other users' items to a copy | 0 (for "תוצאות חיים", Q141990513 stays because Q133214943 links to it) |
+| edits | 271 (a clear and a redirect for each copy, and 3 repoints) |
+
+Every copy and every repointed item has its first revision by the account. Each step is bound to the revision in the plan.
+Notes: אביעדר edited 4 copies, but only to remove wrong P8189 claims; the redirect keeps them removed. The Bassani copies lose only P1559 (the name in Hebrew). Two work copies lose only a short author name form, because the target has P50 and the full name.
+Items with the same title but another HMO link stay separate: the third "מנחה חדשה", the third "שלחן ערוך (יורה דעה)" and Q141952983 "תוצאות חיים".
+
+Decision 2026-12-04: the 90 copies of the 8 persons with no source get no edit. All 98 items (the 8 kept items and the 90 copies) go into the deletion request.
+The approved scope is 44 copies and 91 edits: 23 Bassani copies → Q118924043, 21 work copies → the kept work, and the 3 repoints first.
+`backend/scripts/redirect_own_duplicates.py` runs the plan. Before each edit, it checks the plan revision and the creator. After each edit, it reads the item again. An uncertain result stops the run. The script runs first on test.wikidata.org (`--site test --self-test`).
