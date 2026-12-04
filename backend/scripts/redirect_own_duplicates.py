@@ -491,6 +491,7 @@ def main() -> None:
     parser.add_argument("--plan", type=Path)
     parser.add_argument("--self-test", action="store_true")
     parser.add_argument("--limit", type=int)
+    parser.add_argument("--copy", action="append", help="Run only the step of this copy QID.")
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     site = SITES[args.site]
@@ -503,10 +504,16 @@ def main() -> None:
         if site.name != "live":
             raise SystemExit("The plan has live QIDs; run it only with --site live.")
         steps = selected_steps(json.loads(args.plan.read_text(encoding="utf-8")))
-    receipts = run(gateway, steps[: args.limit] if args.limit else steps, args.out)
-    if any(r["status"] not in {"verified", "already_done"} for r in receipts) or (
-        args.limit is None and len(receipts) != len(steps)
-    ):
+    if args.copy:
+        steps = [step for step in steps if step["copy"] in set(args.copy)]
+        if len(steps) != len(set(args.copy)):
+            raise SystemExit("Each --copy must name one approved step of the plan.")
+    if args.limit:
+        steps = steps[: args.limit]
+    receipts = run(gateway, steps, args.out)
+    if any(r["status"] not in {"verified", "already_done"} for r in receipts) or len(
+        receipts
+    ) != len(steps):
         sys.exit(1)
 
 
