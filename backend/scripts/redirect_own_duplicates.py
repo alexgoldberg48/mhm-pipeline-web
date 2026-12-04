@@ -218,9 +218,21 @@ class RedirectGateway:
                     code=code,
                     retry_after_seconds=delay,
                 )
+            if _is_captcha(error):
+                raise WriteRejectedError(
+                    "The wiki asks for a CAPTCHA; the edit did not save. A person must edit.",
+                    code="captcha",
+                )
             raise RuntimeError(f"The API returned an uncertain outcome ({code}).")
         response.raise_for_status()
         return result
+
+
+def _is_captcha(error: Mapping[str, Any]) -> bool:
+    if error.get("captcha"):
+        return True
+    names = [str(message.get("name", "")) for message in error.get("messages") or []]
+    return any("captcha" in name for name in names)
 
 
 def _with_rejection_retry(

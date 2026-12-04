@@ -195,3 +195,19 @@ def test_the_repointed_claim_keeps_its_id_qualifiers_and_references() -> None:
     assert after["mainsnak"]["datavalue"]["value"]["id"] == "Q1"
     with pytest.raises(ValueError):
         rd.repointed_claim(claim, "Q3", "Q1")
+
+
+def test_a_captcha_refusal_is_a_rejection_not_an_uncertain_outcome() -> None:
+    refusal = {
+        "code": "failed-save",
+        "messages": [
+            {"name": "wikibase-api-failed-save"},
+            {"name": "hcaptcha-force-show-captcha-edit"},
+        ],
+        "captcha": {"type": "hcaptcha", "error": "forceshowcaptcha"},
+    }
+    assert rd._is_captcha(refusal)
+    assert rd._is_captcha({"code": "failed-save", "messages": refusal["messages"]})
+    assert not rd._is_captcha(
+        {"code": "failed-save", "messages": [{"name": "wikibase-api-failed-save"}]}
+    )
