@@ -171,3 +171,23 @@ The script ran Q141175594 alone first (revision 2578070961). Alexander approved 
 The run ended with exit code 0: 39 items `verified` and Q141175594 `already_done`. No item was blocked or uncertain.
 A second check read each item with the public API. For each item, the planned claims are gone, the planned values are gone, the last revision equals the receipt revision, and Alexander Goldberg IL made it with the removal summary.
 The run removed 78 claims: P8189 40, P214 31, P213 3, P244 2, P1006 1, P269 1. No other claim, label, description, alias or sitelink changed.
+
+## 7. Step 4 plan: links to unproved persons (2026-12-05)
+
+`backend/scripts/unlink_unproved_persons.py` read the live state after steps 2 and 3, and wrote [unlink_plan.json](created-items-audit-2026-12-04/unlink_plan.json) and [unlink_plan.md](created-items-audit-2026-12-04/unlink_plan.md). It made no edit.
+
+Of the 180 persons in `affected_persons.csv`, 22 are now redirects (step 2), and 4 have a proved authority: Q142258566, Q142271124, Q142323836, Q142323841.
+The other 154 persons are the deletion scope. 19 of them are linked by 49 claims on 45 project items (P11603 42, P3342 6, P127 1). No item of another account links to them.
+The audit counted 60 claims on 56 items. The difference comes from the 4 persons with a proved authority, which keep their links, and from the links that step 2 moved.
+
+For each claim, the value becomes "unknown value" (`somevalue`). The claim ID, rank, qualifiers and references do not change. P1932 keeps the name as stated in the catalogue record (W-400).
+One `wbeditentity` edit per item, revision-bound, with the creator check and a full check of the item after the edit (W-307).
+
+| Result | Items | Claims |
+|---|---|---|
+| ready | 44 | 47 |
+| held | 1 | 2 |
+
+Held: Q139085943 ("Jerusalem, NLI, F 4699"). The account איש הישראלי set both links by hand in June 2026: P127 → Q139085277 and P11603 → Q139168574. The P11603 claim has no P1932 and no reference.
+Proposal: do not change Q139085943, and take Q139085277 and Q139168574 off the deletion request, because a community editor uses them.
+Decision (Alexander, 2026-12-05): run the 44 ready items, one item first. Q139085943 does not change, and Q139085277 and Q139168574 come off the deletion request.
