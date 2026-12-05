@@ -191,3 +191,11 @@ One `wbeditentity` edit per item, revision-bound, with the creator check and a f
 Held: Q139085943 ("Jerusalem, NLI, F 4699"). The account איש הישראלי set both links by hand in June 2026: P127 → Q139085277 and P11603 → Q139168574. The P11603 claim has no P1932 and no reference.
 Proposal: do not change Q139085943, and take Q139085277 and Q139168574 off the deletion request, because a community editor uses them.
 Decision (Alexander, 2026-12-05): run the 44 ready items, one item first. Q139085943 does not change, and Q139085277 and Q139168574 come off the deletion request.
+
+### Step 4 result (2026-12-05)
+
+The script ran Q141175772 alone first (revision 2578172480). Alexander approved the result, and a detached Heroku dyno (`run.5760`) ran the plan for all 44 ready items.
+The run ended with exit code 0: 43 items `verified` and Q141175772 `already_done`. No item was blocked or uncertain.
+A second check read each item with the public API. Each planned claim now equals the planned result: "unknown value" with the same qualifiers, references and rank. On each item, the planned revision is the parent of the last revision, and Alexander Goldberg IL made the last revision with the step 4 summary.
+The run changed 47 claims: P11603 41, P3342 6. Q139085943 did not change (revision 2506082512).
+No project item now links to the 152 persons of the deletion request: the 154 persons of the deletion scope, minus Q139085277 and Q139168574.
