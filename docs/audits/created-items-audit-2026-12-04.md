@@ -146,3 +146,21 @@ The approved scope is 44 copies and 91 edits: 23 Bassani copies → Q118924043, 
 
 Result 2026-12-04/05: test.wikidata.org asked for a CAPTCHA on each new item, so the self-test could not run. Alexander approved one live step first (Q141991779 → Q141990854, with the repoint on Q141746848), then the other 43.
 Maxlag refused some edits before they applied, and two attached Heroku sessions timed out; the reruns skipped the finished steps. A read-only check with the public API confirms: all 44 copies redirect to the planned target, the 3 repointed claims keep their claim IDs and point to the target, and all 22 targets are live items. Q118924043 did not change (latest revision by OBender12, 2026-07-17).
+
+## 6. Step 3 plan: wrong J9U IDs (2026-12-05)
+
+`backend/scripts/plan_wrong_authority_removals.py` read the 49 persons of section 3.1 and the VIAF cluster of each J9U ID, and wrote [authority_plan.json](created-items-audit-2026-12-04/authority_plan.json) and [authority_plan.md](created-items-audit-2026-12-04/authority_plan.md). It made no edit.
+A claim is derived from a wrong J9U ID only when its value is an ID of the VIAF cluster of that J9U ID, or its reference cites the VIAF ID of the cluster.
+
+The full VIAF headings decided most partial matches. Alexander's review (2026-12-05):
+
+| Result | Items |
+|---|---|
+| keep: the full heading matches | Q142258566, Q142271124, Q142323836, Q142323841, Q142258526, Q142258542, Q142322855, Q142322865 |
+| keep: another editor's correction | Q141953228 (אביעדר set the current J9U ID) |
+| remove: another person | 25 mismatches, 12 partial matches, Q141748463, Q141748504, Q141953226 |
+
+The approved removal: 40 items, 78 claims (P8189 40, P214 31, P213 3, P244 2, P1006 1, P269 1), one `wbremoveclaims` edit per item.
+DifoolBot or LeoGe25 added the derived IDs from the wrong J9U ID.
+`backend/scripts/remove_wrong_authority_ids.py` runs the plan with the revision and creator checks, and the 40 pairs are in `_REJECTED_MAZAL_MATCHES` (W-397), so the pipeline never adds them again.
+Q142258566, Q142271124 and Q142323836 are on the list of 180 persons, but they now have a proved authority (W-405), so they come off the deletion request.

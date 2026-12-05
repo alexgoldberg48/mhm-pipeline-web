@@ -1,0 +1,5058 @@
+[
+ {
+  "qid": "Q141175594",
+  "audit_label": "אליהו בן משה כרמי",
+  "j9u": "987007499097005171",
+  "kind": "mismatch",
+  "record_name": "כרמל, אליהו",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2568061977,
+  "labels": {
+   "he": "אליהו בן משה כרמי",
+   "mul": "Eliyahu ben Moshe Karmi"
+  },
+  "aliases": {
+   "he": [
+    "כרמי, אליהו בן משה"
+   ]
+  },
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1044"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "308278802",
+   "name_type": "Personal",
+   "headings": [
+    "כרמל, אליהו",
+    "Carmel, Eliyahu"
+   ],
+   "birth": "1921-06-16",
+   "death": 0,
+   "j9u": [
+    "987007499097005171"
+   ],
+   "keys": [
+    [
+     "P213",
+     "0000 0004 3410 8239"
+    ],
+    [
+     "P214",
+     "308278802"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175594$8962093C-00CC-4A5C-A27C-7FA51FBC9728",
+    "value": "987007499097005171",
+    "rank": "normal",
+    "added": {
+     "revid": 2536217420,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:22:36Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141175594$EB5F1DAF-D455-4152-9665-866DC017D5DF",
+    "value": "308278802",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541463663,
+     "user": "DifoolBot",
+     "timestamp": "2026-09-07T03:19:21Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 308278802, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "308278802"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175594$8962093C-00CC-4A5C-A27C-7FA51FBC9728",
+    "property": "P8189",
+    "value": "987007499097005171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141175594$EB5F1DAF-D455-4152-9665-866DC017D5DF",
+    "property": "P214",
+    "value": "308278802",
+    "reason": "ID of VIAF cluster 308278802 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141175597",
+  "audit_label": "ידידיה בן אברהם מונדיני",
+  "j9u": "987010040296005171",
+  "kind": "mismatch",
+  "record_name": "מושל, אברהם ידידיה",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2568062030,
+  "labels": {
+   "he": "ידידיה בן אברהם מונדיני",
+   "mul": "Yedidya ben Abraham Mondini"
+  },
+  "aliases": {
+   "he": [
+    "מונדיני, ידידיה בן אברהם"
+   ]
+  },
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1057"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "9162982726186062270",
+   "name_type": "Personal",
+   "headings": [
+    "מושל, אברהם ידידיה"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987010040296005171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "9162982726186062270"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175597$EEA9D87A-F4BC-48CF-8E72-7FE8FB078DA7",
+    "value": "987010040296005171",
+    "rank": "normal",
+    "added": {
+     "revid": 2536217459,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:22:41Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141175597$2FF48E09-098E-40ED-BAF2-21DDA5DA965D",
+    "value": "9162982726186062270",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541463678,
+     "user": "DifoolBot",
+     "timestamp": "2026-09-07T03:19:25Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 9162982726186062270, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "9162982726186062270"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175597$EEA9D87A-F4BC-48CF-8E72-7FE8FB078DA7",
+    "property": "P8189",
+    "value": "987010040296005171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141175597$2FF48E09-098E-40ED-BAF2-21DDA5DA965D",
+    "property": "P214",
+    "value": "9162982726186062270",
+    "reason": "ID of VIAF cluster 9162982726186062270 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141175601",
+  "audit_label": "שלמה נרבוני",
+  "j9u": "987007300610305171",
+  "kind": "mismatch",
+  "record_name": "סיבוני, שלמה",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2568062090,
+  "labels": {
+   "he": "שלמה נרבוני",
+   "mul": "Shlomo Narvoni"
+  },
+  "aliases": {
+   "he": [
+    "נרבוני, שלמה"
+   ]
+  },
+  "descriptions": {
+   "en": "Subject heading (person) from MARC 600 on manuscript 990000776020205171"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1077"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "299420845",
+   "name_type": "Personal",
+   "headings": [
+    "סיבוני, שלמה"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007300610305171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "299420845"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175601$3245CBC4-E690-447A-AB4D-E166C10FDEF0",
+    "value": "987007300610305171",
+    "rank": "normal",
+    "added": {
+     "revid": 2536217578,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:22:57Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141175601$6C9204E8-06C2-46FD-A92E-34AF9C34746B",
+    "value": "299420845",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541463716,
+     "user": "DifoolBot",
+     "timestamp": "2026-09-07T03:19:31Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 299420845, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "299420845"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175601$3245CBC4-E690-447A-AB4D-E166C10FDEF0",
+    "property": "P8189",
+    "value": "987007300610305171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141175601$6C9204E8-06C2-46FD-A92E-34AF9C34746B",
+    "property": "P214",
+    "value": "299420845",
+    "reason": "ID of VIAF cluster 299420845 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141175648",
+  "audit_label": "יוסף סולל",
+  "j9u": "987007305066505171",
+  "kind": "mismatch",
+  "record_name": "סולל, יוסי",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2568062123,
+  "labels": {
+   "he": "יוסף סולל",
+   "mul": "Yosef Solel"
+  },
+  "aliases": {
+   "he": [
+    "סולל, יוסף"
+   ]
+  },
+  "descriptions": {
+   "en": "Subject heading (person) from MARC 600 on manuscript 990000776020205171"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1086"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "298929657",
+   "name_type": "Personal",
+   "headings": [
+    "סולל, יוסי"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007305066505171"
+   ],
+   "keys": [
+    [
+     "P213",
+     "0000 0004 0282 9111"
+    ],
+    [
+     "P214",
+     "298929657"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175648$B7BD8686-0D20-43B2-B538-4DADA72EEF8D",
+    "value": "987007305066505171",
+    "rank": "normal",
+    "added": {
+     "revid": 2536219288,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:28:38Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141175648$169CC943-185A-45E9-B51B-570C2CB759AB",
+    "value": "298929657",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541463759,
+     "user": "DifoolBot",
+     "timestamp": "2026-09-07T03:19:38Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 298929657, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "298929657"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   },
+   {
+    "property": "P213",
+    "claim_id": "q141175648$21c8be31-4106-fc85-4005-eea2effee37a",
+    "value": "0000000402829111",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541880529,
+     "user": "LeoGe25",
+     "timestamp": "2026-09-07T20:24:41Z",
+     "comment": "/* wbsetclaim-create:2||1 */ [[Property:P213]]: 0000000402829111, Added with [[User:Bargioni/moreIdentifiers|moreIdentifiers]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "298929657"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175648$B7BD8686-0D20-43B2-B538-4DADA72EEF8D",
+    "property": "P8189",
+    "value": "987007305066505171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141175648$169CC943-185A-45E9-B51B-570C2CB759AB",
+    "property": "P214",
+    "value": "298929657",
+    "reason": "ID of VIAF cluster 298929657 of the wrong J9U ID"
+   },
+   {
+    "claim_id": "q141175648$21c8be31-4106-fc85-4005-eea2effee37a",
+    "property": "P213",
+    "value": "0000000402829111",
+    "reason": "ID of VIAF cluster 298929657 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141175651",
+  "audit_label": "סעיד בן סלם סעיד",
+  "j9u": "987007496370305171",
+  "kind": "mismatch",
+  "record_name": "סעיד בן מסלם",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2568088462,
+  "labels": {
+   "he": "סעיד בן סלם סעיד",
+   "mul": "Said bin Salim Said"
+  },
+  "aliases": {},
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1101"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "298819940",
+   "name_type": "Personal",
+   "headings": [
+    "סעיד בן מסלם"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007496370305171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "298819940"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175651$030962C8-82B1-4C3C-92AA-8AC7B029FA7A",
+    "value": "987007496370305171",
+    "rank": "normal",
+    "added": {
+     "revid": 2536219303,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:28:40Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141175651$8A0E7909-D9D7-4677-9F95-2813EDEBA4F7",
+    "value": "298819940",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541463773,
+     "user": "DifoolBot",
+     "timestamp": "2026-09-07T03:19:40Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 298819940, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "298819940"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175651$030962C8-82B1-4C3C-92AA-8AC7B029FA7A",
+    "property": "P8189",
+    "value": "987007496370305171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141175651$8A0E7909-D9D7-4677-9F95-2813EDEBA4F7",
+    "property": "P214",
+    "value": "298819940",
+    "reason": "ID of VIAF cluster 298819940 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141175653",
+  "audit_label": "יחיא בן סאלם עראקי",
+  "j9u": "987007515473805171",
+  "kind": "mismatch",
+  "record_name": "עראקי, סאלם בן דוד",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2568088488,
+  "labels": {
+   "he": "יחיא בן סאלם עראקי",
+   "mul": "Yahya ibn Salim Araki"
+  },
+  "aliases": {
+   "he": [
+    "עראקי, יחיא בן סאלם"
+   ]
+  },
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1111"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "308277363",
+   "name_type": "Personal",
+   "headings": [
+    "עראקי, סאלם בן דוד הכהן"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007515473805171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "308277363"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175653$7FB6853E-B0ED-4C32-9DE0-8AFA70227932",
+    "value": "987007515473805171",
+    "rank": "normal",
+    "added": {
+     "revid": 2536219310,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:28:43Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141175653$7F3E01BB-D053-4C27-B9F4-399553AEE7DA",
+    "value": "308277363",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541463791,
+     "user": "DifoolBot",
+     "timestamp": "2026-09-07T03:19:43Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 308277363, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "308277363"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175653$7FB6853E-B0ED-4C32-9DE0-8AFA70227932",
+    "property": "P8189",
+    "value": "987007515473805171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141175653$7F3E01BB-D053-4C27-B9F4-399553AEE7DA",
+    "property": "P214",
+    "value": "308277363",
+    "reason": "ID of VIAF cluster 308277363 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141175658",
+  "audit_label": "מלכיאל קזני",
+  "j9u": "987007499018205171",
+  "kind": "mismatch",
+  "record_name": "פרצי, מלכיאל בן משה",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2568062148,
+  "labels": {
+   "he": "מלכיאל קזני",
+   "mul": "Malchiel Kazani"
+  },
+  "aliases": {
+   "he": [
+    "קזני, מלכיאל",
+    "קזני, מלכיאל בן משה"
+   ]
+  },
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1130"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "308266037",
+   "name_type": "Personal",
+   "headings": [
+    "פרצי, מלכיאל בן משה"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007499018205171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "308266037"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175658$BCC6CEF2-9436-4778-B4EE-C16CD8F6BA68",
+    "value": "987007499018205171",
+    "rank": "normal",
+    "added": {
+     "revid": 2536219336,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:28:48Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141175658$1E301D89-38D9-4228-B2A7-55A8676320F9",
+    "value": "308266037",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541463823,
+     "user": "DifoolBot",
+     "timestamp": "2026-09-07T03:19:46Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 308266037, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "308266037"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175658$BCC6CEF2-9436-4778-B4EE-C16CD8F6BA68",
+    "property": "P8189",
+    "value": "987007499018205171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141175658$1E301D89-38D9-4228-B2A7-55A8676320F9",
+    "property": "P214",
+    "value": "308266037",
+    "reason": "ID of VIAF cluster 308266037 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141175659",
+  "audit_label": "עקיבא בן אברהם קרמטיל",
+  "j9u": "987007397668405171",
+  "kind": "mismatch",
+  "record_name": "דראך, עקיבא בן אברהם",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2572779801,
+  "labels": {
+   "he": "עקיבא בן אברהם קרמטיל",
+   "mul": "Akiva ben Abraham Karmatil"
+  },
+  "aliases": {
+   "he": [
+    "קרמטיל, עקיבא בן אברהם"
+   ]
+  },
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1142"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "107152742940827730785",
+   "name_type": "Personal",
+   "headings": [
+    "דראך, עקיבא בן אברהם"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007397668405171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "107152742940827730785"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175659$2AD533F3-445D-45DF-A398-A96ED032953A",
+    "value": "987007397668405171",
+    "rank": "normal",
+    "added": {
+     "revid": 2536219343,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:28:49Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141175659$DA9F3CE1-A482-4CC1-83A8-C6CAAD1A1434",
+    "value": "107152742940827730785",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541463833,
+     "user": "DifoolBot",
+     "timestamp": "2026-09-07T03:19:48Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 107152742940827730785, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "107152742940827730785"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175659$2AD533F3-445D-45DF-A398-A96ED032953A",
+    "property": "P8189",
+    "value": "987007397668405171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141175659$DA9F3CE1-A482-4CC1-83A8-C6CAAD1A1434",
+    "property": "P214",
+    "value": "107152742940827730785",
+    "reason": "ID of VIAF cluster 107152742940827730785 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141175694",
+  "audit_label": "אליעזר מצליח",
+  "j9u": "987007453093005171",
+  "kind": "mismatch",
+  "record_name": "אליהו, מצי",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2568062239,
+  "labels": {
+   "he": "אליעזר מצליח",
+   "mul": "Eliezer hat Erfolg"
+  },
+  "aliases": {},
+  "descriptions": {
+   "en": "Subject heading (person) from MARC 600 on manuscript 990000776020205171"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1172"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "188148874589549621388",
+   "name_type": "Personal",
+   "headings": [
+    "אליהו, מצי"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007453093005171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "188148874589549621388"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175694$16D0A802-318D-40A7-960F-23883D04E7FE",
+    "value": "987007453093005171",
+    "rank": "normal",
+    "added": {
+     "revid": 2536220586,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:32:33Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141175694$E599DE21-9799-4BC5-8DC2-AFC05E90637A",
+    "value": "188148874589549621388",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541463889,
+     "user": "DifoolBot",
+     "timestamp": "2026-09-07T03:19:54Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 188148874589549621388, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "188148874589549621388"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175694$16D0A802-318D-40A7-960F-23883D04E7FE",
+    "property": "P8189",
+    "value": "987007453093005171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141175694$E599DE21-9799-4BC5-8DC2-AFC05E90637A",
+    "property": "P214",
+    "value": "188148874589549621388",
+    "reason": "ID of VIAF cluster 188148874589549621388 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141175697",
+  "audit_label": "יהודה בן סעיד אלשיך",
+  "j9u": "987007414145305171",
+  "kind": "mismatch",
+  "record_name": "אלהברי, סעיד בן יהודה",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2568061742,
+  "labels": {
+   "he": "יהודה בן סעיד אלשיך",
+   "mul": "Juda ben Said Alschich"
+  },
+  "aliases": {
+   "he": [
+    "אלשיך, יהודה בן סעיד"
+   ]
+  },
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1183"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "16154074477011742550",
+   "name_type": "Personal",
+   "headings": [
+    "אלהברי, סעיד בן יהודה"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007414145305171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "16154074477011742550"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175697$0311BFA7-531A-4516-8627-13D07053A3AB",
+    "value": "987007414145305171",
+    "rank": "normal",
+    "added": {
+     "revid": 2536220630,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:32:39Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141175697$28CCC7E2-A8C6-4300-9F21-4915E7538CE2",
+    "value": "16154074477011742550",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541463914,
+     "user": "DifoolBot",
+     "timestamp": "2026-09-07T03:19:58Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 16154074477011742550, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "16154074477011742550"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175697$0311BFA7-531A-4516-8627-13D07053A3AB",
+    "property": "P8189",
+    "value": "987007414145305171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141175697$28CCC7E2-A8C6-4300-9F21-4915E7538CE2",
+    "property": "P214",
+    "value": "16154074477011742550",
+    "reason": "ID of VIAF cluster 16154074477011742550 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141175703",
+  "audit_label": "יהודה גביזון",
+  "j9u": "987007298850705171",
+  "kind": "mismatch",
+  "record_name": "גביש, יהודה",
+  "record_dates": "1927-1946",
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2568061821,
+  "labels": {
+   "he": "יהודה גביזון",
+   "mul": "Judah Gavizon"
+  },
+  "aliases": {
+   "he": [
+    "גביזון, יהודה"
+   ]
+  },
+  "descriptions": {
+   "en": "Subject heading (person) from MARC 600 on manuscript 990000776020205171"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1206"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "297869276",
+   "name_type": "Personal",
+   "headings": [
+    "גביש, יהודה, 1927-1946"
+   ],
+   "birth": "1927-07-17",
+   "death": "1946-05-17",
+   "j9u": [
+    "987007298850705171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "297869276"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175703$354A4B30-41F0-4320-A732-1795E2FC49D5",
+    "value": "987007298850705171",
+    "rank": "normal",
+    "added": {
+     "revid": 2536220684,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:32:47Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141175703$C6E9198E-F441-4139-8ABE-070C86C54CDB",
+    "value": "297869276",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541463959,
+     "user": "DifoolBot",
+     "timestamp": "2026-09-07T03:20:04Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 297869276, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "297869276"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175703$354A4B30-41F0-4320-A732-1795E2FC49D5",
+    "property": "P8189",
+    "value": "987007298850705171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141175703$C6E9198E-F441-4139-8ABE-070C86C54CDB",
+    "property": "P214",
+    "value": "297869276",
+    "reason": "ID of VIAF cluster 297869276 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141175705",
+  "audit_label": "יוסף גדיגו",
+  "j9u": "987009464177905171",
+  "kind": "mismatch",
+  "record_name": "גד, יוסף",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2568061833,
+  "labels": {
+   "he": "יוסף גדיגו",
+   "mul": "Yosef Gadigo"
+  },
+  "aliases": {
+   "he": [
+    "גדיגו, יוסף"
+   ]
+  },
+  "descriptions": {
+   "en": "Subject heading (person) from MARC 600 on manuscript 990000776020205171"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1210"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "21159818681313811884",
+   "name_type": "Personal",
+   "headings": [
+    "Gad, Yosef, Rabbi",
+    "גד, יוסף"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987009464177905171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "21159818681313811884"
+    ],
+    [
+     "P244",
+     "no 2020096565"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175705$2AE25FCC-413E-4A62-94E8-59862CC23137",
+    "value": "987009464177905171",
+    "rank": "normal",
+    "added": {
+     "revid": 2536220693,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:32:50Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141175705$EF4DDA69-D205-44B5-BD24-2FAD461CC5DF",
+    "value": "21159818681313811884",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541463980,
+     "user": "DifoolBot",
+     "timestamp": "2026-09-07T03:20:07Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 21159818681313811884, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "21159818681313811884"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   },
+   {
+    "property": "P244",
+    "claim_id": "q141175705$73b9c55b-4e9d-8121-07b6-c975556e09ee",
+    "value": "no2020096565",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541874034,
+     "user": "LeoGe25",
+     "timestamp": "2026-09-07T20:11:12Z",
+     "comment": "/* wbsetclaim-create:2||1 */ [[Property:P244]]: no2020096565, Added with [[User:Bargioni/moreIdentifiers|moreIdentifiers]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "21159818681313811884"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175705$2AE25FCC-413E-4A62-94E8-59862CC23137",
+    "property": "P8189",
+    "value": "987009464177905171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141175705$EF4DDA69-D205-44B5-BD24-2FAD461CC5DF",
+    "property": "P214",
+    "value": "21159818681313811884",
+    "reason": "ID of VIAF cluster 21159818681313811884 of the wrong J9U ID"
+   },
+   {
+    "claim_id": "q141175705$73b9c55b-4e9d-8121-07b6-c975556e09ee",
+    "property": "P244",
+    "value": "no2020096565",
+    "reason": "ID of VIAF cluster 21159818681313811884 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141175706",
+  "audit_label": "מאיר גורבתו",
+  "j9u": "987007400881005171",
+  "kind": "mismatch",
+  "record_name": "גור, מאיר",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2541873699,
+  "labels": {
+   "he": "מאיר גורבתו",
+   "mul": "Meir Gorbato"
+  },
+  "aliases": {
+   "he": [
+    "גורבתו, מאיר"
+   ]
+  },
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1212"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "43156130964558311578",
+   "name_type": "Personal",
+   "headings": [
+    "גור, מאיר"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007400881005171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "43156130964558311578"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175706$116D7A02-D50B-4A4D-AF86-B6BAA6997035",
+    "value": "987007400881005171",
+    "rank": "normal",
+    "added": {
+     "revid": 2536220702,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:32:52Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141175706$3F562640-D1D9-4AFA-80BE-C4EE16890035",
+    "value": "43156130964558311578",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541463995,
+     "user": "DifoolBot",
+     "timestamp": "2026-09-07T03:20:08Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 43156130964558311578, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "43156130964558311578"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175706$116D7A02-D50B-4A4D-AF86-B6BAA6997035",
+    "property": "P8189",
+    "value": "987007400881005171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141175706$3F562640-D1D9-4AFA-80BE-C4EE16890035",
+    "property": "P214",
+    "value": "43156130964558311578",
+    "reason": "ID of VIAF cluster 43156130964558311578 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141175708",
+  "audit_label": "אליהו דלפוגיט",
+  "j9u": "987007453092705171",
+  "kind": "mismatch",
+  "record_name": "אליהו-קאולי, דליה",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2573723666,
+  "labels": {
+   "he": "אליהו דלפוגיט",
+   "mul": "Eliyahu Delfogit"
+  },
+  "aliases": {
+   "he": [
+    "דלפוגיט, אליהו"
+   ]
+  },
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1220"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "33148874584149621414",
+   "name_type": "Personal",
+   "headings": [
+    "אליהו-קאולי, דליה",
+    "Eliahou-Kaully, Dalia"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007453092705171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "33148874584149621414"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175708$85DD63D7-890A-4D04-85EA-CC7D2A764B2D",
+    "value": "987007453092705171",
+    "rank": "deprecated",
+    "added": {
+     "revid": 2536220711,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:32:53Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141175708$F3D86341-DF95-4085-9E41-568BA8409FBC",
+    "value": "33148874584149621414",
+    "rank": "deprecated",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541464000,
+     "user": "DifoolBot",
+     "timestamp": "2026-09-07T03:20:09Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 33148874584149621414, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "33148874584149621414"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     },
+     {
+      "P854": [
+       "https://viaf.org/viaf/33148874584149621414"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175708$85DD63D7-890A-4D04-85EA-CC7D2A764B2D",
+    "property": "P8189",
+    "value": "987007453092705171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141175708$F3D86341-DF95-4085-9E41-568BA8409FBC",
+    "property": "P214",
+    "value": "33148874584149621414",
+    "reason": "ID of VIAF cluster 33148874584149621414 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141175716",
+  "audit_label": "גיילה יחיא בן מעוצ'ה חבני",
+  "j9u": "987007494055705171",
+  "kind": "mismatch",
+  "record_name": "אלמוושד, מעוצ'ה בן יחיא",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2568061879,
+  "labels": {
+   "he": "גיילה יחיא בן מעוצ'ה חבני",
+   "mul": "Geila Yechia ben Ma'ucha Habani"
+  },
+  "aliases": {
+   "he": [
+    "חבני, גיילה יחיא בן מעוצ'ה"
+   ]
+  },
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1237"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "308254464",
+   "name_type": "Personal",
+   "headings": [
+    "אלמוושד, מעוצ'ה בן יחיא"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007494055705171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "308254464"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175716$1607A5E7-5DB6-469E-A13D-861F92756FCF",
+    "value": "987007494055705171",
+    "rank": "normal",
+    "added": {
+     "revid": 2536220763,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:33:03Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141175716$ADCF652E-90CD-4594-B468-20CFFBF17CF5",
+    "value": "308254464",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541464041,
+     "user": "DifoolBot",
+     "timestamp": "2026-09-07T03:20:16Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 308254464, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "308254464"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175716$1607A5E7-5DB6-469E-A13D-861F92756FCF",
+    "property": "P8189",
+    "value": "987007494055705171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141175716$ADCF652E-90CD-4594-B468-20CFFBF17CF5",
+    "property": "P214",
+    "value": "308254464",
+    "reason": "ID of VIAF cluster 308254464 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141175718",
+  "audit_label": "חנניה בן אפרים",
+  "j9u": "987007339380005171",
+  "kind": "mismatch",
+  "record_name": "בן אפרים, ח.",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2568061902,
+  "labels": {
+   "he": "חנניה בן אפרים",
+   "mul": "Hanania ben Efraim"
+  },
+  "aliases": {},
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1242"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "103149617103303752919",
+   "name_type": "Personal",
+   "headings": [
+    "בן אפרים, ח."
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007339380005171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "103149617103303752919"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175718$0E2B322E-62CB-4624-80E6-08AB9EAB373A",
+    "value": "987007339380005171",
+    "rank": "normal",
+    "added": {
+     "revid": 2536220779,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:33:05Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141175718$59F340B7-835C-446B-9461-EF5C2EF9660B",
+    "value": "103149617103303752919",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541464046,
+     "user": "DifoolBot",
+     "timestamp": "2026-09-07T03:20:17Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 103149617103303752919, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "103149617103303752919"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175718$0E2B322E-62CB-4624-80E6-08AB9EAB373A",
+    "property": "P8189",
+    "value": "987007339380005171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141175718$59F340B7-835C-446B-9461-EF5C2EF9660B",
+    "property": "P214",
+    "value": "103149617103303752919",
+    "reason": "ID of VIAF cluster 103149617103303752919 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141175725",
+  "audit_label": "משה בן ידידיה טריף",
+  "j9u": "987007522759105171",
+  "kind": "mismatch",
+  "record_name": "בן עזרא, משה בן ידידיה",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2568061895,
+  "labels": {
+   "he": "משה בן ידידיה טריף",
+   "mul": "Moshe ben Yedidya Trif"
+  },
+  "aliases": {
+   "he": [
+    "טריף, משה בן ידידיה"
+   ]
+  },
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1246"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "315204577",
+   "name_type": "Personal",
+   "headings": [
+    "בן עזרא, משה בן ידידיה"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007522759105171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "315204577"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175725$B93C82BD-F17F-4D6C-A5FB-075B195FB7CD",
+    "value": "987007522759105171",
+    "rank": "normal",
+    "added": {
+     "revid": 2536220853,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:33:13Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141175725$9624E822-7CB0-421B-B707-FA10A0BBD948",
+    "value": "315204577",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541464061,
+     "user": "DifoolBot",
+     "timestamp": "2026-09-07T03:20:21Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 315204577, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "315204577"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175725$B93C82BD-F17F-4D6C-A5FB-075B195FB7CD",
+    "property": "P8189",
+    "value": "987007522759105171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141175725$9624E822-7CB0-421B-B707-FA10A0BBD948",
+    "property": "P214",
+    "value": "315204577",
+    "reason": "ID of VIAF cluster 315204577 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141175732",
+  "audit_label": "יוסף יוזלן",
+  "j9u": "987007310298605171",
+  "kind": "mismatch",
+  "record_name": "יוסף יוזל בן זאב וולף",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2541868951,
+  "labels": {
+   "he": "יוסף יוזלן",
+   "mul": "Josef Yuzlan"
+  },
+  "aliases": {},
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1032"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "298288780",
+   "name_type": "Personal",
+   "headings": [
+    "יוסף יוזל בן זאב וולף, הלוי"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007310298605171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "298288780"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175732$E79CC8DE-F040-41B9-AB95-A28733149AB3",
+    "value": "987007310298605171",
+    "rank": "normal",
+    "added": {
+     "revid": 2536220954,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:33:26Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141175732$5651F61C-3399-4487-862F-4206790F7C98",
+    "value": "298288780",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541464095,
+     "user": "DifoolBot",
+     "timestamp": "2026-09-07T03:20:26Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 298288780, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "298288780"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175732$E79CC8DE-F040-41B9-AB95-A28733149AB3",
+    "property": "P8189",
+    "value": "987007310298605171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141175732$5651F61C-3399-4487-862F-4206790F7C98",
+    "property": "P214",
+    "value": "298288780",
+    "reason": "ID of VIAF cluster 298288780 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141748466",
+  "audit_label": "אברהם עדאני",
+  "j9u": "987012493665405171",
+  "kind": "mismatch",
+  "record_name": "עדני, אברהם",
+  "record_dates": "1938-",
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2576520587,
+  "labels": {
+   "he": "אברהם עדאני"
+  },
+  "aliases": {
+   "he": [
+    "עדאני, אברהם"
+   ]
+  },
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1105"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "3169920198558171730",
+   "name_type": "Personal",
+   "headings": [
+    "עדני, אברהם, 1938-"
+   ],
+   "birth": "1938-03-04",
+   "death": 0,
+   "j9u": [
+    "987012493665405171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "3169920198558171730"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141748466$26C96343-4E45-4A73-9752-383A17CCA01E",
+    "value": "987012493665405171",
+    "rank": "normal",
+    "added": {
+     "revid": 2557644164,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-10-16T11:20:34Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141748466$6929AEA0-50D9-410B-87A9-467FD1AE1772",
+    "value": "3169920198558171730",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2576520587,
+     "user": "DifoolBot",
+     "timestamp": "2026-12-01T01:23:27Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 3169920198558171730, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "3169920198558171730"
+      ],
+      "P813": [
+       "+2026-12-01T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141748466$26C96343-4E45-4A73-9752-383A17CCA01E",
+    "property": "P8189",
+    "value": "987012493665405171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141748466$6929AEA0-50D9-410B-87A9-467FD1AE1772",
+    "property": "P214",
+    "value": "3169920198558171730",
+    "reason": "ID of VIAF cluster 3169920198558171730 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141748469",
+  "audit_label": "יהודה דה פורטה",
+  "j9u": "987009507789705171",
+  "kind": "mismatch",
+  "record_name": "ספורטה, יהודה",
+  "record_dates": "1938-",
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2576520597,
+  "labels": {
+   "he": "יהודה דה פורטה"
+  },
+  "aliases": {
+   "he": [
+    "פורטה, יהודה דה"
+   ]
+  },
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1113"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "18161451316464100317",
+   "name_type": "Personal",
+   "headings": [
+    "Saporta, Yehuda, 1938-",
+    "ספורטה, יהודה, 1938-"
+   ],
+   "birth": "1938-01-22",
+   "death": 0,
+   "j9u": [
+    "987009507789705171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "18161451316464100317"
+    ],
+    [
+     "P244",
+     "n 2022063970"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141748469$3B0E5FFF-A689-42B3-8550-8A27C16DE9B2",
+    "value": "987009507789705171",
+    "rank": "normal",
+    "added": {
+     "revid": 2557644189,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-10-16T11:20:37Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141748469$A129A81F-3CCA-4054-84AB-354581FEB908",
+    "value": "18161451316464100317",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2576520597,
+     "user": "DifoolBot",
+     "timestamp": "2026-12-01T01:23:29Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 18161451316464100317, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "18161451316464100317"
+      ],
+      "P813": [
+       "+2026-12-01T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141748469$3B0E5FFF-A689-42B3-8550-8A27C16DE9B2",
+    "property": "P8189",
+    "value": "987009507789705171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141748469$A129A81F-3CCA-4054-84AB-354581FEB908",
+    "property": "P214",
+    "value": "18161451316464100317",
+    "reason": "ID of VIAF cluster 18161451316464100317 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141748477",
+  "audit_label": "יוסף בן יונה אלפתיחי",
+  "j9u": "987007415787305171",
+  "kind": "mismatch",
+  "record_name": "פתיחי, משה בן יוסף",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2573960883,
+  "labels": {
+   "he": "יוסף בן יונה אלפתיחי"
+  },
+  "aliases": {
+   "he": [
+    "אלפתיחי, יוסף בן יונה"
+   ]
+  },
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1180"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "13152930915609672103",
+   "name_type": "Personal",
+   "headings": [
+    "Patiḥi, Mosheh ben Yosef",
+    "פתיחי, משה בן יוסף"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007415787305171"
+   ],
+   "keys": [
+    [
+     "P213",
+     "0000 0004 9932 6157"
+    ],
+    [
+     "P214",
+     "13152930915609672103"
+    ],
+    [
+     "P244",
+     "no 2018076931"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141748477$FDEFD599-C495-4894-8698-333348434005",
+    "value": "987007415787305171",
+    "rank": "deprecated",
+    "added": {
+     "revid": 2573960883,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-11-23T07:20:11Z",
+     "comment": "/* wbsetclaim-update:1||1 */ [[Property:P8189]]: 987007415787305171, Deprecate authority identifiers for a different person and cite the manuscript catalogue"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141748477$FDEFD599-C495-4894-8698-333348434005",
+    "property": "P8189",
+    "value": "987007415787305171",
+    "reason": "wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141748479",
+  "audit_label": "יוסף בן סעדיה בן יוסף בן דוד אבהר",
+  "j9u": "987007300794605171",
+  "kind": "mismatch",
+  "record_name": "דנן, סעדיה בן יוסף",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2573960878,
+  "labels": {
+   "he": "יוסף בן סעדיה בן יוסף בן דוד אבהר"
+  },
+  "aliases": {
+   "he": [
+    "אבהר, יוסף בן סעדיה בן יוסף בן דוד"
+   ]
+  },
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1136"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "299041275",
+   "name_type": "Personal",
+   "headings": [
+    "Ibn Danan, Seʻadyah ben Yosef",
+    "דנן, סעדיה בן יוסף",
+    "דנן, סעדיה"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007300794605171"
+   ],
+   "keys": [
+    [
+     "P213",
+     "0000 0004 0307 0741"
+    ],
+    [
+     "P214",
+     "299041275"
+    ],
+    [
+     "P244",
+     "no 2006120011"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141748479$08E74E31-71D2-4BAD-9EFC-01C6879B2364",
+    "value": "987007300794605171",
+    "rank": "deprecated",
+    "added": {
+     "revid": 2573960878,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-11-23T07:20:09Z",
+     "comment": "/* wbsetclaim-update:1||1 */ [[Property:P8189]]: 987007300794605171, Deprecate authority identifiers for a different person and cite the manuscript catalogue"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141748479$08E74E31-71D2-4BAD-9EFC-01C6879B2364",
+    "property": "P8189",
+    "value": "987007300794605171",
+    "reason": "wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141748500",
+  "audit_label": "יהויכין בן מרדכי",
+  "j9u": "987007415787905171",
+  "kind": "mismatch",
+  "record_name": "מרדכי בן יהושע",
+  "record_dates": "approximately 1290-approximately 1355",
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2576520605,
+  "labels": {
+   "he": "יהויכין בן מרדכי"
+  },
+  "aliases": {},
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1250"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "20153237871729212224",
+   "name_type": "Personal",
+   "headings": [
+    "מרדכי בן יהושע, פעל במאה ה-14",
+    "Mordechai ben Joshua, approximately 1290-approximately 1355"
+   ],
+   "birth": 1290,
+   "death": 1355,
+   "j9u": [
+    "987007415787905171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "20153237871729212224"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141748500$9A60F239-C5DB-4E3F-8C09-72C6AB571A44",
+    "value": "987007415787905171",
+    "rank": "normal",
+    "added": {
+     "revid": 2557645044,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-10-16T11:22:47Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141748500$AC88AC22-5215-4545-A72C-D7DB67099C5F",
+    "value": "20153237871729212224",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2576520605,
+     "user": "DifoolBot",
+     "timestamp": "2026-12-01T01:23:30Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 20153237871729212224, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "20153237871729212224"
+      ],
+      "P813": [
+       "+2026-12-01T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141748500$9A60F239-C5DB-4E3F-8C09-72C6AB571A44",
+    "property": "P8189",
+    "value": "987007415787905171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141748500$AC88AC22-5215-4545-A72C-D7DB67099C5F",
+    "property": "P214",
+    "value": "20153237871729212224",
+    "reason": "ID of VIAF cluster 20153237871729212224 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141748503",
+  "audit_label": "שבתי מולכו",
+  "j9u": "987007265556705171",
+  "kind": "mismatch",
+  "record_name": "מולכו, שרה",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2576520610,
+  "labels": {
+   "he": "שבתי מולכו"
+  },
+  "aliases": {
+   "he": [
+    "מולכו, שבתי"
+   ]
+  },
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1053"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "67949025",
+   "name_type": "Personal",
+   "headings": [
+    "Molho, Sara",
+    "מולכו, שרה"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007265556705171"
+   ],
+   "keys": [
+    [
+     "P213",
+     "0000 0000 6695 1731"
+    ],
+    [
+     "P214",
+     "67949025"
+    ],
+    [
+     "P244",
+     "n 86079239"
+    ],
+    [
+     "P269",
+     "256124256"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141748503$F66A4227-B069-474C-BDA0-DD23CF50ED72",
+    "value": "987007265556705171",
+    "rank": "normal",
+    "added": {
+     "revid": 2557645121,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-10-16T11:22:57Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141748503$CA56C0F7-53E2-4F0D-9FAB-D31B4F2EDE4A",
+    "value": "67949025",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2576520610,
+     "user": "DifoolBot",
+     "timestamp": "2026-12-01T01:23:31Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 67949025, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "67949025"
+      ],
+      "P813": [
+       "+2026-12-01T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141748503$F66A4227-B069-474C-BDA0-DD23CF50ED72",
+    "property": "P8189",
+    "value": "987007265556705171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141748503$CA56C0F7-53E2-4F0D-9FAB-D31B4F2EDE4A",
+    "property": "P214",
+    "value": "67949025",
+    "reason": "ID of VIAF cluster 67949025 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141953242",
+  "audit_label": "חיים בן שלום בן דוד בן יצחק אלחגאג",
+  "j9u": "987007312320105171",
+  "kind": "mismatch",
+  "record_name": "שלוש, יוסף יצחק בן דוד",
+  "record_dates": "-1960",
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2573740428,
+  "labels": {
+   "he": "חיים בן שלום בן דוד בן יצחק אלחגאג"
+  },
+  "aliases": {},
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1114"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "297780790",
+   "name_type": "Personal",
+   "headings": [
+    "שלוש, יוסף יצחק בן דוד, 1891-1960",
+    "Shelush, Yosef Yitsḥaḳ, -1960",
+    "יוסף שלוש רב, אב\"ד וראש חברה קדישא של ועד העדה המערבית בירושלים, מרבני ישיבת פורת יוסף וחבר מועצת הרבנות הראשית",
+    "שלוש, יוסף יצחק בן דוד 1890-1960"
+   ],
+   "birth": "1891-01-17",
+   "death": "1960-06-29",
+   "j9u": [
+    "987007312320105171"
+   ],
+   "keys": [
+    [
+     "P10832",
+     "Q8055907"
+    ],
+    [
+     "P213",
+     "0000 0004 0212 6483"
+    ],
+    [
+     "P214",
+     "297780790"
+    ],
+    [
+     "P7859",
+     "Q8055907"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141953242$BD17B5DB-35D4-4D2F-A1F6-5FE754DE4D32",
+    "value": "987007312320105171",
+    "rank": "deprecated",
+    "added": {
+     "revid": 2564508747,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-11-04T02:23:03Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P8189]]: 987007312320105171, MHM Pipeline: Update person from NLI Hebrew Manuscripts catalog (Ktiv); +1 claims; local_id=QDraft_Person_130"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141953242$BD17B5DB-35D4-4D2F-A1F6-5FE754DE4D32",
+    "property": "P8189",
+    "value": "987007312320105171",
+    "reason": "wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141175595",
+  "audit_label": "יצחק בן לוב",
+  "j9u": "987007314088505171",
+  "kind": "partial",
+  "record_name": "לוב, יצחק",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2568062003,
+  "labels": {
+   "he": "יצחק בן לוב",
+   "mul": "Yitzhak Ben Lub"
+  },
+  "aliases": {
+   "he": [
+    "לוב, יצחק בן"
+   ]
+  },
+  "descriptions": {
+   "en": "Subject heading (person) from MARC 600 on manuscript 990000439040205171"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1046"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "298602902",
+   "name_type": "Personal",
+   "headings": [
+    "לוב, יצחק, הכהן"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007314088505171"
+   ],
+   "keys": [
+    [
+     "P213",
+     "0000 0004 0364 3503"
+    ],
+    [
+     "P214",
+     "298602902"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175595$E1C63350-DE2D-4AB2-A754-536CAB5DBE0E",
+    "value": "987007314088505171",
+    "rank": "normal",
+    "added": {
+     "revid": 2536217429,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:22:37Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141175595$565A65E4-7DE5-48FA-A35C-3F5224DA2002",
+    "value": "298602902",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541463668,
+     "user": "DifoolBot",
+     "timestamp": "2026-09-07T03:19:22Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 298602902, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "298602902"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   },
+   {
+    "property": "P213",
+    "claim_id": "q141175595$e2559ca7-42bf-f01a-32dd-0e11567aac2f",
+    "value": "0000000403643503",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541883007,
+     "user": "LeoGe25",
+     "timestamp": "2026-09-07T20:29:59Z",
+     "comment": "/* wbsetclaim-create:2||1 */ [[Property:P213]]: 0000000403643503, Added with [[User:Bargioni/moreIdentifiers|moreIdentifiers]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "298602902"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175595$E1C63350-DE2D-4AB2-A754-536CAB5DBE0E",
+    "property": "P8189",
+    "value": "987007314088505171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141175595$565A65E4-7DE5-48FA-A35C-3F5224DA2002",
+    "property": "P214",
+    "value": "298602902",
+    "reason": "ID of VIAF cluster 298602902 of the wrong J9U ID"
+   },
+   {
+    "claim_id": "q141175595$e2559ca7-42bf-f01a-32dd-0e11567aac2f",
+    "property": "P213",
+    "value": "0000000403643503",
+    "reason": "ID of VIAF cluster 298602902 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141175599",
+  "audit_label": "סעדיה בן דוד מרחב",
+  "j9u": "987007351655305171",
+  "kind": "partial",
+  "record_name": "סעדיה בן דוד",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2568062055,
+  "labels": {
+   "he": "סעדיה בן דוד מרחב"
+  },
+  "aliases": {
+   "he": [
+    "מרחב, סעדיה בן דוד"
+   ]
+  },
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1065"
+  ],
+  "viaf_cluster": {
+   "status": "no_cluster"
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175599$A355FAEE-1FA6-4743-A167-A63346D21F7A",
+    "value": "987007351655305171",
+    "rank": "normal",
+    "added": {
+     "revid": 2536217561,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:22:54Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175599$A355FAEE-1FA6-4743-A167-A63346D21F7A",
+    "property": "P8189",
+    "value": "987007351655305171",
+    "reason": "wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141175649",
+  "audit_label": "סלימאן בן יוסף",
+  "j9u": "987007517347905171",
+  "kind": "partial",
+  "record_name": "סלימאן, יעקב בן יוסף",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2568062118,
+  "labels": {
+   "he": "סלימאן בן יוסף",
+   "mul": "Sliman ben Josef"
+  },
+  "aliases": {},
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1094"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "308282090",
+   "name_type": "Personal",
+   "headings": [
+    "סלימאן, יעקב בן יוסף"
+   ],
+   "birth": 0,
+   "death": "1879-07-27",
+   "j9u": [
+    "987007517347905171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "308282090"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175649$BCFF6907-1B62-4A62-B436-B7BAC1E39B2F",
+    "value": "987007517347905171",
+    "rank": "normal",
+    "added": {
+     "revid": 2536219293,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:28:39Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141175649$6C22B05C-591B-4FEE-B4E6-4FF215387FAB",
+    "value": "308282090",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541463764,
+     "user": "DifoolBot",
+     "timestamp": "2026-09-07T03:19:39Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 308282090, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "308282090"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175649$BCFF6907-1B62-4A62-B436-B7BAC1E39B2F",
+    "property": "P8189",
+    "value": "987007517347905171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141175649$6C22B05C-591B-4FEE-B4E6-4FF215387FAB",
+    "property": "P214",
+    "value": "308282090",
+    "reason": "ID of VIAF cluster 308282090 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141175696",
+  "audit_label": "יוסף בן עמרם בן עודד אלעדוי",
+  "j9u": "987007402783005171",
+  "kind": "partial",
+  "record_name": "עמרם בן יוסף",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2573740418,
+  "labels": {
+   "he": "יוסף בן עמרם בן עודד אלעדוי",
+   "mul": "Josef, Sohn von Amram, Sohn von Oded Eladwi"
+  },
+  "aliases": {
+   "he": [
+    "אלעדוי, יוסף בן עמרם בן עודד"
+   ]
+  },
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1177"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "68156495355517561081",
+   "name_type": "Personal",
+   "headings": [
+    "עמרם בן יוסף"
+   ],
+   "birth": 1102,
+   "death": 0,
+   "j9u": [
+    "987007402783005171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "68156495355517561081"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175696$92CD96A3-425E-49F0-AFC8-9068E134B049",
+    "value": "987007402783005171",
+    "rank": "deprecated",
+    "added": {
+     "revid": 2536220605,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:32:35Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141175696$EA3A2428-E284-47AD-B8CA-05E85AAB7B17",
+    "value": "68156495355517561081",
+    "rank": "deprecated",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541463902,
+     "user": "DifoolBot",
+     "timestamp": "2026-09-07T03:19:56Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 68156495355517561081, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "68156495355517561081"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     },
+     {
+      "P854": [
+       "https://viaf.org/viaf/68156495355517561081"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175696$92CD96A3-425E-49F0-AFC8-9068E134B049",
+    "property": "P8189",
+    "value": "987007402783005171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141175696$EA3A2428-E284-47AD-B8CA-05E85AAB7B17",
+    "property": "P214",
+    "value": "68156495355517561081",
+    "reason": "ID of VIAF cluster 68156495355517561081 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141175700",
+  "audit_label": "יחיא בן אברהם בשירי",
+  "j9u": "987007496371605171",
+  "kind": "partial",
+  "record_name": "יחיא בן אברהם",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2568061806,
+  "labels": {
+   "he": "יחיא בן אברהם בשירי",
+   "mul": "Yahya ben Abraham Shiri"
+  },
+  "aliases": {
+   "he": [
+    "בשירי, יחיא בן אברהם"
+   ]
+  },
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1203"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "297666993",
+   "name_type": "Personal",
+   "headings": [
+    "יחיא בן אברהם הלוי"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007496371605171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "297666993"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175700$AF00010D-4361-4BFC-AB54-F5FA4DF4C2A3",
+    "value": "987007496371605171",
+    "rank": "normal",
+    "added": {
+     "revid": 2536220664,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:32:43Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141175700$3F346F4B-3A56-470B-B5C8-86B316F4C66B",
+    "value": "297666993",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541463938,
+     "user": "DifoolBot",
+     "timestamp": "2026-09-07T03:20:02Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 297666993, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "297666993"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175700$AF00010D-4361-4BFC-AB54-F5FA4DF4C2A3",
+    "property": "P8189",
+    "value": "987007496371605171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141175700$3F346F4B-3A56-470B-B5C8-86B316F4C66B",
+    "property": "P214",
+    "value": "297666993",
+    "reason": "ID of VIAF cluster 297666993 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141175711",
+  "audit_label": "מוסי עיאל בן דאוד דמרמרי",
+  "j9u": "987007383133305171",
+  "kind": "partial",
+  "record_name": "מוסי בן דאוד",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2568061865,
+  "labels": {
+   "he": "מוסי עיאל בן דאוד דמרמרי",
+   "mul": "Mosi Eyal, Sohn von Daud Damarmari"
+  },
+  "aliases": {
+   "he": [
+    "דמרמרי, מוסי עיאל בן דאוד"
+   ]
+  },
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1221"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "67151963640000310527",
+   "name_type": "Personal",
+   "headings": [
+    "מוסי בן דאוד לוי, מצרי"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007383133305171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "67151963640000310527"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175711$12AE6AB5-25AC-400E-8577-99C3D096E3D9",
+    "value": "987007383133305171",
+    "rank": "normal",
+    "added": {
+     "revid": 2536220719,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:32:55Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141175711$84D1A899-CAA3-4F62-AAA6-75D9A97E9324",
+    "value": "67151963640000310527",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541464007,
+     "user": "DifoolBot",
+     "timestamp": "2026-09-07T03:20:11Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 67151963640000310527, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "67151963640000310527"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175711$12AE6AB5-25AC-400E-8577-99C3D096E3D9",
+    "property": "P8189",
+    "value": "987007383133305171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141175711$84D1A899-CAA3-4F62-AAA6-75D9A97E9324",
+    "property": "P214",
+    "value": "67151963640000310527",
+    "reason": "ID of VIAF cluster 67151963640000310527 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141175715",
+  "audit_label": "ברוך אבן חביב",
+  "j9u": "987007313744805171",
+  "kind": "partial",
+  "record_name": "ברוך, ברוך בן משה, אבן",
+  "record_dates": "active 16th century",
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2568061887,
+  "labels": {
+   "he": "ברוך אבן חביב",
+   "mul": "Baruch Eben-Chaviv"
+  },
+  "aliases": {
+   "he": [
+    "חביב, ברוך אבן"
+   ]
+  },
+  "descriptions": {
+   "en": "Subject heading (person) from MARC 600 on manuscript 990000776020205171"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1235"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "58958596",
+   "name_type": "Personal",
+   "headings": [
+    "ברוך, ברוך בן משה, אבן",
+    "Barukh ibn Barukh Yiziya ben Mosheh, active 16th century",
+    "Yiziya ben Mosheh, Barukh ibn Barukh, 16e eeuw",
+    "Ibn Barukh, Barukh ben Moshe, 15..?"
+   ],
+   "birth": 1500,
+   "death": 0,
+   "j9u": [
+    "987007313744805171"
+   ],
+   "keys": [
+    [
+     "P1006",
+     "243212453"
+    ],
+    [
+     "P213",
+     "0000 0003 7041 7832"
+    ],
+    [
+     "P214",
+     "58958596"
+    ],
+    [
+     "P244",
+     "nr 93049526"
+    ],
+    [
+     "P269",
+     "244159335"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141175715$1A45C3D5-51A5-41A9-B174-62E705B6A1EC",
+    "value": "987007313744805171",
+    "rank": "normal",
+    "added": {
+     "revid": 2536220754,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-08-25T13:33:02Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141175715$C2D062D9-4901-42C0-88ED-4D135E7042E4",
+    "value": "58958596",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541464033,
+     "user": "DifoolBot",
+     "timestamp": "2026-09-07T03:20:15Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 58958596, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "58958596"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   },
+   {
+    "property": "P213",
+    "claim_id": "q141175715$a5f54fc9-41cb-42dd-0906-cc25eba29dcf",
+    "value": "0000000049599668",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541872190,
+     "user": "LeoGe25",
+     "timestamp": "2026-09-07T20:07:18Z",
+     "comment": "/* wbsetclaim-create:2||1 */ [[Property:P213]]: 0000000049599668, Added with [[User:Bargioni/moreIdentifiers|moreIdentifiers]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "58958596"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ]
+     }
+    ]
+   },
+   {
+    "property": "P244",
+    "claim_id": "q141175715$610b9f05-4a1d-1f35-160a-2e874faf4017",
+    "value": "nr93049526",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541872191,
+     "user": "LeoGe25",
+     "timestamp": "2026-09-07T20:07:18Z",
+     "comment": "/* wbsetclaim-create:2||1 */ [[Property:P244]]: nr93049526, Added with [[User:Bargioni/moreIdentifiers|moreIdentifiers]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "58958596"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ]
+     }
+    ]
+   },
+   {
+    "property": "P1006",
+    "claim_id": "q141175715$ce2318fd-419f-917c-7ee2-3c84f97f00fb",
+    "value": "243212453",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541872195,
+     "user": "LeoGe25",
+     "timestamp": "2026-09-07T20:07:19Z",
+     "comment": "/* wbsetclaim-create:2||1 */ [[Property:P1006]]: 243212453, Added with [[User:Bargioni/moreIdentifiers|moreIdentifiers]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "58958596"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ]
+     }
+    ]
+   },
+   {
+    "property": "P269",
+    "claim_id": "q141175715$48145a31-4e34-f53c-d443-4b88612a7cd2",
+    "value": "244159335",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2541872197,
+     "user": "LeoGe25",
+     "timestamp": "2026-09-07T20:07:19Z",
+     "comment": "/* wbsetclaim-create:2||1 */ [[Property:P269]]: 244159335, Added with [[User:Bargioni/moreIdentifiers|moreIdentifiers]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "58958596"
+      ],
+      "P813": [
+       "+2026-09-07T00:00:00Z"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141175715$1A45C3D5-51A5-41A9-B174-62E705B6A1EC",
+    "property": "P8189",
+    "value": "987007313744805171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141175715$C2D062D9-4901-42C0-88ED-4D135E7042E4",
+    "property": "P214",
+    "value": "58958596",
+    "reason": "ID of VIAF cluster 58958596 of the wrong J9U ID"
+   },
+   {
+    "claim_id": "q141175715$a5f54fc9-41cb-42dd-0906-cc25eba29dcf",
+    "property": "P213",
+    "value": "0000000049599668",
+    "reason": "ID of VIAF cluster 58958596 of the wrong J9U ID"
+   },
+   {
+    "claim_id": "q141175715$610b9f05-4a1d-1f35-160a-2e874faf4017",
+    "property": "P244",
+    "value": "nr93049526",
+    "reason": "ID of VIAF cluster 58958596 of the wrong J9U ID"
+   },
+   {
+    "claim_id": "q141175715$ce2318fd-419f-917c-7ee2-3c84f97f00fb",
+    "property": "P1006",
+    "value": "243212453",
+    "reason": "ID of VIAF cluster 58958596 of the wrong J9U ID"
+   },
+   {
+    "claim_id": "q141175715$48145a31-4e34-f53c-d443-4b88612a7cd2",
+    "property": "P269",
+    "value": "244159335",
+    "reason": "ID of VIAF cluster 58958596 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141384820",
+  "audit_label": "סעדיה בן שלמה",
+  "j9u": "987007507328605171",
+  "kind": "partial",
+  "record_name": "טויל, סעדיה בן שלמה",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2554800614,
+  "labels": {
+   "he": "סעדיה בן שלמה"
+  },
+  "aliases": {},
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1100"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "315207841",
+   "name_type": "Personal",
+   "headings": [
+    "טויל, סעדיה בן שלמה, הלוי",
+    "Ṭaṿil, Seʻadyah ben Shelomoh, ha-Leṿi"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007507328605171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "315207841"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141384820$18635FC5-3079-40A4-B377-46FBBC3788CB",
+    "value": "987007507328605171",
+    "rank": "normal",
+    "added": {
+     "revid": 2542604554,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-09-09T08:10:22Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141384820$D405234B-E1C8-4723-BF94-26A5980790BD",
+    "value": "315207841",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2554800614,
+     "user": "DifoolBot",
+     "timestamp": "2026-10-08T01:27:48Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 315207841, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "315207841"
+      ],
+      "P813": [
+       "+2026-10-08T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141384820$18635FC5-3079-40A4-B377-46FBBC3788CB",
+    "property": "P8189",
+    "value": "987007507328605171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141384820$D405234B-E1C8-4723-BF94-26A5980790BD",
+    "property": "P214",
+    "value": "315207841",
+    "reason": "ID of VIAF cluster 315207841 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141748467",
+  "audit_label": "חנה בת שלמה עדני",
+  "j9u": "987007308479005171",
+  "kind": "partial",
+  "record_name": "בת שלמה",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2576520593,
+  "labels": {
+   "he": "חנה בת שלמה עדני"
+  },
+  "aliases": {
+   "he": [
+    "עדני, חנה בת שלמה"
+   ]
+  },
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1106"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "297763011",
+   "name_type": "Personal",
+   "headings": [
+    "Bat Shelomoh",
+    "בת שלמה"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007308479005171"
+   ],
+   "keys": [
+    [
+     "P213",
+     "0000 0000 4746 7055"
+    ],
+    [
+     "P214",
+     "297763011"
+    ],
+    [
+     "P244",
+     "nr 90024457"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141748467$C5D0E918-9590-4254-A18B-FE09A93708D1",
+    "value": "987007308479005171",
+    "rank": "normal",
+    "added": {
+     "revid": 2557644176,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-10-16T11:20:35Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141748467$B106C4E3-B90D-413D-8C67-3474E3695360",
+    "value": "297763011",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2576520593,
+     "user": "DifoolBot",
+     "timestamp": "2026-12-01T01:23:28Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 297763011, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "297763011"
+      ],
+      "P813": [
+       "+2026-12-01T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141748467$C5D0E918-9590-4254-A18B-FE09A93708D1",
+    "property": "P8189",
+    "value": "987007308479005171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141748467$B106C4E3-B90D-413D-8C67-3474E3695360",
+    "property": "P214",
+    "value": "297763011",
+    "reason": "ID of VIAF cluster 297763011 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141748471",
+  "audit_label": "שלמה נחום בן שבתי",
+  "j9u": "987007258452905171",
+  "kind": "partial",
+  "record_name": "בן שלמה, נחום",
+  "record_dates": "1957-",
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2573960862,
+  "labels": {
+   "he": "שלמה נחום בן שבתי"
+  },
+  "aliases": {},
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1160"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "97665412",
+   "name_type": "Personal",
+   "headings": [
+    "Ben-Shlomo, Nahum, 1957-",
+    "בן שלמה, נחום, 1957-"
+   ],
+   "birth": 1957,
+   "death": 0,
+   "j9u": [
+    "987007258452905171"
+   ],
+   "keys": [
+    [
+     "P213",
+     "0000 0000 7028 3692"
+    ],
+    [
+     "P214",
+     "97665412"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141748471$CE93BA98-2B2E-42B2-A406-8AC5EBB644C4",
+    "value": "987007258452905171",
+    "rank": "deprecated",
+    "added": {
+     "revid": 2573960862,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-11-23T07:20:04Z",
+     "comment": "/* wbsetclaim-update:1||1 */ [[Property:P8189]]: 987007258452905171, Deprecate authority identifiers for a different person and cite the manuscript catalogue"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141748471$CE93BA98-2B2E-42B2-A406-8AC5EBB644C4",
+    "property": "P8189",
+    "value": "987007258452905171",
+    "reason": "wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141953253",
+  "audit_label": "יהודה בן יצחק דדיניאה",
+  "j9u": "987007270165205171",
+  "kind": "partial",
+  "record_name": "יצחק בן יהודה",
+  "record_dates": "active 13th century",
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2573960912,
+  "labels": {
+   "he": "יהודה בן יצחק דדיניאה"
+  },
+  "aliases": {},
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1213"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "34048011",
+   "name_type": "Personal",
+   "headings": [
+    "Yitsḥaḳ ben Yehudah, ha-Leṿi, active 13th century",
+    "יצחק בן יהודה, הלוי",
+    "Isaac ben Judah HaLevi 13th-century French rabbi"
+   ],
+   "birth": 1200,
+   "death": 1200,
+   "j9u": [
+    "987007270165205171"
+   ],
+   "keys": [
+    [
+     "P10832",
+     "Q118161349"
+    ],
+    [
+     "P214",
+     "34048011"
+    ],
+    [
+     "P244",
+     "no 96014465"
+    ],
+    [
+     "P7859",
+     "Q118161349"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141953253$FEB5307A-F69B-44D6-8B5E-FE77001E7C4F",
+    "value": "987007270165205171",
+    "rank": "deprecated",
+    "added": {
+     "revid": 2567880024,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-11-11T08:15:31Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P8189]]: 987007270165205171, MHM Pipeline: Update person from NLI Hebrew Manuscripts catalog (Ktiv); +1 claims; local_id=QDraft_Person_395"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141953253$FEB5307A-F69B-44D6-8B5E-FE77001E7C4F",
+    "property": "P8189",
+    "value": "987007270165205171",
+    "reason": "wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141953262",
+  "audit_label": "שמואל בן אברהם מונדולפו",
+  "j9u": "987007261158205171",
+  "kind": "partial",
+  "record_name": "פירקוביץ, אברהם בן שמואל",
+  "record_dates": "1786-1874",
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2573960903,
+  "labels": {
+   "he": "שמואל בן אברהם מונדולפו"
+  },
+  "aliases": {},
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1056"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "45103952",
+   "name_type": "Personal",
+   "headings": [
+    "Firkowitsch, Abraham, 1786-1874",
+    "פירקוביץ, אברהם בן שמואל, 1786-1874",
+    "Фиркович, Авраам Бен Самуил, 1786-1874",
+    "Abraham Firkowicz karaimski uczony, duchowny, działacz społeczny, literat, archeolog i kolekcjoner starożytnych rękopisów",
+    "Firkovich, Abraham, 1786-1874",
+    "Firkovič, Avram Samuilovič, 1786-1874",
+    "Firkovič, Avraam S. 1786-1874",
+    "Фиркович, Авраам Самуилович Караимский учёный",
+    "Фиркович, А. С. 1786-1874 Авраам Самуилович",
+    "Firkowicz, Abraham (1787-1874)",
+    "Firkovič, Avraam Samuilovič, 1786-1874",
+    "Firkovič, A. S. 1786-1874 Avraam Samuilovič"
+   ],
+   "birth": "1786-09-17",
+   "death": "1874-06-07",
+   "j9u": [
+    "987007261158205171"
+   ],
+   "keys": [
+    [
+     "P1006",
+     "116912197"
+    ],
+    [
+     "P10832",
+     "Q2390259"
+    ],
+    [
+     "P1207",
+     "9810570111305606"
+    ],
+    [
+     "P213",
+     "0000 0000 7993 5714"
+    ],
+    [
+     "P214",
+     "45103952"
+    ],
+    [
+     "P227",
+     "119085682"
+    ],
+    [
+     "P244",
+     "nr 88002936"
+    ],
+    [
+     "P268",
+     "13773430"
+    ],
+    [
+     "P269",
+     "183168534"
+    ],
+    [
+     "P691",
+     "zmp20221159695"
+    ],
+    [
+     "P7859",
+     "Q2390259"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141953262$8C71CF7B-105A-4145-8101-892300505939",
+    "value": "987007261158205171",
+    "rank": "deprecated",
+    "added": {
+     "revid": 2567880217,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-11-11T08:16:07Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P8189]]: 987007261158205171, MHM Pipeline: Update person from NLI Hebrew Manuscripts catalog (Ktiv); +1 claims; local_id=QDraft_Person_801"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141953262$8C71CF7B-105A-4145-8101-892300505939",
+    "property": "P8189",
+    "value": "987007261158205171",
+    "reason": "wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q142258566",
+  "audit_label": "משה בן אליהו הלוי הירושלמי",
+  "j9u": "987007577585605171",
+  "kind": "partial",
+  "record_name": "משה בן אליהו",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2573970741,
+  "labels": {
+   "en": "Moses ben Elijah ha-Levi",
+   "he": "משה בן אליהו הלוי הירושלמי"
+  },
+  "aliases": {
+   "en": [
+    "Moses ben Elijah the Levite",
+    "Moses ben Elijah ha-Levi of Jerusalem",
+    "Mosheh ben Eliyahu ha-Levi"
+   ],
+   "he": [
+    "משה בן אליהו, הלוי הירושלמי",
+    "משה בן אליהו הלוי",
+    "משה הלוי בן אליהו"
+   ]
+  },
+  "descriptions": {
+   "en": "17th-century Karaite scholar and scribe"
+  },
+  "dates": {},
+  "hmo": [],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "2203699",
+   "name_type": "Personal",
+   "headings": [
+    "Mosheh ben Eliyahu, ha-Leṿi",
+    "משה בן אליהו, הלוי הירושלמי"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007577585605171"
+   ],
+   "keys": [
+    [
+     "P213",
+     "0000 0000 5344 2719"
+    ],
+    [
+     "P214",
+     "2203699"
+    ],
+    [
+     "P244",
+     "no 2005078366"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q142258566$F59CC7F2-FA61-477D-B360-1E480ECA25AB",
+    "value": "987007577585605171",
+    "rank": "normal",
+    "added": {
+     "revid": 2573970741,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-11-23T08:20:35Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q142258566$A84A8DE0-38AF-45FE-83AD-CBD0D9544C94",
+    "value": "2203699",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2573970741,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-11-23T08:20:35Z",
+     "comment": "assumed CREATE"
+    },
+    "references": [
+     {
+      "P854": [
+       "https://viaf.org/viaf/2203699/"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": []
+ },
+ {
+  "qid": "Q142271124",
+  "audit_label": "בנימין בן חיים מפוזנא",
+  "j9u": "987007579348905171",
+  "kind": "partial",
+  "record_name": "בנימין בן חיים",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2576522178,
+  "labels": {
+   "he": "בנימין בן חיים מפוזנא",
+   "en": "Benjamin ben Hayyim of Posen"
+  },
+  "aliases": {
+   "he": [
+    "אהרן בנימין בן חיים מורפטשיק",
+    "מורפטשיק, בנימין בן חיים",
+    "בנימין דיין מפוזנה",
+    "בנימין דיין מפוזנא",
+    "בנימין בן חיים מפוזנה",
+    "בנימין בן חיים, מפוזנא",
+    "בנימין בן חיים, מפוזנה",
+    "מורפטשיק, אהרן בנימין בן חיים",
+    "אהרן בנימין בן חיים, מארפטשיק",
+    "אהרן בנימין בן חיים, מפוזנה",
+    "בנימין בן חיים, אב\"ד פוזנא",
+    "בנימין בן חיים, אב\"ד פוזנה"
+   ],
+   "en": [
+    "Aharon Binyamin ben Hayyim Morpatchik",
+    "Benjamin ben Chaim of Poznań",
+    "Benjamin Dayan of Posen",
+    "Binyamin ben Hayyim of Posen"
+   ]
+  },
+  "descriptions": {
+   "he": "דיין בפוזנא ומחבר חידושים על התלמוד",
+   "en": "rabbinical judge in Posen and author of Talmudic commentaries"
+  },
+  "dates": {},
+  "hmo": [],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "36145304916778610831",
+   "name_type": "Personal",
+   "headings": [
+    "בנימין בן חיים, מפוזנא",
+    "Binyamin ben Ḥayim, mi-Pozna"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007579348905171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "36145304916778610831"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q142271124$B96C7D2C-E73D-49B9-A2ED-D9B112EDA254",
+    "value": "987007579348905171",
+    "rank": "normal",
+    "added": {
+     "revid": 2574338957,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-11-24T07:05:01Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q142271124$A87DFB22-23BA-45E1-9455-1C252A6ED379",
+    "value": "36145304916778610831",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2576522178,
+     "user": "DifoolBot",
+     "timestamp": "2026-12-01T01:34:14Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 36145304916778610831, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "36145304916778610831"
+      ],
+      "P813": [
+       "+2026-12-01T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": []
+ },
+ {
+  "qid": "Q142323836",
+  "audit_label": "ש\"ך ס\"ט",
+  "j9u": "987007390166005171",
+  "kind": "partial",
+  "record_name": "ש\"ך",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2576522251,
+  "labels": {
+   "en": "Shakh S.T.",
+   "he": "ש\"ך ס\"ט"
+  },
+  "aliases": {},
+  "descriptions": {
+   "en": "manuscript owner identified by Hebrew initials in JTS MS 1114"
+  },
+  "dates": {},
+  "hmo": [],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "54150940028126601414",
+   "name_type": "Personal",
+   "headings": [
+    "ש\"ך, ס\"ט"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007390166005171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "54150940028126601414"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q142323836$70B4F04E-2952-447E-8C89-0A33EC28FD81",
+    "value": "987007390166005171",
+    "rank": "normal",
+    "added": {
+     "revid": 2575843720,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-11-28T18:16:58Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q142323836$4ED2E4F7-690C-4452-914A-7896B3D12886",
+    "value": "54150940028126601414",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2576522251,
+     "user": "DifoolBot",
+     "timestamp": "2026-12-01T01:34:31Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 54150940028126601414, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "54150940028126601414"
+      ],
+      "P813": [
+       "+2026-12-01T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": []
+ },
+ {
+  "qid": "Q142323841",
+  "audit_label": "יעקב בן אליעזר פרארס",
+  "j9u": "987010326363805171",
+  "kind": "partial",
+  "record_name": "Ferrares, Jacob",
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2576522259,
+  "labels": {
+   "en": "Jacob de Eliëzer Ferrares",
+   "he": "יעקב בן אליעזר פרארס"
+  },
+  "aliases": {
+   "en": [
+    "Jacob de Eliezer Ferrares"
+   ]
+  },
+  "descriptions": {
+   "en": "rabbinical assessor in Amsterdam who died in 1852"
+  },
+  "dates": {},
+  "hmo": [],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "76163510448410932131",
+   "name_type": "Personal",
+   "headings": [
+    "Ferrares, Jacob"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987010326363805171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "76163510448410932131"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q142323841$9B562A20-DAB1-47F9-8B33-0BD22D154D50",
+    "value": "987010326363805171",
+    "rank": "normal",
+    "added": {
+     "revid": 2575843741,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-11-28T18:17:06Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q142323841$20145B66-C470-46C0-AB13-AEE0B2D1BF92",
+    "value": "76163510448410932131",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2576522259,
+     "user": "DifoolBot",
+     "timestamp": "2026-12-01T01:34:33Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 76163510448410932131, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "76163510448410932131"
+      ],
+      "P813": [
+       "+2026-12-01T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": []
+ },
+ {
+  "qid": "Q141748463",
+  "audit_label": "שלמה סידיש",
+  "j9u": "987007294122705171",
+  "kind": "not_in_local_mazal",
+  "record_name": null,
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2573960865,
+  "labels": {
+   "he": "שלמה סידיש"
+  },
+  "aliases": {
+   "he": [
+    "סידיש, שלמה"
+   ]
+  },
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1093"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "31598686",
+   "name_type": "Personal",
+   "headings": [
+    "Seidman, Shlomo",
+    "סיידמן, שלמה"
+   ],
+   "birth": 1950,
+   "death": 0,
+   "j9u": [
+    "987007294122705171"
+   ],
+   "keys": [
+    [
+     "P213",
+     "0000 0000 7838 2652"
+    ],
+    [
+     "P214",
+     "31598686"
+    ],
+    [
+     "P244",
+     "no 97022749"
+    ],
+    [
+     "P268",
+     "13623995"
+    ],
+    [
+     "P269",
+     "199217254"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141748463$6240AED0-6DB9-4149-A127-F1013C69037A",
+    "value": "987007294122705171",
+    "rank": "deprecated",
+    "added": {
+     "revid": 2573960865,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-11-23T07:20:06Z",
+     "comment": "/* wbsetclaim-update:1||1 */ [[Property:P8189]]: 987007294122705171, Deprecate authority identifiers for a different person and cite the manuscript catalogue"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141748463$6240AED0-6DB9-4149-A127-F1013C69037A",
+    "property": "P8189",
+    "value": "987007294122705171",
+    "reason": "wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141748504",
+  "audit_label": "אליהו מימרן",
+  "j9u": "987007516945705171",
+  "kind": "not_in_local_mazal",
+  "record_name": null,
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2576520616,
+  "labels": {
+   "he": "אליהו מימרן"
+  },
+  "aliases": {
+   "he": [
+    "מימרן, אליהו"
+   ]
+  },
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1060"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "311795108",
+   "name_type": "Personal",
+   "headings": [
+    "מימרן, אלי, 1950-1991"
+   ],
+   "birth": 1950,
+   "death": "1991-10-24",
+   "j9u": [
+    "987007516945705171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "311795108"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141748504$CF0FFC76-8586-46BE-879B-9BC7BBDAD60B",
+    "value": "987007516945705171",
+    "rank": "normal",
+    "added": {
+     "revid": 2557645136,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-10-16T11:22:58Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q141748504$46334A53-C92B-466C-BD07-403B6B2490F9",
+    "value": "311795108",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2576520616,
+     "user": "DifoolBot",
+     "timestamp": "2026-12-01T01:23:32Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 311795108, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "311795108"
+      ],
+      "P813": [
+       "+2026-12-01T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141748504$CF0FFC76-8586-46BE-879B-9BC7BBDAD60B",
+    "property": "P8189",
+    "value": "987007516945705171",
+    "reason": "wrong J9U ID"
+   },
+   {
+    "claim_id": "Q141748504$46334A53-C92B-466C-BD07-403B6B2490F9",
+    "property": "P214",
+    "value": "311795108",
+    "reason": "ID of VIAF cluster 311795108 of the wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141953226",
+  "audit_label": "יוסף יצחק עמר — 990001089360205171",
+  "j9u": "987007270155705171",
+  "kind": "not_in_local_mazal",
+  "record_name": null,
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2573960873,
+  "labels": {
+   "he": "יוסף יצחק עמר — 990001089360205171"
+  },
+  "aliases": {},
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1110"
+  ],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "16232288",
+   "name_type": "Personal",
+   "headings": [
+    "Yosef, Yitsḥaḳ",
+    "יוסף, יצחק בן עובדיה, 1952-",
+    "Jicchak Josef izraelský rabín",
+    "יצחק יוסף",
+    "Yosef, Yitzhak 1952-"
+   ],
+   "birth": "1952-01-16",
+   "death": 0,
+   "j9u": [
+    "987007270155705171"
+   ],
+   "keys": [
+    [
+     "P10832",
+     "Q8053935"
+    ],
+    [
+     "P213",
+     "0000 0001 1041 247X"
+    ],
+    [
+     "P214",
+     "16232288"
+    ],
+    [
+     "P227",
+     "1201150523"
+    ],
+    [
+     "P244",
+     "n 85377645"
+    ],
+    [
+     "P7859",
+     "Q8053935"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141953226$166724D5-2138-493A-91CF-E2FA50551CD4",
+    "value": "987007270155705171",
+    "rank": "deprecated",
+    "added": {
+     "revid": 2564512336,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-11-04T02:42:05Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P8189]]: 987007270155705171, MHM Pipeline: Update person from NLI Hebrew Manuscripts catalog (Ktiv); +1 claims; local_id=QDraft_Person_1059"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [
+   {
+    "revid": 2567450136,
+    "user": "אביעדר",
+    "timestamp": "2026-11-10T07:01:48Z",
+    "comment": "/* wbremoveclaims-remove:1| */ [[Property:P8189]]: 987007270155705171"
+   }
+  ],
+  "authority": [],
+  "status": "ready",
+  "removals": [
+   {
+    "claim_id": "Q141953226$166724D5-2138-493A-91CF-E2FA50551CD4",
+    "property": "P8189",
+    "value": "987007270155705171",
+    "reason": "wrong J9U ID"
+   }
+  ]
+ },
+ {
+  "qid": "Q141953228",
+  "audit_label": "שלמה בן אליהו פונציבונצי",
+  "j9u": "987015168052205171",
+  "kind": "not_in_local_mazal",
+  "record_name": null,
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2568203690,
+  "labels": {
+   "he": "שלמה בן אליהו פונציבונצי"
+  },
+  "aliases": {},
+  "descriptions": {
+   "en": "person associated with Hebrew manuscripts"
+  },
+  "dates": {},
+  "hmo": [
+   "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1112"
+  ],
+  "viaf_cluster": {
+   "status": "no_cluster"
+  },
+  "p8189": [
+   {
+    "claim_id": "Q141953228$33900967-90B8-4311-B890-7DCDCD910A75",
+    "value": "987015168052205171",
+    "rank": "normal",
+    "added": {
+     "revid": 2567855161,
+     "user": "אביעדר",
+     "timestamp": "2026-11-11T06:43:14Z",
+     "comment": "/* wbsetclaim-create:2||1 */ [[Property:P8189]]: 987015168052205171"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [
+   {
+    "revid": 2567851986,
+    "user": "אביעדר",
+    "timestamp": "2026-11-11T06:32:47Z",
+    "comment": "/* wbremoveclaims-remove:1| */ [[Property:P8189]]: 987007511341805171"
+   }
+  ],
+  "authority": [],
+  "status": "ready",
+  "removals": []
+ },
+ {
+  "qid": "Q142258526",
+  "audit_label": "פינחס בן גד הכהן",
+  "j9u": "987007602408705171",
+  "kind": "not_in_local_mazal",
+  "record_name": null,
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2576522159,
+  "labels": {
+   "en": "Pinhas ben Gad ha-Kohen",
+   "he": "פינחס בן גד הכהן"
+  },
+  "aliases": {
+   "en": [
+    "Pinḥas ben Gad ha-Cohen",
+    "Phinehas ben Gad ha-Kohen",
+    "Pinchas ben Gad HaCohen"
+   ],
+   "he": [
+    "פנחס בן גד הכהן",
+    "כהן, פינחס בן גד",
+    "פינחס הכהן בן גד"
+   ]
+  },
+  "descriptions": {
+   "en": "17th-century Yemenite Hebrew scribe"
+  },
+  "dates": {},
+  "hmo": [],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "25146461598227731736",
+   "name_type": "Personal",
+   "headings": [
+    "פינחס בן גד הכהן",
+    "Pinḥas ben Gad, ha-Cohen"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007602408705171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "25146461598227731736"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q142258526$2C24AA28-F4BF-46D7-812B-8B0BB4D506FB",
+    "value": "987007602408705171",
+    "rank": "normal",
+    "added": {
+     "revid": 2573969863,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-11-23T08:18:20Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q142258526$EA86AB8C-74AD-4FEC-8053-22A77E4B70E0",
+    "value": "25146461598227731736",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2576522159,
+     "user": "DifoolBot",
+     "timestamp": "2026-12-01T01:34:10Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 25146461598227731736, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "25146461598227731736"
+      ],
+      "P813": [
+       "+2026-12-01T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": []
+ },
+ {
+  "qid": "Q142258542",
+  "audit_label": "ישראל שלמה בן טוביה לינגי",
+  "j9u": "987013431293005171",
+  "kind": "not_in_local_mazal",
+  "record_name": null,
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2576522165,
+  "labels": {
+   "en": "Israel Solomon ben Tuvia Lingi",
+   "he": "ישראל שלמה בן טוביה לינגי"
+  },
+  "aliases": {
+   "en": [
+    "Israel Solomon Lingi",
+    "Israel Solomon ben Tobiah Lingo",
+    "Israel ben Tuvia Lingo"
+   ],
+   "he": [
+    "לינגי, ישראל שלמה בן טוביה",
+    "ישראל בן טוביה לינגו",
+    "ישראל שלמה לינגי"
+   ]
+  },
+  "descriptions": {
+   "en": "17th-century Hebrew manuscript scribe"
+  },
+  "dates": {},
+  "hmo": [],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "216175412666203711416",
+   "name_type": "Personal",
+   "headings": [
+    "לינגי, ישראל שלמה בן טוביה",
+    "Lingi, Israel Shlomo Ben Tuvia"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987013431293005171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "216175412666203711416"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q142258542$118D655C-C50B-43AF-8DCD-1434D1C52FFE",
+    "value": "987013431293005171",
+    "rank": "normal",
+    "added": {
+     "revid": 2573970106,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-11-23T08:19:10Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q142258542$9B4E778C-B666-4703-A81D-1EB813C6784C",
+    "value": "216175412666203711416",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2576522165,
+     "user": "DifoolBot",
+     "timestamp": "2026-12-01T01:34:12Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 216175412666203711416, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "216175412666203711416"
+      ],
+      "P813": [
+       "+2026-12-01T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": []
+ },
+ {
+  "qid": "Q142322855",
+  "audit_label": "מרדכי בן אבריאל חזק",
+  "j9u": "987007401280205171",
+  "kind": "not_in_local_mazal",
+  "record_name": null,
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2576522212,
+  "labels": {
+   "en": "Mordecai ben Avriel Hazak",
+   "he": "מרדכי בן אבריאל חזק"
+  },
+  "aliases": {
+   "he": [
+    "מורדכי בר אבריאל חזק"
+   ]
+  },
+  "descriptions": {
+   "en": "owner of a Hebrew-Italian lexicon in Senigallia"
+  },
+  "dates": {},
+  "hmo": [],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "9157222942384972541",
+   "name_type": "Personal",
+   "headings": [
+    "חזק, מרדכי בן אבריאל"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007401280205171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "9157222942384972541"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q142322855$9974F191-6683-46F7-B705-E0BA774005E5",
+    "value": "987007401280205171",
+    "rank": "normal",
+    "added": {
+     "revid": 2575830406,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-11-28T17:09:42Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q142322855$05A7810F-D17C-4788-840C-8E810CDEF59E",
+    "value": "9157222942384972541",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2576522212,
+     "user": "DifoolBot",
+     "timestamp": "2026-12-01T01:34:21Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 9157222942384972541, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "9157222942384972541"
+      ],
+      "P813": [
+       "+2026-12-01T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": []
+ },
+ {
+  "qid": "Q142322865",
+  "audit_label": "מוסא בן יחיא אלחמדי",
+  "j9u": "987007521173805171",
+  "kind": "not_in_local_mazal",
+  "record_name": null,
+  "record_dates": null,
+  "first_user": "Alexander Goldberg IL",
+  "lastrevid": 2576522223,
+  "labels": {
+   "en": "Musa ben Yahya al-Hamdi",
+   "he": "מוסא בן יחיא אלחמדי"
+  },
+  "aliases": {
+   "he": [
+    "מוסא ן' יחיא אלחמדי"
+   ]
+  },
+  "descriptions": {
+   "en": "owner named in a Yemenite manuscript transfer note from 1662"
+  },
+  "dates": {},
+  "hmo": [],
+  "viaf_cluster": {
+   "status": "ok",
+   "viaf": "308270916",
+   "name_type": "Personal",
+   "headings": [
+    "אלחמדי, מוסא בן יחיא"
+   ],
+   "birth": 0,
+   "death": 0,
+   "j9u": [
+    "987007521173805171"
+   ],
+   "keys": [
+    [
+     "P214",
+     "308270916"
+    ]
+   ]
+  },
+  "p8189": [
+   {
+    "claim_id": "Q142322865$8F9343BA-407F-4C33-A367-A79D9FDC9029",
+    "value": "987007521173805171",
+    "rank": "normal",
+    "added": {
+     "revid": 2575830603,
+     "user": "Alexander Goldberg IL",
+     "timestamp": "2026-11-28T17:10:35Z",
+     "comment": "assumed CREATE"
+    }
+   }
+  ],
+  "p8189_removed_by_others": [],
+  "authority": [
+   {
+    "property": "P214",
+    "claim_id": "Q142322865$67C5DA01-CE9F-4A0F-A09D-7A70380F10C5",
+    "value": "308270916",
+    "rank": "normal",
+    "in_j9u_cluster": true,
+    "added": {
+     "revid": 2576522223,
+     "user": "DifoolBot",
+     "timestamp": "2026-12-01T01:34:24Z",
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P214]]: 308270916, Adding VIAF ID based on National Library of Israel J9U ID, added [[Property:P214]]"
+    },
+    "references": [
+     {
+      "P248": [
+       "Q54919"
+      ],
+      "P214": [
+       "308270916"
+      ],
+      "P813": [
+       "+2026-12-01T00:00:00Z"
+      ],
+      "P887": [
+       "Q115111315"
+      ]
+     }
+    ]
+   }
+  ],
+  "status": "ready",
+  "removals": []
+ }
+]
