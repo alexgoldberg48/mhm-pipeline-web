@@ -143,3 +143,6 @@ Items with the same title but another HMO link stay separate: the third "מנח�
 Decision 2026-12-04: the 90 copies of the 8 persons with no source get no edit. All 98 items (the 8 kept items and the 90 copies) go into the deletion request.
 The approved scope is 44 copies and 91 edits: 23 Bassani copies → Q118924043, 21 work copies → the kept work, and the 3 repoints first.
 `backend/scripts/redirect_own_duplicates.py` runs the plan. Before each edit, it checks the plan revision and the creator. After each edit, it reads the item again. An uncertain result stops the run. The script runs first on test.wikidata.org (`--site test --self-test`).
+
+Result 2026-12-04/05: test.wikidata.org asked for a CAPTCHA on each new item, so the self-test could not run. Alexander approved one live step first (Q141991779 → Q141990854, with the repoint on Q141746848), then the other 43.
+Maxlag refused some edits before they applied, and two attached Heroku sessions timed out; the reruns skipped the finished steps. A read-only check with the public API confirms: all 44 copies redirect to the planned target, the 3 repointed claims keep their claim IDs and point to the target, and all 22 targets are live items. Q118924043 did not change (latest revision by OBender12, 2026-07-17).
