@@ -199,3 +199,23 @@ The run ended with exit code 0: 43 items `verified` and Q141175772 `already_done
 A second check read each item with the public API. Each planned claim now equals the planned result: "unknown value" with the same qualifiers, references and rank. On each item, the planned revision is the parent of the last revision, and Alexander Goldberg IL made the last revision with the step 4 summary.
 The run changed 47 claims: P11603 41, P3342 6. Q139085943 did not change (revision 2506082512).
 No project item now links to the 152 persons of the deletion request: the 154 persons of the deletion scope, minus Q139085277 and Q139168574.
+
+## 8. Step 5 plan: labels with a record number (2026-12-05)
+
+The live state has 26 work or person items with a record number in the label: 24 works with "(MS <record>)", Q141950175 and the person Q141953226. The 3 manuscripts with a record number in the label keep it (W-269).
+The other 2 of the 26 works that the audit counted are now redirects (step 2).
+
+The pipeline: Rule W-407. The canonical builder removes the `(MS …)` and `— …` suffixes, the export quality gate blocks `LABEL_RECORD_NUMBER`, and the canonical salt is now `hmo-wikidata-v49`. The `— …` suffix came from the HMO label-collision override, and the canonical builder still kept it until this change.
+
+`backend/scripts/fix_record_number_labels.py` takes the new label from the builder function `_strip_ms_scope_suffix`, and wrote [label_plan.json](created-items-audit-2026-12-04/label_plan.json) and [label_plan.md](created-items-audit-2026-12-04/label_plan.md). It made no edit.
+
+| Result | Items |
+|---|---|
+| ready | 25 works and the person Q141953226 |
+| held | none |
+
+- 9 works have a Hebrew description equal to the new label, and Wikibase refuses that. Their Hebrew description becomes "חיבור בכתב יד <record>".
+- Q141755081 and Q141755149 lose a Hebrew alias that equals the new label.
+- No other item has the same new label and the same description.
+- One `wbeditentity` edit per item, revision-bound, with the creator check and a full check of the item after the edit (W-307).
+Decision (Alexander, 2026-12-05): run the 26 items, one item first. Q141953226 changes too: the account אביעדר removed a wrong J9U ID on it and did not change the label (`APPROVED_OTHER_EDITORS`).

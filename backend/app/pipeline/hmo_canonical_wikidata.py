@@ -400,7 +400,7 @@ def canonical_wikidata_fingerprint(
     # fails: 62-claim spam drowned P31 in the judge prompt).
     # v17 — sole-content-work author fallback and colophon label stripping
     # (Rule W-300); canonical rows built before them must not revalidate.
-    salt = "hmo-wikidata-v48:"  # Public-domain P6216 and no tractate P136 genre.
+    salt = "hmo-wikidata-v49:"  # No catalogue record number in work or person names (W-407).
     if enrichment_fingerprint:
         salt = f"{salt}enrich={enrichment_fingerprint}:"
     return hashlib.sha256((salt + payload).encode()).hexdigest()
@@ -3174,6 +3174,10 @@ def _person_labels_and_aliases(
         labels = _route_labels_by_script(raw_labels, has_hebrew=has_hebrew)
     if not labels:
         labels = {"en": entity.local_id.replace("QDraft_", "").replace("_", " ")}
+    aliases = {
+        lang: [kept for value in values if (kept := normalise(_strip_ms_scope_suffix(value)))]
+        for lang, values in aliases.items()
+    }
     return labels, _filter_person_aliases(_dedupe_aliases(aliases, labels), labels)
 
 
@@ -3186,8 +3190,7 @@ def _work_labels_and_aliases(
 ) -> tuple[dict[str, str], dict[str, list[str]]]:
     labels: dict[str, str] = {}
     for lang, value in raw_labels.items():
-        stripped = re.sub(r"\s*\(MS\s+\d+\)\s*$", "", str(value).strip(), flags=re.IGNORECASE)
-        title = normalise(stripped)
+        title = normalise(_strip_ms_scope_suffix(str(value)))
         if not title:
             continue
         if has_hebrew(title):
@@ -3198,6 +3201,10 @@ def _work_labels_and_aliases(
                 aliases.setdefault("en", []).append(title)
     if not labels:
         labels = _route_labels_by_script(raw_labels, has_hebrew=has_hebrew)
+    aliases = {
+        lang: [kept for value in values if (kept := normalise(_strip_ms_scope_suffix(value)))]
+        for lang, values in aliases.items()
+    }
     return labels, _dedupe_aliases(aliases, labels)
 
 
@@ -3660,13 +3667,19 @@ def _known_qid_from_work_evidence(work_evidence: list[dict[str, Any]]) -> str:
     return ""
 
 
+_MS_SCOPE_SUFFIX = re.compile(r"\s*\(MS\s+[\d\"']+\)\s*$", re.IGNORECASE)
+# The HMO label-collision suffix "<label> — <control number> (2)" (hmo_item_shacl_gate).
+_RECORD_NUMBER_SUFFIX = re.compile(r"\s*[—–-]\s*99\d{8,}(?:\s*\(\d+\))?\s*$")
+
+
 def _strip_ms_scope_suffix(title: str) -> str:
-    return re.sub(
-        r"\s*\(MS\s+[\d\"']+\)\s*$",
-        "",
-        str(title or "").strip(),
-        flags=re.IGNORECASE,
-    ).strip()
+    """Remove a catalogue record number suffix from a work or person name (W-407)."""
+    text = str(title or "").strip()
+    while True:
+        stripped = _RECORD_NUMBER_SUFFIX.sub("", _MS_SCOPE_SUFFIX.sub("", text)).strip()
+        if stripped == text:
+            return text
+        text = stripped
 
 
 def _authority_work_match(

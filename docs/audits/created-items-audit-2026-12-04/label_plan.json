@@ -1,0 +1,796 @@
+[
+ {
+  "qid": "Q141755021",
+  "lastrevid": 2557949074,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "תכלאל (MS 990000403660205171)"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Work preserved in a Hebrew manuscript, attested in NLI record 990000403660205171"
+    }
+   },
+   "aliases": {}
+  },
+  "kind": "work",
+  "labels": {
+   "he": "תכלאל"
+  },
+  "descriptions": {},
+  "remove_aliases": {}
+ },
+ {
+  "qid": "Q141755029",
+  "lastrevid": 2557949130,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "תכלאל (MS 990000413580205171)"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Work preserved in a Hebrew manuscript, attested in NLI record 990000413580205171"
+    }
+   },
+   "aliases": {}
+  },
+  "kind": "work",
+  "labels": {
+   "he": "תכלאל"
+  },
+  "descriptions": {},
+  "remove_aliases": {}
+ },
+ {
+  "qid": "Q141755044",
+  "lastrevid": 2557949291,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "דיואן (MS 990001062450205171)"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Literary work in manuscript 990001062450205171"
+    },
+    "he": {
+     "language": "he",
+     "value": "דיואן"
+    }
+   },
+   "aliases": {}
+  },
+  "kind": "work",
+  "labels": {
+   "he": "דיואן"
+  },
+  "descriptions": {
+   "he": "חיבור בכתב יד 990001062450205171"
+  },
+  "remove_aliases": {}
+ },
+ {
+  "qid": "Q141755054",
+  "lastrevid": 2557949428,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "מעשיות (MS 990001111840205171)"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Literary work in manuscript 990001111840205171"
+    },
+    "he": {
+     "language": "he",
+     "value": "מעשיות"
+    }
+   },
+   "aliases": {}
+  },
+  "kind": "work",
+  "labels": {
+   "he": "מעשיות"
+  },
+  "descriptions": {
+   "he": "חיבור בכתב יד 990001111840205171"
+  },
+  "remove_aliases": {}
+ },
+ {
+  "qid": "Q141755055",
+  "lastrevid": 2557949433,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "תפלות (MS 990001111850205171)"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Literary work in manuscript 990001111850205171"
+    },
+    "he": {
+     "language": "he",
+     "value": "תפלות"
+    }
+   },
+   "aliases": {}
+  },
+  "kind": "work",
+  "labels": {
+   "he": "תפלות"
+  },
+  "descriptions": {
+   "he": "חיבור בכתב יד 990001111850205171"
+  },
+  "remove_aliases": {}
+ },
+ {
+  "qid": "Q141755058",
+  "lastrevid": 2564444418,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "דרושים (MS 990001123390205171)"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Work preserved in a Hebrew manuscript, attested in NLI record 990001123390205171"
+    }
+   },
+   "aliases": {}
+  },
+  "kind": "work",
+  "labels": {
+   "he": "דרושים"
+  },
+  "descriptions": {},
+  "remove_aliases": {}
+ },
+ {
+  "qid": "Q141755061",
+  "lastrevid": 2557949452,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "רפואות (MS 990001130720205171)"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Literary work in manuscript 990001130720205171"
+    },
+    "he": {
+     "language": "he",
+     "value": "רפואות"
+    }
+   },
+   "aliases": {}
+  },
+  "kind": "work",
+  "labels": {
+   "he": "רפואות"
+  },
+  "descriptions": {
+   "he": "חיבור בכתב יד 990001130720205171"
+  },
+  "remove_aliases": {}
+ },
+ {
+  "qid": "Q141755069",
+  "lastrevid": 2557949477,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "תורה (MS 990000539310205171)"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Work preserved in a Hebrew manuscript, attested in NLI record 990000539310205171"
+    }
+   },
+   "aliases": {}
+  },
+  "kind": "work",
+  "labels": {
+   "he": "תורה"
+  },
+  "descriptions": {},
+  "remove_aliases": {}
+ },
+ {
+  "qid": "Q141755076",
+  "lastrevid": 2557949511,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "תכלאל (MS 990000550950205171)"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Work preserved in a Hebrew manuscript, attested in NLI record 990000550950205171"
+    }
+   },
+   "aliases": {}
+  },
+  "kind": "work",
+  "labels": {
+   "he": "תכלאל"
+  },
+  "descriptions": {},
+  "remove_aliases": {}
+ },
+ {
+  "qid": "Q141755081",
+  "lastrevid": 2568052540,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "אשמורות (MS 990001174190205171)"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Literary work in manuscript 990001174190205171"
+    },
+    "he": {
+     "language": "he",
+     "value": "אשמורות"
+    }
+   },
+   "aliases": {
+    "he": [
+     {
+      "language": "he",
+      "value": "אשמורות"
+     }
+    ]
+   }
+  },
+  "kind": "work",
+  "labels": {
+   "he": "אשמורות"
+  },
+  "descriptions": {
+   "he": "חיבור בכתב יד 990001174190205171"
+  },
+  "remove_aliases": {
+   "he": [
+    "אשמורות"
+   ]
+  }
+ },
+ {
+  "qid": "Q141755089",
+  "lastrevid": 2557949558,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "תכלאל (MS 990000551170205171)"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Work preserved in a Hebrew manuscript, attested in NLI record 990000551170205171"
+    }
+   },
+   "aliases": {}
+  },
+  "kind": "work",
+  "labels": {
+   "he": "תכלאל"
+  },
+  "descriptions": {},
+  "remove_aliases": {}
+ },
+ {
+  "qid": "Q141755098",
+  "lastrevid": 2557949612,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "פיוטים (MS 990001216170205171)"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Literary work in manuscript 990001216170205171"
+    },
+    "he": {
+     "language": "he",
+     "value": "פיוטים"
+    }
+   },
+   "aliases": {}
+  },
+  "kind": "work",
+  "labels": {
+   "he": "פיוטים"
+  },
+  "descriptions": {
+   "he": "חיבור בכתב יד 990001216170205171"
+  },
+  "remove_aliases": {}
+ },
+ {
+  "qid": "Q141755101",
+  "lastrevid": 2564457234,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "דרושים (MS 990027840460205171)"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Work preserved in a Hebrew manuscript, attested in NLI record 990027840460205171"
+    }
+   },
+   "aliases": {}
+  },
+  "kind": "work",
+  "labels": {
+   "he": "דרושים"
+  },
+  "descriptions": {},
+  "remove_aliases": {}
+ },
+ {
+  "qid": "Q141755106",
+  "lastrevid": 2564457620,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "ערוך (MS 990032561810205171)"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Work preserved in a Hebrew manuscript, attested in NLI record 990032561810205171"
+    }
+   },
+   "aliases": {}
+  },
+  "kind": "work",
+  "labels": {
+   "he": "ערוך"
+  },
+  "descriptions": {},
+  "remove_aliases": {}
+ },
+ {
+  "qid": "Q141755129",
+  "lastrevid": 2557949872,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "לקוטים (MS 990001629340205171)"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Literary work in manuscript 990001629340205171"
+    },
+    "he": {
+     "language": "he",
+     "value": "לקוטים"
+    }
+   },
+   "aliases": {}
+  },
+  "kind": "work",
+  "labels": {
+   "he": "לקוטים"
+  },
+  "descriptions": {
+   "he": "חיבור בכתב יד 990001629340205171"
+  },
+  "remove_aliases": {}
+ },
+ {
+  "qid": "Q141755147",
+  "lastrevid": 2564439269,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "העשר (MS 990000818510205171)"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Literary work in manuscript 990000818510205171"
+    },
+    "he": {
+     "language": "he",
+     "value": "העשר · יעקב בן ראובן"
+    }
+   },
+   "aliases": {}
+  },
+  "kind": "work",
+  "labels": {
+   "he": "העשר"
+  },
+  "descriptions": {},
+  "remove_aliases": {}
+ },
+ {
+  "qid": "Q141755149",
+  "lastrevid": 2568052427,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "אלקוראן (MS 990000842550205171)"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Literary work in manuscript 990000842550205171"
+    },
+    "he": {
+     "language": "he",
+     "value": "אלקוראן"
+    }
+   },
+   "aliases": {
+    "he": [
+     {
+      "language": "he",
+      "value": "אלקוראן"
+     }
+    ]
+   }
+  },
+  "kind": "work",
+  "labels": {
+   "he": "אלקוראן"
+  },
+  "descriptions": {
+   "he": "חיבור בכתב יד 990000842550205171"
+  },
+  "remove_aliases": {
+   "he": [
+    "אלקוראן"
+   ]
+  }
+ },
+ {
+  "qid": "Q141755173",
+  "lastrevid": 2564452907,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "דרשה (MS 990001722330205171)"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Literary work in manuscript 990001722330205171"
+    },
+    "he": {
+     "language": "he",
+     "value": "דרשה · אבוהב, יצחק"
+    }
+   },
+   "aliases": {}
+  },
+  "kind": "work",
+  "labels": {
+   "he": "דרשה"
+  },
+  "descriptions": {},
+  "remove_aliases": {}
+ },
+ {
+  "qid": "Q141755206",
+  "lastrevid": 2557950275,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "דפתר (MS 990001233890205171)"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Literary work in manuscript 990001233890205171"
+    },
+    "he": {
+     "language": "he",
+     "value": "דפתר"
+    }
+   },
+   "aliases": {}
+  },
+  "kind": "work",
+  "labels": {
+   "he": "דפתר"
+  },
+  "descriptions": {
+   "he": "חיבור בכתב יד 990001233890205171"
+  },
+  "remove_aliases": {}
+ },
+ {
+  "qid": "Q141755211",
+  "lastrevid": 2564448073,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "ערוך (MS 990001273580205171)"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Work preserved in a Hebrew manuscript, attested in NLI record 990001273580205171"
+    }
+   },
+   "aliases": {}
+  },
+  "kind": "work",
+  "labels": {
+   "he": "ערוך"
+  },
+  "descriptions": {},
+  "remove_aliases": {}
+ },
+ {
+  "qid": "Q141755240",
+  "lastrevid": 2564448072,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "סדור (MS 990001294770205171)"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Literary work in manuscript 990001294770205171"
+    },
+    "he": {
+     "language": "he",
+     "value": "סדור · ישעיה בן עזיה"
+    }
+   },
+   "aliases": {}
+  },
+  "kind": "work",
+  "labels": {
+   "he": "סדור"
+  },
+  "descriptions": {},
+  "remove_aliases": {}
+ },
+ {
+  "qid": "Q141755249",
+  "lastrevid": 2564456441,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "כלול (MS 990001921390205171)"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Literary work in manuscript 990001921390205171"
+    },
+    "he": {
+     "language": "he",
+     "value": "כלול · יוסף"
+    }
+   },
+   "aliases": {}
+  },
+  "kind": "work",
+  "labels": {
+   "he": "כלול"
+  },
+  "descriptions": {},
+  "remove_aliases": {}
+ },
+ {
+  "qid": "Q141755264",
+  "lastrevid": 2558074147,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "תורה (MS 990001936620205171)"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Work preserved in a Hebrew manuscript, attested in NLI record 990001936620205171"
+    }
+   },
+   "aliases": {}
+  },
+  "kind": "work",
+  "labels": {
+   "he": "תורה"
+  },
+  "descriptions": {},
+  "remove_aliases": {}
+ },
+ {
+  "qid": "Q141755265",
+  "lastrevid": 2558074187,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "תורה (MS 990001936630205171)"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Work preserved in a Hebrew manuscript, attested in NLI record 990001936630205171"
+    }
+   },
+   "aliases": {}
+  },
+  "kind": "work",
+  "labels": {
+   "he": "תורה"
+  },
+  "descriptions": {},
+  "remove_aliases": {}
+ },
+ {
+  "qid": "Q141950175",
+  "lastrevid": 2563023427,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "סוד שם המפורש — 990000672460205171"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "Literary work in manuscript 990000672460205171"
+    }
+   },
+   "aliases": {}
+  },
+  "kind": "work",
+  "labels": {
+   "he": "סוד שם המפורש"
+  },
+  "descriptions": {},
+  "remove_aliases": {}
+ },
+ {
+  "qid": "Q141953226",
+  "lastrevid": 2578123267,
+  "status": "ready",
+  "reasons": [],
+  "before": {
+   "labels": {
+    "he": {
+     "language": "he",
+     "value": "יוסף יצחק עמר — 990001089360205171"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "person associated with Hebrew manuscripts"
+    }
+   },
+   "aliases": {}
+  },
+  "kind": "person",
+  "labels": {
+   "he": "יוסף יצחק עמר"
+  },
+  "descriptions": {},
+  "remove_aliases": {}
+ }
+]

@@ -4856,3 +4856,20 @@ One P2888, P3959 or title-and-description hit returns the QID, and the CREATE st
 A name hit or several hits raise an identity-uncertain error for review.
 A search failure or more than 500 results also stop the CREATE (fail closed).
 The test wiki does not use the memory or the search.
+
+## Rule W-407 — A work or person name never carries a catalogue record number
+
+The audit of 2026-12-04 found 26 work items and 1 person item with an NLI record number in the label (`docs/audits/created-items-audit-2026-12-04.md`, section 3.5):
+
+- 25 works such as "תכלאל (MS 990000403660205171)". The RDF builder adds the `(MS <record>)` scope to a short generic title (`disambiguate_work_label`). The Publication path of 2026-10-17 published it.
+- "סוד שם המפורש — 990000672460205171" and "יוסף יצחק עמר — 990001089360205171". The HMO label-collision override (`hmo_item_shacl_gate`) adds `— <record>`, and the canonical builder kept it.
+
+A record number is not a name. It makes the item look like a catalogue entry, and Wikidata editors object to it.
+
+- `_strip_ms_scope_suffix` in `hmo_canonical_wikidata.py` removes both suffixes, also with a collision counter such as `(2)`. Work and person labels and aliases use it.
+- The export quality gate blocks `LABEL_RECORD_NUMBER`: a work or person label or alias that contains a `99…` record number. The gate runs in the build path, so `creation_errors` refuses such a CREATE too.
+- A manuscript designation may cite its record (W-269), so manuscripts are out of scope.
+- The English description already names the record, so label and description stay unique without the number.
+- Canonical salt `hmo-wikidata-v49` invalidates the earlier builds.
+
+Tests: `tests/unit/test_label_record_number.py`.

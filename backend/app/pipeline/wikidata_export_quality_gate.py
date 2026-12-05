@@ -601,6 +601,38 @@ def _identifier_shape_errors(items: list[Any]) -> list[str]:
     return errors
 
 
+_RECORD_NUMBER = re.compile(r"(?<!\d)99\d{8,}(?!\d)")
+
+
+def _label_record_number_errors(items: list[Any]) -> list[str]:
+    """A work or person name never carries a catalogue record number (Rule W-407).
+
+    The audit of 2026-12-04 found 26 work labels such as "תכלאל (MS 990000403660205171)"
+    and a person label "<name> — 990001089360205171". A manuscript designation may
+    cite its record (W-269), so manuscripts are out of scope.
+    """
+    errors: list[str] = []
+    for index, item in enumerate(items, start=1):
+        _tick_item(index)
+        if str(getattr(item, "entity_type", "") or "").strip().lower() not in {"work", "person"}:
+            continue
+        local_id = str(getattr(item, "local_id", "") or "")
+        labels = getattr(item, "labels", None) or {}
+        names = [(lang, "label", value) for lang, value in labels.items()]
+        names += [
+            (lang, "alias", value)
+            for lang, values in (getattr(item, "aliases", None) or {}).items()
+            for value in (values or [])
+        ]
+        for lang, kind, value in names:
+            if _RECORD_NUMBER.search(str(value or "")):
+                errors.append(
+                    f"LABEL_RECORD_NUMBER {local_id}: the {lang} {kind} {str(value)!r} "
+                    "contains a catalogue record number",
+                )
+    return errors
+
+
 def _person_heading_findings(items: list[Any]) -> list[str]:
     """Report a refused authority heading, and an unconfirmed identity (W-166).
 
@@ -752,6 +784,11 @@ def _wikidata_export_quality_messages(
 
     blocking.extend(_run("checking local references", item_total, _dangling))
     blocking.extend(_run("checking work titles", item_total, lambda: _work_title_errors(items)))
+    blocking.extend(_run(
+        "checking names for record numbers",
+        item_total,
+        lambda: _label_record_number_errors(items),
+    ))
     blocking.extend(_run("checking work identity", item_total, lambda: _work_identity_findings(items)))
     blocking.extend(_run(
         "checking work evidence",
