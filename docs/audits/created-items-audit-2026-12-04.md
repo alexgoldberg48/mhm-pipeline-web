@@ -219,3 +219,4 @@ The pipeline: Rule W-407. The canonical builder removes the `(MS …)` and `— 
 - No other item has the same new label and the same description.
 - One `wbeditentity` edit per item, revision-bound, with the creator check and a full check of the item after the edit (W-307).
 Decision (Alexander, 2026-12-05): run the 26 items, one item first. Q141953226 changes too: the account אביעדר removed a wrong J9U ID on it and did not change the label (`APPROVED_OTHER_EDITORS`).
+First try (Q141755081): the API refused the edit with `modification-failed`, and nothing changed (revision 2568052540). Wikibase checks each part of an edit against the item before the edit, so the new label "אשמורות" equalled the current Hebrew description. The script now changes the description and the alias in a first edit and the label in a second edit, and a refusal now shows the API error text.

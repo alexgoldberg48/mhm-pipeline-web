@@ -223,7 +223,12 @@ class RedirectGateway:
                     "The wiki asks for a CAPTCHA; the edit did not save. A person must edit.",
                     code="captcha",
                 )
-            raise RuntimeError(f"The API returned an uncertain outcome ({code}).")
+            detail = "; ".join(
+                str(m.get("name")) for m in error.get("messages") or [] if isinstance(m, dict)
+            )
+            raise RuntimeError(
+                f"The API returned an uncertain outcome ({code}): {error.get('info')} [{detail}]"
+            )
         response.raise_for_status()
         return result
 

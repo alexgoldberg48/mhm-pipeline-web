@@ -87,9 +87,13 @@ class FakeGateway:
             raise WriteRejectedError(
                 "rejected", code=self.reject_next.pop(0), retry_after_seconds=1
             )
-        self.posts.append(dict(parameters))
         assert parameters["baserevid"] == self.entity["lastrevid"]
         data = json.loads(parameters["data"])
+        for lang, row in data.get("labels", {}).items():
+            current = self.entity["descriptions"].get(lang, {}).get("value")
+            if row["value"] == current:  # Wikibase validates against the item before the edit.
+                raise RuntimeError("The API returned an uncertain outcome (modification-failed).")
+        self.posts.append(dict(parameters))
         for key in ("labels", "descriptions"):
             self.entity[key].update(data.get(key, {}))
         for lang, rows in data.get("aliases", {}).items():
@@ -130,11 +134,15 @@ def test_a_person_whose_description_equals_the_new_label_is_held() -> None:
     assert fx.label_change(entity)["reasons"] == ["the he description would equal the label"]
 
 
-def test_the_run_writes_one_revision_bound_edit_and_verifies() -> None:
+def test_a_description_change_goes_first_then_the_label() -> None:
     gateway = FakeGateway(_entity(aliases=["דיואן", "שירים"]))
     receipt = fx.fix_item(gateway, _plan(_entity(aliases=["דיואן", "שירים"])), sleep=lambda s: None)
     assert receipt["status"] == "verified"
-    assert len(gateway.posts) == 1 and gateway.allowed == ["Q1"]
+    assert len(gateway.posts) == 2 and gateway.allowed == ["Q1"]
+    first, second = (json.loads(p["data"]) for p in gateway.posts)
+    assert set(first) == {"descriptions", "aliases"} and set(second) == {"labels"}
+    assert gateway.posts[1]["baserevid"] == 11
+    assert gateway.entity["descriptions"]["he"]["value"] == "חיבור בכתב יד 990001062450205171"
     assert gateway.entity["labels"]["he"]["value"] == "דיואן"
     assert [a["value"] for a in gateway.entity["aliases"]["he"]] == ["שירים"]
     assert gateway.entity["claims"] == _p31("Q47461344")
@@ -144,7 +152,7 @@ def test_a_finished_item_is_already_done() -> None:
     gateway = FakeGateway()
     fx.fix_item(gateway, _plan(), sleep=lambda s: None)
     assert fx.fix_item(gateway, _plan(), sleep=lambda s: None)["status"] == "already_done"
-    assert len(gateway.posts) == 1
+    assert len(gateway.posts) == 2
 
 
 def test_an_item_that_changed_after_the_plan_is_not_edited() -> None:
@@ -167,3 +175,30 @@ def test_another_change_on_the_item_is_uncertain_and_stops_the_batch(tmp_path) -
     gateway.tamper = True
     receipts = fx.run(gateway, [_plan(), {**_plan(), "qid": "Q2"}], tmp_path / "r.json")
     assert [r["status"] for r in receipts] == ["uncertain"]
+
+
+def test_a_label_only_change_is_one_edit() -> None:
+    entity = _entity(label="תורה (MS 990000539310205171)", description="")
+    gateway = FakeGateway(deepcopy(entity))
+    assert fx.fix_item(gateway, _plan(entity), sleep=lambda s: None)["status"] == "verified"
+    assert len(gateway.posts) == 1
+    assert set(json.loads(gateway.posts[0]["data"])) == {"labels"}
+
+
+def test_a_run_that_stopped_after_the_first_edit_resumes_with_the_label() -> None:
+    gateway = FakeGateway()
+    plan = _plan()
+    first = {"labels": {}, "descriptions": plan["descriptions"], "remove_aliases": {}}
+    gateway.post(
+        {
+            "action": "wbeditentity",
+            "id": "Q1",
+            "baserevid": 10,
+            "data": json.dumps(fx.edit_data(first)),
+            "summary": fx.SUMMARY,
+        }
+    )
+    receipt = fx.fix_item(gateway, plan, sleep=lambda s: None)
+    assert receipt["status"] == "verified"
+    assert len(gateway.posts) == 2
+    assert gateway.entity["labels"]["he"]["value"] == "דיואן"

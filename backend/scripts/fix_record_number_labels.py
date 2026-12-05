@@ -103,9 +103,11 @@ def label_change(entity: Mapping[str, Any]) -> dict[str, Any]:
 
 
 def edit_data(change: Mapping[str, Any]) -> dict[str, Any]:
-    data: dict[str, Any] = {
-        "labels": {lang: {"language": lang, "value": v} for lang, v in change["labels"].items()},
-    }
+    data: dict[str, Any] = {}
+    if change["labels"]:
+        data["labels"] = {
+            lang: {"language": lang, "value": v} for lang, v in change["labels"].items()
+        }
     if change["descriptions"]:
         data["descriptions"] = {
             lang: {"language": lang, "value": v} for lang, v in change["descriptions"].items()
@@ -249,51 +251,94 @@ def markdown(plan: list[Mapping[str, Any]]) -> str:
     return "\n".join(lines) + "\n"
 
 
+def _names(entity: Mapping[str, Any]) -> dict[str, Any]:
+    return {k: entity.get(k) or {} for k in ("labels", "descriptions", "aliases")}
+
+
+def _send(gateway: Any, qid: str, base: int, change: Mapping[str, Any], sleep) -> int:
+    result = _with_rejection_retry(
+        lambda: gateway.post(
+            {
+                "action": "wbeditentity",
+                "id": qid,
+                "baserevid": base,
+                "data": json.dumps(edit_data(change), ensure_ascii=False),
+                "summary": SUMMARY,
+            }
+        ),
+        sleep,
+    )
+    return _edited_revision(result, qid)
+
+
 def fix_item(
     gateway: Any, item: Mapping[str, Any], sleep: Callable[[float], None] = time.sleep
 ) -> dict[str, Any]:
+    """One edit, or two when a description or alias must change before the label.
+
+    Wikibase checks each part of an edit against the item before the edit, so a new
+    label that equals the current description fails even when the same edit changes
+    the description (``modification-failed``, Q141755081, 2026-12-05).
+    """
     qid = item["qid"]
     receipt: dict[str, Any] = {"qid": qid, "status": "blocked"}
+    first = {
+        "labels": {},
+        "descriptions": item["descriptions"],
+        "remove_aliases": item["remove_aliases"],
+    }
+    second = {"labels": item["labels"], "descriptions": {}, "remove_aliases": {}}
+    two_steps = bool(item["descriptions"] or item["remove_aliases"])
+    started = False
     try:
         fresh = gateway.fetch(qid)
-        labels = {lang: row["value"] for lang, row in (fresh.get("labels") or {}).items()}
-        if all(labels.get(lang) == value for lang, value in item["labels"].items()):
+
+        def ours() -> bool:
             latest = gateway.latest_revision(qid)
-            if latest.get("user") == CREATOR and _MARKER in str(latest.get("comment")):
-                return {**receipt, "status": "already_done", "revision": fresh.get("lastrevid")}
-        if fresh.get("lastrevid") != item["lastrevid"]:
-            raise ValueError(f"{qid}: the item changed after the plan.")
-        before = {k: fresh.get(k) or {} for k in ("labels", "descriptions", "aliases")}
-        if semantic_entity(before) != semantic_entity(item["before"]):
-            raise ValueError(f"{qid}: the names are not as planned.")
-        change = label_change(fresh)
-        if change["reasons"] or any(
-            change[k] != item[k] for k in ("labels", "descriptions", "remove_aliases")
-        ):
-            raise ValueError(f"{qid}: the builder now gives another result than the plan.")
-        gateway.assert_allowed(qid)
-        expected = expected_after(fresh, change)
-        result = _with_rejection_retry(
-            lambda: gateway.post(
-                {
-                    "action": "wbeditentity",
-                    "id": qid,
-                    "baserevid": item["lastrevid"],
-                    "data": json.dumps(edit_data(change), ensure_ascii=False),
-                    "summary": SUMMARY,
-                }
-            ),
-            sleep,
+            return latest.get("user") == CREATOR and _MARKER in str(latest.get("comment"))
+
+        labels = {lang: row["value"] for lang, row in (fresh.get("labels") or {}).items()}
+        if all(labels.get(lang) == value for lang, value in item["labels"].items()) and ours():
+            return {**receipt, "status": "already_done", "revision": fresh.get("lastrevid")}
+        after_first = _names(expected_after(dict(item["before"]), first))
+        resumed = (
+            two_steps and semantic_entity(_names(fresh)) == semantic_entity(after_first) and ours()
         )
-        revision = _edited_revision(result, qid)
+        if resumed:
+            if label_change(fresh)["labels"] != item["labels"]:
+                raise ValueError(f"{qid}: the builder now gives another result than the plan.")
+        else:
+            if fresh.get("lastrevid") != item["lastrevid"]:
+                raise ValueError(f"{qid}: the item changed after the plan.")
+            if semantic_entity(_names(fresh)) != semantic_entity(item["before"]):
+                raise ValueError(f"{qid}: the names are not as planned.")
+            change = label_change(fresh)
+            if change["reasons"] or any(
+                change[k] != item[k] for k in ("labels", "descriptions", "remove_aliases")
+            ):
+                raise ValueError(f"{qid}: the builder now gives another result than the plan.")
+        gateway.assert_allowed(qid)
+        base = fresh["lastrevid"]
+        current = fresh
+        if two_steps and not resumed:
+            started = True
+            base = _send(gateway, qid, base, first, sleep)
+            current = gateway.fetch(qid)
+            if current.get("lastrevid") != base or semantic_entity(current) != semantic_entity(
+                expected_after(fresh, first)
+            ):
+                raise RuntimeError(f"{qid}: the first edit does not match the plan.")
+        started = True
+        revision = _send(gateway, qid, base, second if two_steps else {**first, **second}, sleep)
         check = gateway.fetch(qid)
         if check.get("lastrevid") != revision or semantic_entity(check) != semantic_entity(
-            expected
+            expected_after(current, second)
         ):
             raise RuntimeError(f"{qid}: the live item does not match the planned result.")
         return {**receipt, "status": "verified", "revision": revision}
     except (ValueError, WriteRejectedError) as error:
-        return {**receipt, "status": "blocked", "reason": str(error)}
+        status = "uncertain" if started and isinstance(error, ValueError) else "blocked"
+        return {**receipt, "status": status, "reason": str(error)}
     except Exception as error:  # noqa: BLE001 — every outcome becomes a receipt
         return {**receipt, "status": "uncertain", "reason": f"{type(error).__name__}: {error}"}
 
