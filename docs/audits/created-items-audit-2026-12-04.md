@@ -220,3 +220,10 @@ The pipeline: Rule W-407. The canonical builder removes the `(MS …)` and `— 
 - One `wbeditentity` edit per item, revision-bound, with the creator check and a full check of the item after the edit (W-307).
 Decision (Alexander, 2026-12-05): run the 26 items, one item first. Q141953226 changes too: the account אביעדר removed a wrong J9U ID on it and did not change the label (`APPROVED_OTHER_EDITORS`).
 First try (Q141755081): the API refused the edit with `modification-failed`, and nothing changed (revision 2568052540). Wikibase checks each part of an edit against the item before the edit, so the new label "אשמורות" equalled the current Hebrew description. The script now changes the description and the alias in a first edit and the label in a second edit, and a refusal now shows the API error text.
+
+### Step 5 result (2026-12-05)
+
+The script ran Q141755081 alone first (revisions 2578238478 and 2578238489). Alexander approved the result, and a detached Heroku dyno (`run.2348`) ran the plan for all 26 items.
+The run ended with exit code 0: 25 items `verified` and Q141755081 `already_done`. No item was blocked or uncertain.
+A second check read each item with the public API. On each item, the labels, descriptions and aliases equal the plan, and no label has a record number. The edits after the planned revision are exactly the planned edits (two for the 9 items with a description change, one for the others), and Alexander Goldberg IL made them with the step 5 summary.
+The run made 35 edits on 26 items: 25 works and the person Q141953226.
