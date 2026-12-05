@@ -164,3 +164,10 @@ The approved removal: 40 items, 78 claims (P8189 40, P214 31, P213 3, P244 2, P1
 DifoolBot or LeoGe25 added the derived IDs from the wrong J9U ID.
 `backend/scripts/remove_wrong_authority_ids.py` runs the plan with the revision and creator checks, and the 40 pairs are in `_REJECTED_MAZAL_MATCHES` (W-397), so the pipeline never adds them again.
 Q142258566, Q142271124 and Q142323836 are on the list of 180 persons, but they now have a proved authority (W-405), so they come off the deletion request.
+
+### Step 3 result (2026-12-05)
+
+The script ran Q141175594 alone first (revision 2578070961). Alexander approved the result, and a detached Heroku dyno (`run.6814`) ran the plan for all 40 items.
+The run ended with exit code 0: 39 items `verified` and Q141175594 `already_done`. No item was blocked or uncertain.
+A second check read each item with the public API. For each item, the planned claims are gone, the planned values are gone, the last revision equals the receipt revision, and Alexander Goldberg IL made it with the removal summary.
+The run removed 78 claims: P8189 40, P214 31, P213 3, P244 2, P1006 1, P269 1. No other claim, label, description, alias or sitelink changed.
