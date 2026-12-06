@@ -163,3 +163,14 @@ The first link plan found only 29 links, because 269 build links still did not r
 The held links: 2 manuscripts of other accounts, 7 non-works (W-408, W-264), 4 Latin titles without an authority, 3 redirects and 4 occurrence conflicts.
 
 The plan includes the Hamburg link (Q141747170 → Q141990625, `P958 = 70ב-71א`). It also links Q141990856 `כרוניקה על גזירות תתנ"ו (קצור)` (MARC 740) from the same manuscript. The review of 11 November says that this chronicle and the passage at 72א–72ב (Q141991992) can be the same text, so this link needs a decision.
+
+## First link: Hamburg (6 December, 14:37 UTC)
+
+`scripts/add_missing_work_links.py --qid Q141747170 --target Q141990625` added one claim. Receipt: `verified`, [revision 2578597709](https://www.wikidata.org/w/index.php?title=Q141747170&diff=2578597709&oldid=2573622257) by Alexander Goldberg IL.
+
+An independent read of both revisions through the public API shows:
+
+- Only P1574 changed: 8 claims before, 9 after. The 8 earlier claims are unchanged.
+- The new claim `Q141747170$0207208C-9E81-4BD6-9181-C7F17803FEAF` links Q141990625 with P1932 (the source text with `[...]`), `P958 = 70ב-71א`, `P1480 = Q18122778` and the NLI reference (P248, P3959, P854, P813).
+
+The chronicle link Q141990856 on the same manuscript was not added. It waits for a comparison with Q141991992.
