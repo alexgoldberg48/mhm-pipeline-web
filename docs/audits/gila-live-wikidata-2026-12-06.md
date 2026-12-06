@@ -174,3 +174,14 @@ An independent read of both revisions through the public API shows:
 - The new claim `Q141747170$0207208C-9E81-4BD6-9181-C7F17803FEAF` links Q141990625 with P1932 (the source text with `[...]`), `P958 = 70ב-71א`, `P1480 = Q18122778` and the NLI reference (P248, P3959, P854, P813).
 
 The chronicle link Q141990856 on the same manuscript was not added. It waits for a comparison with Q141991992.
+
+## First batch of links: 10 manuscripts (6 December)
+
+Before the run, a check of the plan found links that must not be added:
+
+- Five links to works with `(מוזכר)` ("mentioned"): Q141175745 → Q141990767 and Q141990764, Q141746968 → Q141990711, Q141747615 → Q141990637 and Q141992142. The catalogue says only that the manuscript mentions these works, so P1574 ("exemplar of") is wrong. The builder still produces these links; it needs a fix.
+- Q141175783 → Q141990795 `הערות בהלכה בערבית`: a description of the content, not a title.
+
+Links to works with `(לקוטים)` or `(קטע)` stay in the plan, because the manuscript contains a part of the work.
+
+The batch had 15 links on 10 manuscripts (Q141175735, Q141175738, Q141175743, Q141175769, Q141175776, Q141175783, Q141175785, Q141175790, Q141175798, Q141175804). All 10 receipts are `verified` ([link_receipts_batch1.jsonl](gila-live-wikidata-2026-12-06/link_receipts_batch1.jsonl)). An independent read of each revision pair shows the project account as editor, the planned parent revision, a change only in P1574, the earlier P1574 claims unchanged and exactly the planned new links.
