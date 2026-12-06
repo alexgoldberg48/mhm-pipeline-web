@@ -74,22 +74,37 @@ def test_a_work_without_an_old_key_is_reported_only() -> None:
 
 
 def test_the_live_work_of_the_same_record_passes() -> None:
-    assert al.live_reasons(_entity(), CREATOR, [TITLE], RECORD) == []
+    assert al.live_reasons(_entity(), CREATOR, [TITLE], [RECORD]) == []
 
 
 def test_live_checks_stop_every_unproved_case() -> None:
-    assert al.live_reasons({"missing": ""}, CREATOR, [TITLE], RECORD) == [
+    assert al.live_reasons({"missing": ""}, CREATOR, [TITLE], [RECORD]) == [
         "the item is missing or a redirect"
     ]
     assert "the item is not a work" in al.live_reasons(
-        _entity(classes=("Q87167", "Q47461344")), CREATOR, [TITLE], RECORD
+        _entity(classes=("Q87167", "Q47461344")), CREATOR, [TITLE], [RECORD]
     )
-    assert al.live_reasons(_entity(title="אחר"), CREATOR, [TITLE], RECORD) == [
+    assert al.live_reasons(_entity(title="אחר"), CREATOR, [TITLE], [RECORD]) == [
         "the P1476 title differs from the build title"
     ]
     assert al.live_reasons(
-        _entity(records=(RECORD, "990000000000205171")), CREATOR, [TITLE], RECORD
+        _entity(records=(RECORD, "990000000000205171")), CREATOR, [TITLE], [RECORD]
     ) == ["the P1476 references do not cite exactly this record"]
-    assert al.live_reasons(_entity(), "Someone else", [TITLE], RECORD) == [
+    assert al.live_reasons(_entity(), "Someone else", [TITLE], [RECORD]) == [
         "the project account did not make the first revision"
     ]
+
+
+def test_a_work_without_a_record_in_its_id_uses_the_build_records() -> None:
+    item = {**_work(local_id="work:גורלות"), "record_ids": [RECORD]}
+    rows = _rows({f"{NS}:work:work:גורלות:author:משה בן מימון": "Q1"}, [item])
+    assert [(r["status"], r["records"], r["exact"]) for r in rows] == [("ready", [RECORD], False)]
+    assert al.live_reasons(_entity(), CREATOR, [TITLE], [RECORD, "990000000000205171"], False) == []
+    assert al.live_reasons(
+        _entity(records=("990000000000205171",)), CREATOR, [TITLE], [RECORD], False
+    ) == ["the P1476 references cite a record outside the build work"]
+
+
+def test_a_work_without_any_record_is_held() -> None:
+    rows = _rows({f"{NS}:work:work:גורלות:author:X": "Q1"}, [_work(local_id="work:גורלות")])
+    assert rows[0]["reasons"] == ["the build work has no record"]

@@ -88,36 +88,50 @@ def candidate_rows(
     key_for: Any,
     lookup: Any,
 ) -> list[dict[str, Any]]:
-    """Build works with a source local ID whose new key is not in the ledger."""
+    """Build works whose current key is not in the ledger.
+
+    A source-scoped work must cite exactly its record. Another work must cite only
+    records of the build work (``record_ids``).
+    """
     used = source_records_by_qid(ledger)
     rows = []
     for item in items:
         local_id = str(item.get("local_id") or "")
-        match = _SOURCE_LOCAL_ID.match(local_id)
-        if item.get("entity_type") != "work" or not match:
+        if item.get("entity_type") != "work" or not local_id.startswith("work:"):
             continue
         new_key = key_for(item, ns)
         if lookup(ledger, new_key):
             continue
-        base, record = match.groups()
-        qids = sorted(legacy_qids(ledger, ns, base))
+        match = _SOURCE_LOCAL_ID.match(local_id)
+        exact = bool(match)
+        records = (
+            [match.group(2)] if match
+            else sorted({str(r) for r in item.get("record_ids") or []})
+        )
+        qids = sorted(legacy_qids(ledger, ns, _base(local_id)) - {""})
         row = {
-            "local_id": local_id, "record": record, "new_key": new_key,
+            "local_id": local_id, "records": records, "exact": exact, "new_key": new_key,
             "titles": sorted(_statement_texts(item, "P1476")), "qids": qids,
             "status": "ready", "reasons": [],
         }
         if not qids:
             row.update(status="no_old_key")
+        elif not records:
+            row.update(status="held", reasons=["the build work has no record"])
         elif len(qids) > 1:
             row.update(status="held", reasons=["the old key maps to more than one QID"])
-        elif used.get(qids[0], set()) - {record}:
+        elif used.get(qids[0], set()) - set(records):
             row.update(status="held", reasons=["another record's source key uses the QID"])
         rows.append(row)
     return rows
 
 
 def live_reasons(
-    entity: Mapping[str, Any] | None, first_user: str | None, titles: Iterable[str], record: str,
+    entity: Mapping[str, Any] | None,
+    first_user: str | None,
+    titles: Iterable[str],
+    records: Iterable[str],
+    exact: bool = True,
 ) -> list[str]:
     """Reasons that stop the new key; an empty list means the work passes."""
     if not entity or "missing" in entity or "redirects" in entity or "claims" not in entity:
@@ -143,8 +157,11 @@ def live_reasons(
         for ref in c.get("references", [])
         for snak in ref.get("snaks", {}).get("P3959", [])
     } - {None}
-    if cited != {record}:
+    allowed = set(records)
+    if exact and cited != allowed:
         reasons.append("the P1476 references do not cite exactly this record")
+    if not exact and (not cited or not cited <= allowed):
+        reasons.append("the P1476 references cite a record outside the build work")
     if first_user != CREATOR:
         reasons.append("the project account did not make the first revision")
     return reasons
@@ -170,16 +187,17 @@ def check_live(rows: list[dict[str, Any]], reader: Any) -> None:
         qid = row["qids"][0]
         entity = entities.get(qid)
         row["lastrevid"] = (entity or {}).get("lastrevid")
-        reasons = live_reasons(entity, creators.get(qid), row["titles"], row["record"])
+        reasons = live_reasons(
+            entity, creators.get(qid), row["titles"], row["records"], row["exact"],
+        )
         if reasons:
             row.update(status="held", reasons=reasons)
 
 
 def _base(local_id: str) -> str:
+    """The local ID without its record, as the old keys have it."""
     match = _SOURCE_LOCAL_ID.match(local_id)
-    if not match:
-        raise ValueError(f"not a source-scoped work: {local_id}")
-    return match.group(1)
+    return match.group(1) if match else local_id
 
 
 def summary(rows: list[dict[str, Any]]) -> dict[str, int]:
