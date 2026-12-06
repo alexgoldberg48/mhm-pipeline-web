@@ -1,0 +1,4951 @@
+{
+  "run_id": "47e03437-09f2-4d6b-aea7-89fe79d76198",
+  "namespace": "wikidata",
+  "summary": {
+    "no_old_key": 59,
+    "ready": 215,
+    "held": 21
+  },
+  "rows": [
+    {
+      "local_id": "work:שער_שברי_לוחות",
+      "records": [
+        "990000403370205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:שער_שברי_לוחות:author:אליהו בן אשר הלוי, אשכנזי",
+      "titles": [
+        "שער שברי לוחות"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:פרוש_המסרת",
+      "records": [
+        "990000403370205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:פרוש_המסרת",
+      "titles": [
+        "פרוש המסרת"
+      ],
+      "qids": [
+        "Q141991977"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564509231
+    },
+    {
+      "local_id": "work:ספר_חבצלת_השרון:source:990000454350205171",
+      "records": [
+        "990000454350205171"
+      ],
+      "exact": true,
+      "new_key": "wikidata:work:work:ספר_חבצלת_השרון:source:990000454350205171",
+      "titles": [
+        "ספר חבצלת השרון"
+      ],
+      "qids": [
+        "Q141990811"
+      ],
+      "status": "held",
+      "reasons": [
+        "the P1476 title differs from the build title"
+      ],
+      "lastrevid": 2574484158
+    },
+    {
+      "local_id": "work:שער_המצוות",
+      "records": [
+        "990000464110205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:שער_המצוות",
+      "titles": [
+        "שער המצוות"
+      ],
+      "qids": [
+        "Q141991926"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564676853
+    },
+    {
+      "local_id": "work:תקוני_עוונות",
+      "records": [
+        "990000464110205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:תקוני_עוונות",
+      "titles": [
+        "תקוני עוונות"
+      ],
+      "qids": [
+        "Q141992073"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564510828
+    },
+    {
+      "local_id": "work:שער_הנבואה_ורוח_הקדש_והיחודים",
+      "records": [
+        "990000464110205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:שער_הנבואה_ורוח_הקדש_והיחודים",
+      "titles": [
+        "שער הנבואה ורוח הקדש והיחודים"
+      ],
+      "qids": [
+        "Q141991927"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564508746
+    },
+    {
+      "local_id": "work:הלכות_הרי_ף_(קצור:_מנחם_עזריה_בן_יצחק_ברכיה_מפנו)",
+      "records": [
+        "990000543440205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:הלכות_הרי_ף_(קצור:_מנחם_עזריה_בן_יצחק_ברכיה_מפנו)",
+      "titles": [
+        "הלכות הרי\"ף (קצור: מנחם עזריה בן יצחק ברכיה מפנו)"
+      ],
+      "qids": [
+        "Q141990733"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474208
+    },
+    {
+      "local_id": "work:תשובות_על_הלכות_שחיטה_ושאלות:source:990000543450205171",
+      "records": [
+        "990000543450205171"
+      ],
+      "exact": true,
+      "new_key": "wikidata:work:work:תשובות_על_הלכות_שחיטה_ושאלות:source:990000543450205171",
+      "titles": [
+        "תשובות על הלכות שחיטה, ושאלות"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:תשובות_נוספות_בכתיבה_רהוטה:source:990000543450205171",
+      "records": [
+        "990000543450205171"
+      ],
+      "exact": true,
+      "new_key": "wikidata:work:work:תשובות_נוספות_בכתיבה_רהוטה:source:990000543450205171",
+      "titles": [
+        "תשובות נוספות בכתיבה רהוטה"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:מפתח_לספר_מגיד_מישרים",
+      "records": [
+        "990000558270205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מפתח_לספר_מגיד_מישרים",
+      "titles": [
+        "מפתח לספר מגיד מישרים"
+      ],
+      "qids": [
+        "Q141990630"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564473335
+    },
+    {
+      "local_id": "work:דרך_חיים:source:990000561280205171",
+      "records": [
+        "990000561280205171"
+      ],
+      "exact": true,
+      "new_key": "wikidata:work:work:דרך_חיים:source:990000561280205171",
+      "titles": [
+        "דרך חיים"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:משלי_מנחם:source:990000561280205171",
+      "records": [
+        "990000561280205171"
+      ],
+      "exact": true,
+      "new_key": "wikidata:work:work:משלי_מנחם:source:990000561280205171",
+      "titles": [
+        "משלי מנחם"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:עבודת_מקדש:source:990000561280205171",
+      "records": [
+        "990000561280205171"
+      ],
+      "exact": true,
+      "new_key": "wikidata:work:work:עבודת_מקדש:source:990000561280205171",
+      "titles": [
+        "עבודת מקדש"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:משלי_מנחם",
+      "records": [
+        "990000561280205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:משלי_מנחם",
+      "titles": [
+        "משלי מנחם"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:דרך_חיים",
+      "records": [
+        "990000561280205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:דרך_חיים",
+      "titles": [
+        "דרך חיים"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:עבודת_מקדש",
+      "records": [
+        "990000561280205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:עבודת_מקדש",
+      "titles": [
+        "עבודת מקדש"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:מעשה_בראשית_(נוסח_קצר)",
+      "records": [
+        "990000561860205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מעשה_בראשית_(נוסח_קצר)",
+      "titles": [
+        "מעשה בראשית (נוסח קצר)"
+      ],
+      "qids": [
+        "Q141990608"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564473169
+    },
+    {
+      "local_id": "work:מעשה_בראשית",
+      "records": [
+        "990000561860205171",
+        "990000779510205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מעשה_בראשית",
+      "titles": [
+        "מעשה בראשית"
+      ],
+      "qids": [
+        "Q141990610"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564473197
+    },
+    {
+      "local_id": "work:הקדמה_(נתן_העזתי)",
+      "records": [
+        "990000561860205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:הקדמה_(נתן_העזתי)",
+      "titles": [
+        "הקדמה (נתן העזתי)"
+      ],
+      "qids": [
+        "Q141990797"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474771
+    },
+    {
+      "local_id": "work:כנפי_יונה_(לקוטים)",
+      "records": [
+        "990000566780205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:כנפי_יונה_(לקוטים)",
+      "titles": [
+        "כנפי יונה (לקוטים)"
+      ],
+      "qids": [
+        "Q141990835"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474971
+    },
+    {
+      "local_id": "work:ספר_המרגלית",
+      "records": [
+        "990000568810205171",
+        "990000612190205171",
+        "990000696290205171",
+        "990001121620205171",
+        "990001121850205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:ספר_המרגלית",
+      "titles": [
+        "ספר המרגלית"
+      ],
+      "qids": [
+        "Q141990777"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474513
+    },
+    {
+      "local_id": "work:פרדס_רמונים_(קצור:_קורדובירו_משה)",
+      "records": [
+        "990000570500205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:פרדס_רמונים_(קצור:_קורדובירו_משה)",
+      "titles": [
+        "פרדס רמונים (קצור: קורדובירו, משה)"
+      ],
+      "qids": [
+        "Q141991947"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564508882
+    },
+    {
+      "local_id": "work:ספר_יצירה",
+      "records": [
+        "990000571790205171",
+        "990000610690205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:ספר_יצירה",
+      "titles": [
+        "ספר יצירה"
+      ],
+      "qids": [
+        "Q1147199"
+      ],
+      "status": "held",
+      "reasons": [
+        "the P1476 title differs from the build title",
+        "the P1476 references cite a record outside the build work",
+        "the project account did not make the first revision"
+      ],
+      "lastrevid": 2577479818
+    },
+    {
+      "local_id": "work:בן_רחל",
+      "records": [
+        "990000571790205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:בן_רחל",
+      "titles": [
+        "בן רחל"
+      ],
+      "qids": [
+        "Q141990224"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564456947
+    },
+    {
+      "local_id": "work:בן_שמואל",
+      "records": [
+        "990000571790205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:בן_שמואל",
+      "titles": [
+        "בן שמואל"
+      ],
+      "qids": [
+        "Q141990227"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564457036
+    },
+    {
+      "local_id": "work:ספר_יצירה_(פרשנות:_שער_אריה_שמואל_בן_אלישע)",
+      "records": [
+        "990000571790205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:ספר_יצירה_(פרשנות:_שער_אריה_שמואל_בן_אלישע)",
+      "titles": [
+        "ספר יצירה (פרשנות: שער אריה, שמואל בן אלישע)"
+      ],
+      "qids": [
+        "Q141990818"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474864
+    },
+    {
+      "local_id": "work:זהר_(מפתחות:_צרפתי_יוסף_בן_אהרן)",
+      "records": [
+        "990000576790205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:זהר_(מפתחות:_צרפתי_יוסף_בן_אהרן)",
+      "titles": [
+        "זהר (מפתחות: צרפתי, יוסף בן אהרן)"
+      ],
+      "qids": [
+        "Q141990842"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474992
+    },
+    {
+      "local_id": "work:גלי_עמיקתא",
+      "records": [
+        "990000580410205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:גלי_עמיקתא",
+      "titles": [
+        "גלי עמיקתא"
+      ],
+      "qids": [
+        "Q141990256"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564457901
+    },
+    {
+      "local_id": "work:ספר_הסודות",
+      "records": [
+        "990000580410205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:ספר_הסודות",
+      "titles": [
+        "ספר הסודות"
+      ],
+      "qids": [
+        "Q141990793"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474750
+    },
+    {
+      "local_id": "work:דרוש_אדם_קדמון_(קצור)",
+      "records": [
+        "990000580410205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:דרוש_אדם_קדמון_(קצור)",
+      "titles": [
+        "דרוש אדם קדמון (קצור)"
+      ],
+      "qids": [
+        "Q141990274"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564458171
+    },
+    {
+      "local_id": "work:גורלות",
+      "records": [
+        "990000593730205171",
+        "990001211120205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:גורלות",
+      "titles": [
+        "גורלות"
+      ],
+      "qids": [
+        "Q141990254"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564457844
+    },
+    {
+      "local_id": "work:מלואי_שמות_ה",
+      "records": [
+        "990000594240205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מלואי_שמות_ה",
+      "titles": [
+        "מלואי שמות ה"
+      ],
+      "qids": [
+        "Q141991840"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564504348
+    },
+    {
+      "local_id": "work:אדם_הרוצה_ליכנס_בפרדס_הקבלה:source:990000595490205171",
+      "records": [
+        "990000595490205171"
+      ],
+      "exact": true,
+      "new_key": "wikidata:work:work:אדם_הרוצה_ליכנס_בפרדס_הקבלה:source:990000595490205171",
+      "titles": [
+        "אדם הרוצה ליכנס בפרדס הקבלה"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:פרוש_עשר_ספירות",
+      "records": [
+        "990000595490205171",
+        "990000645310205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:פרוש_עשר_ספירות",
+      "titles": [
+        "פרוש עשר ספירות"
+      ],
+      "qids": [
+        "Q141992048"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564510422
+    },
+    {
+      "local_id": "work:עשר_ספירות_(פרשנות)",
+      "records": [
+        "990000595490205171",
+        "990000595570205171",
+        "990000779510205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:עשר_ספירות_(פרשנות)",
+      "titles": [
+        "עשר ספירות (פרשנות)"
+      ],
+      "qids": [
+        "Q141991847"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564504379
+    },
+    {
+      "local_id": "work:עמק_המלך",
+      "records": [
+        "990000595570205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:עמק_המלך",
+      "titles": [
+        "עמק המלך"
+      ],
+      "qids": [
+        "Q141991821"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564504023
+    },
+    {
+      "local_id": "work:זאת_הספירה_נקראת_כתר_לפי_שהיא_מקפת_כל_הספירות_כולן",
+      "records": [
+        "990000595570205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:זאת_הספירה_נקראת_כתר_לפי_שהיא_מקפת_כל_הספירות_כולן",
+      "titles": [
+        "זאת הספירה נקראת כתר לפי שהיא מקפת כל הספירות כולן"
+      ],
+      "qids": [
+        "Q141990828"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474941
+    },
+    {
+      "local_id": "work:כונות_רחיצת_המת",
+      "records": [
+        "990000595570205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:כונות_רחיצת_המת",
+      "titles": [
+        "כונות רחיצת המת"
+      ],
+      "qids": [
+        "Q141990816"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474862
+    },
+    {
+      "local_id": "work:הקפת_המת",
+      "records": [
+        "990000595570205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:הקפת_המת",
+      "titles": [
+        "הקפת המת"
+      ],
+      "qids": [
+        "Q141990801"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474780
+    },
+    {
+      "local_id": "work:בית_יוסף",
+      "records": [
+        "990000605740205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:בית_יוסף",
+      "titles": [
+        "בית יוסף"
+      ],
+      "qids": [
+        "Q141990222"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564456891
+    },
+    {
+      "local_id": "work:יחיד_הוא_במלכות",
+      "records": [
+        "990000610690205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:יחיד_הוא_במלכות",
+      "titles": [
+        "יחיד הוא במלכות"
+      ],
+      "qids": [
+        "Q141990769"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474431
+    },
+    {
+      "local_id": "work:סגלה_למגפה",
+      "records": [
+        "990000610690205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:סגלה_למגפה",
+      "titles": [
+        "סגלה למגפה"
+      ],
+      "qids": [
+        "Q141990772"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474443
+    },
+    {
+      "local_id": "work:שיר_דעתיקא_דעתיקין",
+      "records": [
+        "990000610690205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:שיר_דעתיקא_דעתיקין",
+      "titles": [
+        "שיר דעתיקא דעתיקין"
+      ],
+      "qids": [
+        "Q141992037"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564510022
+    },
+    {
+      "local_id": "work:זהר_(ספר_בראשית)_פרשנות:_לואנץ_אליהו_בן_משה",
+      "records": [
+        "990000610900205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:זהר_(ספר_בראשית)_פרשנות:_לואנץ_אליהו_בן_משה",
+      "titles": [
+        "זהר (ספר בראשית) פרשנות"
+      ],
+      "qids": [
+        "Q141990847"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564475007
+    },
+    {
+      "local_id": "work:זהר_(ספר_בראשית)_פרשנות:_איסרליש_משה_בן_ישראל",
+      "records": [
+        "990000610900205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:זהר_(ספר_בראשית)_פרשנות:_איסרליש_משה_בן_ישראל",
+      "titles": [
+        "זהר (ספר בראשית) פרשנות"
+      ],
+      "qids": [
+        "Q141991810"
+      ],
+      "status": "held",
+      "reasons": [
+        "the item is missing or a redirect"
+      ],
+      "lastrevid": 2564475011
+    },
+    {
+      "local_id": "work:כונות_לספירת_העמר",
+      "records": [
+        "990000617640205171",
+        "990000825050205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:כונות_לספירת_העמר",
+      "titles": [
+        "כונות לספירת העמר"
+      ],
+      "qids": [
+        "Q141990817"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474863
+    },
+    {
+      "local_id": "work:צורת_המנורה",
+      "records": [
+        "990000617640205171",
+        "990000825050205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:צורת_המנורה",
+      "titles": [
+        "צורת המנורה"
+      ],
+      "qids": [
+        "Q141992137"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564512022
+    },
+    {
+      "local_id": "work:סוד_שבעה_מלכים_דמיתו",
+      "records": [
+        "990000617640205171",
+        "990000825050205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:סוד_שבעה_מלכים_דמיתו",
+      "titles": [
+        "סוד שבעה מלכים דמיתו"
+      ],
+      "qids": [
+        "Q141990629"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564473327
+    },
+    {
+      "local_id": "work:כונת_קריאת_שמע",
+      "records": [
+        "990000617640205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:כונת_קריאת_שמע",
+      "titles": [
+        "כונת קריאת שמע"
+      ],
+      "qids": [
+        "Q141990820"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474875
+    },
+    {
+      "local_id": "work:הלכות_הרי_ף_(פרשנות:_דילוקיו_שמואל)",
+      "records": [
+        "990000620240205171",
+        "990001911540205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:הלכות_הרי_ף_(פרשנות:_דילוקיו_שמואל)",
+      "titles": [
+        "הלכות הרי\"ף (פרשנות: דילוקיו, שמואל)"
+      ],
+      "qids": [
+        "Q141990732"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474207
+    },
+    {
+      "local_id": "work:חזוק_אמונה",
+      "records": [
+        "990000621640205171",
+        "990000885680205171",
+        "990000950820205171",
+        "990001052080205171",
+        "990001379460205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:חזוק_אמונה:author:Q168171",
+      "titles": [
+        "חזוק אמונה"
+      ],
+      "qids": [
+        "Q141175530"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2574537051
+    },
+    {
+      "local_id": "work:פרקי_משה_(בתרגום:_זרחיה_בן_יצחק_בן_שאלתיאל)",
+      "records": [
+        "990000631310205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:פרקי_משה_(בתרגום:_זרחיה_בן_יצחק_בן_שאלתיאל)",
+      "titles": [
+        "פרקי משה (בתרגום: זרחיה בן יצחק בן שאלתיאל)"
+      ],
+      "qids": [
+        "Q141992117"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564511884
+    },
+    {
+      "local_id": "work:קצור_דיני_האר_י",
+      "records": [
+        "990000633940205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:קצור_דיני_האר_י",
+      "titles": [
+        "קצור דיני האר\"י"
+      ],
+      "qids": [
+        "Q141991983"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564509522
+    },
+    {
+      "local_id": "work:כתר_מלכות",
+      "records": [
+        "990000633940205171",
+        "990000649970205171",
+        "990000943210205171",
+        "990034232700205171",
+        "990035802410205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:כתר_מלכות",
+      "titles": [
+        "כתר מלכות"
+      ],
+      "qids": [
+        "Q141991813"
+      ],
+      "status": "held",
+      "reasons": [
+        "the item is missing or a redirect"
+      ],
+      "lastrevid": 2568109975
+    },
+    {
+      "local_id": "work:שלחן_ערוך_(ארח_חיים_יורה_דעה)_(פרשנות:_בואינו_יצחק_בן_אברהם)",
+      "records": [
+        "990000633940205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:שלחן_ערוך_(ארח_חיים_יורה_דעה)_(פרשנות:_בואינו_יצחק_בן_אברהם)",
+      "titles": [
+        "שלחן ערוך (ארח חיים, יורה דעה) (פרשנות: בואינו, יצחק בן אברהם)"
+      ],
+      "qids": [
+        "Q141992052"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564510452
+    },
+    {
+      "local_id": "work:נזר_קדש",
+      "records": [
+        "990000638760205171",
+        "990001248200205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:נזר_קדש",
+      "titles": [
+        "נזר קדש"
+      ],
+      "qids": [
+        "Q141990711"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474160
+    },
+    {
+      "local_id": "work:זבחי_שלמי",
+      "records": [
+        "990000645310205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:זבחי_שלמי:author:יעקב בן רפאל הלוי",
+      "titles": [
+        "זבחי שלמי"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:שושן_סודות_(לקוטים)",
+      "records": [
+        "990000645310205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:שושן_סודות_(לקוטים)",
+      "titles": [
+        "שושן סודות (לקוטים)"
+      ],
+      "qids": [
+        "Q141992031"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564509985
+    },
+    {
+      "local_id": "work:עשר_ספירות_(פרשנות:_יעקב_בן_רפאל_הלוי)",
+      "records": [
+        "990000645310205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:עשר_ספירות_(פרשנות:_יעקב_בן_רפאל_הלוי)",
+      "titles": [
+        "עשר ספירות (פרשנות: יעקב בן רפאל הלוי)"
+      ],
+      "qids": [
+        "Q141991845"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564504376
+    },
+    {
+      "local_id": "work:למען_תדע_אצילות_העשר_ספירות",
+      "records": [
+        "990000645310205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:למען_תדע_אצילות_העשר_ספירות",
+      "titles": [
+        "למען תדע אצילות העשר ספירות"
+      ],
+      "qids": [
+        "Q141990664"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564473679
+    },
+    {
+      "local_id": "work:אגדלך_אלהי_כל_נשמה",
+      "records": [
+        "990000649970205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:אגדלך_אלהי_כל_נשמה",
+      "titles": [
+        "אגדלך אלהי כל נשמה"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:ספר_מהרי_ל",
+      "records": [
+        "990000650360205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:ספר_מהרי_ל:author:מולן, יעקב בן משה הלוי",
+      "titles": [
+        "ספר מהרי\"ל"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:סוד_ברכת_הלבנה",
+      "records": [
+        "990000653570205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:סוד_ברכת_הלבנה",
+      "titles": [
+        "סוד ברכת הלבנה"
+      ],
+      "qids": [
+        "Q141990987"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564476689
+    },
+    {
+      "local_id": "work:קמיע_לכיבוי_האש",
+      "records": [
+        "990000654100205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:קמיע_לכיבוי_האש",
+      "titles": [
+        "קמיע לכיבוי האש"
+      ],
+      "qids": [
+        "Q141991975"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564509213
+    },
+    {
+      "local_id": "work:מבוא_שערים_(קטע)",
+      "records": [
+        "990000654100205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מבוא_שערים_(קטע)",
+      "titles": [
+        "מבוא שערים (קטע)"
+      ],
+      "qids": [
+        "Q141990713"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474163
+    },
+    {
+      "local_id": "work:אילן_הספירות",
+      "records": [
+        "990000654100205171",
+        "990001492200205171",
+        "990027840460205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:אילן_הספירות",
+      "titles": [
+        "אילן הספירות"
+      ],
+      "qids": [
+        "Q141990350"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564460866
+    },
+    {
+      "local_id": "work:קצור_ספר_הדרושים",
+      "records": [
+        "990000656400205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:קצור_ספר_הדרושים:author:מסעוד סגי נהור",
+      "titles": [
+        "קצור ספר הדרושים"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:שמושי_שמות_ה",
+      "records": [
+        "990000656400205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:שמושי_שמות_ה",
+      "titles": [
+        "שמושי שמות ה"
+      ],
+      "qids": [
+        "Q141992131"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564511971
+    },
+    {
+      "local_id": "work:השבעות",
+      "records": [
+        "990000656400205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:השבעות",
+      "titles": [
+        "השבעות"
+      ],
+      "qids": [
+        "Q141990806"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474794
+    },
+    {
+      "local_id": "work:קמיעות",
+      "records": [
+        "990000656400205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:קמיעות",
+      "titles": [
+        "קמיעות"
+      ],
+      "qids": [
+        "Q141991976"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564509224
+    },
+    {
+      "local_id": "work:תפלה_קודם_הלמוד",
+      "records": [
+        "990000656400205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:תפלה_קודם_הלמוד",
+      "titles": [
+        "תפלה קודם הלמוד"
+      ],
+      "qids": [
+        "Q141992013"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564509832
+    },
+    {
+      "local_id": "work:זהר_(פרשנות:_לואנץ_אליהו_בן_משה)",
+      "records": [
+        "990000665220205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:זהר_(פרשנות:_לואנץ_אליהו_בן_משה)",
+      "titles": [
+        "זהר (פרשנות: לואנץ, אליהו בן משה)"
+      ],
+      "qids": [
+        "Q141990862"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564475070
+    },
+    {
+      "local_id": "work:זהר_(פרשנות:_איסרלש_משה_בן_ישראל)",
+      "records": [
+        "990000665220205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:זהר_(פרשנות:_איסרלש_משה_בן_ישראל)",
+      "titles": [
+        "זהר (פרשנות: איסרלש, משה בן ישראל)"
+      ],
+      "qids": [
+        "Q141990865"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564475084
+    },
+    {
+      "local_id": "work:זהר_(תקונים)_(פרשנות:_לואנץ_אליהו_בן_משה)",
+      "records": [
+        "990000665230205171",
+        "990000685600205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:זהר_(תקונים)_(פרשנות:_לואנץ_אליהו_בן_משה)",
+      "titles": [
+        "זהר (תקונים) (פרשנות: לואנץ, אליהו בן משה)"
+      ],
+      "qids": [
+        "Q141990870"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564475100
+    },
+    {
+      "local_id": "work:סדר_קציצת_הצפרנים",
+      "records": [
+        "990000665780205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:סדר_קציצת_הצפרנים",
+      "titles": [
+        "סדר קציצת הצפרנים"
+      ],
+      "qids": [
+        "Q141990976"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564476612
+    },
+    {
+      "local_id": "work:פרוש_ספר_יצירה_(משנה_ראשונה)",
+      "records": [
+        "990000665780205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:פרוש_ספר_יצירה_(משנה_ראשונה)",
+      "titles": [
+        "פרוש ספר יצירה (משנה ראשונה)"
+      ],
+      "qids": [
+        "Q141992042"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564510140
+    },
+    {
+      "local_id": "work:סדר_אלף_בית_על_דרך_הסוד",
+      "records": [
+        "990000665780205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:סדר_אלף_בית_על_דרך_הסוד",
+      "titles": [
+        "סדר אלף בית על דרך הסוד"
+      ],
+      "qids": [
+        "Q141990786"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474710
+    },
+    {
+      "local_id": "work:זהר_(פרשנות)",
+      "records": [
+        "990000666370205171",
+        "990001679300205171",
+        "990001731860205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:זהר_(פרשנות)",
+      "titles": [
+        "זהר (פרשנות)"
+      ],
+      "qids": [
+        "Q141990857"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564475053
+    },
+    {
+      "local_id": "work:תפלה_לליל_החבור",
+      "records": [
+        "990000669660205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:תפלה_לליל_החבור",
+      "titles": [
+        "תפלה לליל החבור"
+      ],
+      "qids": [
+        "Q141992012"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564509827
+    },
+    {
+      "local_id": "work:כונות_הטבילה",
+      "records": [
+        "990000669660205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:כונות_הטבילה",
+      "titles": [
+        "כונות הטבילה"
+      ],
+      "qids": [
+        "Q141990805"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474789
+    },
+    {
+      "local_id": "work:תקון",
+      "records": [
+        "990000669660205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:תקון",
+      "titles": [
+        "תקון"
+      ],
+      "qids": [
+        "Q141992068"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564510815
+    },
+    {
+      "local_id": "work:שלחן_ערוך_(ארח_חיים)_(פרשנות:_צמח_יעקב_בן_חיים)",
+      "records": [
+        "990000669660205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:שלחן_ערוך_(ארח_חיים)_(פרשנות:_צמח_יעקב_בן_חיים)",
+      "titles": [
+        "שלחן ערוך (ארח חיים) (פרשנות: צמח, יעקב בן חיים)"
+      ],
+      "qids": [
+        "Q141992050"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564510431
+    },
+    {
+      "local_id": "work:כתית_למאור",
+      "records": [
+        "990000671420205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:כתית_למאור",
+      "titles": [
+        "כתית למאור"
+      ],
+      "qids": [
+        "Q141990863"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564475072
+    },
+    {
+      "local_id": "work:משנה_תורה_(פרשנות:_ספר_זמנים_הלכות_קדוש_החודש)",
+      "records": [
+        "990000671420205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:משנה_תורה_(פרשנות:_ספר_זמנים_הלכות_קדוש_החודש)",
+      "titles": [
+        "משנה תורה (פרשנות: ספר זמנים, הלכות קדוש החודש)"
+      ],
+      "qids": [
+        "Q141990675"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564473786
+    },
+    {
+      "local_id": "work:זהר_(פרשנות:_ויטל_חיים_בן_יוסף)",
+      "records": [
+        "990000677150205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:זהר_(פרשנות:_ויטל_חיים_בן_יוסף)",
+      "titles": [
+        "זהר (פרשנות: ויטל, חיים בן יוסף)"
+      ],
+      "qids": [
+        "Q141990860"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564475062
+    },
+    {
+      "local_id": "work:מדרש_החכמה",
+      "records": [
+        "990000694400205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מדרש_החכמה:author:יהודה בן שלמה הכהן, מטולדו",
+      "titles": [
+        "מדרש החכמה"
+      ],
+      "qids": [
+        "Q121816305"
+      ],
+      "status": "held",
+      "reasons": [
+        "the P1476 title differs from the build title",
+        "the P1476 references cite a record outside the build work",
+        "the project account did not make the first revision"
+      ],
+      "lastrevid": 2236425216
+    },
+    {
+      "local_id": "work:ספר_המשקל",
+      "records": [
+        "990000696420205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:ספר_המשקל:author:משה בן שם טוב די לאון",
+      "titles": [
+        "ספר המשקל"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:דרוש_(קטע)",
+      "records": [
+        "990000696420205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:דרוש_(קטע)",
+      "titles": [
+        "דרוש (קטע)"
+      ],
+      "qids": [
+        "Q141990263"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564458002
+    },
+    {
+      "local_id": "work:זמירות_שבת_להאר_י_(פרשנות:_סרוג_ישראל)",
+      "records": [
+        "990000698660205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:זמירות_שבת_להאר_י_(פרשנות:_סרוג_ישראל)",
+      "titles": [
+        "זמירות שבת להאר\"י (פרשנות: סרוג, ישראל)"
+      ],
+      "qids": [
+        "Q141990875"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564475115
+    },
+    {
+      "local_id": "work:מפתח_הזהר",
+      "records": [
+        "990000738230205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מפתח_הזהר:author:גלנטי, משה בן מרדכי מצפת",
+      "titles": [
+        "מפתח הזהר"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:זהר_(מפתח:_גלנטי_משה_בן_מרדכי)",
+      "records": [
+        "990000738230205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:זהר_(מפתח:_גלנטי_משה_בן_מרדכי)",
+      "titles": [
+        "זהר (מפתח: גלנטי, משה בן מרדכי)"
+      ],
+      "qids": [
+        "Q141990844"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474998
+    },
+    {
+      "local_id": "work:סליחות",
+      "records": [
+        "990000739440205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:סליחות",
+      "titles": [
+        "סליחות"
+      ],
+      "qids": [
+        "Q141990645"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564473547
+    },
+    {
+      "local_id": "work:ראשית_חכמה_(קצור:_וידש_אליהו_בן_משה_די)",
+      "records": [
+        "990000749240205171",
+        "990002091070205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:ראשית_חכמה_(קצור:_וידש_אליהו_בן_משה_די)",
+      "titles": [
+        "ראשית חכמה (קצור: וידש, אליהו בן משה די)"
+      ],
+      "qids": [
+        "Q141991996"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564509656
+    },
+    {
+      "local_id": "work:פיוטים_(קטע)",
+      "records": [
+        "990000773730205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:פיוטים_(קטע)",
+      "titles": [
+        "פיוטים (קטע)"
+      ],
+      "qids": [
+        "Q141991929"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564508770
+    },
+    {
+      "local_id": "work:נר_לרגלי",
+      "records": [
+        "990000776020205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:נר_לרגלי",
+      "titles": [
+        "נר לרגלי"
+      ],
+      "qids": [
+        "Q141990767"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474427
+    },
+    {
+      "local_id": "work:נר_מצוה",
+      "records": [
+        "990000776020205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:נר_מצוה",
+      "titles": [
+        "נר מצוה"
+      ],
+      "qids": [
+        "Q141990764"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474421
+    },
+    {
+      "local_id": "work:שער_הקריאה:source:990000789300205171",
+      "records": [
+        "990000789300205171"
+      ],
+      "exact": true,
+      "new_key": "wikidata:work:work:שער_הקריאה:source:990000789300205171",
+      "titles": [
+        "שער הקריאה"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:שער_המלות:source:990000789300205171",
+      "records": [
+        "990000789300205171"
+      ],
+      "exact": true,
+      "new_key": "wikidata:work:work:שער_המלות:source:990000789300205171",
+      "titles": [
+        "שער המלות"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:שער_השמושים:source:990000789300205171",
+      "records": [
+        "990000789300205171"
+      ],
+      "exact": true,
+      "new_key": "wikidata:work:work:שער_השמושים:source:990000789300205171",
+      "titles": [
+        "שער השמושים"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:ספר_הדקדוק",
+      "records": [
+        "990000789300205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:ספר_הדקדוק:author:כהן, יעקב בן אהרן מרינבך",
+      "titles": [
+        "ספר הדקדוק"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:עזר_האמונה",
+      "records": [
+        "990000790160205171",
+        "990000824830205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:עזר_האמונה:author:משה הכהן, מטורדישוליס",
+      "titles": [
+        "עזר האמונה"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:נפש_הגר",
+      "records": [
+        "990000792030205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:נפש_הגר:author:דלמדיגו, יוסף שלמה בן אליהו מקנדיה",
+      "titles": [
+        "נפש הגר"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:הספד:_הדרש_שדרשתי_על_שמועת_פטירת_החכם:source:990000798840205171",
+      "records": [
+        "990000798840205171"
+      ],
+      "exact": true,
+      "new_key": "wikidata:work:work:הספד:_הדרש_שדרשתי_על_שמועת_פטירת_החכם:source:990000798840205171",
+      "titles": [
+        "הספד"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:דרש_תלמידי_דוד_בר'_יוסף_כרמי:source:990000798840205171",
+      "records": [
+        "990000798840205171"
+      ],
+      "exact": true,
+      "new_key": "wikidata:work:work:דרש_תלמידי_דוד_בר'_יוסף_כרמי:source:990000798840205171",
+      "titles": [
+        "דרש תלמידי דוד בר' יוסף כרמי"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:ליום_א'_של_סוכות_השצ_ה:source:990000798890205171",
+      "records": [
+        "990000798890205171"
+      ],
+      "exact": true,
+      "new_key": "wikidata:work:work:ליום_א'_של_סוכות_השצ_ה:source:990000798890205171",
+      "titles": [
+        "ליום א' של סוכות השצ\"ה"
+      ],
+      "qids": [
+        "Q141755140"
+      ],
+      "status": "held",
+      "reasons": [
+        "another record's source key uses the QID"
+      ]
+    },
+    {
+      "local_id": "work:מסעות_שמואל_בן_דוד_הקראי",
+      "records": [
+        "990000801720205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מסעות_שמואל_בן_דוד_הקראי:author:שמואל בן דוד הקראי",
+      "titles": [
+        "מסעות שמואל בן דוד הקראי"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:מסעות_משה_הלוי_הירושלמי",
+      "records": [
+        "990000801730205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מסעות_משה_הלוי_הירושלמי:author:משה בן אליהו הלוי הירושלמי",
+      "titles": [
+        "מסעות משה הלוי הירושלמי"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:קולותינו_שועתנו_צור_ישענו_האזינה",
+      "records": [
+        "990000801730205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:קולותינו_שועתנו_צור_ישענו_האזינה",
+      "titles": [
+        "קולותינו שועתנו צור ישענו האזינה"
+      ],
+      "qids": [
+        "Q141991950"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564508927
+    },
+    {
+      "local_id": "work:מרוב_אח_משמע_נלאיתי_ובאחיו_התיכון_הייתי",
+      "records": [
+        "990000801730205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מרוב_אח_משמע_נלאיתי_ובאחיו_התיכון_הייתי",
+      "titles": [
+        "מרוב אח משמע נלאיתי ובאחיו התיכון הייתי"
+      ],
+      "qids": [
+        "Q141990636"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564473353
+    },
+    {
+      "local_id": "work:ספר_החידות",
+      "records": [
+        "990000804310205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:ספר_החידות",
+      "titles": [
+        "ספר החידות"
+      ],
+      "qids": [
+        "Q141990693"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564473975
+    },
+    {
+      "local_id": "work:ספר_המרגלית_(לקוטים)",
+      "records": [
+        "990000818440205171",
+        "990000914630205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:ספר_המרגלית_(לקוטים)",
+      "titles": [
+        "ספר המרגלית (לקוטים)"
+      ],
+      "qids": [
+        "Q141990781"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474661
+    },
+    {
+      "local_id": "work:מדרש_הגדול_(פרשנות)",
+      "records": [
+        "990000818440205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מדרש_הגדול_(פרשנות)",
+      "titles": [
+        "מדרש הגדול (פרשנות)"
+      ],
+      "qids": [
+        "Q141990825"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474929
+    },
+    {
+      "local_id": "work:כללי_הדקדוק",
+      "records": [
+        "990000819050205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:כללי_הדקדוק",
+      "titles": [
+        "כללי הדקדוק"
+      ],
+      "qids": [
+        "Q141990831"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474949
+    },
+    {
+      "local_id": "work:ענין_תקון_חצות",
+      "records": [
+        "990000825050205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:ענין_תקון_חצות",
+      "titles": [
+        "ענין תקון חצות"
+      ],
+      "qids": [
+        "Q141991822"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564504038
+    },
+    {
+      "local_id": "work:ספר_המבחר",
+      "records": [
+        "990000825080205171",
+        "990000864630205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:ספר_המבחר:author:אהרן בן יוסף הרופא",
+      "titles": [
+        "ספר המבחר"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:נערץ_ונורא_בחקירה",
+      "records": [
+        "990000825080205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:נערץ_ונורא_בחקירה",
+      "titles": [
+        "נערץ ונורא בחקירה"
+      ],
+      "qids": [
+        "Q141990747"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474259
+    },
+    {
+      "local_id": "work:הקדמת_שירת_משה_רבנו_שתקנו_קדמונינו",
+      "records": [
+        "990000825080205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:הקדמת_שירת_משה_רבנו_שתקנו_קדמונינו",
+      "titles": [
+        "הקדמת שירת משה רבנו שתקנו קדמונינו"
+      ],
+      "qids": [
+        "Q141990803"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474787
+    },
+    {
+      "local_id": "work:פרקי_משה_(בתרגום:_נתן_המאתי)",
+      "records": [
+        "990000829170205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:פרקי_משה_(בתרגום:_נתן_המאתי)",
+      "titles": [
+        "פרקי משה (בתרגום: נתן המאתי)"
+      ],
+      "qids": [
+        "Q141992121"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564511895
+    },
+    {
+      "local_id": "work:מכלל_יופי",
+      "records": [
+        "990000829710205171",
+        "990000990260205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מכלל_יופי:author:יהודה בן יחיאל מסר לאון",
+      "titles": [
+        "מכלל יופי"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:פרוש_עיון_הכוכבים_המשרתים_לגיאורג_פורבך",
+      "records": [
+        "990000834140205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:פרוש_עיון_הכוכבים_המשרתים_לגיאורג_פורבך",
+      "titles": [
+        "פרוש עיון הכוכבים המשרתים לגיאורג פורבך"
+      ],
+      "qids": [
+        "Q141992041"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564510137
+    },
+    {
+      "local_id": "work:עיון_הכוכבים_המשרתים_(פרשנות:_דלקרוט_מתתיה)",
+      "records": [
+        "990000834140205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:עיון_הכוכבים_המשרתים_(פרשנות:_דלקרוט_מתתיה)",
+      "titles": [
+        "עיון הכוכבים המשרתים (פרשנות: דלקרוט, מתתיה)"
+      ],
+      "qids": [
+        "Q141991811"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564503898
+    },
+    {
+      "local_id": "work:עיון_הכוכבים_המשרתים_(בתרגום:_מזרחי_אפרים)",
+      "records": [
+        "990000834140205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:עיון_הכוכבים_המשרתים_(בתרגום:_מזרחי_אפרים)",
+      "titles": [
+        "עיון הכוכבים המשרתים (בתרגום: מזרחי, אפרים)"
+      ],
+      "qids": [
+        "Q141991808"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564503878
+    },
+    {
+      "local_id": "work:משקת_שכורים",
+      "records": [
+        "990000842390205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:משקת_שכורים:author:יהודה הלוי מערבי",
+      "titles": [
+        "משקת שכורים"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:דרש_לסעודת_פורים",
+      "records": [
+        "990000842390205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:דרש_לסעודת_פורים",
+      "titles": [
+        "דרש לסעודת פורים"
+      ],
+      "qids": [
+        "Q141990286"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564458607
+    },
+    {
+      "local_id": "work:דיאלוג_בלשון_עברי_ממרים_עם_תינוק",
+      "records": [
+        "990000848100205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:דיאלוג_בלשון_עברי_ממרים_עם_תינוק",
+      "titles": [
+        "דיאלוג בלשון עברי ממרים עם תינוק"
+      ],
+      "qids": [
+        "Q141990259"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564457950
+    },
+    {
+      "local_id": "work:מדרש_דוד_(בראשית)",
+      "records": [
+        "990000861670205171",
+        "990001210020205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מדרש_דוד_(בראשית):author:דוד בן אברהם בן הרמב\"ם",
+      "titles": [
+        "מדרש דוד (בראשית)"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:כתר_תורה",
+      "records": [
+        "990000864590205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:כתר_תורה:author:אהרן בן אליהו מניקומדיה",
+      "titles": [
+        "כתר תורה"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:אנשי_אמונים_דרשו_היטב",
+      "records": [
+        "990000864590205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:אנשי_אמונים_דרשו_היטב",
+      "titles": [
+        "אנשי אמונים דרשו היטב"
+      ],
+      "qids": [
+        "Q141990194"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564455811
+    },
+    {
+      "local_id": "work:אוצר_נחמד",
+      "records": [
+        "990000870540205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:אוצר_נחמד:author:משה בן יעקב הגולה",
+      "titles": [
+        "אוצר נחמד"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:כרוניקה_על_גזירות_תתנ_ו_(קצור)",
+      "records": [
+        "990000885680205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:כרוניקה_על_גזירות_תתנ_ו_(קצור)",
+      "titles": [
+        "כרוניקה על גזירות תתנ\"ו (קצור)"
+      ],
+      "qids": [
+        "Q141990856"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564475043
+    },
+    {
+      "local_id": "work:אגרות_אל_דוד_אופנהים",
+      "records": [
+        "990000892070205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:אגרות_אל_דוד_אופנהים",
+      "titles": [
+        "אגרות אל דוד אופנהים"
+      ],
+      "qids": [
+        "Q141990294"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564458914
+    },
+    {
+      "local_id": "work:אמרי_תבונה",
+      "records": [
+        "990000892650205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:אמרי_תבונה",
+      "titles": [
+        "אמרי תבונה"
+      ],
+      "qids": [
+        "Q141990169"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564454571
+    },
+    {
+      "local_id": "work:דיני_קמעות",
+      "records": [
+        "990000893610205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:דיני_קמעות",
+      "titles": [
+        "דיני קמעות"
+      ],
+      "qids": [
+        "Q141990261"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564457959
+    },
+    {
+      "local_id": "work:חדושים_על_התלמוד_(סדר_מועד)",
+      "records": [
+        "990000896070205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:חדושים_על_התלמוד_(סדר_מועד):author:בנימין בן חיים מפוזנא",
+      "titles": [
+        "חדושים על התלמוד (סדר מועד)"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:דרשה_לסיום_מסכת",
+      "records": [
+        "990000896080205171",
+        "990000896090205171",
+        "990000896100205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:דרשה_לסיום_מסכת",
+      "titles": [
+        "דרשה לסיום מסכת"
+      ],
+      "qids": [
+        "Q141990604"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564473003
+    },
+    {
+      "local_id": "work:טור_(יורה_דעה:_פרשנות:_איסרלש_משה_בן_ישראל)",
+      "records": [
+        "990000904220205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:טור_(יורה_דעה:_פרשנות:_איסרלש_משה_בן_ישראל)",
+      "titles": [
+        "טור (יורה דעה: פרשנות: איסרלש, משה בן ישראל)"
+      ],
+      "qids": [
+        "Q141990725"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474192
+    },
+    {
+      "local_id": "work:דרכי_משה_הארוך_(חשן_משפט)",
+      "records": [
+        "990000904290205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:דרכי_משה_הארוך_(חשן_משפט):author:איסרלש, משה בן ישראל (רמ\"א)",
+      "titles": [
+        "דרכי משה הארוך (חשן משפט)"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:טור_(חשן_משפט)_(פרשנות:_איסרלש_משה_בן_ישראל)",
+      "records": [
+        "990000904290205171",
+        "990001625330205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:טור_(חשן_משפט)_(פרשנות:_איסרלש_משה_בן_ישראל)",
+      "titles": [
+        "טור (חשן משפט) (פרשנות: איסרלש, משה בן ישראל)"
+      ],
+      "qids": [
+        "Q141990726"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474193
+    },
+    {
+      "local_id": "work:מגלת_בני_חשמונאי:source:990000942930205171",
+      "records": [
+        "990000942930205171"
+      ],
+      "exact": true,
+      "new_key": "wikidata:work:work:מגלת_בני_חשמונאי:source:990000942930205171",
+      "titles": [
+        "מגלת בני חשמונאי"
+      ],
+      "qids": [
+        "Q141755152"
+      ],
+      "status": "held",
+      "reasons": [
+        "the P1476 references do not cite exactly this record"
+      ],
+      "lastrevid": 2572076892
+    },
+    {
+      "local_id": "work:יום_אכפי_הכבדתי",
+      "records": [
+        "990000943210205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:יום_אכפי_הכבדתי",
+      "titles": [
+        "יום אכפי הכבדתי"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:אנא_אני_מוליך_בושתי_וחרפתי",
+      "records": [
+        "990000950810205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:אנא_אני_מוליך_בושתי_וחרפתי",
+      "titles": [
+        "אנא אני מוליך בושתי וחרפתי"
+      ],
+      "qids": [
+        "Q141990168"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564454570
+    },
+    {
+      "local_id": "work:אדני_יודע_תעלומת_לב",
+      "records": [
+        "990000952970205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:אדני_יודע_תעלומת_לב",
+      "titles": [
+        "אדני יודע תעלומת לב"
+      ],
+      "qids": [
+        "Q141990322"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564459637
+    },
+    {
+      "local_id": "work:אם_תשאל_על_מחזה_סודות_נבואה_או_חלום",
+      "records": [
+        "990000987120205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:אם_תשאל_על_מחזה_סודות_נבואה_או_חלום",
+      "titles": [
+        "אם תשאל על מחזה סודות נבואה או חלום"
+      ],
+      "qids": [
+        "Q141990163"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564454512
+    },
+    {
+      "local_id": "work:פרוש_הזהר_(פרשת_נח)",
+      "records": [
+        "990000988150205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:פרוש_הזהר_(פרשת_נח)",
+      "titles": [
+        "פרוש הזהר (פרשת נח)"
+      ],
+      "qids": [
+        "Q141991972"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564509172
+    },
+    {
+      "local_id": "work:פרוש_מהלך_האותיות_(פרשנות:_טמרליש_יעקב)",
+      "records": [
+        "990000988150205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:פרוש_מהלך_האותיות_(פרשנות:_טמרליש_יעקב)",
+      "titles": [
+        "פרוש מהלך האותיות (פרשנות: טמרליש, יעקב)"
+      ],
+      "qids": [
+        "Q141992021"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564509863
+    },
+    {
+      "local_id": "work:בעל_הטורים_(לקוטים)",
+      "records": [
+        "990001022900205171",
+        "990001022910205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:בעל_הטורים_(לקוטים)",
+      "titles": [
+        "בעל הטורים (לקוטים)"
+      ],
+      "qids": [
+        "Q141990233"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564457090
+    },
+    {
+      "local_id": "work:אברך_ואהלל_לסיבת_כל_סיבות",
+      "records": [
+        "990001028160205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:אברך_ואהלל_לסיבת_כל_סיבות",
+      "titles": [
+        "אברך ואהלל לסיבת כל סיבות"
+      ],
+      "qids": [
+        "Q141990281"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564458419
+    },
+    {
+      "local_id": "work:הערות_בהלכה_בערבית",
+      "records": [
+        "990001028160205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:הערות_בהלכה_בערבית",
+      "titles": [
+        "הערות בהלכה בערבית"
+      ],
+      "qids": [
+        "Q141990795"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474763
+    },
+    {
+      "local_id": "work:בעל_הרמזים",
+      "records": [
+        "990001028930205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:בעל_הרמזים:author:יואל בעל הרמזים",
+      "titles": [
+        "בעל הרמזים"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:מעשה_רבי_יהושע_בן_לוי_(קטע)",
+      "records": [
+        "990001029230205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מעשה_רבי_יהושע_בן_לוי_(קטע)",
+      "titles": [
+        "מעשה רבי יהושע בן לוי (קטע)"
+      ],
+      "qids": [
+        "Q141990614"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564473237
+    },
+    {
+      "local_id": "work:סדר_תקיעת_שופר_על_דרך_הקבלה",
+      "records": [
+        "990001039720205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:סדר_תקיעת_שופר_על_דרך_הקבלה",
+      "titles": [
+        "סדר תקיעת שופר על דרך הקבלה"
+      ],
+      "qids": [
+        "Q141990985"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564476671
+    },
+    {
+      "local_id": "work:כונות_התפלה",
+      "records": [
+        "990001039720205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:כונות_התפלה",
+      "titles": [
+        "כונות התפלה"
+      ],
+      "qids": [
+        "Q141990815"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474856
+    },
+    {
+      "local_id": "work:לחם_שלמה",
+      "records": [
+        "990001041130205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:לחם_שלמה:author:שלמה בן דוד הכהן",
+      "titles": [
+        "לחם שלמה"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:קול_ששון",
+      "records": [
+        "990001042210205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:קול_ששון",
+      "titles": [
+        "קול ששון"
+      ],
+      "qids": [
+        "Q141991952"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564508936
+    },
+    {
+      "local_id": "work:זהר_(ספר_שמות)_פרשנות:_גלנטי_אברהם",
+      "records": [
+        "990001042260205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:זהר_(ספר_שמות)_פרשנות:_גלנטי_אברהם",
+      "titles": [
+        "זהר (ספר שמות) פרשנות"
+      ],
+      "qids": [
+        "Q141990852"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564475025
+    },
+    {
+      "local_id": "work:ספר_הכוזרי_(מפתחות:_מודינא_יהודה_אריה)",
+      "records": [
+        "990001048690205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:ספר_הכוזרי_(מפתחות:_מודינא_יהודה_אריה)",
+      "titles": [
+        "ספר הכוזרי (מפתחות: מודינא, יהודה אריה)"
+      ],
+      "qids": [
+        "Q141990697"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564473991
+    },
+    {
+      "local_id": "work:חזוק_אמונה_(בתרגום_לספרדית:_אטיאש_יצחק)",
+      "records": [
+        "990001052080205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:חזוק_אמונה_(בתרגום_לספרדית:_אטיאש_יצחק)",
+      "titles": [
+        "חזוק אמונה (בתרגום לספרדית: אטיאש, יצחק)"
+      ],
+      "qids": [
+        "Q141990688"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564473947
+    },
+    {
+      "local_id": "work:סדר_תפלת_הדרך",
+      "records": [
+        "990001066960205171",
+        "990001675160205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:סדר_תפלת_הדרך",
+      "titles": [
+        "סדר תפלת הדרך"
+      ],
+      "qids": [
+        "Q141990983"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564476662
+    },
+    {
+      "local_id": "work:קול_בוכים",
+      "records": [
+        "990001091240205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:קול_בוכים",
+      "titles": [
+        "קול בוכים"
+      ],
+      "qids": [
+        "Q141991937"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564508814
+    },
+    {
+      "local_id": "work:מעשה_ישו",
+      "records": [
+        "990001122020205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מעשה_ישו",
+      "titles": [
+        "מעשה ישו"
+      ],
+      "qids": [
+        "Q141990615"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564473238
+    },
+    {
+      "local_id": "work:הסכמות_שאלוניקי_וקונסטנטינופולי",
+      "records": [
+        "990001124870205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:הסכמות_שאלוניקי_וקונסטנטינופולי",
+      "titles": [
+        "הסכמות שאלוניקי וקונסטנטינופולי"
+      ],
+      "qids": [
+        "Q141990785"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474709
+    },
+    {
+      "local_id": "work:רוח_האדון_אל_ביתי_כי_יבוא_לעשות_חבולתו",
+      "records": [
+        "990001133330205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:רוח_האדון_אל_ביתי_כי_יבוא_לעשות_חבולתו",
+      "titles": [
+        "רוח האדון אל ביתי כי יבוא לעשות חבולתו"
+      ],
+      "qids": [
+        "Q141991995"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564509638
+    },
+    {
+      "local_id": "work:עין_יעקב_(מפתחות)",
+      "records": [
+        "990001135390205171",
+        "990001135400205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:עין_יעקב_(מפתחות)",
+      "titles": [
+        "עין יעקב (מפתחות)"
+      ],
+      "qids": [
+        "Q141991812"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564503902
+    },
+    {
+      "local_id": "work:מכילתא_(פרשנות:_אוחנה_סולימן)",
+      "records": [
+        "990001143740205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מכילתא_(פרשנות:_אוחנה_סולימן)",
+      "titles": [
+        "מכילתא (פרשנות: אוחנה, סולימן)"
+      ],
+      "qids": [
+        "Q141991837"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564504318
+    },
+    {
+      "local_id": "work:שיר_ידידות:source:990001171750205171",
+      "records": [
+        "990001171750205171"
+      ],
+      "exact": true,
+      "new_key": "wikidata:work:work:שיר_ידידות:source:990001171750205171",
+      "titles": [
+        "שיר ידידות"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:שיר_ידידות",
+      "records": [
+        "990001171750205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:שיר_ידידות",
+      "titles": [
+        "שיר ידידות"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:אדרת_האזינו",
+      "records": [
+        "990001190680205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:אדרת_האזינו",
+      "titles": [
+        "אדרת האזינו"
+      ],
+      "qids": [
+        "Q141990323"
+      ],
+      "status": "held",
+      "reasons": [
+        "the item is missing or a redirect"
+      ],
+      "lastrevid": 2574483781
+    },
+    {
+      "local_id": "work:זהר_(אדרת_האזינו)_פרשנות:_צמח_יעקב_בן_חיים",
+      "records": [
+        "990001190680205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:זהר_(אדרת_האזינו)_פרשנות:_צמח_יעקב_בן_חיים",
+      "titles": [
+        "זהר (אדרת האזינו) פרשנות"
+      ],
+      "qids": [
+        "Q141990843"
+      ],
+      "status": "held",
+      "reasons": [
+        "the item is missing or a redirect"
+      ],
+      "lastrevid": 2574483781
+    },
+    {
+      "local_id": "work:שמן",
+      "records": [
+        "990001191230205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:שמן",
+      "titles": [
+        "שמן"
+      ],
+      "qids": [
+        "Q141992138"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564512088
+    },
+    {
+      "local_id": "work:קטרת",
+      "records": [
+        "990001191230205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:קטרת",
+      "titles": [
+        "קטרת"
+      ],
+      "qids": [
+        "Q141991957"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564508970
+    },
+    {
+      "local_id": "work:השמע_עם_קול_אלקים_חיים",
+      "records": [
+        "990001197830205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:השמע_עם_קול_אלקים_חיים",
+      "titles": [
+        "השמע עם קול אלקים חיים"
+      ],
+      "qids": [
+        "Q141990807"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2568106412
+    },
+    {
+      "local_id": "work:מלך_שוכן_השחקים_הצילנו_מחדק",
+      "records": [
+        "990001197830205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מלך_שוכן_השחקים_הצילנו_מחדק",
+      "titles": [
+        "מלך שוכן השחקים הצילנו מחדק"
+      ],
+      "qids": [
+        "Q141991850"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564504395
+    },
+    {
+      "local_id": "work:ירד_דודי_לגנו_לערוגות_בשמו",
+      "records": [
+        "990001197830205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:ירד_דודי_לגנו_לערוגות_בשמו",
+      "titles": [
+        "ירד דודי לגנו לערוגות בשמו"
+      ],
+      "qids": [
+        "Q141990779"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474585
+    },
+    {
+      "local_id": "work:מחברת_התיג'אן:source:990001205840205171",
+      "records": [
+        "990001205840205171"
+      ],
+      "exact": true,
+      "new_key": "wikidata:work:work:מחברת_התיג'אן:source:990001205840205171",
+      "titles": [
+        "מחברת התיג'אן"
+      ],
+      "qids": [
+        "Q131447887"
+      ],
+      "status": "held",
+      "reasons": [
+        "the P1476 title differs from the build title",
+        "the P1476 references do not cite exactly this record",
+        "the project account did not make the first revision"
+      ],
+      "lastrevid": 2287651669
+    },
+    {
+      "local_id": "work:גדר_פרץ",
+      "records": [
+        "990001206550205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:גדר_פרץ",
+      "titles": [
+        "גדר פרץ"
+      ],
+      "qids": [
+        "Q141990253"
+      ],
+      "status": "held",
+      "reasons": [
+        "the item is missing or a redirect"
+      ],
+      "lastrevid": 2568109789
+    },
+    {
+      "local_id": "work:תרגום_ערבי_לתורה_(דברים_קטעים)",
+      "records": [
+        "990001209890205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:תרגום_ערבי_לתורה_(דברים_קטעים)",
+      "titles": [
+        "תרגום ערבי לתורה (דברים, קטעים)"
+      ],
+      "qids": [
+        "Q141992120"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564511891
+    },
+    {
+      "local_id": "work:מדרש_דוד_(דברים)",
+      "records": [
+        "990001210060205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מדרש_דוד_(דברים):author:דוד בן אברהם בן הרמב\"ם",
+      "titles": [
+        "מדרש דוד (דברים)"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:זמירות_הלוי",
+      "records": [
+        "990001218770205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:זמירות_הלוי:author:מונדולפו, מתתיהו בן יוסף הלוי",
+      "titles": [
+        "זמירות הלוי"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:אצילות_הודך_על_מיחדך",
+      "records": [
+        "990001238980205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:אצילות_הודך_על_מיחדך",
+      "titles": [
+        "אצילות הודך על מיחדך"
+      ],
+      "qids": [
+        "Q141990196"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564455855
+    },
+    {
+      "local_id": "work:שיר_לכבוד_ספר_הבדלות",
+      "records": [
+        "990001244050205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:שיר_לכבוד_ספר_הבדלות",
+      "titles": [
+        "שיר לכבוד ספר הבדלות"
+      ],
+      "qids": [
+        "Q141992038"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564510026
+    },
+    {
+      "local_id": "work:זהר_(אדרא_רבא)_פרשנות:_צמח_יעקב_בן_חיים",
+      "records": [
+        "990001254240205171",
+        "990001679300205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:זהר_(אדרא_רבא)_פרשנות:_צמח_יעקב_בן_חיים",
+      "titles": [
+        "זהר (אדרא רבא) פרשנות"
+      ],
+      "qids": [
+        "Q141990838"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474983
+    },
+    {
+      "local_id": "work:פרוש_כתובים_ליפת_בן_עלי_(שיר_השירים)",
+      "records": [
+        "990001291720205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:פרוש_כתובים_ליפת_בן_עלי_(שיר_השירים):author:יפת בן עלי הלוי",
+      "titles": [
+        "פרוש כתובים ליפת בן עלי (שיר השירים)"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:קודם_שיתפלל_האדם_בשחרית_צריך_לקבל_עליו_מצות_עשה",
+      "records": [
+        "990001304360205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:קודם_שיתפלל_האדם_בשחרית_צריך_לקבל_עליו_מצות_עשה",
+      "titles": [
+        "קודם שיתפלל האדם בשחרית צריך לקבל עליו מצות עשה"
+      ],
+      "qids": [
+        "Q141991934"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564508806
+    },
+    {
+      "local_id": "work:מרקאת",
+      "records": [
+        "990001319630205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מרקאת",
+      "titles": [
+        "מרקאת"
+      ],
+      "qids": [
+        "Q141990637"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564473356
+    },
+    {
+      "local_id": "work:תרגמאן_צחאח",
+      "records": [
+        "990001319630205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:תרגמאן_צחאח",
+      "titles": [
+        "תרגמאן צחאח"
+      ],
+      "qids": [
+        "Q141992142"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564512132
+    },
+    {
+      "local_id": "work:השם_נפשינו",
+      "records": [
+        "990001321540205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:השם_נפשינו",
+      "titles": [
+        "השם נפשינו"
+      ],
+      "qids": [
+        "Q141990808"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474796
+    },
+    {
+      "local_id": "work:שלחן_ערוך_(ארח_חיים)_(פרשנות:_איסרליש_משה_בן_ישראל)",
+      "records": [
+        "990001324660205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:שלחן_ערוך_(ארח_חיים)_(פרשנות:_איסרליש_משה_בן_ישראל)",
+      "titles": [
+        "שלחן ערוך (ארח חיים) (פרשנות: איסרליש, משה בן ישראל)"
+      ],
+      "qids": [
+        "Q141992051"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564510432
+    },
+    {
+      "local_id": "work:תשובות_לנוצרים",
+      "records": [
+        "990001327810205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:תשובות_לנוצרים",
+      "titles": [
+        "תשובות לנוצרים"
+      ],
+      "qids": [
+        "Q141992143"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564512138
+    },
+    {
+      "local_id": "work:הליכות_עולם",
+      "records": [
+        "990001345390205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:הליכות_עולם:author:ישועה בן יוסף הלוי",
+      "titles": [
+        "הליכות עולם"
+      ],
+      "qids": [
+        "Q25489503"
+      ],
+      "status": "held",
+      "reasons": [
+        "the P1476 title differs from the build title",
+        "the P1476 references cite a record outside the build work",
+        "the project account did not make the first revision"
+      ],
+      "lastrevid": 1932842284
+    },
+    {
+      "local_id": "work:דרכי_משה_הארוך_(אורח_חיים_ויורה_דעה)",
+      "records": [
+        "990001347920205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:דרכי_משה_הארוך_(אורח_חיים_ויורה_דעה):author:איסרלש, משה בן ישראל (רמ\"א)",
+      "titles": [
+        "דרכי משה הארוך (אורח חיים ויורה דעה)"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:שלחן_ערוך_(פרשנות)_(איסרלש_משה_בן_ישראל)",
+      "records": [
+        "990001347920205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:שלחן_ערוך_(פרשנות)_(איסרלש_משה_בן_ישראל)",
+      "titles": [
+        "שלחן ערוך (פרשנות) (איסרלש, משה בן ישראל)"
+      ],
+      "qids": [
+        "Q141992123"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564511900
+    },
+    {
+      "local_id": "work:פרוש_התורה_לרש_י_(פרשנות:_שפירא_נתן_מיוחס_לו)",
+      "records": [
+        "990001349760205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:פרוש_התורה_לרש_י_(פרשנות:_שפירא_נתן_מיוחס_לו)",
+      "titles": [
+        "פרוש התורה לרש\"י (פרשנות: שפירא, נתן, מיוחס לו)"
+      ],
+      "qids": [
+        "Q141992005"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564509798
+    },
+    {
+      "local_id": "work:פרוש_עין_יעקב",
+      "records": [
+        "990001350200205171",
+        "990001350210205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:פרוש_עין_יעקב",
+      "titles": [
+        "פרוש עין יעקב"
+      ],
+      "qids": [
+        "Q141992047"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564510416
+    },
+    {
+      "local_id": "work:מאמר_שבתות_ה",
+      "records": [
+        "990001360250205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מאמר_שבתות_ה:author:מנחם עזריה מפאנו",
+      "titles": [
+        "מאמר שבתות ה"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:מספר_הכוכבים_ושמותיהן_לר'_אברהם_בר_חייא:source:990001375760205171",
+      "records": [
+        "990001375760205171"
+      ],
+      "exact": true,
+      "new_key": "wikidata:work:work:מספר_הכוכבים_ושמותיהן_לר'_אברהם_בר_חייא:source:990001375760205171",
+      "titles": [
+        "מספר הכוכבים ושמותיהן לר' אברהם בר חייא"
+      ],
+      "qids": [
+        "Q141991868"
+      ],
+      "status": "held",
+      "reasons": [
+        "the P1476 title differs from the build title",
+        "the P1476 references do not cite exactly this record"
+      ],
+      "lastrevid": 2568110024
+    },
+    {
+      "local_id": "work:חשבון_מהלכות_הכוכבים",
+      "records": [
+        "990001375760205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:חשבון_מהלכות_הכוכבים:author:אברהם בן חיא הנשיא",
+      "titles": [
+        "חשבון מהלכות הכוכבים"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:מספר_כוכבי_שבת_שחקקו_הקדמונים",
+      "records": [
+        "990001375760205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מספר_כוכבי_שבת_שחקקו_הקדמונים",
+      "titles": [
+        "מספר כוכבי שבת שחקקו הקדמונים"
+      ],
+      "qids": [
+        "Q141991869"
+      ],
+      "status": "held",
+      "reasons": [
+        "the item is missing or a redirect"
+      ],
+      "lastrevid": 2568110024
+    },
+    {
+      "local_id": "work:שיר_הכבוד",
+      "records": [
+        "990001376840205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:שיר_הכבוד",
+      "titles": [
+        "שיר הכבוד"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:חזוק_אמונה_(הקדמה:_מלינובסקי_יוסף_בן_מרדכי)",
+      "records": [
+        "990001379460205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:חזוק_אמונה_(הקדמה:_מלינובסקי_יוסף_בן_מרדכי)",
+      "titles": [
+        "חזוק אמונה (הקדמה: מלינובסקי, יוסף בן מרדכי)"
+      ],
+      "qids": [
+        "Q141990692"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564473959
+    },
+    {
+      "local_id": "work:קץ_הפלאות",
+      "records": [
+        "990001379460205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:קץ_הפלאות",
+      "titles": [
+        "קץ הפלאות"
+      ],
+      "qids": [
+        "Q141991982"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2568106464
+    },
+    {
+      "local_id": "work:שאלות_ותשובות_מאת_מאיר_בן_ברוך_מרוטנבורג",
+      "records": [
+        "990001395280205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:שאלות_ותשובות_מאת_מאיר_בן_ברוך_מרוטנבורג:author:מאיר בן ברוך מרוטנבורג",
+      "titles": [
+        "שאלות ותשובות מאת מאיר בן ברוך מרוטנבורג"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:צורת_הארץ",
+      "records": [
+        "990001398050205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:צורת_הארץ:author:אברהם בן חיא הנשיא",
+      "titles": [
+        "צורת הארץ"
+      ],
+      "qids": [
+        "Q12410873"
+      ],
+      "status": "held",
+      "reasons": [
+        "the P1476 title differs from the build title",
+        "the P1476 references cite a record outside the build work",
+        "the project account did not make the first revision"
+      ],
+      "lastrevid": 1838578644
+    },
+    {
+      "local_id": "work:מאיר_נתיב",
+      "records": [
+        "990001400870205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מאיר_נתיב",
+      "titles": [
+        "מאיר נתיב"
+      ],
+      "qids": [
+        "Q141991618"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564500685
+    },
+    {
+      "local_id": "work:meir_netiv_(translated_by:_fuller_nicholas)",
+      "records": [
+        "990001400870205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:meir_netiv_(translated_by:_fuller_nicholas)",
+      "titles": [
+        "Meir Netiv (translated by: Fuller, Nicholas)"
+      ],
+      "qids": [
+        "Q141990269"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564458079
+    },
+    {
+      "local_id": "work:פרוש_הזהר_(ספרא_דצניעותא)",
+      "records": [
+        "990001406740205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:פרוש_הזהר_(ספרא_דצניעותא)",
+      "titles": [
+        "פרוש הזהר (ספרא דצניעותא)"
+      ],
+      "qids": [
+        "Q141991962"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564509125
+    },
+    {
+      "local_id": "work:זהר_(ספרא_דצניעותא)_(פרשנות:_לוריא_יצחק_האר_י)",
+      "records": [
+        "990001406740205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:זהר_(ספרא_דצניעותא)_(פרשנות:_לוריא_יצחק_האר_י)",
+      "titles": [
+        "זהר (ספרא דצניעותא) (פרשנות: לוריא, יצחק, האר\"י)"
+      ],
+      "qids": [
+        "Q141990855"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564475042
+    },
+    {
+      "local_id": "work:שער_השמים",
+      "records": [
+        "990001492200205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:שער_השמים",
+      "titles": [
+        "שער השמים"
+      ],
+      "qids": [
+        "Q141991955"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564508959
+    },
+    {
+      "local_id": "work:dialogos_burlescos",
+      "records": [
+        "990001492570205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:dialogos_burlescos",
+      "titles": [
+        "Dialogos Burlescos"
+      ],
+      "qids": [
+        "Q141990266"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564458056
+    },
+    {
+      "local_id": "work:entretenimentes_gustosos",
+      "records": [
+        "990001492570205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:entretenimentes_gustosos",
+      "titles": [
+        "Entretenimentes Gustosos"
+      ],
+      "qids": [
+        "Q141990267"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564458061
+    },
+    {
+      "local_id": "work:אבינו_רם_מלכנו_נעלה_חטאנו_לפניך_חטאים",
+      "records": [
+        "990001498020205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:אבינו_רם_מלכנו_נעלה_חטאנו_לפניך_חטאים",
+      "titles": [
+        "אבינו רם מלכנו נעלה חטאנו לפניך חטאים"
+      ],
+      "qids": [
+        "Q141990280"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564458412
+    },
+    {
+      "local_id": "work:נדע_כי_כן_נגזר_במרומים",
+      "records": [
+        "990001498020205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:נדע_כי_כן_נגזר_במרומים",
+      "titles": [
+        "נדע כי כן נגזר במרומים"
+      ],
+      "qids": [
+        "Q141990687"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564473945
+    },
+    {
+      "local_id": "work:תפלה_בלשון_אבינו_מלכנו",
+      "records": [
+        "990001498020205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:תפלה_בלשון_אבינו_מלכנו",
+      "titles": [
+        "תפלה בלשון אבינו מלכנו"
+      ],
+      "qids": [
+        "Q141992011"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564509819
+    },
+    {
+      "local_id": "work:פרוש_כתובים_ליפת_בן_עלי_(תהלים_ספר_ב)",
+      "records": [
+        "990001514710205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:פרוש_כתובים_ליפת_בן_עלי_(תהלים_ספר_ב):author:יפת בן עלי הלוי",
+      "titles": [
+        "פרוש כתובים ליפת בן עלי (תהלים, ספר ב)"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:אוצר_החכמות",
+      "records": [
+        "990001580110205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:אוצר_החכמות",
+      "titles": [
+        "אוצר החכמות"
+      ],
+      "qids": [
+        "Q141990333"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564459855
+    },
+    {
+      "local_id": "work:דרכי_משה_(חשן_משפט)",
+      "records": [
+        "990001625330205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:דרכי_משה_(חשן_משפט):author:איסרלש, משה בן ישראל (רמ\"א)",
+      "titles": [
+        "דרכי משה (חשן משפט)"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:שלשה_עשר_עקרים_(פרשנות:_ליטמריץ_בנימין_וולף_בן_יצחק)",
+      "records": [
+        "990001626410205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:שלשה_עשר_עקרים_(פרשנות:_ליטמריץ_בנימין_וולף_בן_יצחק)",
+      "titles": [
+        "שלשה עשר עקרים (פרשנות: ליטמריץ, בנימין וולף בן יצחק)"
+      ],
+      "qids": [
+        "Q141992125"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564511922
+    },
+    {
+      "local_id": "work:תולדות_אדם",
+      "records": [
+        "990001642250205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:תולדות_אדם",
+      "titles": [
+        "תולדות אדם"
+      ],
+      "qids": [
+        "Q141991981"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564509476
+    },
+    {
+      "local_id": "work:דרושי_הקליפות",
+      "records": [
+        "990001642250205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:דרושי_הקליפות",
+      "titles": [
+        "דרושי הקליפות"
+      ],
+      "qids": [
+        "Q141990276"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564458198
+    },
+    {
+      "local_id": "work:דרושי_מרכבת_יחזקאל",
+      "records": [
+        "990001642250205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:דרושי_מרכבת_יחזקאל",
+      "titles": [
+        "דרושי מרכבת יחזקאל"
+      ],
+      "qids": [
+        "Q141990277"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564458376
+    },
+    {
+      "local_id": "work:גלגולי_קצת_אנשי_דורינו_זה",
+      "records": [
+        "990001642250205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:גלגולי_קצת_אנשי_דורינו_זה",
+      "titles": [
+        "גלגולי קצת אנשי דורינו זה"
+      ],
+      "qids": [
+        "Q141990257"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564457913
+    },
+    {
+      "local_id": "work:נייר_קטן",
+      "records": [
+        "990001642250205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:נייר_קטן",
+      "titles": [
+        "נייר קטן"
+      ],
+      "qids": [
+        "Q141990744"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474247
+    },
+    {
+      "local_id": "work:אמת_ליעקב_(פרשת_בראשית)",
+      "records": [
+        "990001642380205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:אמת_ליעקב_(פרשת_בראשית):author:מרג'י, יעקב מטטואן",
+      "titles": [
+        "אמת ליעקב (פרשת בראשית)"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:זהר_(ספר_בראשית)_פרשנות:_מרג'י_יעקב_מטאטואן",
+      "records": [
+        "990001642380205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:זהר_(ספר_בראשית)_פרשנות:_מרג'י_יעקב_מטאטואן",
+      "titles": [
+        "זהר (ספר בראשית) פרשנות"
+      ],
+      "qids": [
+        "Q141990853"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564475032
+    },
+    {
+      "local_id": "work:בחינות_שיש_בהם_הפרש_באדרא_רבא_בין_א_א_לז_א",
+      "records": [
+        "990001642720205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:בחינות_שיש_בהם_הפרש_באדרא_רבא_בין_א_א_לז_א",
+      "titles": [
+        "בחינות שיש בהם הפרש באדרא רבא בין א\"א לז\"א"
+      ],
+      "qids": [
+        "Q141990211"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564456540
+    },
+    {
+      "local_id": "work:זהר_(אדרא_רבא)_פרשנות",
+      "records": [
+        "990001642720205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:זהר_(אדרא_רבא)_פרשנות",
+      "titles": [
+        "זהר (אדרא רבא) פרשנות"
+      ],
+      "qids": [
+        "Q141990837"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474982
+    },
+    {
+      "local_id": "work:שמות_לפי_מסורת_יעקב_כהן_מאיסטי",
+      "records": [
+        "990001675160205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:שמות_לפי_מסורת_יעקב_כהן_מאיסטי:author:שלום מאיטליה",
+      "titles": [
+        "שמות לפי מסורת יעקב כהן מאיסטי"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:זהר_(ספרא_דצניעותא)_(פרשנות)",
+      "records": [
+        "990001679300205171",
+        "990001731860205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:זהר_(ספרא_דצניעותא)_(פרשנות)",
+      "titles": [
+        "זהר (ספרא דצניעותא) (פרשנות)"
+      ],
+      "qids": [
+        "Q141990858"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564475054
+    },
+    {
+      "local_id": "work:בית_שמואל_(קטע)",
+      "records": [
+        "990001689730205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:בית_שמואל_(קטע)",
+      "titles": [
+        "בית שמואל (קטע)"
+      ],
+      "qids": [
+        "Q141990223"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564456910
+    },
+    {
+      "local_id": "work:אפטיר_בשיר_שפה",
+      "records": [
+        "990001689730205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:אפטיר_בשיר_שפה",
+      "titles": [
+        "אפטיר בשיר שפה"
+      ],
+      "qids": [
+        "Q141990197"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564455872
+    },
+    {
+      "local_id": "work:לוח_לקביעת_שנים_פשוטות_ומעוברות",
+      "records": [
+        "990001689780205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:לוח_לקביעת_שנים_פשוטות_ומעוברות",
+      "titles": [
+        "לוח לקביעת שנים פשוטות ומעוברות"
+      ],
+      "qids": [
+        "Q141990966"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564476515
+    },
+    {
+      "local_id": "work:אני_אקרא_לאל_נורא_ואיום",
+      "records": [
+        "990001689780205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:אני_אקרא_לאל_נורא_ואיום",
+      "titles": [
+        "אני אקרא לאל נורא ואיום"
+      ],
+      "qids": [
+        "Q141990171"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564454605
+    },
+    {
+      "local_id": "work:גלי_רזיא",
+      "records": [
+        "990001704440205171",
+        "990001861820205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:גלי_רזיא:author:אברהם מקובל",
+      "titles": [
+        "גלי רזיא"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:דקדוק_ארמי_בהולנדית",
+      "records": [
+        "990001716020205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:דקדוק_ארמי_בהולנדית",
+      "titles": [
+        "דקדוק ארמי בהולנדית"
+      ],
+      "qids": [
+        "Q141990265"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564458011
+    },
+    {
+      "local_id": "work:קול_אומר_קרא_בגרון_על_מות_המלכה",
+      "records": [
+        "990001719610205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:קול_אומר_קרא_בגרון_על_מות_המלכה",
+      "titles": [
+        "קול אומר קרא בגרון על מות המלכה"
+      ],
+      "qids": [
+        "Q141991938"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564508815
+    },
+    {
+      "local_id": "work:מלך_כל_הארץ_הכל_יוצר",
+      "records": [
+        "990001719610205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מלך_כל_הארץ_הכל_יוצר",
+      "titles": [
+        "מלך כל הארץ הכל יוצר"
+      ],
+      "qids": [
+        "Q141991851"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564504404
+    },
+    {
+      "local_id": "work:סדור_ר'_ישעיה_הכהן",
+      "records": [
+        "990001753310205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:סדור_ר'_ישעיה_הכהן:author:ישעיה בן עזיה הכהן",
+      "titles": [
+        "סדור ר' ישעיה הכהן"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:נחמת_הפילוסופיה_(בתרגום:_בנבנשתי_שמואל_בן_שמואל)",
+      "records": [
+        "990001761710205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:נחמת_הפילוסופיה_(בתרגום:_בנבנשתי_שמואל_בן_שמואל)",
+      "titles": [
+        "נחמת הפילוסופיה (בתרגום: בנבנשתי, שמואל בן שמואל)"
+      ],
+      "qids": [
+        "Q141990715"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474167
+    },
+    {
+      "local_id": "work:תפסיר_איכה",
+      "records": [
+        "990001761840205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:תפסיר_איכה:author:סלמון בן ירחם קראי",
+      "titles": [
+        "תפסיר איכה"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:תפסיר_נביאים_אחרונים_(יחזקאל)",
+      "records": [
+        "990001762200205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:תפסיר_נביאים_אחרונים_(יחזקאל):author:יפת בן עלי הלוי",
+      "titles": [
+        "תפסיר נביאים אחרונים (יחזקאל)"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:בית_פרעה",
+      "records": [
+        "990001771680205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:בית_פרעה",
+      "titles": [
+        "בית פרעה"
+      ],
+      "qids": [
+        "Q141990221"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564456839
+    },
+    {
+      "local_id": "work:ספר_רעמים",
+      "records": [
+        "990001777970205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:ספר_רעמים",
+      "titles": [
+        "ספר רעמים"
+      ],
+      "qids": [
+        "Q141990850"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564475017
+    },
+    {
+      "local_id": "work:לעצור_דם",
+      "records": [
+        "990001777970205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:לעצור_דם",
+      "titles": [
+        "לעצור דם"
+      ],
+      "qids": [
+        "Q141990667"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564473707
+    },
+    {
+      "local_id": "work:שעור_קומה",
+      "records": [
+        "990001778280205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:שעור_קומה",
+      "titles": [
+        "שעור קומה"
+      ],
+      "qids": [
+        "Q141992151"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564512367
+    },
+    {
+      "local_id": "work:כשעלה_במרום_יתברך_שמו",
+      "records": [
+        "990001778280205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:כשעלה_במרום_יתברך_שמו",
+      "titles": [
+        "כשעלה במרום יתברך שמו"
+      ],
+      "qids": [
+        "Q141990859"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564475056
+    },
+    {
+      "local_id": "work:ענין_שיחת_העופות",
+      "records": [
+        "990001785780205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:ענין_שיחת_העופות",
+      "titles": [
+        "ענין שיחת העופות"
+      ],
+      "qids": [
+        "Q141991818"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564503930
+    },
+    {
+      "local_id": "work:חשבון_האותיות_(קטע)",
+      "records": [
+        "990001785780205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:חשבון_האותיות_(קטע)",
+      "titles": [
+        "חשבון האותיות (קטע)"
+      ],
+      "qids": [
+        "Q141990696"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564473987
+    },
+    {
+      "local_id": "work:עניני_הגלגולים_אשר_קבל_הרמ_ע_מפאנו_מהר_ר_ישראל_סרוק",
+      "records": [
+        "990001785780205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:עניני_הגלגולים_אשר_קבל_הרמ_ע_מפאנו_מהר_ר_ישראל_סרוק",
+      "titles": [
+        "עניני הגלגולים אשר קבל הרמ\"ע מפאנו מהר\"ר ישראל סרוק"
+      ],
+      "qids": [
+        "Q141991823"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564504048
+    },
+    {
+      "local_id": "work:60_דרושים:source:990001793970205171",
+      "records": [
+        "990001793970205171"
+      ],
+      "exact": true,
+      "new_key": "wikidata:work:work:60_דרושים:source:990001793970205171",
+      "titles": [
+        "60 דרושים"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:ספר_המבחר_(פרשנות:_תשבי_אליהו_בן_יהודה)",
+      "records": [
+        "990001818810205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:ספר_המבחר_(פרשנות:_תשבי_אליהו_בן_יהודה)",
+      "titles": [
+        "ספר המבחר (פרשנות: תשבי, אליהו בן יהודה)"
+      ],
+      "qids": [
+        "Q141990776"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474511
+    },
+    {
+      "local_id": "work:אגרת_אל_פרופסור_יוהנס_בראון",
+      "records": [
+        "990001820030205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:אגרת_אל_פרופסור_יוהנס_בראון:author:וול, יצחק הכהן",
+      "titles": [
+        "אגרת אל פרופסור יוהנס בראון"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:פרוש_משנה_תורה_(ספר_מדע-זמנים)",
+      "records": [
+        "990001827870205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:פרוש_משנה_תורה_(ספר_מדע-זמנים)",
+      "titles": [
+        "פרוש משנה תורה (ספר מדע-זמנים)"
+      ],
+      "qids": [
+        "Q141992028"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564509885
+    },
+    {
+      "local_id": "work:פרוש_התורה_ליפת_בן_עלי_(במדבר)",
+      "records": [
+        "990001844220205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:פרוש_התורה_ליפת_בן_עלי_(במדבר):author:יפת בן עלי הלוי",
+      "titles": [
+        "פרוש התורה ליפת בן עלי (במדבר)"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:פיוטים_לשלש_רגלים",
+      "records": [
+        "990001844730205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:פיוטים_לשלש_רגלים",
+      "titles": [
+        "פיוטים לשלש רגלים"
+      ],
+      "qids": [
+        "Q141991930"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564508775
+    },
+    {
+      "local_id": "work:אל_מול_פני_אל_אראה",
+      "records": [
+        "990001844730205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:אל_מול_פני_אל_אראה",
+      "titles": [
+        "אל מול פני אל אראה"
+      ],
+      "qids": [
+        "Q141990356"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564461183
+    },
+    {
+      "local_id": "work:פזמון_בערבית",
+      "records": [
+        "990001859230205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:פזמון_בערבית",
+      "titles": [
+        "פזמון בערבית"
+      ],
+      "qids": [
+        "Q141991848"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564504390
+    },
+    {
+      "local_id": "work:עין_יעקב_(פרשנות:_ריאיטי_אליעזר_בן_יצחק)",
+      "records": [
+        "990001860230205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:עין_יעקב_(פרשנות:_ריאיטי_אליעזר_בן_יצחק)",
+      "titles": [
+        "עין יעקב (פרשנות: ריאיטי, אליעזר בן יצחק)"
+      ],
+      "qids": [
+        "Q141991809"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564503889
+    },
+    {
+      "local_id": "work:באר_הגולה",
+      "records": [
+        "990001863380205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:באר_הגולה",
+      "titles": [
+        "באר הגולה"
+      ],
+      "qids": [
+        "Q54810960"
+      ],
+      "status": "held",
+      "reasons": [
+        "the P1476 title differs from the build title",
+        "the P1476 references cite a record outside the build work",
+        "the project account did not make the first revision"
+      ],
+      "lastrevid": 2356229378
+    },
+    {
+      "local_id": "work:שלחן_ערוך_(יורה_דעה)_(פרשנות:_רבקש_משה_בן_צבי_נפתלי)",
+      "records": [
+        "990001863380205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:שלחן_ערוך_(יורה_דעה)_(פרשנות:_רבקש_משה_בן_צבי_נפתלי)",
+      "titles": [
+        "שלחן ערוך (יורה דעה) (פרשנות: רבקש, משה בן צבי נפתלי)"
+      ],
+      "qids": [
+        "Q141992064"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564510772
+    },
+    {
+      "local_id": "work:אדר_יקר_אורים_גדולים_פשטו",
+      "records": [
+        "990001868740205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:אדר_יקר_אורים_גדולים_פשטו",
+      "titles": [
+        "אדר יקר אורים גדולים פשטו"
+      ],
+      "qids": [
+        "Q141990325"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564459653
+    },
+    {
+      "local_id": "work:לשבח_האיש_השלם_במיני_השלימות",
+      "records": [
+        "990001868740205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:לשבח_האיש_השלם_במיני_השלימות",
+      "titles": [
+        "לשבח האיש השלם במיני השלימות"
+      ],
+      "qids": [
+        "Q141990684"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564473935
+    },
+    {
+      "local_id": "work:שלחן_ערוך_(ארח_חיים)_(פרשנות)",
+      "records": [
+        "990001875220205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:שלחן_ערוך_(ארח_חיים)_(פרשנות)",
+      "titles": [
+        "שלחן ערוך (ארח חיים) (פרשנות)"
+      ],
+      "qids": [
+        "Q141992049"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564510426
+    },
+    {
+      "local_id": "work:פרוש_משנה_תורה_(ספר_קדושה_הלכות_שחיטה)",
+      "records": [
+        "990001876060205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:פרוש_משנה_תורה_(ספר_קדושה_הלכות_שחיטה)",
+      "titles": [
+        "פרוש משנה תורה (ספר קדושה, הלכות שחיטה)"
+      ],
+      "qids": [
+        "Q141992027"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564509884
+    },
+    {
+      "local_id": "work:ספר_המרגלית_(ויקרא_קטע)",
+      "records": [
+        "990001878160205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:ספר_המרגלית_(ויקרא_קטע)",
+      "titles": [
+        "ספר המרגלית (ויקרא, קטע)"
+      ],
+      "qids": [
+        "Q141990780"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474654
+    },
+    {
+      "local_id": "work:ספר_סגלות",
+      "records": [
+        "990001878530205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:ספר_סגלות",
+      "titles": [
+        "ספר סגלות"
+      ],
+      "qids": [
+        "Q141990841"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474988
+    },
+    {
+      "local_id": "work:סודות",
+      "records": [
+        "990001878530205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:סודות",
+      "titles": [
+        "סודות"
+      ],
+      "qids": [
+        "Q141990634"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564473352
+    },
+    {
+      "local_id": "work:פרוש_מדרש_הגדול_(בראשית)",
+      "records": [
+        "990001901250205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:פרוש_מדרש_הגדול_(בראשית)",
+      "titles": [
+        "פרוש מדרש הגדול (בראשית)"
+      ],
+      "qids": [
+        "Q141992023"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564509873
+    },
+    {
+      "local_id": "work:מדרש_הגדול_(בראשית)_(פרשנות)",
+      "records": [
+        "990001901250205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מדרש_הגדול_(בראשית)_(פרשנות)",
+      "titles": [
+        "מדרש הגדול (בראשית) (פרשנות)"
+      ],
+      "qids": [
+        "Q141990789"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474718
+    },
+    {
+      "local_id": "work:פרוש_משנה_תורה_(ספר_זרעים_עבודה_וקרבנות)_בערבית",
+      "records": [
+        "990001901770205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:פרוש_משנה_תורה_(ספר_זרעים_עבודה_וקרבנות)_בערבית",
+      "titles": [
+        "פרוש משנה תורה (ספר זרעים, עבודה וקרבנות) בערבית"
+      ],
+      "qids": [
+        "Q141992022"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564509872
+    },
+    {
+      "local_id": "work:הלכות_הרי_ף_(נזיקין)_(פרשנות:_נסים_בן_ראובן_גרונדי)",
+      "records": [
+        "990001910770205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:הלכות_הרי_ף_(נזיקין)_(פרשנות:_נסים_בן_ראובן_גרונדי)",
+      "titles": [
+        "הלכות הרי\"ף (נזיקין) (פרשנות: נסים בן ראובן גרונדי)"
+      ],
+      "qids": [
+        "Q141990728"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474201
+    },
+    {
+      "local_id": "work:נמוקי_יוסף_(פרשנות:_דילויקיו_שמואל)",
+      "records": [
+        "990001910770205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:נמוקי_יוסף_(פרשנות:_דילויקיו_שמואל)",
+      "titles": [
+        "נמוקי יוסף (פרשנות: דילויקיו, שמואל)"
+      ],
+      "qids": [
+        "Q141990746"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474256
+    },
+    {
+      "local_id": "work:זהר_(פרשנות:_צמח_יעקב_בן_חיים)",
+      "records": [
+        "990001913460205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:זהר_(פרשנות:_צמח_יעקב_בן_חיים)",
+      "titles": [
+        "זהר (פרשנות: צמח, יעקב בן חיים)"
+      ],
+      "qids": [
+        "Q141990867"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564475089
+    },
+    {
+      "local_id": "work:בני_יחד_יחידתך_לצורך",
+      "records": [
+        "990001914650205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:בני_יחד_יחידתך_לצורך",
+      "titles": [
+        "בני יחד יחידתך לצורך"
+      ],
+      "qids": [
+        "Q141990230"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564457062
+    },
+    {
+      "local_id": "work:חובות_הלבבות_(קצור:_זרח_מנחם_בן_אהרן_אבן)",
+      "records": [
+        "990001914650205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:חובות_הלבבות_(קצור:_זרח_מנחם_בן_אהרן_אבן)",
+      "titles": [
+        "חובות הלבבות (קצור: זרח, מנחם בן אהרן אבן)"
+      ],
+      "qids": [
+        "Q141990658"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564473620
+    },
+    {
+      "local_id": "work:אם_אפס_רובע_הקן",
+      "records": [
+        "990001922600205171",
+        "990001929740205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:אם_אפס_רובע_הקן",
+      "titles": [
+        "אם אפס רובע הקן"
+      ],
+      "qids": [
+        "Q141990376"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2568106676
+    },
+    {
+      "local_id": "work:בשורי_מענית_קצי_פדותי",
+      "records": [
+        "990001929740205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:בשורי_מענית_קצי_פדותי",
+      "titles": [
+        "בשורי מענית קצי פדותי"
+      ],
+      "qids": [
+        "Q141990252"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2568106736
+    },
+    {
+      "local_id": "work:נמוקי_אליהו_בחור_על_ספר_השרשים",
+      "records": [
+        "990001929740205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:נמוקי_אליהו_בחור_על_ספר_השרשים",
+      "titles": [
+        "נמוקי אליהו בחור על ספר השרשים"
+      ],
+      "qids": [
+        "Q141990745"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474255
+    },
+    {
+      "local_id": "work:פרוש_המשנה_לעובדיה_מברטנורא_(הקדמה_לסדר_טהרות)",
+      "records": [
+        "990001946190205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:פרוש_המשנה_לעובדיה_מברטנורא_(הקדמה_לסדר_טהרות)",
+      "titles": [
+        "פרוש המשנה לעובדיה מברטנורא (הקדמה לסדר טהרות)"
+      ],
+      "qids": [
+        "Q141991974"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564509182
+    },
+    {
+      "local_id": "work:אדון_רם_שמעה_תפלתי_וחושה_נא_לעזרתי",
+      "records": [
+        "990001946190205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:אדון_רם_שמעה_תפלתי_וחושה_נא_לעזרתי",
+      "titles": [
+        "אדון רם שמעה תפלתי וחושה נא לעזרתי"
+      ],
+      "qids": [
+        "Q141990321"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564459624
+    },
+    {
+      "local_id": "work:מדרש_רבה_(פרשנות:_יששכר_בר_בן_נפתלי_הכהן)",
+      "records": [
+        "990001950490205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:מדרש_רבה_(פרשנות:_יששכר_בר_בן_נפתלי_הכהן)",
+      "titles": [
+        "מדרש רבה (פרשנות: יששכר בר בן נפתלי הכהן)"
+      ],
+      "qids": [
+        "Q141990959"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564476488
+    },
+    {
+      "local_id": "work:index",
+      "records": [
+        "990001973970205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:index",
+      "titles": [
+        "Index"
+      ],
+      "qids": [
+        "Q141991240"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564489435
+    },
+    {
+      "local_id": "work:כנף_רננים_(עליו)",
+      "records": [
+        "990025843430205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:כנף_רננים_(עליו)",
+      "titles": [
+        "כנף רננים (עליו)"
+      ],
+      "qids": [
+        "Q141990833"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474959
+    },
+    {
+      "local_id": "work:מסכת_אבות:source:990025887520205171",
+      "records": [
+        "990025887520205171"
+      ],
+      "exact": true,
+      "new_key": "wikidata:work:work:מסכת_אבות:source:990025887520205171",
+      "titles": [
+        "מסכת אבות"
+      ],
+      "qids": [
+        "Q40157677"
+      ],
+      "status": "held",
+      "reasons": [
+        "the item is not a work",
+        "the P1476 title differs from the build title",
+        "the P1476 references do not cite exactly this record",
+        "the project account did not make the first revision"
+      ],
+      "lastrevid": 1427914709
+    },
+    {
+      "local_id": "work:ברכות_המילה:source:990025887520205171",
+      "records": [
+        "990025887520205171"
+      ],
+      "exact": true,
+      "new_key": "wikidata:work:work:ברכות_המילה:source:990025887520205171",
+      "titles": [
+        "ברכות המילה"
+      ],
+      "qids": [
+        "Q141755229"
+      ],
+      "status": "held",
+      "reasons": [
+        "another record's source key uses the QID"
+      ]
+    },
+    {
+      "local_id": "work:עבור_השנים:source:990025887520205171",
+      "records": [
+        "990025887520205171"
+      ],
+      "exact": true,
+      "new_key": "wikidata:work:work:עבור_השנים:source:990025887520205171",
+      "titles": [
+        "עבור השנים"
+      ],
+      "qids": [
+        "Q141990967"
+      ],
+      "status": "held",
+      "reasons": [
+        "the P1476 references do not cite exactly this record"
+      ],
+      "lastrevid": 2574538466
+    },
+    {
+      "local_id": "work:נצח_סלה_ועד_יתהדר_בפי_כל_הבריות",
+      "records": [
+        "990032561810205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:נצח_סלה_ועד_יתהדר_בפי_כל_הבריות",
+      "titles": [
+        "נצח סלה ועד יתהדר בפי כל הבריות"
+      ],
+      "qids": [
+        "Q141990748"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474261
+    },
+    {
+      "local_id": "work:שובו_נא_שובו_אחים",
+      "records": [
+        "990034232700205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:שובו_נא_שובו_אחים",
+      "titles": [
+        "שובו נא שובו אחים"
+      ],
+      "qids": [
+        "Q141992032"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564509992
+    },
+    {
+      "local_id": "work:אתה_הוא_יסוד_היסודות",
+      "records": [
+        "990034232700205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:אתה_הוא_יסוד_היסודות",
+      "titles": [
+        "אתה הוא יסוד היסודות"
+      ],
+      "qids": [
+        "Q141990204"
+      ],
+      "status": "held",
+      "reasons": [
+        "the P1476 title differs from the build title",
+        "the P1476 references cite a record outside the build work"
+      ],
+      "lastrevid": 2568109975
+    },
+    {
+      "local_id": "work:טור_(פרשנות:_בואינו_יצחק_בן_אברהם)",
+      "records": [
+        "990034232700205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:טור_(פרשנות:_בואינו_יצחק_בן_אברהם)",
+      "titles": [
+        "טור (פרשנות: בואינו, יצחק בן אברהם)"
+      ],
+      "qids": [
+        "Q141990737"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474217
+    },
+    {
+      "local_id": "work:טור_(פרשנות:_שלחן_מלכים)",
+      "records": [
+        "990034232700205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:טור_(פרשנות:_שלחן_מלכים)",
+      "titles": [
+        "טור (פרשנות: שלחן מלכים)"
+      ],
+      "qids": [
+        "Q141990739"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564474222
+    },
+    {
+      "local_id": "work:תפוחי_זהב_(בתרגום_לאיטלקית:_סליטי_בואנה_וינטורה)",
+      "records": [
+        "990034371380205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:תפוחי_זהב_(בתרגום_לאיטלקית:_סליטי_בואנה_וינטורה)",
+      "titles": [
+        "תפוחי זהב (בתרגום לאיטלקית: סליטי, בואנה וינטורה)"
+      ],
+      "qids": [
+        "Q141992010"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564509816
+    },
+    {
+      "local_id": "work:ledger",
+      "records": [
+        "990034376070205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:ledger:author:Levi, Benedetto",
+      "titles": [
+        "Ledger"
+      ],
+      "qids": [],
+      "status": "no_old_key",
+      "reasons": []
+    },
+    {
+      "local_id": "work:ותודיענו_משפטי_צדקך_ותלמדנו_לעשות_חקי_רצונך",
+      "records": [
+        "990035844820205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:ותודיענו_משפטי_צדקך_ותלמדנו_לעשות_חקי_רצונך",
+      "titles": [
+        "ותודיענו משפטי צדקך ותלמדנו לעשות חקי רצונך"
+      ],
+      "qids": [
+        "Q141990826"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2575090654
+    },
+    {
+      "local_id": "work:זה_הקונדריס_מדבר_בדברי_מוסר_וצוואה_שצוה_הרב_הגדול_רבינו_משה_בן_מימון_ז_ל_לבנו_החכם_ר'_אברהם_ומקצתו_כתוב_בו_שאלות_ותשובות_מהרב_הנזכר_ז_ל:source:990038692590205171",
+      "records": [
+        "990038692590205171"
+      ],
+      "exact": true,
+      "new_key": "wikidata:work:work:זה_הקונדריס_מדבר_בדברי_מוסר_וצוואה_שצוה_הרב_הגדול_רבינו_משה_בן_מימון_ז_ל_לבנו_החכם_ר'_אברהם_ומקצתו_כתוב_בו_שאלות_ותשובות_מהרב_הנזכר_ז_ל:source:990038692590205171",
+      "titles": [
+        "זה הקונדריס מדבר בדברי מוסר וצוואה שצוה הרב הגדול רבינו משה בן מימון ז\"ל לבנו החכם ר' אברהם ומקצתו כתוב בו שאלות ותשובות מהרב הנזכר ז\"ל"
+      ],
+      "qids": [
+        "Q141990832"
+      ],
+      "status": "held",
+      "reasons": [
+        "the item is missing or a redirect"
+      ],
+      "lastrevid": 2574538381
+    },
+    {
+      "local_id": "work:שאלות_ותשובות_הרמב_ם",
+      "records": [
+        "990038692590205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:שאלות_ותשובות_הרמב_ם",
+      "titles": [
+        "שאלות ותשובות הרמב\"ם"
+      ],
+      "qids": [
+        "Q141992025"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2564509878
+    },
+    {
+      "local_id": "work:ספר_הצווי",
+      "records": [
+        "990038692590205171"
+      ],
+      "exact": false,
+      "new_key": "wikidata:work:work:ספר_הצווי",
+      "titles": [
+        "ספר הצווי"
+      ],
+      "qids": [
+        "Q141990791"
+      ],
+      "status": "ready",
+      "reasons": [],
+      "lastrevid": 2574538381
+    }
+  ]
+}

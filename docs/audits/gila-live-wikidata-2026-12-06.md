@@ -144,3 +144,22 @@ The builder test `assess_work_candidate` (MARC 500 path) rejects only 16 of the 
 - Verification: a new plan has 0 ready rows. The build now resolves the Hamburg work to Q141990625.
 
 Only 18 of the 164 works were orphans. The other works are already linked on Wikidata. With the new key, a later upload finds them and does not create them again. The other missing links already had the new key; the second upload pass did not write them.
+
+## Second ledger alignment and the link plan (6 December)
+
+The first link plan found only 29 links, because 269 build links still did not resolve. The ledger had the old key `work:<title>:author:<author>` for works that the current builder names `work:<title>` without an author (W-300). The alignment script now also covers these works. For them, the live title reference must cite only records of the build work.
+
+- Plan: 215 ready, 21 held, 59 without an old key ([ledger_plan_2.json](gila-live-wikidata-2026-12-06/ledger_plan_2.json)).
+- Apply with the same checksum check: 215 of 215 rows recorded ([ledger_receipts_2.json](gila-live-wikidata-2026-12-06/ledger_receipts_2.json)). A new plan has 0 ready rows.
+
+`scripts/plan_missing_work_links.py` then compared the build with live Wikidata ([link_plan.md](gila-live-wikidata-2026-12-06/link_plan.md)):
+
+| Result | Count |
+| --- | ---: |
+| Links to add | 263 on 171 manuscripts |
+| Links held | 16 |
+| Build links without one QID (not in scope) | 81 |
+
+The held links: 2 manuscripts of other accounts, 7 non-works (W-408, W-264), 4 Latin titles without an authority, 3 redirects and 4 occurrence conflicts.
+
+The plan includes the Hamburg link (Q141747170 → Q141990625, `P958 = 70ב-71א`). It also links Q141990856 `כרוניקה על גזירות תתנ"ו (קצור)` (MARC 740) from the same manuscript. The review of 11 November says that this chronicle and the passage at 72א–72ב (Q141991992) can be the same text, so this link needs a decision.
