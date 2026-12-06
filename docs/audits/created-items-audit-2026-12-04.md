@@ -227,3 +227,22 @@ The script ran Q141755081 alone first (revisions 2578238478 and 2578238489). Ale
 The run ended with exit code 0: 25 items `verified` and Q141755081 `already_done`. No item was blocked or uncertain.
 A second check read each item with the public API. On each item, the labels, descriptions and aliases equal the plan, and no label has a record number. The edits after the planned revision are exactly the planned edits (two for the 9 items with a description change, one for the others), and Alexander Goldberg IL made them with the step 5 summary.
 The run made 35 edits on 26 items: 25 works and the person Q141953226.
+
+## 9. Step 6: the deletion request text (2026-12-06)
+
+A read-only check of the 152 persons of the deletion scope (2026-12-06): each is a live item with only P31 = human, the account made its first revision, and none has a sitelink, an external ID or a link from another item.
+Their claims: P31 152, P1559 152, P2888 151, P21 20, P106 4, P1412 1, P973 1.
+Other accounts edited 45 of them: DifoolBot 31 and LeoGe25 25 (derived IDs that step 3 removed), אביעדר 13 (removed wrong P8189 claims), Geagea 1.
+
+Geagea curated Q139085657 "אליעזר בן גדליה ליפשיץ" by hand on 2026-06-07: a merge into it, the label and P973 links. Proposal: keep it out of the request, as Q139085277 and Q139168574.
+
+The draft: [deletion_request.wiki](created-items-audit-2026-12-04/deletion_request.wiki), with the list in [deletion_request.json](created-items-audit-2026-12-04/deletion_request.json). It asks to delete 151 persons:
+
+| Group | Items |
+|---|---|
+| duplicates: 8 persons with no source, all copies | 98 |
+| the wrong NLI ID removed in step 3 | 37 |
+| no independent source | 16 |
+
+Alexander posts it on [[Wikidata:Requests for deletions]]. The pipeline does not post.
+After the deletion: add the deleted QIDs to `COMMUNITY_DELETED` (W-403), so the pipeline blocks a new CREATE for them.
