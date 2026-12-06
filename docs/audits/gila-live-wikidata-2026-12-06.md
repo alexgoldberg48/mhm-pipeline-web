@@ -65,3 +65,38 @@ These defects remain after the cleanup:
 - **Hamburg account link.** [Q141747170](https://www.wikidata.org/wiki/Q141747170) still has no link to [Q141990625](https://www.wikidata.org/wiki/Q141990625) at folios 70ב–71א. Gila’s letter names this example.
 - **Repeated references.** 468 repeated source reference blocks remain.
 - **Former owners and annotators.** A local builder replay (29 November) keeps 433 of 449 former-owner roles and 52 annotators. Nothing is published yet.
+
+## Work links and work authors (read-only check, 6 December)
+
+This check reads the canonical build, the production ledger and live Wikidata. It changed nothing.
+
+### The Hamburg link
+
+The current builder gives Q141747170 a P1574 link to the Hamburg account with `P958 = 70ב-71א`. The link is not on Wikidata because the ledger key format changed:
+
+- The ledger maps the work items from 3–4 November 2026 with the old key `work:<title>`.
+- The current builder names the same works `work:<title>:source:<record>`.
+- Thus the build cannot resolve the target to [Q141990625](https://www.wikidata.org/wiki/Q141990625) and keeps a `__LOCAL:` value.
+
+The same cause affects the corpus:
+
+| Manuscript work links with only the old ledger key | Links |
+| --- | ---: |
+| Total, on 70 manuscripts | 138 |
+| Live work has the same title with a reference to the same record | 123 |
+| No title and source match | 8 |
+| The old key maps to more than one QID | 7 |
+| Link already on the live manuscript | 120 |
+| Link missing on the live manuscript (one on each of 18 manuscripts) | 18 |
+
+The 18 missing links (manuscript → work): Q141748075 → Q141991870, Q141747199 → Q141755137, Q141747100 → Q141755336, Q141175778 → Q141990229, Q141746974 → Q141990682, Q141747170 → Q141990625, Q141748413 → Q141755361, Q141748150 → Q141755334, Q141747238 → Q141990960, Q141746927 → Q141992139, Q141747237 → Q141990827, Q141746860 → Q141990718, Q141746929 → Q141990632, Q141746930 → Q141990617, Q141746953 → Q141990258, Q141175902 → Q141990832, Q141747811 → Q141755188, Q141747222 → Q141990232.
+
+Some of these targets are not works. The project account created them from descriptive phrases in MARC 500 notes, for example a year (`שנת הת"ו`), person names (`מהרב פנציירי`, `בער זצ"ל בעל מתנות כהונה`) and a description of a colophon. The current builder still accepts such phrases as work candidates. Do not add a link to such an item. A read-only check of all work items that the account created comes first.
+
+### Duplicate link
+
+Q141747170 has two P1574 statements to [Q142031614](https://www.wikidata.org/wiki/Q142031614). The build has one statement, with `P1480 = Q18122778`. The statement `Q141747170$78E8C0DF-4B95-496B-9285-AA3E384FCF0E` has no P1480 and is the copy.
+
+### Author strings on work items
+
+55 live work items on 32 manuscripts have a P2093 author string that the current build does not give. Neither the build nor Wikidata has P50 on these items. On the Hizzuk Emunah components Q141990625, Q141990649 and Q141990798, the string `יצחק בן אברהם` is the author of the main work. The old record-author fallback put it on the parts (W-300 removed that fallback). The other 52 items need a review, because a main work can have a correct record author.
