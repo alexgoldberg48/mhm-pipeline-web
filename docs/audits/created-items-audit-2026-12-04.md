@@ -256,3 +256,16 @@ An outside review compared the drafts with live Wikidata. A live check of all 26
 - The request now names the P2888 link to the project Wikibase, instead of "no source". The duplicate names are quoted as live labels.
 - The 3 other labels with a record number are manuscript designations (Q141747467, Q141362083, Q141175906), allowed by W-269. The reply says so.
 - Review counts not confirmed: 94 duplicates in 7 names and 17 other persons. The live labels give 98 items in 8 names.
+
+### Result of the two last links (2026-12-06)
+
+Alexander approved the plan, one item first. Commit 8b8f842a went to Heroku, and two detached dynos ran `unlink_plan_2.json`:
+
+| Item | Claim | Person | Dyno | Before revision | After revision | Status |
+|---|---|---|---|---|---|---|
+| Q141175777 | `$F9E683D1-CE0F-4A7F-A8E5-E681BBFE9C82` | Q141748463 | run.4391 | 2574789222 | 2578513547 | verified |
+| Q141175788 | `$370360C8-AF4F-4A01-97C6-D54326D9BE80` | Q141953226 | run.9354 | 2573961091 | 2578514636 | verified |
+
+Alexander Goldberg IL made the first revision of both items (2026-08-25, parent 0), and no other account edited them.
+A second check read each item with the public API: without the snak hashes, each claim equals the planned claim ("unknown value", the same claim ID, the P1932 name, 3 references, normal rank), and the new revision is the only one after the planned revision.
+A live check after the two edits found no item that links to any of the 154 persons, and all 154 are live items. The deletion request text is now true. Alexander posts it and the reply.
