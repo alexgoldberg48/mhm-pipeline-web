@@ -100,3 +100,36 @@ Q141747170 has two P1574 statements to [Q142031614](https://www.wikidata.org/wik
 ### Author strings on work items
 
 55 live work items on 32 manuscripts have a P2093 author string that the current build does not give. Neither the build nor Wikidata has P50 on these items. On the Hizzuk Emunah components Q141990625, Q141990649 and Q141990798, the string `יצחק בן אברהם` is the author of the main work. The old record-author fallback put it on the parts (W-300 removed that fallback). The other 52 items need a review, because a main work can have a correct record author.
+
+## Work items that the project account created (read-only check, 6 December)
+
+The check read the 2,651 standalone items from the [created-items list](created-items-audit-2026-12-04/created_qids_standalone.txt) on Wikidata. 1,448 are work items. It counted the backlinks of each work item, found its source manuscript through the production ledger, and compared the live state with the current canonical build. The full list is in [work_orphans.csv](gila-live-wikidata-2026-12-06/work_orphans.csv).
+
+**575 of the 1,448 work items (40%) have no backlink.** No item links to them. None has a sitelink.
+
+| Orphan work items | Items | Meaning |
+| --- | ---: | --- |
+| The current builder no longer links the work from its manuscript | 278 | The builder dropped these works. |
+| The source manuscript is not in the current build | 38 | The builder dropped these works. |
+| The current builder links the work from a manuscript of the project account | 231 | The link is missing on Wikidata (on 161 manuscripts). |
+| The current builder links the work from a manuscript of another account | 24 | The creator-only rule blocks the link (W-324). |
+| **Total** | **575** | |
+
+### Works that the builder dropped (316)
+
+- 301 of the 316 have only P31, P1476 and the exact-match link P2888 to the project Wikibase. The first upload created them on 16–17 October 2026.
+- The group includes **all 100 work items with the title `תכלאל`**. The original labels had the record number, for example `תכלאל (MS 990000403660205171)`. The current builder gives the Tiklal manuscripts no `תכלאל` work.
+- Other repeated titles: `דרשות` (7), `תורה` (6), `עברונות` (6).
+- Five items have P50. Seven have the same title as a work that their manuscript links.
+
+These items have the same profile as the 154 persons in the deletion request: no external identifier, no sitelink and no backlink.
+
+### Missing links (231)
+
+The second upload pass did not write these links. For example, Q141746834 has no P1574 edit in its history. The 18 links with only the old ledger key (see above) are part of this group.
+
+Six of the target items are not works: Q141755188 (`מהרב פנציירי`), Q141755336 (a person name), Q141755361 (`שנת הת"ו`), Q141990229 (a description of a colophon), Q141990232 (`בער זצ"ל בעל מתנות כהונה`) and Q141990827 (`והחכם ר' יהודה אחי יצ"ו פי`). The current builder still produces these candidates. Do not add a link to them.
+
+### Builder check of the titles
+
+The builder test `assess_work_candidate` (MARC 500 path) rejects only 16 of the 1,448 live titles: 14 Latin-script titles without an authority, one person name and one title that is too short. The test does not detect the six non-works above.
