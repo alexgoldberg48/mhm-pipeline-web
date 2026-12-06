@@ -133,3 +133,14 @@ Six of the target items are not works: Q141755188 (`מהרב פנציירי`), Q
 ### Builder check of the titles
 
 The builder test `assess_work_candidate` (MARC 500 path) rejects only 16 of the 1,448 live titles: 14 Latin-script titles without an authority, one person name and one title that is too short. The test does not detect the six non-works above.
+
+## Ledger alignment of the old work keys (applied 6 December)
+
+`scripts/align_legacy_work_ledger.py` adds the source-scoped key `work:<title>:source:<record>` to a work that has only the old key `work:<title>:author:<author>`. It checks the live title, the record reference and the creator first. It changes only the project ledger, not Wikidata.
+
+- Plan: 164 ready, 9 held, 13 without an old key ([ledger_plan.json](gila-live-wikidata-2026-12-06/ledger_plan.json)).
+- Held: two old keys point to items that other accounts created (Q40157677, Q131447887). Q141990832 is a redirect. Six have a different title or record reference.
+- Apply: the dyno made the plan again and applied it only because the checksum of the 164 (key, QID) pairs was equal to the approved plan. 164 of 164 rows were recorded ([ledger_receipts.json](gila-live-wikidata-2026-12-06/ledger_receipts.json)).
+- Verification: a new plan has 0 ready rows. The build now resolves the Hamburg work to Q141990625.
+
+Only 18 of the 164 works were orphans. The other works are already linked on Wikidata. With the new key, a later upload finds them and does not create them again. The other missing links already had the new key; the second upload pass did not write them.
