@@ -1,0 +1,7 @@
+:::::::@Geagea @Epìdosis After your message, I checked all 2,658 items that my account created for the same problems, and I fixed what I found. I edited only items that my account created.
+:::::::* '''Wrong NLI authority IDs:''' 40 more person items had a {{P|8189}} value that belongs to another person, often with VIAF, ISNI or LC values that bots derived from it. I removed these 78 statements.
+:::::::* '''Copies:''' a retry error in my upload created some items several times. 44 copies now redirect to the item that stays: 23 copies of {{Q|118924043}} and 21 copies of work items.
+:::::::* '''Links:''' on 44 of my manuscript and work items, 47 statements linked to person items with no independent source. They now use "unknown value" with {{P|1932}} and the NLI reference, as on the three items above.
+:::::::* '''Labels:''' 26 items had an NLI record number in the label, for example "תכלאל (MS 990000403660205171)". I removed the number.
+:::::::* '''Deletion:''' 151 person items have no independent source, and no item links to them now. I listed them in [[Wikidata:Requests for deletions#Bulk deletion request: 151 person items created by the MHM Pipeline|a deletion request]]. I did not include {{Q|139085657}}, because you merged and edited it in June. Please tell me if it should also go.
+:::::::The pipeline now also checks for an existing copy before it creates an item, and it does not put record numbers in labels. ~~~~
