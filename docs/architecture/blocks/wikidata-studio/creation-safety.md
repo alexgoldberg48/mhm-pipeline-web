@@ -66,7 +66,7 @@ When the location is absent, the verified library name remains a valid fallback.
 Both paths retain raw MARC and source review evidence.
 A scoped, reviewed source choice can supply the proven current value.
 The final CREATE check blocks a new manuscript until it has a current P217.
-Current versions: `source-aware-works-v45` and `hmo-wikidata-v50`.
+Current versions: `source-aware-works-v46` and `hmo-wikidata-v51`.
 Deploy the same commit on Heroku and Modal before a new build.
 
 ## Nine-point prevention matrix

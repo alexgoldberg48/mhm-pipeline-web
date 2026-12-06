@@ -36,6 +36,7 @@ _HONORIFIC_SUFFIX_RE = re.compile(
     r"(?:^|(?<=\s))(?:זצוק[\"״]ל|זצ[\"״]ל|ז[\"״]ל|יצ[\"״]ו|נר[\"״]ו|נ[\"״]ע)(?=$|[\s,.;:])"
 )
 _COMMENTARY_PREFIX_RE = re.compile(r"^פי['׳]\s")
+_MENTIONED_SUFFIX_RE = re.compile(r"\((?:מוזכר|נזכר|mentioned)\)\s*$", re.IGNORECASE)
 _FOLIO_TITLE_LETTER_RE = re.compile(r"[^\u0590-\u05ffA-Za-z]")
 _DIGIT_RE = re.compile(r"\d")
 _GENEOLOGY_CONNECTOR_RE = re.compile(
@@ -130,6 +131,8 @@ def assess_work_candidate(
 
     if not cleaned or len(re.sub(r"[^\w\u0590-\u05ff]", "", cleaned)) < 3:
         return decision(False, "empty_or_too_short")
+    if _MENTIONED_SUFFIX_RE.search(raw_title) or _MENTIONED_SUFFIX_RE.search(cleaned):
+        return decision(False, "mentioned_work_not_contained")
     if (
         source in {"245", "100/245"}
         and not known_qid

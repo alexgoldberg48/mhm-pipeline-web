@@ -156,3 +156,21 @@ def test_works_with_years_honorifics_or_commentary_prefix_stay_accepted() -> Non
     for title in titles:
         decision = assess_work_candidate(title, source_field="500", candidate_kind="named_work")
         assert decision.accepted, (title, decision.reason)
+
+
+def test_a_mentioned_work_is_not_a_contained_work() -> None:
+    for title in ["נר לרגלי (מוזכר)", "זהר (מוזכר)", "ערמת חטים (נזכר)", "Zohar (mentioned)"]:
+        for kwargs in ({"approved": True}, {"known_qid": "Q205388"}, {}):
+            decision = assess_work_candidate(title, source_field="740", **kwargs)
+            assert not decision.accepted, (title, kwargs)
+            assert decision.reason == "mentioned_work_not_contained"
+
+
+def test_excerpts_and_words_with_the_same_root_stay_works() -> None:
+    titles = [
+        "כנפי יונה (לקוטים)",
+        "בית שמואל (קטע)",
+        "ריכוז שמות החכמים הפיקטיביים שנזכרו בפרודיה",
+    ]
+    for title in titles:
+        assert assess_work_candidate(title, source_field="740", approved=True).accepted, title

@@ -63,7 +63,8 @@ logger = logging.getLogger(__name__)
 # record-author fallback limited to the main or sole content work
 # (Rule W-300) — cached rows built before those fixes must not upload.
 # v45: year and person references are not work candidates (Rule W-408).
-WIKIDATA_STUDIO_BUILD_SCHEMA = "source-aware-works-v45"
+# v46: a mentioned work (מוזכר) is not a contained work (Rule W-409).
+WIKIDATA_STUDIO_BUILD_SCHEMA = "source-aware-works-v46"
 
 
 def _fingerprint_hash(value: Any) -> str:

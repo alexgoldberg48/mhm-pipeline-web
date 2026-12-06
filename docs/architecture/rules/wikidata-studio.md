@@ -4892,3 +4892,16 @@ The check of 2026-12-06 found work items that the project account created from M
 - `source-aware-works-v45` and canonical salt `hmo-wikidata-v50` invalidate the earlier builds.
 
 Tests: `tests/unit/test_wikidata_work_candidates.py`.
+
+## Rule W-409 — A mentioned work is not a contained work
+
+The link plan of 2026-12-06 had five P1574 links to works with `(מוזכר)` ("mentioned"), and Wikidata already had nine such links (`docs/audits/gila-live-wikidata-2026-12-06.md`). An example is MARC 740 "נר לרגלי (מוזכר)". The catalogue says only that the manuscript mentions the work. P1574 ("exemplar of") says that the manuscript contains a copy of it, so the claim is wrong.
+
+`assess_work_candidate` accepted these titles as `curator_approved_work`, and with a known QID (for example Q205388 for "זהר (מוזכר)").
+
+- `mentioned_work_not_contained` rejects a title that ends with `(מוזכר)`, `(נזכר)` or `(mentioned)`. The check runs before a curator approval or a known QID can accept the candidate. Both builders call this check, so neither emits the link.
+- Excerpts `(לקוטים)` and fragments `(קטע)` stay works. A word with the same root inside a title (`שנזכרו`) does not match.
+- The nine live links need a separate exact repair on project manuscripts.
+- `source-aware-works-v46` and canonical salt `hmo-wikidata-v51` invalidate the earlier builds.
+
+Tests: `tests/unit/test_wikidata_work_candidates.py`.
