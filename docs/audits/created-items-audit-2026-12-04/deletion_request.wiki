@@ -1,26 +1,27 @@
-== Bulk deletion request: 151 person items created by the MHM Pipeline ==
+== Bulk deletion request: 154 person items created by the MHM Pipeline ==
 
 I created these person items with the MHM Pipeline (a research project on the Hebrew manuscripts of the National Library of Israel). I ask to delete them: they do not meet [[Wikidata:Notability]].
 
-* Each item comes only from a mention in an NLI manuscript catalogue record. There is no authority record and no independent source.
+* Each item has only a Hebrew name, "human" (some also sex or occupation) and an exact-match link ({{P|2888}}) to the project's own Wikibase. There is no external identifier, no NLI authority record and no independent source.
+* The names come only from mentions in NLI manuscript catalogue records.
 * No item links to them. I replaced the links on our manuscript items with "unknown value" and kept the name as stated in the catalogue in {{P|1932}}.
 * They have no sitelinks. They have the same profile as the 13 items that were deleted on 2026-12-02.
 * The pipeline now blocks such items: a new person needs a proved authority or a reviewed independent source, and it cannot create a second copy of an item.
 
-'''Duplicates''' (98 items). The pipeline created these persons several times. All copies, also the first one, have no source:
-* אהרן אמטו (29): {{Q|Q141748478}} {{Q|Q141754512}} {{Q|Q141754515}} {{Q|Q141754519}} {{Q|Q141754526}} {{Q|Q141754528}} {{Q|Q141754532}} {{Q|Q141754536}} {{Q|Q141754540}} {{Q|Q141754582}} {{Q|Q141756847}} {{Q|Q141756851}} {{Q|Q141756856}} {{Q|Q141756857}} {{Q|Q141756860}} {{Q|Q141756864}} {{Q|Q141756865}} {{Q|Q141756867}} {{Q|Q141757067}} {{Q|Q141757073}} {{Q|Q141757109}} {{Q|Q141757262}} {{Q|Q141757270}} {{Q|Q141757272}} {{Q|Q141757277}} {{Q|Q141757512}} {{Q|Q141757514}} {{Q|Q141757518}} {{Q|Q141758222}}
-* יום טוב ליפמן חזן בן וייבלמן (27): {{Q|Q141748501}} {{Q|Q141754513}} {{Q|Q141754516}} {{Q|Q141754521}} {{Q|Q141754525}} {{Q|Q141754531}} {{Q|Q141754535}} {{Q|Q141754538}} {{Q|Q141754542}} {{Q|Q141754572}} {{Q|Q141754584}} {{Q|Q141754586}} {{Q|Q141754667}} {{Q|Q141756848}} {{Q|Q141756850}} {{Q|Q141756862}} {{Q|Q141757059}} {{Q|Q141757060}} {{Q|Q141757061}} {{Q|Q141757062}} {{Q|Q141757063}} {{Q|Q141757064}} {{Q|Q141757066}} {{Q|Q141757068}} {{Q|Q141757069}} {{Q|Q141757076}} {{Q|Q141757108}}
-* דוד בן אהרן נשיא (21): {{Q|Q141748510}} {{Q|Q141754517}} {{Q|Q141754524}} {{Q|Q141754529}} {{Q|Q141754534}} {{Q|Q141754541}} {{Q|Q141754571}} {{Q|Q141754573}} {{Q|Q141754587}} {{Q|Q141754711}} {{Q|Q141756844}} {{Q|Q141756846}} {{Q|Q141756853}} {{Q|Q141756855}} {{Q|Q141756863}} {{Q|Q141757022}} {{Q|Q141757058}} {{Q|Q141757070}} {{Q|Q141757075}} {{Q|Q141757077}} {{Q|Q141757105}}
-* מאוריציו (6): {{Q|Q141362084}} {{Q|Q141362895}} {{Q|Q141366526}} {{Q|Q141384817}} {{Q|Q141389709}} {{Q|Q141412148}}
-* דוד סולל (5): {{Q|Q141362085}} {{Q|Q141362896}} {{Q|Q141366527}} {{Q|Q141384819}} {{Q|Q141389731}}
-* ויטוריו אמדיאו (5): {{Q|Q141362086}} {{Q|Q141362897}} {{Q|Q141366528}} {{Q|Q141385021}} {{Q|Q141412155}}
-* משה יהודה בן מהללאל (3): {{Q|Q141384818}} {{Q|Q141389718}} {{Q|Q141412151}}
-* יהודה שאול בן דוד איש קוסטליץ (2): {{Q|Q141385035}} {{Q|Q141412156}}
+'''Duplicates''' (98 items). The pipeline created these persons several times. All copies, also the first one, have no independent source:
+* "אהרן אמטו" (29): {{Q|Q141748478}} {{Q|Q141754512}} {{Q|Q141754515}} {{Q|Q141754519}} {{Q|Q141754526}} {{Q|Q141754528}} {{Q|Q141754532}} {{Q|Q141754536}} {{Q|Q141754540}} {{Q|Q141754582}} {{Q|Q141756847}} {{Q|Q141756851}} {{Q|Q141756856}} {{Q|Q141756857}} {{Q|Q141756860}} {{Q|Q141756864}} {{Q|Q141756865}} {{Q|Q141756867}} {{Q|Q141757067}} {{Q|Q141757073}} {{Q|Q141757109}} {{Q|Q141757262}} {{Q|Q141757270}} {{Q|Q141757272}} {{Q|Q141757277}} {{Q|Q141757512}} {{Q|Q141757514}} {{Q|Q141757518}} {{Q|Q141758222}}
+* "יום טוב ליפמן חזן בן וייבלמן" (27): {{Q|Q141748501}} {{Q|Q141754513}} {{Q|Q141754516}} {{Q|Q141754521}} {{Q|Q141754525}} {{Q|Q141754531}} {{Q|Q141754535}} {{Q|Q141754538}} {{Q|Q141754542}} {{Q|Q141754572}} {{Q|Q141754584}} {{Q|Q141754586}} {{Q|Q141754667}} {{Q|Q141756848}} {{Q|Q141756850}} {{Q|Q141756862}} {{Q|Q141757059}} {{Q|Q141757060}} {{Q|Q141757061}} {{Q|Q141757062}} {{Q|Q141757063}} {{Q|Q141757064}} {{Q|Q141757066}} {{Q|Q141757068}} {{Q|Q141757069}} {{Q|Q141757076}} {{Q|Q141757108}}
+* "דוד בן אהרן נשיא" (21): {{Q|Q141748510}} {{Q|Q141754517}} {{Q|Q141754524}} {{Q|Q141754529}} {{Q|Q141754534}} {{Q|Q141754541}} {{Q|Q141754571}} {{Q|Q141754573}} {{Q|Q141754587}} {{Q|Q141754711}} {{Q|Q141756844}} {{Q|Q141756846}} {{Q|Q141756853}} {{Q|Q141756855}} {{Q|Q141756863}} {{Q|Q141757022}} {{Q|Q141757058}} {{Q|Q141757070}} {{Q|Q141757075}} {{Q|Q141757077}} {{Q|Q141757105}}
+* "מאוריציו" (6): {{Q|Q141362084}} {{Q|Q141362895}} {{Q|Q141366526}} {{Q|Q141384817}} {{Q|Q141389709}} {{Q|Q141412148}}
+* "דוד סולל" (5): {{Q|Q141362085}} {{Q|Q141362896}} {{Q|Q141366527}} {{Q|Q141384819}} {{Q|Q141389731}}
+* "ויטוריו אמדיאו" (5): {{Q|Q141362086}} {{Q|Q141362897}} {{Q|Q141366528}} {{Q|Q141385021}} {{Q|Q141412155}}
+* "משה יהודה בן מהללאל" (3): {{Q|Q141384818}} {{Q|Q141389718}} {{Q|Q141412151}}
+* "יהודה שאול בן דוד איש קוסטליץ" (2): {{Q|Q141385035}} {{Q|Q141412156}}
 
-'''Wrong NLI ID removed''' (37 items). The NLI authority ID on these items named another person. I removed it and the IDs derived from it, so nothing remains to identify the person:
-* {{Q|Q141175594}} {{Q|Q141175595}} {{Q|Q141175597}} {{Q|Q141175599}} {{Q|Q141175601}} {{Q|Q141175648}} {{Q|Q141175649}} {{Q|Q141175651}} {{Q|Q141175653}} {{Q|Q141175658}} {{Q|Q141175659}} {{Q|Q141175694}} {{Q|Q141175696}} {{Q|Q141175697}} {{Q|Q141175700}} {{Q|Q141175703}} {{Q|Q141175705}} {{Q|Q141175706}} {{Q|Q141175708}} {{Q|Q141175711}} {{Q|Q141175715}} {{Q|Q141175716}} {{Q|Q141175718}} {{Q|Q141175725}} {{Q|Q141175732}} {{Q|Q141384820}} {{Q|Q141748466}} {{Q|Q141748467}} {{Q|Q141748469}} {{Q|Q141748471}} {{Q|Q141748477}} {{Q|Q141748479}} {{Q|Q141748500}} {{Q|Q141748503}} {{Q|Q141953242}} {{Q|Q141953253}} {{Q|Q141953262}}
+'''Wrong NLI ID removed''' (40 items). The NLI authority ID on these items named another person. I removed it and the IDs derived from it, so nothing remains to identify the person:
+* {{Q|Q141175594}} {{Q|Q141175595}} {{Q|Q141175597}} {{Q|Q141175599}} {{Q|Q141175601}} {{Q|Q141175648}} {{Q|Q141175649}} {{Q|Q141175651}} {{Q|Q141175653}} {{Q|Q141175658}} {{Q|Q141175659}} {{Q|Q141175694}} {{Q|Q141175696}} {{Q|Q141175697}} {{Q|Q141175700}} {{Q|Q141175703}} {{Q|Q141175705}} {{Q|Q141175706}} {{Q|Q141175708}} {{Q|Q141175711}} {{Q|Q141175715}} {{Q|Q141175716}} {{Q|Q141175718}} {{Q|Q141175725}} {{Q|Q141175732}} {{Q|Q141384820}} {{Q|Q141748466}} {{Q|Q141748467}} {{Q|Q141748469}} {{Q|Q141748471}} {{Q|Q141748477}} {{Q|Q141748479}} {{Q|Q141748500}} {{Q|Q141748503}} {{Q|Q141953242}} {{Q|Q141953253}} {{Q|Q141953262}} {{Q|Q141748463}} {{Q|Q141748504}} {{Q|Q141953226}}
 
-'''No independent source''' (16 items):
+'''No external identifier''' (16 items). These items had no authority ID to remove:
 * {{Q|Q141175664}} {{Q|Q141748465}} {{Q|Q141748472}} {{Q|Q141748474}} {{Q|Q141748475}} {{Q|Q141748509}} {{Q|Q141749919}} {{Q|Q141953237}} {{Q|Q141953240}} {{Q|Q141953247}} {{Q|Q141953248}} {{Q|Q141953249}} {{Q|Q141953250}} {{Q|Q141953251}} {{Q|Q141953261}} {{Q|Q141953264}}
 
 Thank you. ~~~~

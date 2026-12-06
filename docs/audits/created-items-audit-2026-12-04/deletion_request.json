@@ -1,1949 +1,1989 @@
 [
- {
-  "qid": "Q141175594",
-  "label": "אליהו בן משה כרמי",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P1559",
-   "P21",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175595",
-  "label": "יצחק בן לוב",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P1559",
-   "P21",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175597",
-  "label": "ידידיה בן אברהם מונדיני",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P1559",
-   "P21",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175599",
-  "label": "סעדיה בן דוד מרחב",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175601",
-  "label": "שלמה נרבוני",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P1559",
-   "P21",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175648",
-  "label": "יוסף סולל",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P1559",
-   "P21",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175649",
-  "label": "סלימאן בן יוסף",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P1559",
-   "P21",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175651",
-  "label": "סעיד בן סלם סעיד",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P1559",
-   "P21",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175653",
-  "label": "יחיא בן סאלם עראקי",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P1559",
-   "P21",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175658",
-  "label": "מלכיאל קזני",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P1559",
-   "P21",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175659",
-  "label": "עקיבא בן אברהם קרמטיל",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P106",
-   "P1559",
-   "P21",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175664",
-  "label": "חיים בן יחיא אלטירי",
-  "group": "no_source",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P1559",
-   "P21",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175694",
-  "label": "אליעזר מצליח",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P1559",
-   "P21",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175696",
-  "label": "יוסף בן עמרם בן עודד אלעדוי",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P106",
-   "P1559",
-   "P21",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175697",
-  "label": "יהודה בן סעיד אלשיך",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175700",
-  "label": "יחיא בן אברהם בשירי",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175703",
-  "label": "יהודה גביזון",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P1559",
-   "P21",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175705",
-  "label": "יוסף גדיגו",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P1559",
-   "P21",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175706",
-  "label": "מאיר גורבתו",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175708",
-  "label": "אליהו דלפוגיט",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P106",
-   "P1559",
-   "P21",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175711",
-  "label": "מוסי עיאל בן דאוד דמרמרי",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P1559",
-   "P21",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175715",
-  "label": "ברוך אבן חביב",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175716",
-  "label": "גיילה יחיא בן מעוצ'ה חבני",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175718",
-  "label": "חנניה בן אפרים",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175725",
-  "label": "משה בן ידידיה טריף",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P1559",
-   "P21",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141175732",
-  "label": "יוסף יוזלן",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot",
-   "LeoGe25"
-  ],
-  "properties": [
-   "P1559",
-   "P21",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141362084",
-  "label": "מאוריציו",
-  "group": "duplicate",
-  "duplicate_of": "מאוריציו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141362085",
-  "label": "דוד סולל",
-  "group": "duplicate",
-  "duplicate_of": "דוד סולל",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141362086",
-  "label": "ויטוריו אמדיאו",
-  "group": "duplicate",
-  "duplicate_of": "ויטוריו אמדיאו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141362895",
-  "label": "מאוריציו",
-  "group": "duplicate",
-  "duplicate_of": "מאוריציו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141362896",
-  "label": "דוד סולל",
-  "group": "duplicate",
-  "duplicate_of": "דוד סולל",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141362897",
-  "label": "ויטוריו אמדיאו",
-  "group": "duplicate",
-  "duplicate_of": "ויטוריו אמדיאו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141366526",
-  "label": "מאוריציו",
-  "group": "duplicate",
-  "duplicate_of": "מאוריציו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141366527",
-  "label": "דוד סולל",
-  "group": "duplicate",
-  "duplicate_of": "דוד סולל",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141366528",
-  "label": "ויטוריו אמדיאו",
-  "group": "duplicate",
-  "duplicate_of": "ויטוריו אמדיאו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141384817",
-  "label": "מאוריציו",
-  "group": "duplicate",
-  "duplicate_of": "מאוריציו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141384818",
-  "label": "משה יהודה בן מהללאל",
-  "group": "duplicate",
-  "duplicate_of": "משה יהודה בן מהללאל",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141384819",
-  "label": "דוד סולל",
-  "group": "duplicate",
-  "duplicate_of": "דוד סולל",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141384820",
-  "label": "סעדיה בן שלמה",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141385021",
-  "label": "ויטוריו אמדיאו",
-  "group": "duplicate",
-  "duplicate_of": "ויטוריו אמדיאו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141385035",
-  "label": "יהודה שאול בן דוד איש קוסטליץ",
-  "group": "duplicate",
-  "duplicate_of": "יהודה שאול בן דוד איש קוסטליץ",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141389709",
-  "label": "מאוריציו",
-  "group": "duplicate",
-  "duplicate_of": "מאוריציו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141389718",
-  "label": "משה יהודה בן מהללאל",
-  "group": "duplicate",
-  "duplicate_of": "משה יהודה בן מהללאל",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141389731",
-  "label": "דוד סולל",
-  "group": "duplicate",
-  "duplicate_of": "דוד סולל",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141412148",
-  "label": "מאוריציו",
-  "group": "duplicate",
-  "duplicate_of": "מאוריציו",
-  "other_editors": [
-   "אביעדר"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141412151",
-  "label": "משה יהודה בן מהללאל",
-  "group": "duplicate",
-  "duplicate_of": "משה יהודה בן מהללאל",
-  "other_editors": [
-   "אביעדר"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141412155",
-  "label": "ויטוריו אמדיאו",
-  "group": "duplicate",
-  "duplicate_of": "ויטוריו אמדיאו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141412156",
-  "label": "יהודה שאול בן דוד איש קוסטליץ",
-  "group": "duplicate",
-  "duplicate_of": "יהודה שאול בן דוד איש קוסטליץ",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141748465",
-  "label": "סלימן בן סאלם",
-  "group": "no_source",
-  "duplicate_of": null,
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141748466",
-  "label": "אברהם עדאני",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141748467",
-  "label": "חנה בת שלמה עדני",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141748469",
-  "label": "יהודה דה פורטה",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141748471",
-  "label": "שלמה נחום בן שבתי",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141748472",
-  "label": "שמחה בן אהרן",
-  "group": "no_source",
-  "duplicate_of": null,
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141748474",
-  "label": "יחיא בן דוד אלחמדי",
-  "group": "no_source",
-  "duplicate_of": null,
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141748475",
-  "label": "אלישע בן חיים רפאל אלטינו",
-  "group": "no_source",
-  "duplicate_of": null,
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141748477",
-  "label": "יוסף בן יונה אלפתיחי",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141748478",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141748479",
-  "label": "יוסף בן סעדיה בן יוסף בן דוד אבהר",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141748500",
-  "label": "יהויכין בן מרדכי",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141748501",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141748503",
-  "label": "שבתי מולכו",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [
-   "DifoolBot"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141748509",
-  "label": "משה בן מסעוד",
-  "group": "no_source",
-  "duplicate_of": null,
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141748510",
-  "label": "דוד בן אהרן נשיא",
-  "group": "duplicate",
-  "duplicate_of": "דוד בן אהרן נשיא",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141749919",
-  "label": "גדליה שמואל בן אברהם",
-  "group": "no_source",
-  "duplicate_of": null,
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754512",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754513",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754515",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754516",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754517",
-  "label": "דוד בן אהרן נשיא",
-  "group": "duplicate",
-  "duplicate_of": "דוד בן אהרן נשיא",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754519",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754521",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754524",
-  "label": "דוד בן אהרן נשיא",
-  "group": "duplicate",
-  "duplicate_of": "דוד בן אהרן נשיא",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754525",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754526",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754528",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754529",
-  "label": "דוד בן אהרן נשיא",
-  "group": "duplicate",
-  "duplicate_of": "דוד בן אהרן נשיא",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754531",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754532",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754534",
-  "label": "דוד בן אהרן נשיא",
-  "group": "duplicate",
-  "duplicate_of": "דוד בן אהרן נשיא",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754535",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754536",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754538",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754540",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754541",
-  "label": "דוד בן אהרן נשיא",
-  "group": "duplicate",
-  "duplicate_of": "דוד בן אהרן נשיא",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754542",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754571",
-  "label": "דוד בן אהרן נשיא",
-  "group": "duplicate",
-  "duplicate_of": "דוד בן אהרן נשיא",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754572",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754573",
-  "label": "דוד בן אהרן נשיא",
-  "group": "duplicate",
-  "duplicate_of": "דוד בן אהרן נשיא",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754582",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754584",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754586",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754587",
-  "label": "דוד בן אהרן נשיא",
-  "group": "duplicate",
-  "duplicate_of": "דוד בן אהרן נשיא",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754667",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141754711",
-  "label": "דוד בן אהרן נשיא",
-  "group": "duplicate",
-  "duplicate_of": "דוד בן אהרן נשיא",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141756844",
-  "label": "דוד בן אהרן נשיא",
-  "group": "duplicate",
-  "duplicate_of": "דוד בן אהרן נשיא",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141756846",
-  "label": "דוד בן אהרן נשיא",
-  "group": "duplicate",
-  "duplicate_of": "דוד בן אהרן נשיא",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141756847",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141756848",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141756850",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141756851",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141756853",
-  "label": "דוד בן אהרן נשיא",
-  "group": "duplicate",
-  "duplicate_of": "דוד בן אהרן נשיא",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141756855",
-  "label": "דוד בן אהרן נשיא",
-  "group": "duplicate",
-  "duplicate_of": "דוד בן אהרן נשיא",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141756856",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141756857",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141756860",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141756862",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141756863",
-  "label": "דוד בן אהרן נשיא",
-  "group": "duplicate",
-  "duplicate_of": "דוד בן אהרן נשיא",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141756864",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141756865",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141756867",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757022",
-  "label": "דוד בן אהרן נשיא",
-  "group": "duplicate",
-  "duplicate_of": "דוד בן אהרן נשיא",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757058",
-  "label": "דוד בן אהרן נשיא",
-  "group": "duplicate",
-  "duplicate_of": "דוד בן אהרן נשיא",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757059",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757060",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757061",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757062",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757063",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757064",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757066",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757067",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757068",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757069",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757070",
-  "label": "דוד בן אהרן נשיא",
-  "group": "duplicate",
-  "duplicate_of": "דוד בן אהרן נשיא",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757073",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757075",
-  "label": "דוד בן אהרן נשיא",
-  "group": "duplicate",
-  "duplicate_of": "דוד בן אהרן נשיא",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757076",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757077",
-  "label": "דוד בן אהרן נשיא",
-  "group": "duplicate",
-  "duplicate_of": "דוד בן אהרן נשיא",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757105",
-  "label": "דוד בן אהרן נשיא",
-  "group": "duplicate",
-  "duplicate_of": "דוד בן אהרן נשיא",
-  "other_editors": [
-   "אביעדר"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757108",
-  "label": "יום טוב ליפמן חזן בן וייבלמן",
-  "group": "duplicate",
-  "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
-  "other_editors": [
-   "אביעדר"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757109",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757262",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757270",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757272",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757277",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757512",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757514",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141757518",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141758222",
-  "label": "אהרן אמטו",
-  "group": "duplicate",
-  "duplicate_of": "אהרן אמטו",
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141953237",
-  "label": "שמואל קזני",
-  "group": "no_source",
-  "duplicate_of": null,
-  "other_editors": [
-   "אביעדר"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141953240",
-  "label": "יוסף ידידיה קרמי",
-  "group": "no_source",
-  "duplicate_of": null,
-  "other_editors": [
-   "אביעדר"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141953242",
-  "label": "חיים בן שלום בן דוד בן יצחק אלחגאג",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141953247",
-  "label": "יהודה בן יחיא אלתאם",
-  "group": "no_source",
-  "duplicate_of": null,
-  "other_editors": [
-   "אביעדר"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141953248",
-  "label": "יוסף בן שמואל אשנבי",
-  "group": "no_source",
-  "duplicate_of": null,
-  "other_editors": [
-   "אביעדר"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141953249",
-  "label": "נתן יהושע בן שלמה בידרידוש",
-  "group": "no_source",
-  "duplicate_of": null,
-  "other_editors": [
-   "אביעדר"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141953250",
-  "label": "אהרן בירב",
-  "group": "no_source",
-  "duplicate_of": null,
-  "other_editors": [
-   "אביעדר"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141953251",
-  "label": "טוביה בן חיים יצחק גבאי",
-  "group": "no_source",
-  "duplicate_of": null,
-  "other_editors": [
-   "אביעדר"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141953253",
-  "label": "יהודה בן יצחק דדיניאה",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141953261",
-  "label": "יצחק אבן סיד",
-  "group": "no_source",
-  "duplicate_of": null,
-  "other_editors": [
-   "אביעדר"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141953262",
-  "label": "שמואל בן אברהם מונדולפו",
-  "group": "wrong_j9u",
-  "duplicate_of": null,
-  "other_editors": [],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- },
- {
-  "qid": "Q141953264",
-  "label": "משה בן שמואל נאמן",
-  "group": "no_source",
-  "duplicate_of": null,
-  "other_editors": [
-   "אביעדר"
-  ],
-  "properties": [
-   "P1559",
-   "P2888",
-   "P31"
-  ]
- }
+  {
+    "qid": "Q141175594",
+    "label": "אליהו בן משה כרמי",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P1559",
+      "P21",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175595",
+    "label": "יצחק בן לוב",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P1559",
+      "P21",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175597",
+    "label": "ידידיה בן אברהם מונדיני",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P1559",
+      "P21",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175599",
+    "label": "סעדיה בן דוד מרחב",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175601",
+    "label": "שלמה נרבוני",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P1559",
+      "P21",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175648",
+    "label": "יוסף סולל",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P1559",
+      "P21",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175649",
+    "label": "סלימאן בן יוסף",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P1559",
+      "P21",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175651",
+    "label": "סעיד בן סלם סעיד",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P1559",
+      "P21",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175653",
+    "label": "יחיא בן סאלם עראקי",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P1559",
+      "P21",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175658",
+    "label": "מלכיאל קזני",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P1559",
+      "P21",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175659",
+    "label": "עקיבא בן אברהם קרמטיל",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P106",
+      "P1559",
+      "P21",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175664",
+    "label": "חיים בן יחיא אלטירי",
+    "group": "no_source",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P1559",
+      "P21",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175694",
+    "label": "אליעזר מצליח",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P1559",
+      "P21",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175696",
+    "label": "יוסף בן עמרם בן עודד אלעדוי",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P106",
+      "P1559",
+      "P21",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175697",
+    "label": "יהודה בן סעיד אלשיך",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175700",
+    "label": "יחיא בן אברהם בשירי",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175703",
+    "label": "יהודה גביזון",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P1559",
+      "P21",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175705",
+    "label": "יוסף גדיגו",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P1559",
+      "P21",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175706",
+    "label": "מאיר גורבתו",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175708",
+    "label": "אליהו דלפוגיט",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P106",
+      "P1559",
+      "P21",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175711",
+    "label": "מוסי עיאל בן דאוד דמרמרי",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P1559",
+      "P21",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175715",
+    "label": "ברוך אבן חביב",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175716",
+    "label": "גיילה יחיא בן מעוצ'ה חבני",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175718",
+    "label": "חנניה בן אפרים",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175725",
+    "label": "משה בן ידידיה טריף",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P1559",
+      "P21",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141175732",
+    "label": "יוסף יוזלן",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot",
+      "LeoGe25"
+    ],
+    "properties": [
+      "P1559",
+      "P21",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141362084",
+    "label": "מאוריציו",
+    "group": "duplicate",
+    "duplicate_of": "מאוריציו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141362085",
+    "label": "דוד סולל",
+    "group": "duplicate",
+    "duplicate_of": "דוד סולל",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141362086",
+    "label": "ויטוריו אמדיאו",
+    "group": "duplicate",
+    "duplicate_of": "ויטוריו אמדיאו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141362895",
+    "label": "מאוריציו",
+    "group": "duplicate",
+    "duplicate_of": "מאוריציו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141362896",
+    "label": "דוד סולל",
+    "group": "duplicate",
+    "duplicate_of": "דוד סולל",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141362897",
+    "label": "ויטוריו אמדיאו",
+    "group": "duplicate",
+    "duplicate_of": "ויטוריו אמדיאו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141366526",
+    "label": "מאוריציו",
+    "group": "duplicate",
+    "duplicate_of": "מאוריציו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141366527",
+    "label": "דוד סולל",
+    "group": "duplicate",
+    "duplicate_of": "דוד סולל",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141366528",
+    "label": "ויטוריו אמדיאו",
+    "group": "duplicate",
+    "duplicate_of": "ויטוריו אמדיאו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141384817",
+    "label": "מאוריציו",
+    "group": "duplicate",
+    "duplicate_of": "מאוריציו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141384818",
+    "label": "משה יהודה בן מהללאל",
+    "group": "duplicate",
+    "duplicate_of": "משה יהודה בן מהללאל",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141384819",
+    "label": "דוד סולל",
+    "group": "duplicate",
+    "duplicate_of": "דוד סולל",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141384820",
+    "label": "סעדיה בן שלמה",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141385021",
+    "label": "ויטוריו אמדיאו",
+    "group": "duplicate",
+    "duplicate_of": "ויטוריו אמדיאו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141385035",
+    "label": "יהודה שאול בן דוד איש קוסטליץ",
+    "group": "duplicate",
+    "duplicate_of": "יהודה שאול בן דוד איש קוסטליץ",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141389709",
+    "label": "מאוריציו",
+    "group": "duplicate",
+    "duplicate_of": "מאוריציו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141389718",
+    "label": "משה יהודה בן מהללאל",
+    "group": "duplicate",
+    "duplicate_of": "משה יהודה בן מהללאל",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141389731",
+    "label": "דוד סולל",
+    "group": "duplicate",
+    "duplicate_of": "דוד סולל",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141412148",
+    "label": "מאוריציו",
+    "group": "duplicate",
+    "duplicate_of": "מאוריציו",
+    "other_editors": [
+      "אביעדר"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141412151",
+    "label": "משה יהודה בן מהללאל",
+    "group": "duplicate",
+    "duplicate_of": "משה יהודה בן מהללאל",
+    "other_editors": [
+      "אביעדר"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141412155",
+    "label": "ויטוריו אמדיאו",
+    "group": "duplicate",
+    "duplicate_of": "ויטוריו אמדיאו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141412156",
+    "label": "יהודה שאול בן דוד איש קוסטליץ",
+    "group": "duplicate",
+    "duplicate_of": "יהודה שאול בן דוד איש קוסטליץ",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141748465",
+    "label": "סלימן בן סאלם",
+    "group": "no_source",
+    "duplicate_of": null,
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141748466",
+    "label": "אברהם עדאני",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141748467",
+    "label": "חנה בת שלמה עדני",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141748469",
+    "label": "יהודה דה פורטה",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141748471",
+    "label": "שלמה נחום בן שבתי",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141748472",
+    "label": "שמחה בן אהרן",
+    "group": "no_source",
+    "duplicate_of": null,
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141748474",
+    "label": "יחיא בן דוד אלחמדי",
+    "group": "no_source",
+    "duplicate_of": null,
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141748475",
+    "label": "אלישע בן חיים רפאל אלטינו",
+    "group": "no_source",
+    "duplicate_of": null,
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141748477",
+    "label": "יוסף בן יונה אלפתיחי",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141748478",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141748479",
+    "label": "יוסף בן סעדיה בן יוסף בן דוד אבהר",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141748500",
+    "label": "יהויכין בן מרדכי",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141748501",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141748503",
+    "label": "שבתי מולכו",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141748509",
+    "label": "משה בן מסעוד",
+    "group": "no_source",
+    "duplicate_of": null,
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141748510",
+    "label": "דוד בן אהרן נשיא",
+    "group": "duplicate",
+    "duplicate_of": "דוד בן אהרן נשיא",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141749919",
+    "label": "גדליה שמואל בן אברהם",
+    "group": "no_source",
+    "duplicate_of": null,
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754512",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754513",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754515",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754516",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754517",
+    "label": "דוד בן אהרן נשיא",
+    "group": "duplicate",
+    "duplicate_of": "דוד בן אהרן נשיא",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754519",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754521",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754524",
+    "label": "דוד בן אהרן נשיא",
+    "group": "duplicate",
+    "duplicate_of": "דוד בן אהרן נשיא",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754525",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754526",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754528",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754529",
+    "label": "דוד בן אהרן נשיא",
+    "group": "duplicate",
+    "duplicate_of": "דוד בן אהרן נשיא",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754531",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754532",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754534",
+    "label": "דוד בן אהרן נשיא",
+    "group": "duplicate",
+    "duplicate_of": "דוד בן אהרן נשיא",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754535",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754536",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754538",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754540",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754541",
+    "label": "דוד בן אהרן נשיא",
+    "group": "duplicate",
+    "duplicate_of": "דוד בן אהרן נשיא",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754542",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754571",
+    "label": "דוד בן אהרן נשיא",
+    "group": "duplicate",
+    "duplicate_of": "דוד בן אהרן נשיא",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754572",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754573",
+    "label": "דוד בן אהרן נשיא",
+    "group": "duplicate",
+    "duplicate_of": "דוד בן אהרן נשיא",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754582",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754584",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754586",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754587",
+    "label": "דוד בן אהרן נשיא",
+    "group": "duplicate",
+    "duplicate_of": "דוד בן אהרן נשיא",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754667",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141754711",
+    "label": "דוד בן אהרן נשיא",
+    "group": "duplicate",
+    "duplicate_of": "דוד בן אהרן נשיא",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141756844",
+    "label": "דוד בן אהרן נשיא",
+    "group": "duplicate",
+    "duplicate_of": "דוד בן אהרן נשיא",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141756846",
+    "label": "דוד בן אהרן נשיא",
+    "group": "duplicate",
+    "duplicate_of": "דוד בן אהרן נשיא",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141756847",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141756848",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141756850",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141756851",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141756853",
+    "label": "דוד בן אהרן נשיא",
+    "group": "duplicate",
+    "duplicate_of": "דוד בן אהרן נשיא",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141756855",
+    "label": "דוד בן אהרן נשיא",
+    "group": "duplicate",
+    "duplicate_of": "דוד בן אהרן נשיא",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141756856",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141756857",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141756860",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141756862",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141756863",
+    "label": "דוד בן אהרן נשיא",
+    "group": "duplicate",
+    "duplicate_of": "דוד בן אהרן נשיא",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141756864",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141756865",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141756867",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757022",
+    "label": "דוד בן אהרן נשיא",
+    "group": "duplicate",
+    "duplicate_of": "דוד בן אהרן נשיא",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757058",
+    "label": "דוד בן אהרן נשיא",
+    "group": "duplicate",
+    "duplicate_of": "דוד בן אהרן נשיא",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757059",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757060",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757061",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757062",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757063",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757064",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757066",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757067",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757068",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757069",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757070",
+    "label": "דוד בן אהרן נשיא",
+    "group": "duplicate",
+    "duplicate_of": "דוד בן אהרן נשיא",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757073",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757075",
+    "label": "דוד בן אהרן נשיא",
+    "group": "duplicate",
+    "duplicate_of": "דוד בן אהרן נשיא",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757076",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757077",
+    "label": "דוד בן אהרן נשיא",
+    "group": "duplicate",
+    "duplicate_of": "דוד בן אהרן נשיא",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757105",
+    "label": "דוד בן אהרן נשיא",
+    "group": "duplicate",
+    "duplicate_of": "דוד בן אהרן נשיא",
+    "other_editors": [
+      "אביעדר"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757108",
+    "label": "יום טוב ליפמן חזן בן וייבלמן",
+    "group": "duplicate",
+    "duplicate_of": "יום טוב ליפמן חזן בן וייבלמן",
+    "other_editors": [
+      "אביעדר"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757109",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757262",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757270",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757272",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757277",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757512",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757514",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141757518",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141758222",
+    "label": "אהרן אמטו",
+    "group": "duplicate",
+    "duplicate_of": "אהרן אמטו",
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141953237",
+    "label": "שמואל קזני",
+    "group": "no_source",
+    "duplicate_of": null,
+    "other_editors": [
+      "אביעדר"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141953240",
+    "label": "יוסף ידידיה קרמי",
+    "group": "no_source",
+    "duplicate_of": null,
+    "other_editors": [
+      "אביעדר"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141953242",
+    "label": "חיים בן שלום בן דוד בן יצחק אלחגאג",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141953247",
+    "label": "יהודה בן יחיא אלתאם",
+    "group": "no_source",
+    "duplicate_of": null,
+    "other_editors": [
+      "אביעדר"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141953248",
+    "label": "יוסף בן שמואל אשנבי",
+    "group": "no_source",
+    "duplicate_of": null,
+    "other_editors": [
+      "אביעדר"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141953249",
+    "label": "נתן יהושע בן שלמה בידרידוש",
+    "group": "no_source",
+    "duplicate_of": null,
+    "other_editors": [
+      "אביעדר"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141953250",
+    "label": "אהרן בירב",
+    "group": "no_source",
+    "duplicate_of": null,
+    "other_editors": [
+      "אביעדר"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141953251",
+    "label": "טוביה בן חיים יצחק גבאי",
+    "group": "no_source",
+    "duplicate_of": null,
+    "other_editors": [
+      "אביעדר"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141953253",
+    "label": "יהודה בן יצחק דדיניאה",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141953261",
+    "label": "יצחק אבן סיד",
+    "group": "no_source",
+    "duplicate_of": null,
+    "other_editors": [
+      "אביעדר"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141953262",
+    "label": "שמואל בן אברהם מונדולפו",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141953264",
+    "label": "משה בן שמואל נאמן",
+    "group": "no_source",
+    "duplicate_of": null,
+    "other_editors": [
+      "אביעדר"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141748463",
+    "label": "שלמה סידיש",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141748504",
+    "label": "אליהו מימרן",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "DifoolBot"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  },
+  {
+    "qid": "Q141953226",
+    "label": "יוסף יצחק עמר",
+    "group": "wrong_j9u",
+    "duplicate_of": null,
+    "other_editors": [
+      "אביעדר"
+    ],
+    "properties": [
+      "P1559",
+      "P2888",
+      "P31"
+    ]
+  }
 ]

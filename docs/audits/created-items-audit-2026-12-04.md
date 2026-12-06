@@ -246,3 +246,13 @@ The draft: [deletion_request.wiki](created-items-audit-2026-12-04/deletion_reque
 
 Alexander posts it on [[Wikidata:Requests for deletions]]. The pipeline does not post.
 After the deletion: add the deleted QIDs to `COMMUNITY_DELETED` (W-403), so the pipeline blocks a new CREATE for them.
+
+### Review of the drafts (2026-12-06)
+
+An outside review compared the drafts with live Wikidata. A live check of all 265 persons that the account created confirmed one gap:
+
+- Q141748463, Q141748504 and Q141953226 have the same profile (P31, P1559, P2888 only) but were not in the scope. Step 3 removed their wrong IDs on 2026-12-05, after the audit wrote `affected_persons.csv`, so the scope did not contain them. All 154 persons with this profile are now in the request: duplicates 98, wrong NLI ID removed 40, no external identifier 16.
+- Two project items still link to two of them: Q141175777 P11603 → Q141748463 and Q141175788 P11603 → Q141953226. Plan: [unlink_plan_2.json](created-items-audit-2026-12-04/unlink_plan_2.json), from [persons_after_step3.csv](created-items-audit-2026-12-04/persons_after_step3.csv); both items are ready (account creator, no other editor, one P1932 name, 3 references). The request is true only after these two edits.
+- The request now names the P2888 link to the project Wikibase, instead of "no source". The duplicate names are quoted as live labels.
+- The 3 other labels with a record number are manuscript designations (Q141747467, Q141362083, Q141175906), allowed by W-269. The reply says so.
+- Review counts not confirmed: 94 duplicates in 7 names and 17 other persons. The live labels give 98 items in 8 names.

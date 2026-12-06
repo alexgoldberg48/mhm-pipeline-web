@@ -1,0 +1,619 @@
+{
+ "scope": [
+  "Q141748463",
+  "Q141748504",
+  "Q141953226"
+ ],
+ "labels": {
+  "Q141748463": "שלמה סידיש",
+  "Q141748504": "אליהו מימרן",
+  "Q141953226": "יוסף יצחק עמר"
+ },
+ "excluded": [],
+ "items": [
+  {
+   "item": "Q141175777",
+   "lastrevid": 2574789222,
+   "status": "ready",
+   "reasons": [],
+   "other_editors": [],
+   "changes": [
+    {
+     "claim_id": "Q141175777$F9E683D1-CE0F-4A7F-A8E5-E681BBFE9C82",
+     "property": "P11603",
+     "person": "Q141748463",
+     "name": "סידיש, שלמה",
+     "before": {
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P11603",
+       "hash": "6660a4bf941b2f6d71dc7ccce8c13e0ab78db991",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 141748463,
+         "id": "Q141748463"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      "type": "statement",
+      "qualifiers": {
+       "P1932": [
+        {
+         "snaktype": "value",
+         "property": "P1932",
+         "hash": "70d8e4f69b794cf139665b7adeae35bc1aad7776",
+         "datavalue": {
+          "value": "סידיש, שלמה",
+          "type": "string"
+         },
+         "datatype": "string"
+        }
+       ]
+      },
+      "qualifiers-order": [
+       "P1932"
+      ],
+      "id": "Q141175777$F9E683D1-CE0F-4A7F-A8E5-E681BBFE9C82",
+      "rank": "normal",
+      "references": [
+       {
+        "hash": "34d0535c7070e880707101e6de246b443ab5a50e",
+        "snaks": {
+         "P248": [
+          {
+           "snaktype": "value",
+           "property": "P248",
+           "hash": "a0b91a35d5f436904fc39e732c2eebb702ec8108",
+           "datavalue": {
+            "value": {
+             "entity-type": "item",
+             "numeric-id": 118384267,
+             "id": "Q118384267"
+            },
+            "type": "wikibase-entityid"
+           },
+           "datatype": "wikibase-item"
+          }
+         ],
+         "P3959": [
+          {
+           "snaktype": "value",
+           "property": "P3959",
+           "hash": "9463fbfd5ff74dffcbfc074b2a2023a4aa49192f",
+           "datavalue": {
+            "value": "990000880550205171",
+            "type": "string"
+           },
+           "datatype": "external-id"
+          }
+         ],
+         "P854": [
+          {
+           "snaktype": "value",
+           "property": "P854",
+           "hash": "74d896fa63253a56ee06eba1362093e45e921b41",
+           "datavalue": {
+            "value": "https://www.nli.org.il/en/discover/manuscripts/hebrew-manuscripts/viewerpage?vid=NNL_ALEPH990000880550205171",
+            "type": "string"
+           },
+           "datatype": "url"
+          }
+         ],
+         "P813": [
+          {
+           "snaktype": "value",
+           "property": "P813",
+           "hash": "a566708fc90cf5163baa344923316748513c595f",
+           "datavalue": {
+            "value": {
+             "time": "+2026-11-11T00:00:00Z",
+             "timezone": 0,
+             "before": 0,
+             "after": 0,
+             "precision": 11,
+             "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+            },
+            "type": "time"
+           },
+           "datatype": "time"
+          }
+         ]
+        },
+        "snaks-order": [
+         "P248",
+         "P3959",
+         "P854",
+         "P813"
+        ]
+       },
+       {
+        "hash": "23823f1d9c160735c9238e11a2acdbdcd89f4808",
+        "snaks": {
+         "P854": [
+          {
+           "snaktype": "value",
+           "property": "P854",
+           "hash": "0521dd770f856e581b652ed1860723a099640acc",
+           "datavalue": {
+            "value": "https://www.nli.org.il/en/discover/manuscripts/hebrew-manuscripts/itempage?docId=PNX_MANUSCRIPTS990000880550205171&vid=KTIV",
+            "type": "string"
+           },
+           "datatype": "url"
+          }
+         ]
+        },
+        "snaks-order": [
+         "P854"
+        ]
+       },
+       {
+        "hash": "eb43919d9e8c471998e0c2b9bcc9143d21a71ad2",
+        "snaks": {
+         "P854": [
+          {
+           "snaktype": "value",
+           "property": "P854",
+           "hash": "601ae4144ad43eb5440123da57fda6f9784c9ce7",
+           "datavalue": {
+            "value": "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1093",
+            "type": "string"
+           },
+           "datatype": "url"
+          }
+         ]
+        },
+        "snaks-order": [
+         "P854"
+        ]
+       }
+      ]
+     },
+     "after": {
+      "mainsnak": {
+       "snaktype": "somevalue",
+       "property": "P11603",
+       "datatype": "wikibase-item"
+      },
+      "type": "statement",
+      "qualifiers": {
+       "P1932": [
+        {
+         "snaktype": "value",
+         "property": "P1932",
+         "hash": "70d8e4f69b794cf139665b7adeae35bc1aad7776",
+         "datavalue": {
+          "value": "סידיש, שלמה",
+          "type": "string"
+         },
+         "datatype": "string"
+        }
+       ]
+      },
+      "qualifiers-order": [
+       "P1932"
+      ],
+      "id": "Q141175777$F9E683D1-CE0F-4A7F-A8E5-E681BBFE9C82",
+      "rank": "normal",
+      "references": [
+       {
+        "hash": "34d0535c7070e880707101e6de246b443ab5a50e",
+        "snaks": {
+         "P248": [
+          {
+           "snaktype": "value",
+           "property": "P248",
+           "hash": "a0b91a35d5f436904fc39e732c2eebb702ec8108",
+           "datavalue": {
+            "value": {
+             "entity-type": "item",
+             "numeric-id": 118384267,
+             "id": "Q118384267"
+            },
+            "type": "wikibase-entityid"
+           },
+           "datatype": "wikibase-item"
+          }
+         ],
+         "P3959": [
+          {
+           "snaktype": "value",
+           "property": "P3959",
+           "hash": "9463fbfd5ff74dffcbfc074b2a2023a4aa49192f",
+           "datavalue": {
+            "value": "990000880550205171",
+            "type": "string"
+           },
+           "datatype": "external-id"
+          }
+         ],
+         "P854": [
+          {
+           "snaktype": "value",
+           "property": "P854",
+           "hash": "74d896fa63253a56ee06eba1362093e45e921b41",
+           "datavalue": {
+            "value": "https://www.nli.org.il/en/discover/manuscripts/hebrew-manuscripts/viewerpage?vid=NNL_ALEPH990000880550205171",
+            "type": "string"
+           },
+           "datatype": "url"
+          }
+         ],
+         "P813": [
+          {
+           "snaktype": "value",
+           "property": "P813",
+           "hash": "a566708fc90cf5163baa344923316748513c595f",
+           "datavalue": {
+            "value": {
+             "time": "+2026-11-11T00:00:00Z",
+             "timezone": 0,
+             "before": 0,
+             "after": 0,
+             "precision": 11,
+             "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+            },
+            "type": "time"
+           },
+           "datatype": "time"
+          }
+         ]
+        },
+        "snaks-order": [
+         "P248",
+         "P3959",
+         "P854",
+         "P813"
+        ]
+       },
+       {
+        "hash": "23823f1d9c160735c9238e11a2acdbdcd89f4808",
+        "snaks": {
+         "P854": [
+          {
+           "snaktype": "value",
+           "property": "P854",
+           "hash": "0521dd770f856e581b652ed1860723a099640acc",
+           "datavalue": {
+            "value": "https://www.nli.org.il/en/discover/manuscripts/hebrew-manuscripts/itempage?docId=PNX_MANUSCRIPTS990000880550205171&vid=KTIV",
+            "type": "string"
+           },
+           "datatype": "url"
+          }
+         ]
+        },
+        "snaks-order": [
+         "P854"
+        ]
+       },
+       {
+        "hash": "eb43919d9e8c471998e0c2b9bcc9143d21a71ad2",
+        "snaks": {
+         "P854": [
+          {
+           "snaktype": "value",
+           "property": "P854",
+           "hash": "601ae4144ad43eb5440123da57fda6f9784c9ce7",
+           "datavalue": {
+            "value": "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1093",
+            "type": "string"
+           },
+           "datatype": "url"
+          }
+         ]
+        },
+        "snaks-order": [
+         "P854"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "item": "Q141175788",
+   "lastrevid": 2573961091,
+   "status": "ready",
+   "reasons": [],
+   "other_editors": [],
+   "changes": [
+    {
+     "claim_id": "Q141175788$370360C8-AF4F-4A01-97C6-D54326D9BE80",
+     "property": "P11603",
+     "person": "Q141953226",
+     "name": "עמר, יוסף יצחק",
+     "before": {
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P11603",
+       "hash": "93d7a00f97af320257b09ee53112dee1b4d4fa49",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 141953226,
+         "id": "Q141953226"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      "type": "statement",
+      "qualifiers": {
+       "P1932": [
+        {
+         "snaktype": "value",
+         "property": "P1932",
+         "hash": "4e8d603c563ea5c1fe1316383e3486fd1f8fde3f",
+         "datavalue": {
+          "value": "עמר, יוסף יצחק",
+          "type": "string"
+         },
+         "datatype": "string"
+        }
+       ]
+      },
+      "qualifiers-order": [
+       "P1932"
+      ],
+      "id": "Q141175788$370360C8-AF4F-4A01-97C6-D54326D9BE80",
+      "rank": "normal",
+      "references": [
+       {
+        "hash": "a0c359f83c5188168e6450febceb800754000ff1",
+        "snaks": {
+         "P248": [
+          {
+           "snaktype": "value",
+           "property": "P248",
+           "hash": "a0b91a35d5f436904fc39e732c2eebb702ec8108",
+           "datavalue": {
+            "value": {
+             "entity-type": "item",
+             "numeric-id": 118384267,
+             "id": "Q118384267"
+            },
+            "type": "wikibase-entityid"
+           },
+           "datatype": "wikibase-item"
+          }
+         ],
+         "P3959": [
+          {
+           "snaktype": "value",
+           "property": "P3959",
+           "hash": "9f354a0ee457ccee93c09cf162fbf5ded8680415",
+           "datavalue": {
+            "value": "990001089360205171",
+            "type": "string"
+           },
+           "datatype": "external-id"
+          }
+         ],
+         "P854": [
+          {
+           "snaktype": "value",
+           "property": "P854",
+           "hash": "ec0918e6ab477c8dcbe77494cb5e08868950d71a",
+           "datavalue": {
+            "value": "https://www.nli.org.il/en/discover/manuscripts/hebrew-manuscripts/viewerpage?vid=NNL_ALEPH990001089360205171",
+            "type": "string"
+           },
+           "datatype": "url"
+          }
+         ],
+         "P813": [
+          {
+           "snaktype": "value",
+           "property": "P813",
+           "hash": "a566708fc90cf5163baa344923316748513c595f",
+           "datavalue": {
+            "value": {
+             "time": "+2026-11-11T00:00:00Z",
+             "timezone": 0,
+             "before": 0,
+             "after": 0,
+             "precision": 11,
+             "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+            },
+            "type": "time"
+           },
+           "datatype": "time"
+          }
+         ]
+        },
+        "snaks-order": [
+         "P248",
+         "P3959",
+         "P854",
+         "P813"
+        ]
+       },
+       {
+        "hash": "f6e63578427277dffc20ba87c52c98595ecfb1c5",
+        "snaks": {
+         "P854": [
+          {
+           "snaktype": "value",
+           "property": "P854",
+           "hash": "26713306853a885caa17aeca850e456658e98501",
+           "datavalue": {
+            "value": "https://www.nli.org.il/en/discover/manuscripts/hebrew-manuscripts/itempage?docId=PNX_MANUSCRIPTS990001089360205171&vid=KTIV",
+            "type": "string"
+           },
+           "datatype": "url"
+          }
+         ]
+        },
+        "snaks-order": [
+         "P854"
+        ]
+       },
+       {
+        "hash": "8a572e0c5b48bd666cb3b003d5e1a14c7560c5e9",
+        "snaks": {
+         "P854": [
+          {
+           "snaktype": "value",
+           "property": "P854",
+           "hash": "84986d4e7ddcf4b46fb5105a579055d0b415b767",
+           "datavalue": {
+            "value": "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1110",
+            "type": "string"
+           },
+           "datatype": "url"
+          }
+         ]
+        },
+        "snaks-order": [
+         "P854"
+        ]
+       }
+      ]
+     },
+     "after": {
+      "mainsnak": {
+       "snaktype": "somevalue",
+       "property": "P11603",
+       "datatype": "wikibase-item"
+      },
+      "type": "statement",
+      "qualifiers": {
+       "P1932": [
+        {
+         "snaktype": "value",
+         "property": "P1932",
+         "hash": "4e8d603c563ea5c1fe1316383e3486fd1f8fde3f",
+         "datavalue": {
+          "value": "עמר, יוסף יצחק",
+          "type": "string"
+         },
+         "datatype": "string"
+        }
+       ]
+      },
+      "qualifiers-order": [
+       "P1932"
+      ],
+      "id": "Q141175788$370360C8-AF4F-4A01-97C6-D54326D9BE80",
+      "rank": "normal",
+      "references": [
+       {
+        "hash": "a0c359f83c5188168e6450febceb800754000ff1",
+        "snaks": {
+         "P248": [
+          {
+           "snaktype": "value",
+           "property": "P248",
+           "hash": "a0b91a35d5f436904fc39e732c2eebb702ec8108",
+           "datavalue": {
+            "value": {
+             "entity-type": "item",
+             "numeric-id": 118384267,
+             "id": "Q118384267"
+            },
+            "type": "wikibase-entityid"
+           },
+           "datatype": "wikibase-item"
+          }
+         ],
+         "P3959": [
+          {
+           "snaktype": "value",
+           "property": "P3959",
+           "hash": "9f354a0ee457ccee93c09cf162fbf5ded8680415",
+           "datavalue": {
+            "value": "990001089360205171",
+            "type": "string"
+           },
+           "datatype": "external-id"
+          }
+         ],
+         "P854": [
+          {
+           "snaktype": "value",
+           "property": "P854",
+           "hash": "ec0918e6ab477c8dcbe77494cb5e08868950d71a",
+           "datavalue": {
+            "value": "https://www.nli.org.il/en/discover/manuscripts/hebrew-manuscripts/viewerpage?vid=NNL_ALEPH990001089360205171",
+            "type": "string"
+           },
+           "datatype": "url"
+          }
+         ],
+         "P813": [
+          {
+           "snaktype": "value",
+           "property": "P813",
+           "hash": "a566708fc90cf5163baa344923316748513c595f",
+           "datavalue": {
+            "value": {
+             "time": "+2026-11-11T00:00:00Z",
+             "timezone": 0,
+             "before": 0,
+             "after": 0,
+             "precision": 11,
+             "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+            },
+            "type": "time"
+           },
+           "datatype": "time"
+          }
+         ]
+        },
+        "snaks-order": [
+         "P248",
+         "P3959",
+         "P854",
+         "P813"
+        ]
+       },
+       {
+        "hash": "f6e63578427277dffc20ba87c52c98595ecfb1c5",
+        "snaks": {
+         "P854": [
+          {
+           "snaktype": "value",
+           "property": "P854",
+           "hash": "26713306853a885caa17aeca850e456658e98501",
+           "datavalue": {
+            "value": "https://www.nli.org.il/en/discover/manuscripts/hebrew-manuscripts/itempage?docId=PNX_MANUSCRIPTS990001089360205171&vid=KTIV",
+            "type": "string"
+           },
+           "datatype": "url"
+          }
+         ]
+        },
+        "snaks-order": [
+         "P854"
+        ]
+       },
+       {
+        "hash": "8a572e0c5b48bd666cb3b003d5e1a14c7560c5e9",
+        "snaks": {
+         "P854": [
+          {
+           "snaktype": "value",
+           "property": "P854",
+           "hash": "84986d4e7ddcf4b46fb5105a579055d0b415b767",
+           "datavalue": {
+            "value": "https://mhm-hmo.wikibase.cloud/wiki/Item:Q1110",
+            "type": "string"
+           },
+           "datatype": "url"
+          }
+         ]
+        },
+        "snaks-order": [
+         "P854"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
