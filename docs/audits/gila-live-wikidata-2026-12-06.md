@@ -185,3 +185,15 @@ Before the run, a check of the plan found links that must not be added:
 Links to works with `(לקוטים)` or `(קטע)` stay in the plan, because the manuscript contains a part of the work.
 
 The batch had 15 links on 10 manuscripts (Q141175735, Q141175738, Q141175743, Q141175769, Q141175776, Q141175783, Q141175785, Q141175790, Q141175798, Q141175804). All 10 receipts are `verified` ([link_receipts_batch1.jsonl](gila-live-wikidata-2026-12-06/link_receipts_batch1.jsonl)). An independent read of each revision pair shows the project account as editor, the planned parent revision, a change only in P1574, the earlier P1574 claims unchanged and exactly the planned new links.
+
+## Second batch of links: 157 manuscripts (6 December, 14:45–15:06 UTC)
+
+The batch had 240 links on 157 manuscripts: the rest of the plan without the six held links and without the chronicle link Q141990856. It ran in four chunks of up to 40 manuscripts. Each chunk ran only after all receipts of the earlier chunk were `verified`.
+
+- Chunks 1–3 (120 manuscripts): 120 executor receipts `verified`.
+- Chunk 4 (37 manuscripts): the dyno finished at 15:06 UTC, but the local `heroku run` client hung, so the executor receipts did not arrive. The receipts for chunk 4 are reconstructed from Wikidata and marked `found_on_wiki`: each manuscript has exactly one new revision by the project account with the link summary, on top of the planned revision.
+- An independent read of each revision pair for all 157 manuscripts shows the project account as editor, the planned parent revision, a change only in P1574, the earlier P1574 claims unchanged and exactly the planned new links: 157 of 157.
+
+Receipts: [link_receipts_batch2.jsonl](gila-live-wikidata-2026-12-06/link_receipts_batch2.jsonl).
+
+In total, 256 links on 168 manuscripts are now on Wikidata: Hamburg, 15 in the first batch and 240 in the second batch. Seven planned links wait: five `(מוזכר)` links, one description and the chronicle link.
