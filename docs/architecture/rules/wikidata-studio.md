@@ -4873,3 +4873,22 @@ A record number is not a name. It makes the item look like a catalogue entry, an
 - Canonical salt `hmo-wikidata-v49` invalidates the earlier builds.
 
 Tests: `tests/unit/test_label_record_number.py`.
+
+## Rule W-408 — A year or a person reference is never a work
+
+The check of 2026-12-06 found work items that the project account created from MARC 500 phrases that are not works (`docs/audits/gila-live-wikidata-2026-12-06.md`):
+
+- Years: "שנת הת"ו" and "שנה זו שהיא שנת אתתקנ"ד".
+- Person references: "מהרב פנציירי", "בער זצ"ל בעל מתנות כהונה" and "ר' יצחק בר מרדכי קמחי המכונה מאישטרי פיטיט דניאומש זצ"ל".
+- Descriptive prose: "בסוף התרגום הלטיני קולופון שבו מצוין תאריך ההעתקה…" and "והחכם ר' יהודה אחי יצ"ו פי".
+
+`assess_work_candidate` in `converter/wikidata/work_candidates.py` accepted them as `named_work_in_500`. The W-264 genealogy check needs two `בן`/`בר` connectors, so it did not detect them.
+
+- `catalogue_prose` also matches a leading `ו` and a description that starts with `בסוף`, `בראש`, `בתחילת`, `בשולי` or `בגליון`.
+- `year_not_work` rejects a title that is only a Hebrew year after `שנת`, `בשנת` or `שנה זו שהיא שנת`.
+- `person_reference_not_work` rejects a title without a work noun that starts with an honorific (`מהרב`, `הרב`, `רבי`, `ר'`, `מהר"ר`, `מוהר"ר`, `כמה"ר`), or that has 6 words or fewer and a whole honorific abbreviation (`ז"ל`, `זצ"ל`, `זצוק"ל`, `יצ"ו`, `נר"ו`, `נ"ע`). A title that starts with `פי'` stays a work.
+- These checks run before a known QID or a curator approval can accept the candidate, like the other quality filters.
+- On the 1,448 live work titles of the project account, the change rejects exactly these 7 titles and no other title. A year inside a title (`תתנ"ו`, `שנ"ו`) does not match.
+- `source-aware-works-v45` and canonical salt `hmo-wikidata-v50` invalidate the earlier builds.
+
+Tests: `tests/unit/test_wikidata_work_candidates.py`.

@@ -126,3 +126,33 @@ def test_doubled_marc_quotes_preserve_hebrew_abbreviation_marks() -> None:
     ):
         decision = assess_work_candidate(raw, source_field="500", candidate_kind="named_work")
         assert decision.title == expected
+
+
+def test_year_and_person_references_are_not_works() -> None:
+    cases = {
+        'שנת הת"ו': "year_not_work",
+        'שנה זו שהיא שנת אתתקנ"ד': "year_not_work",
+        "מהרב פנציירי": "person_reference_not_work",
+        'ר\' יצחק בר מרדכי קמחי המכונה מאישטרי פיטיט דניאומש זצ"ל': "person_reference_not_work",
+        'בער זצ"ל בעל מתנות כהונה': "person_reference_not_work",
+        'והחכם ר\' יהודה אחי יצ"ו פי': "catalogue_prose",
+        "בסוף התרגום הלטיני קולופון שבו מצוין תאריך ההעתקה 15 בנובמבר 1662": "catalogue_prose",
+    }
+    for title, reason in cases.items():
+        decision = assess_work_candidate(title, source_field="500", candidate_kind="named_work")
+        assert not decision.accepted, title
+        assert decision.reason == reason, title
+
+
+def test_works_with_years_honorifics_or_commentary_prefix_stay_accepted() -> None:
+    titles = [
+        'כרוניקה על גזירות תתנ"ו (קצור)',
+        'תקנות פרובנס שנ"ו',
+        'תוצאות חיים להה"ר משה נתן ז"ל',
+        'פי\' מוהר"ר יעקב טעמרלי"ש ז"ל',
+        'לשונות רש"י ז"ל אשר באו לידי ועיינתים כיד ה\' הטובה עלי',
+        "בראשית רבה",
+    ]
+    for title in titles:
+        decision = assess_work_candidate(title, source_field="500", candidate_kind="named_work")
+        assert decision.accepted, (title, decision.reason)

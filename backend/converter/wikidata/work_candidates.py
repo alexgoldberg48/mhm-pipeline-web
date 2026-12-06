@@ -20,11 +20,22 @@ _BIBLIOGRAPHIC_FRAGMENT_RE = re.compile(
     re.IGNORECASE,
 )
 _PROSE_PREFIX_RE = re.compile(
-    r"^(?:החכם|המחבר|הכותב|הנזכר|נדפס|נעתק|קטע(?:ים)?\s+מ|התחלה|סוף|"
+    r"^ו?(?:החכם|המחבר|הכותב|הנזכר|נדפס|נעתק|קטע(?:ים)?\s+מ|התחלה|סוף|"
     r"רשימה|תיאור|על\s+אודות|מתוך\s+כתב|רק\s|פחות\s|בין\s+השאר|"
-    r"מערב\s+אירופה|לכבוד\s|הדוכס\s|השר(?:ית|\s)|הר[\"״]?ר\s)",
+    r"מערב\s+אירופה|לכבוד\s|הדוכס\s|השר(?:ית|\s)|הר[\"״]?ר\s|"
+    r"ב(?:סוף|ראש|תחילת|שולי|גליון|גיליון)\s)",
     re.IGNORECASE,
 )
+_YEAR_TITLE_RE = re.compile(
+    r"^(?:ב?שנת|שנה\s+זו\s+שהיא\s+שנת)\s+[א-ת]{1,7}[\"״'׳][א-ת]?$"
+)
+_HONORIFIC_PREFIX_RE = re.compile(
+    r"^(?:מהרב|הרב|רבי|ר['׳]|מהר[\"״]ר|מוהר[\"״]ר|כמה[\"״]ר)\s"
+)
+_HONORIFIC_SUFFIX_RE = re.compile(
+    r"(?:^|(?<=\s))(?:זצוק[\"״]ל|זצ[\"״]ל|ז[\"״]ל|יצ[\"״]ו|נר[\"״]ו|נ[\"״]ע)(?=$|[\s,.;:])"
+)
+_COMMENTARY_PREFIX_RE = re.compile(r"^פי['׳]\s")
 _FOLIO_TITLE_LETTER_RE = re.compile(r"[^\u0590-\u05ffA-Za-z]")
 _DIGIT_RE = re.compile(r"\d")
 _GENEOLOGY_CONNECTOR_RE = re.compile(
@@ -55,6 +66,15 @@ def uniform_title_matches(
         if any(subfield["code"] == "a" and key(subfield["value"]) == title_key
                for subfield in row["subfields"])
     ]
+
+
+def _person_reference(title: str) -> bool:
+    """A person named with an honorific and no work noun is not a work title."""
+    if _WORK_NOUN_RE.search(title) or _COMMENTARY_PREFIX_RE.search(title):
+        return False
+    if _HONORIFIC_PREFIX_RE.search(title):
+        return True
+    return len(title.split()) <= 6 and bool(_HONORIFIC_SUFFIX_RE.search(title))
 
 
 @dataclass(frozen=True)
@@ -128,6 +148,10 @@ def assess_work_candidate(
         return decision(False, "bibliographic_fragment")
     if _PROSE_PREFIX_RE.search(cleaned):
         return decision(False, "catalogue_prose")
+    if _YEAR_TITLE_RE.search(cleaned):
+        return decision(False, "year_not_work")
+    if _person_reference(cleaned):
+        return decision(False, "person_reference_not_work")
     if known_qid:
         return decision(True, "known_wikidata_work")
     if approved:
