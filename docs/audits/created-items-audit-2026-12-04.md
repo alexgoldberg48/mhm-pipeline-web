@@ -269,3 +269,18 @@ Alexander approved the plan, one item first. Commit 8b8f842a went to Heroku, and
 Alexander Goldberg IL made the first revision of both items (2026-08-25, parent 0), and no other account edited them.
 A second check read each item with the public API: without the snak hashes, each claim equals the planned claim ("unknown value", the same claim ID, the P1932 name, 3 references, normal rank), and the new revision is the only one after the planned revision.
 A live check after the two edits found no item that links to any of the 154 persons, and all 154 are live items. The deletion request text is now true. Alexander posts it and the reply.
+
+### Outside review of the final texts (2026-12-06 11:30)
+
+The reviewer checked the zip (`deletion_request.wiki`, `geagea_reply.wiki`, `unlink_claims.md`, commit 538f8dea) against live Wikidata and found nothing to fix:
+
+- The 49 claims in `unlink_claims.md` exist on 46 items; each is "unknown value" with its P1932 name and a reference.
+- The 154 persons: each is only human, with no external identifier, no sitelink and no incoming link. The earlier count of 151 missed 3 items.
+- The groups 98 / 40 / 16 have no overlap; the 98 duplicates have 8 names.
+- 44 redirects (23 to Q118924043), 26 cleaned labels and the 3 manuscript designations without a shelfmark are correct.
+- The link in the reply equals the request heading letter for letter. It stays red until the request exists, so the request goes first.
+- "אמטו" appears only as a quote of the live label.
+
+Not verifiable from outside, so recorded as the account owner's report: the deployment of W-406 and W-407, and the cause of the copies (the retry loop, section 3.4a).
+Not checked by anyone in this audit: the content of the NLI URLs in the references. Steps 4 and 6 did not change the references.
+If the texts are posted on a later day, check the 154 persons and their links again first.
