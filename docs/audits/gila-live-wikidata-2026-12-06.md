@@ -238,6 +238,29 @@ Requests 1, 2, 4 and 7 did not change in verified checks. The case comparison sh
 - 28 cases `public_target_requires_resolution` (requests 3 and 6) are closed by the new links.
 - 5 cases `reviewed_work_scope_changed` (request 8) are closed.
 - 12 new cases `mentioned_work_not_contained` (request 6): the builder now reports each 740 mentioned work as a review case instead of a link (W-409).
-- 24 new cases in request 5 (`person_authority_needs_evidence`, `person_role_needs_evidence`). Verified NLI authority links went from 910 to 886. 13 of these manuscripts had no edit on 6 or 7 December, so the edits are not the cause. **Open:** check whether a failed NLI read or a change in the fresh build is the cause. Run the audit again to tell the two causes apart.
+- 24 new cases in request 5 (`person_authority_needs_evidence`, `person_role_needs_evidence`). Verified NLI authority links went from 910 to 886. 13 of these manuscripts had no edit on 6 or 7 December, so the edits are not the cause.
+  - A second audit (`e1baac7d`, 11:58 UTC) gave the same counts, so a failed NLI read is not the cause.
+  - The audit of 6 December used the Studio build of 30 November (`fb0eeb3a`). The audits of 7 December use the fresh build `b71510db`. The MARC source fingerprint is the same (`74d991a1…`).
+  - The new cases are former owners (MARC 700), for example Q141746853 → Q20609177. The live claims did not change.
+  - Thus the cause is the builder and approval changes of 2 December (the 15 unapproved authority rows, W-403, W-405). **Open:** check for each of the 24 former owners whether the stricter rule is correct or too strict.
 - Repair receipts: 129 verified (6 December: 169). The new links changed manuscripts that have older Gila receipts, so those receipts are now historical.
 - The 468 repeated reference blocks did not change.
+
+## Second deletion request: work items (draft, 7 December)
+
+A fresh check of all candidates on Wikidata (backlinks, sitelinks, external identifiers, P50, creator and other editors) found 320 work items that pass every check ([works_deletion_check.csv](gila-live-wikidata-2026-12-06/works_deletion_check.csv), [works_deletion_request.json](gila-live-wikidata-2026-12-06/works_deletion_request.json)):
+
+| Group | Items |
+| --- | ---: |
+| No manuscript links the work, and the current builder does not link it (includes all 100 `תכלאל`) | 307 |
+| The manuscript belongs to another account, so the link is blocked (W-324) | 6 |
+| Not a work (W-408) | 5 |
+| Only mentioned (W-409) | 2 |
+| **Total** | **320** |
+
+Kept out of the request:
+
+- 17 works that the current builder links from project manuscripts. They were not in the link plan. Check why, then link them.
+- 244 candidates for review: 231 now have a backlink, 11 have the same title as a linked work (redirect candidates), 7 have P50, and 3 have an external ID or edits by other accounts. Q141754502 is a work item with a manuscript designation label.
+
+The draft text is [works_deletion_request.wiki](gila-live-wikidata-2026-12-06/works_deletion_request.wiki). It needs the same outside review as the persons request before anyone posts it. Post it after the persons request.

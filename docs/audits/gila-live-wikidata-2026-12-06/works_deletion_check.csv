@@ -1,0 +1,582 @@
+qid,label,status,reasons,group,class,non_work,props
+Q141175512,"פסק דין : פסק דין מרבני קושטא ר' שמעון ן' חביב ור' משה בנבנשת, להתרת עגונה",delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P2888|P31
+Q141175519,תחלת דבר : חבור בחכמת ההגיון,delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P2888|P31
+Q141175522,ספר המבחר : פרוש התורה,delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P2888|P31
+Q141175544,דרשות,delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P31
+Q141175898,"מהדורת פקסימיליה מודפסת (עברי), 69 A 1756",review,external IDs P3959; edited by Dev Jadiya,manuscript_not_in_build,not_in_build,,P1104|P1476|P1574|P1680|P217|P282|P2888|P31|P3959|P407|P571|P973
+Q141362087,גורלות החול,delete,,builder_dropped_it,foreign_manuscript,,P1476|P2888|P31
+Q141362088,כתב סמיכה לרבנות לר' יהודה בריאל,delete,,builder_dropped_it,foreign_manuscript,,P1476|P2888|P31
+Q141362089,מגלת אסתר,delete,,manuscript_not_in_build,not_in_build,,P1476|P2888|P31
+Q141362091,מחזור מנהג קרפנטרץ (לשלאה) לראש השנה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141362092,מלות חבור,delete,,builder_dropped_it,foreign_manuscript,,P1476|P2888|P31
+Q141362093,אוצר כלי חמדה : יבואו בו הרבה ... רפואות ... תפלות על דרך הקבלה המעשית,delete,,manuscript_not_in_build,not_in_build,,P1476|P2888|P31
+Q141362099,סדור מנהג קרפנטרץ לראש השנה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141362100,סדור מנהג קרפנטרץ (לשלאה) לראש השנה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141362101,ספר החרוזים,delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P2888|P31
+Q141362103,עשרת הדברות וקטע מקריאת שמע,delete,,manuscript_not_in_build,not_in_build,,P1476|P2888|P31
+Q141362104,"פנקס חשבונות של סוחר היושב במנטובה בשנים שע""ח-ש""פ",delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141362106,פרוש התורה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141362109,פרקי רבי אליעזר,delete,,manuscript_not_in_build,not_in_build,,P1476|P2888|P31
+Q141362110,קונטרס בית כנסת בקהילת קנדיאה,delete,,builder_dropped_it,foreign_manuscript,,P1476|P2888|P31
+Q141362111,שיר היחוד,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141362112,תורה שומרונית (שמות),delete,,builder_dropped_it,foreign_manuscript,,P1476|P2888|P31
+Q141362120,"תוצאות חיים : קצור ספר ראשית חכמה להנ""ל",delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P2888|P31
+Q141385038,פרוש עשרת הדברות : בארמית-חדשה,delete,,manuscript_not_in_build,not_in_build,,P1476|P1680|P2888|P31
+Q141385039,תקון חצות,delete,,manuscript_not_in_build,not_in_build,,P1476|P1680|P2093|P2888|P31
+Q141385079,"ויכוח לשחרית צ""כ קודם ברכי נפשי חברו האלוף כמה""ר אברהם פרווינצאלי ממנטובה",delete,,builder_dropped_it,foreign_manuscript,,P1476|P2093|P2888|P31
+Q141748515,זהר בתרגום עברי,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748516,זהר חדש (מדרש שיר השירים),delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141748517,זהר (ספר בראשית),delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748518,זכרון תרועה מקרא קדש,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748519,חדושי תורה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2888|P31
+Q141748520,חדושים על הטור (חשן משפט),delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748521,חדושין,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748523,"חרם של ק""ק בני רומה",delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748524,חשבונות צדקה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2888|P31
+Q141748526,טיסניצו,delete,,manuscript_not_in_build,not_in_build,,P1476|P2888|P31
+Q141748527,טקסט מסיונרי בשפות שונות אירופיות ומזרחיות,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748528,"אגרת שד""ר לר' חיא גבריאל",delete,,builder_dropped_it,foreign_manuscript,,P1476|P1680|P2888|P31
+Q141748531,יוצרות מנהג אשכנז המערבי (וורמיזא),delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748534,"יעקב בכמ""ר משה הלוי יוזביל זלה""ה",review,linked from Q141746962,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748535,יעקב דניאל אולמו,review,linked from Q141747229,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748537,כבוד אלהים,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748539,כיתאב אלפרח,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2888|P31
+Q141748540,כללי ההוראה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2888|P31
+Q141748542,כתב רשות לשדך אשה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748543,כתובים (תהלים),delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748684,"לוחות, תקופות ומזלות",review,linked from Q141748095,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31|P921
+Q141748686,הסכמות ותקנות קהילת ליוורנו משנת 1677,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748687,"קונטרס פסקים על ענין אבהות של הבא על פנויה ונתעברה ממנו באמשטרדם מאת רבני ויניציאה ליוורנו ואמשטרדם בשנת ת""ם (1680)",delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748693,אילן אדם קדמון,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748694,מדרש על פרשת ויחי,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2888|P31
+Q141748695,מדרשים נלקטים,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748697,מוראנו,delete,,manuscript_not_in_build,not_in_build,,P1476|P2888|P31
+Q141748698,מזכה הרבים,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748700,אישור שניתן לקונה מקום ישיבה בבית כנסת באמשטרדם,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748701,"מחזור מנהג אפ""ם",delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748702,מחזור מנהג אשכנז,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748703,מחזור מנהג אשכנז לכל השנה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748704,מחזור מנהג אשכנז לראש השנה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748705,מחזור מנהג ספרד לימים נוראים,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2093|P2888|P31
+Q141748707,אישור שניתנן לקונה מקום ישיבה בבית כנסת באמשטרדם,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748708,מחזור מנהג צפון אפריקה לימים נוראים,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748710,"מחזור מנהג קרפנטרץ (אויניון) להושענא רבה, לשמיני עצרת ולשמחת תורה",delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748711,מחזור מנהג קרפנטרץ (אויניון) לסוכות,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748712,מחזור מנהג קרפנטרץ (אויניון) לשלש רגלים,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748714,מחזור מנהג קרפנטרץ לראש השנה ולערב יום כפור,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2888|P31
+Q141748715,מחזור מנהג קרפנטרץ (לשלאה) ליום כפור,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748716,מחזור מנהג קרפנטרץ (לשלאה) לימים נוראים,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748717,מחזור מנהג קרפנטרץ לשלש רגלים,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748718,מחזור מנהג קרפנטרץ (קאווליון) לראש השנה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748719,מחזור מנהג רומה לימים נוראים ולסוכות,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748721,מלון עברי-לטיני,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748722,מנחת כהן,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748726,מעשים מתוך התלמוד והמדרשים,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748728,"משה בכה""ר מרדכי זכתו זלה""ה",review,linked from Q141746962,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748730,"משה בכמ""ר יעקב טריויס",review,linked from Q141746962,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748733,משנה (לקוטים),delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748735,נביאים וכתובים,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748736,"נביאים וכתובים (מלכים ודברי הימים, לקוטים)",delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748738,"סגלות, רפואות, קמעות ורעמים",delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748739,סדור מנהג אשכנז המזרחי לכל השנה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748740,סדור מנהג אשכנז המערבי לכל השנה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748741,סדור מנהג ספרד,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2888|P31
+Q141748742,סדור מנהג קרפנטרץ ליום כפור,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748743,סדור מנהג קרפנטרץ לשלש רגלים,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748744,סדור מנהג רומה לכל השנה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748746,סדר ארבע צומות,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748748,סדר ברית מילה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748749,סדר ברית מילה כמנהג קהלת קוני,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748750,סדר הכנסת ספר תורה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748751,בוצינא קדישא,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2888|P31
+Q141748756,סדר מארבעה צומות מנהג קרפנטראץ,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748760,סדר שומר לבוקר,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748761,סדר של פסח,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748762,סימני השלחן ערוך (חשן משפט),delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748766,אברהם שולימה,review,linked from Q141746962,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748773,"ספר קהלת הגדול, תפילת מנשה, תפילת חנניה, מעשה שושנה הקדושה, מעשי דניאל בהשחיתו את אלילי בבל",review,linked from Q141747275,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748776,ספר תורה של קראים,delete,,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748777,ספרים חיצוניים,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748779,"עברונות (בעברית ובערבית) ולוחות למחזורים רפ""ה-רצ""א הפותח באמצע מחזור רפ""ה בשנת ת""ב, ונראה שהיא שנת העתקת כה""י, ונוסחי כתובות, גטין ושטרות",review,linked from Q141747276,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748923,פיוטים למועדים,delete,,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748924,"פנקס בית דין קהיר בשנת תמ""ג",delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748925,"פנקס חברה קדישא בויניציאה לשנת ת""ז (קטע)",delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748927,פנקס קהילת וירונה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141748929,פרוש,delete,,manuscript_not_in_build,not_in_build,,P1476|P2888|P31
+Q141748937,"פרוש הלכות שחיטה שבמשנה תורה של הרמב""ם בערבית",delete,,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141749416,"פרוש המלים הזרות שבתנ""ך באיטלקית",delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141749498,פרוש התורה (בראשית-שמות),delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141749499,פרוש התורה על דרך הקבלה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141749500,"פרוש התורה (שמות, בשלח-יתרו)",delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2888|P31
+Q141749626,פרוש מאמרי הזהר,delete,,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141749717,פרוש שיר השירים על דרך הקבלה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141749720,"פרוש תפלת שמונה עשרה על דרך קבלת האר""י",delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141749982,"פרוש משנה תורה (ספר קדושה, הלכות מאכלות אסורות והלכות שחיטה)",delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141750036,ציון בעלות על כתב יד,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141750401,בעיקר רשימת אישים שעלו בגורל לטפל בנפטר (שמירתו וחפירת הקבר),review,linked from Q141748172,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31|P921
+Q141750404,קאסלי,delete,,manuscript_not_in_build,not_in_build,,P1476|P2888|P31
+Q141750409,קונטרס בית כנסת בקהילת ויניציאה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141750508,קונטרס בית כנסת בקהילת קלין,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141750511,קצת יוסף,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141750514,רוח חן,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141750629,שטר בערבית (קטע),delete,,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141750681,שירות ותושבחות,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2888|P31
+Q141750709,שירי קדש נוצריים,delete,,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141750711,שמואל מילדולה,review,linked from Q141747229,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141750712,"שמחה בכמוהר""ר יצחק לוצאטו",review,linked from Q141746962,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141750721,שפת הים,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2888|P31
+Q141750756,ברית חדשה (לקוטים),delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141750758,תורה (דברים לג:א-לד:יב),delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2888|P31
+Q141750810,תיקון חצות,delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P2888|P31
+Q141750822,תכלאל (בלתי שלם),delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141750825,בריתא דמלאכת המשכן (קטע),delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141750850,תעודה המאשרת כי אמו יהודיה ואביו נוצרי,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2888|P31
+Q141750854,תעודה מהאינקויזיציה הספרדית,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2888|P31
+Q141754502,"כתב יד עברי, Jewish Theological Seminary Library, F 25437",review,edited by Maxlath,manuscript_not_in_build,not_in_build,,P1104|P136|P195|P217|P282|P2888|P31|P6216|P973
+Q141754576,תפלות ופיוטים ממחזור מנהג רומה בתרגום איטלקי,delete,,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754577,בר שניא,delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P2888|P31
+Q141754579,תפלות לנשים,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754581,תפלות מנהג קראים,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754583,שלחן ערוך,delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P2888|P31
+Q141754585,תפלות מנהג תימן,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754589,תקון שטרות,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754590,תפלות נוצריות,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754599,תלמוד בבלי סדר מועד (ראש השנה),delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754602,תעודה בהולנדית,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754608,אגרת אל שבתי צבי,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754614,"תקנות מגורשי קשטיליה בפאס מן המאות ט""ו-י""ז",delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2888|P31
+Q141754615,ברית חדשה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754616,המלצה לתלמיד חכם עני,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754620,הפטרות ומגלות,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754625,עזר האמונה,delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P2888|P31
+Q141754627,הפטרות לכל השנה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754631,הצעיר אברהם שוליימא,review,linked from Q141748431,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754633,הקדמה קצרה ו-צ תשובות,review,linked from Q141747077,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754641,תרגום שני לאסתר,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754642,הקיסר רומי המהולל ליפאלטיס,review,linked from Q141746969,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754651,תורה (לקוטים),delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754653,תשובות מאת,review,linked from Q141748431,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754668,שירה על מגלת אסתר ביידיש,delete,,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754686,תפלת חולים,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2888|P31
+Q141754688,גורל החול,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754696,אגדתא דפסחא,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754697,גורלות אחיתופל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754703,דוגמאות כתב בשפות שונות על דף שלם,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754708,פרקי משה,review,same title as linked work Q141754704|Q141754704,builder_links_it,superseded_by_same_title,,P1476|P2093|P2888|P31
+Q141754712,דיואן (קטע),delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754719,תורה (בראשית),delete,,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754728,ברכה ערוכה על כל קהלות הקדש,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754869,התר שחיטה,review,same title as linked work Q142109699,builder_links_it,superseded_by_same_title,,P1476|P2093|P2888|P31
+Q141754915,דרוש השתלשלות העולמות,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141754919,"דרך חיים (שמות, אסתר)",delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2888|P31
+Q141754924,דרכי התשובה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754933,אגרות ביידיש ובעברית,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141754950,"הגהות, הערות ובאורים למכילתא",delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141754956,"פרוש כתובים ליפת בן עלי (תהלים, ספר ב)",delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P2888|P31
+Q141754966,פרוש כתובים ליפת בן עלי (שיר השירים),delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P2888|P31
+Q141754974,"פרוש על פרוש התורה לראב""ע",delete,,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141754979,הגהות ופרושים לתלמוד,delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P2888|P31
+Q141755005,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2093|P2888|P31
+Q141755009,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2093|P2888|P31
+Q141755012,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755015,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2093|P2888|P31
+Q141755017,תכלאל,delete,,builder_dropped_it,foreign_manuscript,,P1476|P1680|P2093|P2888|P31
+Q141755018,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755021,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2093|P2888|P31
+Q141755026,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2093|P2888|P31
+Q141755029,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2093|P2888|P31
+Q141755041,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755043,סוד שם המפורש,delete,,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755044,דיואן,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141755046,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755047,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755048,סליחות,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141755049,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755050,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755051,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755054,מעשיות,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141755055,תפלות,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141755056,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755058,דרושים,delete,,builder_dropped_it,not_in_build,,P1476|P2093|P2888|P31
+Q141755060,כנף רננים,review,linked from Q141747622,mentioned_or_held,,,P1476|P2093|P2888|P31
+Q141755061,רפואות,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141755063,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755065,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755066,תורה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2093|P2888|P31
+Q141755068,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755069,תורה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2093|P2888|P31
+Q141755071,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2093|P2888|P31
+Q141755072,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755074,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755075,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2093|P2888|P31
+Q141755076,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2093|P2888|P31
+Q141755077,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2093|P2888|P31
+Q141755078,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755079,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755080,סליחות,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141755081,אשמורות,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141755082,זהר,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2888|P31
+Q141755084,עברונות,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755085,זהר,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2888|P31
+Q141755086,תכלאל,delete,,builder_dropped_it,foreign_manuscript,,P1476|P2093|P2888|P31
+Q141755087,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2093|P2888|P31
+Q141755088,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755089,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2093|P2888|P31
+Q141755090,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755091,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755092,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755093,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755095,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755096,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755097,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755098,פיוטים,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141755099,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755101,דרושים,review,linked from Q141748426; same title as linked work Q141990621,builder_links_it,superseded_by_same_title,,P1476|P1680|P2093|P2888|P31
+Q141755102,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755104,כנפי יונה,review,linked from Q141746849|Q141748086; has P50,mentioned_or_held,,,P1476|P2093|P31|P50|P921
+Q141755105,תכלאל,delete,,builder_dropped_it,foreign_manuscript,,P1476|P2093|P2888|P31
+Q141755106,ערוך,delete,,builder_dropped_it,not_in_build,,P1476|P2093|P2888|P31
+Q141755107,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755108,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755109,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755110,עברונות,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755111,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755112,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755113,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755117,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755120,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755121,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755122,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755124,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755126,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755127,תורה,review,same title as linked work Q34990,builder_dropped_it,superseded_by_same_title,,P1476|P1680|P2093|P2888|P31
+Q141755129,לקוטים,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141755131,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755132,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755134,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755135,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755137,"לוחות מחזורים רפה-רפט ומתחיל לקראת סוף מחזור רפה בשנת ת""י, ונראה שזו שנת ההעתקה, ונוסחי כתובות גטין ושטרות בעברית ובערבית (אותיות עבריות)",review,linked from Q141747199,builder_links_it,own_manuscript_link_missing,,P1476|P31
+Q141755138,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755141,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755143,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755144,אגרון,delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P31
+Q141755145,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755146,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755147,העשר,review,same title as linked work Q141990796,builder_links_it,superseded_by_same_title,,P1476|P1680|P2093|P2888|P31
+Q141755149,אלקוראן,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141755150,אגרת,delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P31
+Q141755151,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755154,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755157,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755158,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755160,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755164,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755167,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755171,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755172,עברונות,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755173,דרשה,delete,,builder_dropped_it,not_in_build,,P1476|P2093|P2888|P31
+Q141755176,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755178,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755181,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755182,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755186,עברונות,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755187,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755188,מהרב פנציירי,delete,,builder_links_it,own_manuscript_link_missing,Y,P1476|P2093|P31
+Q141755190,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755191,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755193,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755197,תכלאל,delete,,builder_dropped_it,foreign_manuscript,,P1476|P2093|P2888|P31
+Q141755199,עברונות,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755200,תורה,delete,,builder_dropped_it,foreign_manuscript,,P1476|P2093|P2888|P31
+Q141755203,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755206,דפתר,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2888|P31
+Q141755207,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755211,ערוך,delete,,builder_dropped_it,not_in_build,,P1476|P2093|P2888|P31
+Q141755213,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755215,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755217,בור סיד,review,linked from Q141746845,mentioned_or_held,,,P136|P1476|P2093|P31|P921
+Q141755221,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755225,תעודות,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755227,פזמונים,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755228,תורה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2093|P2888|P31
+Q141755230,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755232,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755235,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755237,דרשות,review,has P50; same title as linked work Q141952995,builder_dropped_it,superseded_by_same_title,,P1476|P2093|P2888|P31|P50
+Q141755240,סדור,delete,,builder_dropped_it,not_in_build,,P1476|P1680|P2093|P2888|P31
+Q141755241,דרשות,review,has P50; same title as linked work Q141952995,builder_dropped_it,superseded_by_same_title,,P1476|P2093|P2888|P31|P50
+Q141755243,דרשות,review,has P50; same title as linked work Q141952995,builder_dropped_it,superseded_by_same_title,,P1476|P2093|P2888|P31|P50
+Q141755245,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755246,דרשות,review,has P50; same title as linked work Q141952995,builder_dropped_it,superseded_by_same_title,,P1476|P2093|P2888|P31|P50
+Q141755247,דרשות,review,has P50; same title as linked work Q141952995,builder_dropped_it,superseded_by_same_title,,P1476|P2093|P2888|P31|P50
+Q141755248,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755249,כלול,delete,,builder_dropped_it,not_in_build,,P1476|P2093|P2888|P31
+Q141755251,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755253,עברונות,delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P31
+Q141755255,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755256,תכלאל,delete,,builder_dropped_it,foreign_manuscript,,P1476|P2093|P2888|P31
+Q141755257,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755258,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755259,תורה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755261,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755263,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755264,תורה,delete,,builder_dropped_it,not_in_build,,P1476|P2093|P2888|P31
+Q141755265,תורה,delete,,builder_dropped_it,not_in_build,,P1476|P2093|P2888|P31
+Q141755269,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755272,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755329,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755334,"קינה על שריפת אנוסים באנקונה בשנת שט""ז מאת יעקב בן יואב אליה מפאנו (2 הבתים האחרונים ו-7 הראשונים בלבד), קינה על שריפת התלמוד באנקונה בשנת שי""ד מאת שלמה חזן (שלשת הבתים האחרונים עם תרגום לאיטלקית ובתים 8 ו-4 בתרגום האיטלקי בלבד)",review,linked from Q141748150,builder_links_it,own_manuscript_link_missing,,P1476|P31
+Q141755336,"ר' יצחק בר מרדכי קמחי המכונה מאישטרי פיטיט דניאומש זצ""ל",delete,,builder_links_it,own_manuscript_link_missing,Y,P1476|P31
+Q141755338,שירים,delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P31
+Q141755351,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141755361,"שנת הת""ו",delete,,builder_links_it,own_manuscript_link_missing,Y,P1476|P31
+Q141950165,אגרות ביידיש,delete,,builder_dropped_it,foreign_manuscript,,P1476|P2888|P31
+Q141950168,הגדרים,delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P31
+Q141950175,סוד שם המפורש,review,same title as linked work Q141990812,builder_dropped_it,superseded_by_same_title,,P1476|P2888|P31
+Q141950181,תורה (דברים כט:ט-לא:ל),delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141950388,סדור מנהג אפגניסטן,delete,,builder_dropped_it,foreign_manuscript,,P1476|P2888|P31
+Q141950481,יצחק אבוהב,review,linked from Q141746962,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141951707,אוצר כלי חמדה,delete,,builder_dropped_it,foreign_manuscript,,P1476|P1680|P2888|P31
+Q141952968,זמירות ישראל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141952972,ספר השירים,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141952975,תורה (דברים לב:א-לב:נב),delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141952979,תפלות על דרך הקבלה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141989651,תרגום יוני ולטיני לתהלים,delete,,builder_dropped_it,foreign_manuscript,,P1476|P2888|P31
+Q141989907,שמואל הלוי,review,linked from Q141748431,builder_links_it,own_manuscript_link_missing,,P1476|P2888|P31|P921
+Q141990005,מחזור מנהג קרפנטרץ,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
+Q141990010,ספר השמות,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2888|P31
+Q141990032,ספר רזיאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
+Q141990163,אם תשאל על מחזה סודות נבואה או חלום,review,linked from Q141747220,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990168,אנא אני מוליך בושתי וחרפתי,review,linked from Q141747211,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990169,אמרי תבונה,review,linked from Q141747172,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990171,אני אקרא לאל נורא ואיום,review,linked from Q141747936,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990194,אנשי אמונים דרשו היטב,review,linked from Q141175776,builder_links_it,foreign_manuscript,,P1476|P2093|P31
+Q141990196,אצילות הודך על מיחדך,review,linked from Q141362080,builder_links_it,foreign_manuscript,,P1476|P2093|P31
+Q141990197,אפטיר בשיר שפה,review,linked from Q141747934,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990211,"בחינות שיש בהם הפרש באדרא רבא בין א""א לז""א",review,linked from Q141747811,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990221,בית פרעה,review,linked from Q141748081,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990222,בית יוסף,review,linked from Q141746948,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990223,בית שמואל (קטע),review,linked from Q141747934,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990224,בן רחל,review,linked from Q141746902,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990227,בן שמואל,review,linked from Q141746902,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990229,בסוף התרגום הלטיני קולופון שבו מצוין תאריך ההעתקה 15 בנובמבר 1662,delete,,builder_links_it,foreign_manuscript,Y,P1476|P31
+Q141990230,בני יחד יחידתך לצורך,review,linked from Q141748279,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990232,"בער זצ""ל בעל מתנות כהונה",review,has P50,builder_links_it,own_manuscript_link_missing,Y,P1476|P31|P50
+Q141990233,בעל הטורים (לקוטים),review,linked from Q141747248|Q141747249,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990254,גורלות,review,linked from Q141746936|Q141747493,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990256,גלי עמיקתא,review,linked from Q141746927,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990257,גלגולי קצת אנשי דורינו זה,review,linked from Q141747805,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990258,דברי המעתיק על סדר העתקת ההושענות (בערבית),review,linked from Q141746953,builder_links_it,own_manuscript_link_missing,,P1476|P31
+Q141990259,דיאלוג בלשון עברי ממרים עם תינוק,review,linked from Q141747161,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990261,דיני קמעות,review,linked from Q141747173,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990263,דרוש (קטע),review,linked from Q141747008,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990265,דקדוק ארמי בהולנדית,review,linked from Q141747950,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990266,Dialogos Burlescos,delete,,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990267,Entretenimentes Gustosos,delete,,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990269,"Meir Netiv (translated by: Fuller, Nicholas)",delete,,builder_links_it,foreign_manuscript,,P1476|P2093|P31
+Q141990274,דרוש אדם קדמון (קצור),review,linked from Q141746927,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990276,דרושי הקליפות,review,linked from Q141747805,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990277,דרושי מרכבת יחזקאל,review,linked from Q141747805,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990280,אבינו רם מלכנו נעלה חטאנו לפניך חטאים,review,linked from Q141747777,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990281,אברך ואהלל לסיבת כל סיבות,review,linked from Q141175783,builder_links_it,foreign_manuscript,,P1476|P2093|P31
+Q141990286,דרש לסעודת פורים,review,linked from Q141747156,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990294,אגרות אל דוד אופנהים,review,linked from Q141747171,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990296,אגרת,delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P31
+Q141990321,אדון רם שמעה תפלתי וחושה נא לעזרתי,review,linked from Q141748331,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990322,אדני יודע תעלומת לב,review,linked from Q141747214,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990325,אדר יקר אורים גדולים פשטו,review,linked from Q141748165,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990333,אוצר החכמות,review,linked from Q141175810,builder_links_it,foreign_manuscript,,P1476|P2093|P31
+Q141990350,אילן הספירות,review,linked from Q141746981|Q141747774|Q141748426,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990356,אל מול פני אל אראה,review,linked from Q141748138,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990604,דרשה לסיום מסכת,review,linked from Q141747179|Q141747180|Q141747181,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990608,מעשה בראשית (נוסח קצר),review,linked from Q141746882,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990610,מעשה בראשית,review,linked from Q141746882|Q141747073,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990614,מעשה רבי יהושע בן לוי (קטע),review,linked from Q141747254,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990615,מעשה ישו,review,linked from Q141747347,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990617,מפתחות - תוכן העניינים של כל האגרות,review,linked from Q141746930,builder_links_it,own_manuscript_link_missing,,P1476|P31
+Q141990625,"לזכרון אכתוב המעשה העצום ונורא שנעשה בק' המבורג עם כמה""ר אברהם כאשר ראיתיהו רשום בכתב אמת מגיסו כה""ר מרדכי כץ י""ץ",review,linked from Q141747170,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990626,דרשות,delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P31
+Q141990629,סוד שבעה מלכים דמיתו,review,linked from Q141746959|Q141747149,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990630,מפתח לספר מגיד מישרים,delete,,builder_links_it,foreign_manuscript,,P1476|P2093|P31
+Q141990632,מצאתי בכתיבת ההר' מאיר דילויא,review,linked from Q141746929,builder_links_it,own_manuscript_link_missing,,P1476|P31
+Q141990634,סודות,review,linked from Q141748170,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990636,מרוב אח משמע נלאיתי ובאחיו התיכון הייתי,review,linked from Q141747097,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990637,מרקאת,delete,,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990645,סליחות,review,linked from Q141747018,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990658,"חובות הלבבות (קצור: זרח, מנחם בן אהרן אבן)",review,linked from Q141748279,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990664,למען תדע אצילות העשר ספירות,review,linked from Q141746973,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990667,לעצור דם,review,linked from Q141748085,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990675,"משנה תורה (פרשנות: ספר זמנים, הלכות קדוש החודש)",review,linked from Q141746994,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990682,"ההוראות לתפילת שחרית שלפני פסוקי דזמרא; סדר המערכה, סדר קרבן התמיד ופרק איזהו מקומן כבר הועתק לעיל (דף 3ב-4א)",review,linked from Q141746974,builder_links_it,own_manuscript_link_missing,,P1476|P31
+Q141990684,לשבח האיש השלם במיני השלימות,review,linked from Q141748165,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990687,נדע כי כן נגזר במרומים,review,linked from Q141747777,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990688,"חזוק אמונה (בתרגום לספרדית: אטיאש, יצחק)",review,linked from Q141747271,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990692,"חזוק אמונה (הקדמה: מלינובסקי, יוסף בן מרדכי)",review,linked from Q141175804,builder_links_it,foreign_manuscript,,P1476|P2093|P31
+Q141990693,ספר החידות,review,linked from Q141747099,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990696,חשבון האותיות (קטע),review,linked from Q141748092,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990697,"ספר הכוזרי (מפתחות: מודינא, יהודה אריה)",delete,,builder_links_it,foreign_manuscript,,P1476|P2093|P31
+Q141990711,נזר קדש,review,linked from Q141747527,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990713,מבוא שערים (קטע),review,linked from Q141746981,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990715,"נחמת הפילוסופיה (בתרגום: בנבנשתי, שמואל בן שמואל)",review,linked from Q141748075,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990718,"היתר שחיטה ל""אלישע סרוג משנת הת""כ",review,linked from Q141746860,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990725,"טור (יורה דעה: פרשנות: איסרלש, משה בן ישראל)",review,linked from Q141747185,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990726,"טור (חשן משפט) (פרשנות: איסרלש, משה בן ישראל)",review,linked from Q141747186|Q141747783,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990728,"הלכות הרי""ף (נזיקין) (פרשנות: נסים בן ראובן גרונדי)",review,linked from Q141748274,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990732,"הלכות הרי""ף (פרשנות: דילוקיו, שמואל)",review,linked from Q141746960|Q141748275,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990733,"הלכות הרי""ף (קצור: מנחם עזריה בן יצחק ברכיה מפנו)",review,linked from Q141746859,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990737,"טור (פרשנות: בואינו, יצחק בן אברהם)",review,linked from Q141748437,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990739,טור (פרשנות: שלחן מלכים),review,linked from Q141748437,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990744,נייר קטן,review,linked from Q141747805,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990745,נמוקי אליהו בחור על ספר השרשים,review,linked from Q141748321,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990746,"נמוקי יוסף (פרשנות: דילויקיו, שמואל)",review,linked from Q141748274,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990747,נערץ ונורא בחקירה,review,linked from Q141175769,builder_links_it,foreign_manuscript,,P1476|P2093|P31
+Q141990748,נצח סלה ועד יתהדר בפי כל הבריות,review,linked from Q141748429,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990764,נר מצוה,delete,,builder_links_it,foreign_manuscript,,P1476|P2093|P31
+Q141990767,נר לרגלי,delete,,builder_links_it,foreign_manuscript,,P1476|P2093|P31
+Q141990769,יחיד הוא במלכות,review,linked from Q141746950,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990772,סגלה למגפה,review,linked from Q141746950,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990776,"ספר המבחר (פרשנות: תשבי, אליהו בן יהודה)",review,linked from Q141748115,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990777,ספר המרגלית,review,linked from Q141746894|Q141746954|Q141747007,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990779,ירד דודי לגנו לערוגות בשמו,review,linked from Q141747473,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990780,"ספר המרגלית (ויקרא, קטע)",review,linked from Q141748169,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990781,ספר המרגלית (לקוטים),review,linked from Q141747143|Q141747190,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990785,הסכמות שאלוניקי וקונסטנטינופולי,review,linked from Q141747350,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990786,סדר אלף בית על דרך הסוד,review,linked from Q141746989,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990789,מדרש הגדול (בראשית) (פרשנות),review,linked from Q141748176,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990793,ספר הסודות,review,linked from Q141746927,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990795,הערות בהלכה בערבית,delete,,builder_links_it,foreign_manuscript,,P1476|P2093|P31
+Q141990797,הקדמה (נתן העזתי),review,linked from Q141746882,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990801,הקפת המת,review,linked from Q141746944,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990803,הקדמת שירת משה רבנו שתקנו קדמונינו,review,linked from Q141175769,builder_links_it,foreign_manuscript,,P1476|P2093|P31
+Q141990805,כונות הטבילה,review,linked from Q141746993,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990806,השבעות,review,linked from Q141746983,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990807,השמע עם קול אלקים חיים,review,linked from Q141747473,builder_links_it,own_manuscript_link_missing,,P1476|P31
+Q141990808,השם נפשינו,review,linked from Q141747616,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990815,כונות התפלה,review,linked from Q141175785,builder_links_it,foreign_manuscript,,P1476|P2093|P31
+Q141990816,כונות רחיצת המת,review,linked from Q141746944,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990817,כונות לספירת העמר,review,linked from Q141746959|Q141747149,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990818,"ספר יצירה (פרשנות: שער אריה, שמואל בן אלישע)",review,linked from Q141746902,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990820,כונת קריאת שמע,review,linked from Q141746959,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990825,מדרש הגדול (פרשנות),review,linked from Q141747143,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990827,"והחכם ר' יהודה אחי יצ""ו פי",delete,,builder_links_it,own_manuscript_link_missing,Y,P1476|P2093|P31
+Q141990828,זאת הספירה נקראת כתר לפי שהיא מקפת כל הספירות כולן,review,linked from Q141746944,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990831,כללי הדקדוק,review,linked from Q141747145,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990833,כנף רננים (עליו),review,linked from Q141748412,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990835,כנפי יונה (לקוטים),review,linked from Q141746892,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990837,זהר (אדרא רבא) פרשנות,review,linked from Q141747811,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990838,"זהר (אדרא רבא) פרשנות: צמח, יעקב בן חיים",review,linked from Q141175798|Q141747900,builder_links_it,own_manuscript_link_missing,,P1476|P1680|P2093|P31
+Q141990839,ספר מריאני,delete,,mentioned_or_held,,,P1476|P31
+Q141990841,ספר סגלות,review,linked from Q141748170,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990842,"זהר (מפתחות: צרפתי, יוסף בן אהרן)",review,linked from Q141746908,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990844,"זהר (מפתח: גלנטי, משה בן מרדכי)",review,linked from Q141747017,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990847,"זהר (ספר בראשית) פרשנות: לואנץ, אליהו בן משה",review,linked from Q141746951,builder_links_it,own_manuscript_link_missing,,P1476|P1680|P2093|P31
+Q141990850,ספר רעמים,review,linked from Q141748085,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990852,"זהר (ספר שמות) פרשנות: גלנטי, אברהם",review,linked from Q141747267,builder_links_it,own_manuscript_link_missing,,P1476|P1680|P2093|P31
+Q141990853,"זהר (ספר בראשית) פרשנות: מרג'י, יעקב מטאטואן",review,linked from Q141747806,builder_links_it,own_manuscript_link_missing,,P1476|P1680|P2093|P31
+Q141990855,"זהר (ספרא דצניעותא) (פרשנות: לוריא, יצחק, האר""י)",review,linked from Q141747695,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990856,"כרוניקה על גזירות תתנ""ו (קצור)",delete,,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990857,זהר (פרשנות),review,linked from Q141746990|Q141747900|Q141748058,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990858,זהר (ספרא דצניעותא) (פרשנות),review,linked from Q141747900|Q141748058,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990859,כשעלה במרום יתברך שמו,review,linked from Q141748086,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990860,"זהר (פרשנות: ויטל, חיים בן יוסף)",review,linked from Q141746997,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990862,"זהר (פרשנות: לואנץ, אליהו בן משה)",review,linked from Q141746985,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990863,כתית למאור,review,linked from Q141746994,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990865,"זהר (פרשנות: איסרלש, משה בן ישראל)",review,linked from Q141746985,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990867,"זהר (פרשנות: צמח, יעקב בן חיים)",review,linked from Q141748278,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990870,"זהר (תקונים) (פרשנות: לואנץ, אליהו בן משה)",review,linked from Q141746986|Q141747002,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990875,"זמירות שבת להאר""י (פרשנות: סרוג, ישראל)",review,linked from Q141747009,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990951,"כתר מלכות לר""ש בן גבירול",delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P31
+Q141990959,מדרש רבה (פרשנות: יששכר בר בן נפתלי הכהן),review,linked from Q141748334,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990960,לוח הטעיות,review,linked from Q141747238,builder_links_it,own_manuscript_link_missing,,P1476|P31
+Q141990966,לוח לקביעת שנים פשוטות ומעוברות,review,linked from Q141747936,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990976,סדר קציצת הצפרנים,review,linked from Q141746989,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990983,סדר תפלת הדרך,review,linked from Q141747290|Q141747815,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141990985,סדר תקיעת שופר על דרך הקבלה,review,linked from Q141175785,builder_links_it,foreign_manuscript,,P1476|P2093|P31
+Q141990987,סוד ברכת הלבנה,review,linked from Q141746978,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991240,Index,delete,,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991618,מאיר נתיב,review,linked from Q141175805,builder_links_it,foreign_manuscript,,P1476|P2093|P31
+Q141991644,יראת שמים,review,linked from Q142031659,mentioned_or_held,,,P1476|P2093|P31
+Q141991808,"עיון הכוכבים המשרתים (בתרגום: מזרחי, אפרים)",review,linked from Q141747154,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991809,"עין יעקב (פרשנות: ריאיטי, אליעזר בן יצחק)",review,linked from Q141748158,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991811,"עיון הכוכבים המשרתים (פרשנות: דלקרוט, מתתיה)",review,linked from Q141747154,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991812,עין יעקב (מפתחות),review,linked from Q141175790|Q141747358,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991818,ענין שיחת העופות,review,linked from Q141748092,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991821,עמק המלך,review,linked from Q141746944,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991822,ענין תקון חצות,review,linked from Q141747149,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991823,"עניני הגלגולים אשר קבל הרמ""ע מפאנו מהר""ר ישראל סרוק",review,linked from Q141748092,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991837,"מכילתא (פרשנות: אוחנה, סולימן)",review,linked from Q141747434,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991840,מלואי שמות ה,review,linked from Q141746942,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991843,ערמת חטים,delete,,mentioned_or_held,,,P1476|P31
+Q141991844,ערך משה,delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P31
+Q141991845,עשר ספירות (פרשנות: יעקב בן רפאל הלוי),review,linked from Q141746973,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991847,עשר ספירות (פרשנות),review,linked from Q141746943|Q141746944|Q141747073,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991848,פזמון בערבית,review,linked from Q141748157,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991850,מלך שוכן השחקים הצילנו מחדק,review,linked from Q141747473,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991851,מלך כל הארץ הכל יוצר,review,linked from Q141747952,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991870,"מספר המתרגם על תלאותיו הקשות החל בעת גזירות קנ""א בעיר מגוריו ברצלונה וכלה בגזירות השמד של הכומר ויסינטי פרר VICENTE FERRER בשנת 1411-1412",review,linked from Q141748075,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991926,שער המצוות,review,linked from Q141175738,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991927,שער הנבואה ורוח הקדש והיחודים,review,linked from Q141175738,builder_links_it,foreign_manuscript,,P1476|P2093|P31
+Q141991929,פיוטים (קטע),review,linked from Q141747063,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991930,פיוטים לשלש רגלים,review,linked from Q141748138,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991934,קודם שיתפלל האדם בשחרית צריך לקבל עליו מצות עשה,review,linked from Q141747610,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991937,קול בוכים,review,linked from Q141747319,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991938,קול אומר קרא בגרון על מות המלכה,review,linked from Q141747952,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991947,"פרדס רמונים (קצור: קורדובירו, משה)",review,linked from Q141746901,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991950,קולותינו שועתנו צור ישענו האזינה,review,linked from Q141747097,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991952,קול ששון,review,linked from Q141747266,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991955,שער השמים,review,linked from Q141747774,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991957,קטרת,review,linked from Q141747466,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991962,פרוש הזהר (ספרא דצניעותא),review,linked from Q141747695,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991972,פרוש הזהר (פרשת נח),review,linked from Q141747222,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991974,פרוש המשנה לעובדיה מברטנורא (הקדמה לסדר טהרות),review,linked from Q141748331,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991975,קמיע לכיבוי האש,review,linked from Q141746981,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991976,קמיעות,review,linked from Q141746983,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991977,פרוש המסרת,review,linked from Q141175735,builder_links_it,foreign_manuscript,,P1476|P2093|P31
+Q141991981,תולדות אדם,review,linked from Q141747805,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991982,קץ הפלאות,review,linked from Q141175804,builder_links_it,foreign_manuscript,,P1476|P31
+Q141991983,"קצור דיני האר""י",review,linked from Q141746966,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991995,רוח האדון אל ביתי כי יבוא לעשות חבולתו,review,linked from Q141747354,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141991996,"ראשית חכמה (קצור: וידש, אליהו בן משה די)",review,linked from Q141175743|Q141748406,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992005,"פרוש התורה לרש""י (פרשנות: שפירא, נתן, מיוחס לו)",review,linked from Q141747641,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992010,"תפוחי זהב (בתרגום לאיטלקית: סליטי, בואנה וינטורה)",review,linked from Q141748438,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992011,תפלה בלשון אבינו מלכנו,review,linked from Q141747777,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992012,תפלה לליל החבור,review,linked from Q141746993,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992013,תפלה קודם הלמוד,review,linked from Q141746983,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992021,"פרוש מהלך האותיות (פרשנות: טמרליש, יעקב)",review,linked from Q141747222,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992022,"פרוש משנה תורה (ספר זרעים, עבודה וקרבנות) בערבית",review,linked from Q141748188,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992023,פרוש מדרש הגדול (בראשית),review,linked from Q141748176,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992025,"שאלות ותשובות הרמב""ם",review,linked from Q141175902,builder_links_it,foreign_manuscript,,P1476|P2093|P31
+Q141992027,"פרוש משנה תורה (ספר קדושה, הלכות שחיטה)",review,linked from Q141748168,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992028,פרוש משנה תורה (ספר מדע-זמנים),review,linked from Q141175885,builder_links_it,foreign_manuscript,,P1476|P2093|P31
+Q141992031,שושן סודות (לקוטים),review,linked from Q141746973,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992032,שובו נא שובו אחים,review,linked from Q141748437,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992037,שיר דעתיקא דעתיקין,review,linked from Q141746950,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992038,שיר לכבוד ספר הבדלות,review,linked from Q141747525,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992041,פרוש עיון הכוכבים המשרתים לגיאורג פורבך,review,linked from Q141747154,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992042,פרוש ספר יצירה (משנה ראשונה),review,linked from Q141746989,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992047,פרוש עין יעקב,review,linked from Q141747644|Q141747645,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992048,פרוש עשר ספירות,review,linked from Q141746943|Q141746973,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992049,שלחן ערוך (ארח חיים) (פרשנות),review,linked from Q141175891,builder_links_it,foreign_manuscript,,P1476|P2093|P31
+Q141992050,"שלחן ערוך (ארח חיים) (פרשנות: צמח, יעקב בן חיים)",review,linked from Q141746993,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992051,"שלחן ערוך (ארח חיים) (פרשנות: איסרליש, משה בן ישראל)",review,linked from Q141747620,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992052,"שלחן ערוך (ארח חיים, יורה דעה) (פרשנות: בואינו, יצחק בן אברהם)",review,linked from Q141746966,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992064,"שלחן ערוך (יורה דעה) (פרשנות: רבקש, משה בן צבי נפתלי)",review,linked from Q141748162,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992068,תקון,review,linked from Q141746993,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992073,תקוני עוונות,review,linked from Q141175738,builder_links_it,foreign_manuscript,,P1476|P2093|P31
+Q141992117,פרקי משה (בתרגום: זרחיה בן יצחק בן שאלתיאל),review,linked from Q141746963,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992120,"תרגום ערבי לתורה (דברים, קטעים)",review,linked from Q141747486,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992121,פרקי משה (בתרגום: נתן המאתי),review,linked from Q141747151,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992123,"שלחן ערוך (פרשנות) (איסרלש, משה בן ישראל)",review,linked from Q141747638,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992125,"שלשה עשר עקרים (פרשנות: ליטמריץ, בנימין וולף בן יצחק)",review,linked from Q141747785,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992131,שמושי שמות ה,review,linked from Q141746983,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992137,צורת המנורה,review,linked from Q141746959|Q141747149,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992138,שמן,review,linked from Q141747466,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992139,צירופי אותיות למלת בראשית ולאותיות שם ה,review,linked from Q141746927,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992142,תרגמאן צחאח,delete,,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992143,תשובות לנוצרים,review,linked from Q141747625,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q141992151,שעור קומה,review,linked from Q141748086,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P31
+Q142031617,אגרת הוכוח לאליהו ירושלמי,delete,,manuscript_not_in_build,not_in_build,,P1476|P31
+Q142031664,כתובה לשבועות לר' ישראל נג'רה,delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P31
+Q142031692,ספר רכב אלהים,delete,,manuscript_not_in_build,not_in_build,,P1476|P31
+Q142031693,ספר קינת סתרים,delete,,manuscript_not_in_build,not_in_build,,P1476|P31
+Q142031708,מעבר יבק,delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P31

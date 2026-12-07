@@ -1,0 +1,1623 @@
+{
+ "items": [
+  {
+   "qid": "Q141175512",
+   "label": "פסק דין : פסק דין מרבני קושטא ר' שמעון ן' חביב ור' משה בנבנשת, להתרת עגונה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141175519",
+   "label": "תחלת דבר : חבור בחכמת ההגיון",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141175522",
+   "label": "ספר המבחר : פרוש התורה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141175544",
+   "label": "דרשות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141362087",
+   "label": "גורלות החול",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141362088",
+   "label": "כתב סמיכה לרבנות לר' יהודה בריאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141362089",
+   "label": "מגלת אסתר",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141362091",
+   "label": "מחזור מנהג קרפנטרץ (לשלאה) לראש השנה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141362092",
+   "label": "מלות חבור",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141362093",
+   "label": "אוצר כלי חמדה : יבואו בו הרבה ... רפואות ... תפלות על דרך הקבלה המעשית",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141362099",
+   "label": "סדור מנהג קרפנטרץ לראש השנה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141362100",
+   "label": "סדור מנהג קרפנטרץ (לשלאה) לראש השנה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141362101",
+   "label": "ספר החרוזים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141362103",
+   "label": "עשרת הדברות וקטע מקריאת שמע",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141362104",
+   "label": "פנקס חשבונות של סוחר היושב במנטובה בשנים שע\"ח-ש\"פ",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141362106",
+   "label": "פרוש התורה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141362109",
+   "label": "פרקי רבי אליעזר",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141362110",
+   "label": "קונטרס בית כנסת בקהילת קנדיאה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141362111",
+   "label": "שיר היחוד",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141362112",
+   "label": "תורה שומרונית (שמות)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141362120",
+   "label": "תוצאות חיים : קצור ספר ראשית חכמה להנ\"ל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141385038",
+   "label": "פרוש עשרת הדברות : בארמית-חדשה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141385039",
+   "label": "תקון חצות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141385079",
+   "label": "ויכוח לשחרית צ\"כ קודם ברכי נפשי חברו האלוף כמה\"ר אברהם פרווינצאלי ממנטובה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748515",
+   "label": "זהר בתרגום עברי",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748516",
+   "label": "זהר חדש (מדרש שיר השירים)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748517",
+   "label": "זהר (ספר בראשית)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748518",
+   "label": "זכרון תרועה מקרא קדש",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748519",
+   "label": "חדושי תורה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748520",
+   "label": "חדושים על הטור (חשן משפט)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748521",
+   "label": "חדושין",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748523",
+   "label": "חרם של ק\"ק בני רומה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748524",
+   "label": "חשבונות צדקה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748526",
+   "label": "טיסניצו",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748527",
+   "label": "טקסט מסיונרי בשפות שונות אירופיות ומזרחיות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748528",
+   "label": "אגרת שד\"ר לר' חיא גבריאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748531",
+   "label": "יוצרות מנהג אשכנז המערבי (וורמיזא)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748537",
+   "label": "כבוד אלהים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748539",
+   "label": "כיתאב אלפרח",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748540",
+   "label": "כללי ההוראה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748542",
+   "label": "כתב רשות לשדך אשה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748543",
+   "label": "כתובים (תהלים)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748686",
+   "label": "הסכמות ותקנות קהילת ליוורנו משנת 1677",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748687",
+   "label": "קונטרס פסקים על ענין אבהות של הבא על פנויה ונתעברה ממנו באמשטרדם מאת רבני ויניציאה ליוורנו ואמשטרדם בשנת ת\"ם (1680)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748693",
+   "label": "אילן אדם קדמון",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748694",
+   "label": "מדרש על פרשת ויחי",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748695",
+   "label": "מדרשים נלקטים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748697",
+   "label": "מוראנו",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748698",
+   "label": "מזכה הרבים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748700",
+   "label": "אישור שניתן לקונה מקום ישיבה בבית כנסת באמשטרדם",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748701",
+   "label": "מחזור מנהג אפ\"ם",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748702",
+   "label": "מחזור מנהג אשכנז",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748703",
+   "label": "מחזור מנהג אשכנז לכל השנה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748704",
+   "label": "מחזור מנהג אשכנז לראש השנה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748705",
+   "label": "מחזור מנהג ספרד לימים נוראים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748707",
+   "label": "אישור שניתנן לקונה מקום ישיבה בבית כנסת באמשטרדם",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748708",
+   "label": "מחזור מנהג צפון אפריקה לימים נוראים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748710",
+   "label": "מחזור מנהג קרפנטרץ (אויניון) להושענא רבה, לשמיני עצרת ולשמחת תורה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748711",
+   "label": "מחזור מנהג קרפנטרץ (אויניון) לסוכות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748712",
+   "label": "מחזור מנהג קרפנטרץ (אויניון) לשלש רגלים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748714",
+   "label": "מחזור מנהג קרפנטרץ לראש השנה ולערב יום כפור",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748715",
+   "label": "מחזור מנהג קרפנטרץ (לשלאה) ליום כפור",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748716",
+   "label": "מחזור מנהג קרפנטרץ (לשלאה) לימים נוראים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748717",
+   "label": "מחזור מנהג קרפנטרץ לשלש רגלים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748718",
+   "label": "מחזור מנהג קרפנטרץ (קאווליון) לראש השנה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748719",
+   "label": "מחזור מנהג רומה לימים נוראים ולסוכות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748721",
+   "label": "מלון עברי-לטיני",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748722",
+   "label": "מנחת כהן",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748726",
+   "label": "מעשים מתוך התלמוד והמדרשים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748733",
+   "label": "משנה (לקוטים)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748735",
+   "label": "נביאים וכתובים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748736",
+   "label": "נביאים וכתובים (מלכים ודברי הימים, לקוטים)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748738",
+   "label": "סגלות, רפואות, קמעות ורעמים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748739",
+   "label": "סדור מנהג אשכנז המזרחי לכל השנה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748740",
+   "label": "סדור מנהג אשכנז המערבי לכל השנה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748741",
+   "label": "סדור מנהג ספרד",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748742",
+   "label": "סדור מנהג קרפנטרץ ליום כפור",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748743",
+   "label": "סדור מנהג קרפנטרץ לשלש רגלים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748744",
+   "label": "סדור מנהג רומה לכל השנה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748746",
+   "label": "סדר ארבע צומות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748748",
+   "label": "סדר ברית מילה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748749",
+   "label": "סדר ברית מילה כמנהג קהלת קוני",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748750",
+   "label": "סדר הכנסת ספר תורה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748751",
+   "label": "בוצינא קדישא",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748756",
+   "label": "סדר מארבעה צומות מנהג קרפנטראץ",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748760",
+   "label": "סדר שומר לבוקר",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748761",
+   "label": "סדר של פסח",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748762",
+   "label": "סימני השלחן ערוך (חשן משפט)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748777",
+   "label": "ספרים חיצוניים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748924",
+   "label": "פנקס בית דין קהיר בשנת תמ\"ג",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748925",
+   "label": "פנקס חברה קדישא בויניציאה לשנת ת\"ז (קטע)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748927",
+   "label": "פנקס קהילת וירונה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748929",
+   "label": "פרוש",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141749416",
+   "label": "פרוש המלים הזרות שבתנ\"ך באיטלקית",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141749498",
+   "label": "פרוש התורה (בראשית-שמות)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141749499",
+   "label": "פרוש התורה על דרך הקבלה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141749500",
+   "label": "פרוש התורה (שמות, בשלח-יתרו)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141749717",
+   "label": "פרוש שיר השירים על דרך הקבלה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141749720",
+   "label": "פרוש תפלת שמונה עשרה על דרך קבלת האר\"י",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141749982",
+   "label": "פרוש משנה תורה (ספר קדושה, הלכות מאכלות אסורות והלכות שחיטה)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141750036",
+   "label": "ציון בעלות על כתב יד",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141750404",
+   "label": "קאסלי",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141750409",
+   "label": "קונטרס בית כנסת בקהילת ויניציאה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141750508",
+   "label": "קונטרס בית כנסת בקהילת קלין",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141750511",
+   "label": "קצת יוסף",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141750514",
+   "label": "רוח חן",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141750681",
+   "label": "שירות ותושבחות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141750721",
+   "label": "שפת הים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141750756",
+   "label": "ברית חדשה (לקוטים)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141750758",
+   "label": "תורה (דברים לג:א-לד:יב)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141750810",
+   "label": "תיקון חצות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141750822",
+   "label": "תכלאל (בלתי שלם)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141750825",
+   "label": "בריתא דמלאכת המשכן (קטע)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141750850",
+   "label": "תעודה המאשרת כי אמו יהודיה ואביו נוצרי",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141750854",
+   "label": "תעודה מהאינקויזיציה הספרדית",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754577",
+   "label": "בר שניא",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754579",
+   "label": "תפלות לנשים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754581",
+   "label": "תפלות מנהג קראים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754583",
+   "label": "שלחן ערוך",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754585",
+   "label": "תפלות מנהג תימן",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754589",
+   "label": "תקון שטרות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754590",
+   "label": "תפלות נוצריות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754599",
+   "label": "תלמוד בבלי סדר מועד (ראש השנה)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754602",
+   "label": "תעודה בהולנדית",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754608",
+   "label": "אגרת אל שבתי צבי",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754614",
+   "label": "תקנות מגורשי קשטיליה בפאס מן המאות ט\"ו-י\"ז",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754615",
+   "label": "ברית חדשה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754616",
+   "label": "המלצה לתלמיד חכם עני",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754620",
+   "label": "הפטרות ומגלות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754625",
+   "label": "עזר האמונה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754627",
+   "label": "הפטרות לכל השנה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754641",
+   "label": "תרגום שני לאסתר",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754651",
+   "label": "תורה (לקוטים)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754686",
+   "label": "תפלת חולים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754688",
+   "label": "גורל החול",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754696",
+   "label": "אגדתא דפסחא",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754697",
+   "label": "גורלות אחיתופל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754703",
+   "label": "דוגמאות כתב בשפות שונות על דף שלם",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754712",
+   "label": "דיואן (קטע)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754728",
+   "label": "ברכה ערוכה על כל קהלות הקדש",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754915",
+   "label": "דרוש השתלשלות העולמות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754919",
+   "label": "דרך חיים (שמות, אסתר)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754924",
+   "label": "דרכי התשובה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754933",
+   "label": "אגרות ביידיש ובעברית",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754950",
+   "label": "הגהות, הערות ובאורים למכילתא",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754956",
+   "label": "פרוש כתובים ליפת בן עלי (תהלים, ספר ב)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754966",
+   "label": "פרוש כתובים ליפת בן עלי (שיר השירים)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754979",
+   "label": "הגהות ופרושים לתלמוד",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755005",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755009",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755012",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755015",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755017",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755018",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755021",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755026",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755029",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755041",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755044",
+   "label": "דיואן",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755046",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755047",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755048",
+   "label": "סליחות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755049",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755050",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755051",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755054",
+   "label": "מעשיות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755055",
+   "label": "תפלות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755056",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755058",
+   "label": "דרושים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755061",
+   "label": "רפואות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755063",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755065",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755066",
+   "label": "תורה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755068",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755069",
+   "label": "תורה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755071",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755072",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755074",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755075",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755076",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755077",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755078",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755079",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755080",
+   "label": "סליחות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755081",
+   "label": "אשמורות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755082",
+   "label": "זהר",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755084",
+   "label": "עברונות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755085",
+   "label": "זהר",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755086",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755087",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755088",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755089",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755090",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755091",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755092",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755093",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755095",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755096",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755097",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755098",
+   "label": "פיוטים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755099",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755102",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755105",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755106",
+   "label": "ערוך",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755107",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755108",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755109",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755110",
+   "label": "עברונות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755111",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755112",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755113",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755117",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755120",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755121",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755122",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755124",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755126",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755129",
+   "label": "לקוטים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755131",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755132",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755134",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755135",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755138",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755141",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755143",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755144",
+   "label": "אגרון",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755145",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755146",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755149",
+   "label": "אלקוראן",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755150",
+   "label": "אגרת",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755151",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755154",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755157",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755158",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755160",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755164",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755167",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755171",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755172",
+   "label": "עברונות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755173",
+   "label": "דרשה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755176",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755178",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755181",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755182",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755186",
+   "label": "עברונות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755187",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755188",
+   "label": "מהרב פנציירי",
+   "group": "not_a_work"
+  },
+  {
+   "qid": "Q141755190",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755191",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755193",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755197",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755199",
+   "label": "עברונות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755200",
+   "label": "תורה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755203",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755206",
+   "label": "דפתר",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755207",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755211",
+   "label": "ערוך",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755213",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755215",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755221",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755225",
+   "label": "תעודות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755227",
+   "label": "פזמונים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755228",
+   "label": "תורה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755230",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755232",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755235",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755240",
+   "label": "סדור",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755245",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755248",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755249",
+   "label": "כלול",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755251",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755253",
+   "label": "עברונות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755255",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755256",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755257",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755258",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755259",
+   "label": "תורה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755261",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755263",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755264",
+   "label": "תורה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755265",
+   "label": "תורה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755269",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755272",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755329",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755336",
+   "label": "ר' יצחק בר מרדכי קמחי המכונה מאישטרי פיטיט דניאומש זצ\"ל",
+   "group": "not_a_work"
+  },
+  {
+   "qid": "Q141755338",
+   "label": "שירים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755351",
+   "label": "תכלאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755361",
+   "label": "שנת הת\"ו",
+   "group": "not_a_work"
+  },
+  {
+   "qid": "Q141950165",
+   "label": "אגרות ביידיש",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141950168",
+   "label": "הגדרים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141950181",
+   "label": "תורה (דברים כט:ט-לא:ל)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141950388",
+   "label": "סדור מנהג אפגניסטן",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141951707",
+   "label": "אוצר כלי חמדה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141952968",
+   "label": "זמירות ישראל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141952972",
+   "label": "ספר השירים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141952975",
+   "label": "תורה (דברים לב:א-לב:נב)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141952979",
+   "label": "תפלות על דרך הקבלה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141989651",
+   "label": "תרגום יוני ולטיני לתהלים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141990005",
+   "label": "מחזור מנהג קרפנטרץ",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141990010",
+   "label": "ספר השמות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141990032",
+   "label": "ספר רזיאל",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141990229",
+   "label": "בסוף התרגום הלטיני קולופון שבו מצוין תאריך ההעתקה 15 בנובמבר 1662",
+   "group": "not_a_work"
+  },
+  {
+   "qid": "Q141990269",
+   "label": "Meir Netiv (translated by: Fuller, Nicholas)",
+   "group": "manuscript_of_another_account"
+  },
+  {
+   "qid": "Q141990296",
+   "label": "אגרת",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141990626",
+   "label": "דרשות",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141990630",
+   "label": "מפתח לספר מגיד מישרים",
+   "group": "manuscript_of_another_account"
+  },
+  {
+   "qid": "Q141990697",
+   "label": "ספר הכוזרי (מפתחות: מודינא, יהודה אריה)",
+   "group": "manuscript_of_another_account"
+  },
+  {
+   "qid": "Q141990764",
+   "label": "נר מצוה",
+   "group": "manuscript_of_another_account"
+  },
+  {
+   "qid": "Q141990767",
+   "label": "נר לרגלי",
+   "group": "manuscript_of_another_account"
+  },
+  {
+   "qid": "Q141990795",
+   "label": "הערות בהלכה בערבית",
+   "group": "manuscript_of_another_account"
+  },
+  {
+   "qid": "Q141990827",
+   "label": "והחכם ר' יהודה אחי יצ\"ו פי",
+   "group": "not_a_work"
+  },
+  {
+   "qid": "Q141990839",
+   "label": "ספר מריאני",
+   "group": "mentioned_only"
+  },
+  {
+   "qid": "Q141990951",
+   "label": "כתר מלכות לר\"ש בן גבירול",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141991843",
+   "label": "ערמת חטים",
+   "group": "mentioned_only"
+  },
+  {
+   "qid": "Q141991844",
+   "label": "ערך משה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q142031617",
+   "label": "אגרת הוכוח לאליהו ירושלמי",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q142031664",
+   "label": "כתובה לשבועות לר' ישראל נג'רה",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q142031692",
+   "label": "ספר רכב אלהים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q142031693",
+   "label": "ספר קינת סתרים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q142031708",
+   "label": "מעבר יבק",
+   "group": "no_longer_linked"
+  }
+ ],
+ "kept_for_linking": [
+  "Q141748776",
+  "Q141748923",
+  "Q141748937",
+  "Q141749626",
+  "Q141750629",
+  "Q141750709",
+  "Q141754576",
+  "Q141754668",
+  "Q141754719",
+  "Q141754974",
+  "Q141755043",
+  "Q141990266",
+  "Q141990267",
+  "Q141990637",
+  "Q141990856",
+  "Q141991240",
+  "Q141992142"
+ ]
+}
