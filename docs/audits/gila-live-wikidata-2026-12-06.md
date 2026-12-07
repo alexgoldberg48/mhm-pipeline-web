@@ -208,3 +208,13 @@ The first two runs were rejected before the edit applied, because Wikidata repor
 - Q141747170: the duplicate link `$78E8C0DF…` to Q142031614 was removed, [revision 2578793901](https://www.wikidata.org/w/index.php?title=Q141747170&diff=2578793901&oldid=2578597709). The link with P1480 and P1932 stays.
 
 Both receipts are `verified` ([link_removal_receipts_1.jsonl](gila-live-wikidata-2026-12-06/link_removal_receipts_1.jsonl)). An independent read shows the project account as editor, the planned parent revision, exactly the planned claim gone and every other claim unchanged.
+
+## Removal of wrong work links: the other eight items (7 December)
+
+On the user's decision, the other eight removals also used the one-time maxlag of 1000, because the Query Service lag stayed above 850 seconds. The removed links: Q141747158 → Q131068, Q141747352 → Q141990839, Q141747237 → Q141991644, Q141175900 → Q141991843, Q141748098 → Q141991843, Q141747257 → Q141755104, Q141362082 → Q141755060 and Q141175745 → Q141755217.
+
+All eight receipts are `verified` ([link_removal_receipts_2.jsonl](gila-live-wikidata-2026-12-06/link_removal_receipts_2.jsonl)). An independent read of each revision pair shows the project account as editor, the planned parent revision, exactly the planned claim gone and every other claim unchanged: 8 of 8.
+
+A Query Service search directly after the edits still showed the nine links, because the Query Service was about 14 minutes behind. The Action API is the source for the result. Repeat the search after the lag ends.
+
+Some target works now have no backlink, for example Q141755217 (`בור סיד`). They go to the list for the second deletion request (works).
