@@ -270,6 +270,17 @@ Audit `4fc08f9d` (commit `9d36bbe8`, 7 December) after the fix:
   - Fix (`cb68c647`): no other linked work can have the source title or the item title. Other works can stay on the manuscript.
 
 Audit `409a6d50` (commit `cb68c647`): verified claims 12,224, request 5 914 / 1,574, verified NLI authority links 909. The 2 Hanin cases are verified. One new case appeared: Q141747654 (`מנחם עזריה`, MARC 100). This manuscript has two live links to the same work Q141754946, which differ only in the P1932 name (`מאמר שבתות ה` and `מאמר שבתות ה'`). The first fix required exactly one link, which was too strict. The correction: each link to the reviewed work must be source-bound, as in the old guard. Two links to the same work are not ambiguous. The double link itself is a separate cleanup item.
+
+Audit `0d9e50ce` (commit `95f59416`, 7 December 18:24 UTC): Q141747654 is verified again. Request 5 has the same counts as on 6 December:
+
+| Count | `b8b5a998` (6 Dec) | `e1baac7d` | `0d9e50ce` |
+| --- | ---: | ---: | ---: |
+| Verified claims (all requests) | 12,192 | 12,201 | 12,225 |
+| Request 5 verified / manual review | 915 / 1,573 | 891 / 1,597 | 915 / 1,573 |
+| Person roles verified | 1,145 | 1,143 | 1,145 |
+| Verified NLI authority links | 910 | 886 | 910 |
+
+Open: verified repair receipts went from 129 (`4fc08f9d`) to 123 (`409a6d50`), and request 9 not-checked passages went from 20,328 to 20,334. The code changes of this section do not touch receipts or passages. Check which 6 receipts changed.
 - Repair receipts: 129 verified (6 December: 169). The new links changed manuscripts that have older Gila receipts, so those receipts are now historical.
 - The 468 repeated reference blocks did not change.
 
@@ -305,7 +316,7 @@ The request now has **333 work items**: 318 that no manuscript links, 6 of manus
 
 ## Handoff: open steps (7 December)
 
-State: all Wikidata writes of 6–7 December are verified and recorded above. Heroku v938 and Modal `mhm-jobs` run commit `8d35c47a` (W-408, W-409). Later commits are documentation only. Nothing is pushed to GitHub.
+State: all Wikidata writes of 6–7 December are verified and recorded above. Heroku and Modal `mhm-jobs` run commit `95f59416` (W-408, W-409, the BIBFRAME and reviewed-title fixes). Later commits are documentation only. Nothing is pushed to GitHub.
 
 Waiting for the user or the reviewer:
 
@@ -315,7 +326,7 @@ Waiting for the user or the reviewer:
 
 Work, each with a plan and one item first:
 
-4. ~~Request 5: check the 24 former owners.~~ Done: the cause is the NLI BIBFRAME format change, see "Request 5: the real cause". Deploy the fix and run the audit again.
+4. ~~Request 5: check the 24 former owners.~~ Done: the cause is the NLI BIBFRAME format change and the reviewed-title guard, see "Request 5: the real cause". Fixed and deployed (`95f59416`); audit `0d9e50ce` has the counts of 6 December. New small items: the double P1574 link on Q141747654, and the 6 repair receipts that changed between `4fc08f9d` and `409a6d50`.
 5. The 468 repeated reference blocks on 15 manuscripts (W-323 path).
 6. Wrong author strings: 55 work items with a P2093 that the build does not give. Q141990625, Q141990649 and Q141990798 are certainly wrong (record-author fallback, W-300).
 7. Small checks: repeat the Query Service search for `(מוזכר)` links after the lag ends; the 81 build links without one QID.
