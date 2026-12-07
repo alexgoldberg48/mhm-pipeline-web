@@ -1,0 +1,162 @@
+[
+ {
+  "qid": "Q141175801",
+  "kind": "mentioned",
+  "lastrevid": 2574420994,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141175801$181AE7E0-6189-4EBD-886E-A2095C66F924",
+    "value": "Q205388",
+    "kind": "mentioned"
+   }
+  ],
+  "summary": "Remove a link to a work that the NLI catalogue record only mentions (MHM Pipeline audit 2026-12-07)",
+  "summary_marker": "Remove a link to a work that the NLI catalogue record only mentions"
+ },
+ {
+  "qid": "Q141747158",
+  "kind": "mentioned",
+  "lastrevid": 2575763212,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747158$3A6A3687-CEC8-45BD-9B9B-63082184EF32",
+    "value": "Q131068",
+    "kind": "mentioned"
+   }
+  ],
+  "summary": "Remove a link to a work that the NLI catalogue record only mentions (MHM Pipeline audit 2026-12-07)",
+  "summary_marker": "Remove a link to a work that the NLI catalogue record only mentions"
+ },
+ {
+  "qid": "Q141747352",
+  "kind": "mentioned",
+  "lastrevid": 2572004048,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747352$169DA358-DC1A-47F9-A48B-2CB16470F06E",
+    "value": "Q141990839",
+    "kind": "mentioned"
+   }
+  ],
+  "summary": "Remove a link to a work that the NLI catalogue record only mentions (MHM Pipeline audit 2026-12-07)",
+  "summary_marker": "Remove a link to a work that the NLI catalogue record only mentions"
+ },
+ {
+  "qid": "Q141747237",
+  "kind": "mentioned",
+  "lastrevid": 2577862150,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747237$BB1364F7-6AFF-4387-9305-91436CAB32DB",
+    "value": "Q141991644",
+    "kind": "mentioned"
+   }
+  ],
+  "summary": "Remove a link to a work that the NLI catalogue record only mentions (MHM Pipeline audit 2026-12-07)",
+  "summary_marker": "Remove a link to a work that the NLI catalogue record only mentions"
+ },
+ {
+  "qid": "Q141175900",
+  "kind": "mentioned",
+  "lastrevid": 2578175147,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141175900$97902C79-E48E-4A54-A82A-993862CAFCDB",
+    "value": "Q141991843",
+    "kind": "mentioned"
+   }
+  ],
+  "summary": "Remove a link to a work that the NLI catalogue record only mentions (MHM Pipeline audit 2026-12-07)",
+  "summary_marker": "Remove a link to a work that the NLI catalogue record only mentions"
+ },
+ {
+  "qid": "Q141748098",
+  "kind": "mentioned",
+  "lastrevid": 2574406968,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748098$530E68F3-E764-4848-A65C-D8A1BB4F4B7A",
+    "value": "Q141991843",
+    "kind": "mentioned"
+   }
+  ],
+  "summary": "Remove a link to a work that the NLI catalogue record only mentions (MHM Pipeline audit 2026-12-07)",
+  "summary_marker": "Remove a link to a work that the NLI catalogue record only mentions"
+ },
+ {
+  "qid": "Q141747257",
+  "kind": "mentioned",
+  "lastrevid": 2574021664,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747257$71579559-F7A9-4992-973D-39FF6FC3D8E9",
+    "value": "Q141755104",
+    "kind": "mentioned"
+   }
+  ],
+  "summary": "Remove a link to a work that the NLI catalogue record only mentions (MHM Pipeline audit 2026-12-07)",
+  "summary_marker": "Remove a link to a work that the NLI catalogue record only mentions"
+ },
+ {
+  "qid": "Q141362082",
+  "kind": "mentioned",
+  "lastrevid": 2575762447,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141362082$E72733E2-0050-4AE8-B7D1-44947B175AE1",
+    "value": "Q141755060",
+    "kind": "mentioned"
+   }
+  ],
+  "summary": "Remove a link to a work that the NLI catalogue record only mentions (MHM Pipeline audit 2026-12-07)",
+  "summary_marker": "Remove a link to a work that the NLI catalogue record only mentions"
+ },
+ {
+  "qid": "Q141175745",
+  "kind": "mentioned",
+  "lastrevid": 2573961029,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141175745$90699DC1-8B14-4E06-9E5E-E6B010E30500",
+    "value": "Q141755217",
+    "kind": "mentioned"
+   }
+  ],
+  "summary": "Remove a link to a work that the NLI catalogue record only mentions (MHM Pipeline audit 2026-12-07)",
+  "summary_marker": "Remove a link to a work that the NLI catalogue record only mentions"
+ },
+ {
+  "qid": "Q141747170",
+  "kind": "duplicate",
+  "lastrevid": 2578597709,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747170$78E8C0DF-4B95-496B-9285-AA3E384FCF0E",
+    "value": "Q142031614",
+    "kind": "duplicate"
+   }
+  ],
+  "summary": "Remove a duplicate link to the same work with fewer qualifiers (MHM Pipeline audit 2026-12-07)",
+  "summary_marker": "Remove a duplicate link to the same work with fewer qualifiers"
+ }
+]

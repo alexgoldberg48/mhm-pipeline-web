@@ -142,3 +142,13 @@ def test_a_removal_of_another_claim_is_uncertain_and_stops_the_batch(tmp_path) -
 def test_only_ready_items_with_removals_are_selected() -> None:
     plan = [_item(), {**_item(), "qid": "Q2", "removals": []}, {**_item(), "status": "not_ours"}]
     assert [item["qid"] for item in rm.selected_items(plan)] == ["Q1"]
+
+
+def test_a_plan_item_can_give_its_own_summary() -> None:
+    gateway = FakeGateway()
+    item = {**_item(), "summary": "Remove a link (audit)", "summary_marker": "Remove a link"}
+    item.pop("j9u")
+    assert rm.remove_item(gateway, item, sleep=lambda s: None)["status"] == "verified"
+    assert gateway.posts[0]["summary"] == "Remove a link (audit)"
+    assert rm.remove_item(gateway, item, sleep=lambda s: None)["status"] == "already_done"
+    assert len(gateway.posts) == 1

@@ -5,6 +5,9 @@ each mismatch, and each partial or missing match that the review marked "remove"
 loses its wrong P8189 claim and every claim proven to come from the VIAF cluster of
 that J9U ID (the value is a cluster ID, or the reference cites the cluster VIAF ID).
 
+A plan item can give its own ``summary`` and ``summary_marker`` (the work-link removals of
+2026-12-07 use them); the default is the J9U summary.
+
 One ``wbremoveclaims`` edit per item, only on items that the project account created.
 Before the edit the script reads the item again, requires the planned revision and
 the planned claims, and checks the creator user ID. After the edit it reads the item
@@ -63,15 +66,15 @@ def remove_item(
 ) -> dict[str, Any]:
     qid = item["qid"]
     planned = {r["claim_id"]: r for r in item["removals"]}
+    summary = item.get("summary") or SUMMARY.format(j9u=item.get("j9u"))
+    marker = item.get("summary_marker") or "Remove a wrong NLI J9U ID"
     receipt: dict[str, Any] = {"qid": qid, "claims": sorted(planned), "status": "blocked"}
     try:
         fresh = gateway.fetch(qid)
         present = _claims(fresh)
         if not set(planned) & set(present):
             latest = gateway.latest_revision(qid)
-            if latest.get("user") == CREATOR and "Remove a wrong NLI J9U ID" in str(
-                latest.get("comment")
-            ):
+            if latest.get("user") == CREATOR and marker in str(latest.get("comment")):
                 return {**receipt, "status": "already_done", "revision": fresh.get("lastrevid")}
         if fresh.get("lastrevid") != item["lastrevid"]:
             raise ValueError(f"{qid}: the item changed after the plan.")
@@ -87,7 +90,7 @@ def remove_item(
                     "action": "wbremoveclaims",
                     "claim": "|".join(sorted(planned)),
                     "baserevid": item["lastrevid"],
-                    "summary": SUMMARY.format(j9u=item["j9u"]),
+                    "summary": summary,
                 }
             ),
             sleep,
