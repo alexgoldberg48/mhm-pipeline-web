@@ -197,3 +197,14 @@ The batch had 240 links on 157 manuscripts: the rest of the plan without the six
 Receipts: [link_receipts_batch2.jsonl](gila-live-wikidata-2026-12-06/link_receipts_batch2.jsonl).
 
 In total, 256 links on 168 manuscripts are now on Wikidata: Hamburg, 15 in the first batch and 240 in the second batch. Seven planned links wait: five `(מוזכר)` links, one description and the chronicle link.
+
+## Removal of wrong work links: the first two items (7 December)
+
+Rule W-409 rejects mentioned works as P1574 links. A Query Service search found nine such links on project manuscripts. `scripts/plan_work_link_removals.py` planned their removal and the removal of the duplicate link on Q141747170 ([link_removal_plan.json](gila-live-wikidata-2026-12-06/link_removal_plan.json)). All ten manuscripts are items that the project account created.
+
+The first two runs were rejected before the edit applied, because Wikidata reported maxlag: the Query Service server `wdqs1011` was 818–859 seconds behind. A POST request shows this lag; a GET request shows only the database lag. On the user's decision, the third run used a one-time maxlag of 1000 for these two edits only. The code and Rule W-353 (maxlag 50) did not change.
+
+- Q141175801: the link to Q205388 (`זהר (מוזכר)`) was removed, [revision 2578793896](https://www.wikidata.org/w/index.php?title=Q141175801&diff=2578793896&oldid=2574420994).
+- Q141747170: the duplicate link `$78E8C0DF…` to Q142031614 was removed, [revision 2578793901](https://www.wikidata.org/w/index.php?title=Q141747170&diff=2578793901&oldid=2578597709). The link with P1480 and P1932 stays.
+
+Both receipts are `verified` ([link_removal_receipts_1.jsonl](gila-live-wikidata-2026-12-06/link_removal_receipts_1.jsonl)). An independent read shows the project account as editor, the planned parent revision, exactly the planned claim gone and every other claim unchanged.
