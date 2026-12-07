@@ -25,7 +25,8 @@ _PERSON_TYPE = _NS["bf"] + "Person"
 _BASE = "https://open-na.hosted.exlibrisgroup.com/alma/972NNL_INST/bf/entity/instance"
 _ENDPOINT = re.compile(rf"{re.escape(_BASE)}/([0-9]{{16,24}})")
 _ALMA_RECORD = r"https://[a-z0-9]+\.alma\.exlibrisgroup\.com/bf/{kind}/{cn}\?institute=972NNL_INST"
-_MARC_KEY = re.compile(r"(?P<tag>[17]00)(?P<indicators>.{2})\s*(?=\$)")
+_ALMA_WORK = r"https://[a-z0-9]+\.alma\.exlibrisgroup\.com/bf/works/[0-9]+\?institute=972NNL_INST"
+_MARC_KEY =re.compile(r"(?P<tag>[17]00)(?P<indicators>.{2})\s*(?=\$)")
 _SUBFIELD = re.compile(r"\$([a-z0-9])([^$]+)")
 _ID = re.compile(
     r"https://open-(?:na|eu)\.hosted\.exlibrisgroup\.com/alma/972NNL_INST/authorities/(987[0-9]{13,21})"
@@ -54,6 +55,23 @@ def _record_node(root, cn: str, node: str, kind: str):
     return matches[0] if len(matches) == 1 else None
 
 
+def _instance_work(root, instance):
+    """The one Work that the exact Instance names, with a link back to that Instance.
+
+    Since December 2026 NLI gives the Work its own number, not the record number.
+    """
+    about = instance.get(f"{_RDF}about", "")
+    links = [link.get(f"{_RDF}resource", "") for link in instance.findall("bf:instanceOf", _NS)]
+    if len(links) != 1 or not re.fullmatch(_ALMA_WORK, links[0]):
+        return None
+    works = [work for work in root.findall("./bf:Work", _NS) if work.get(f"{_RDF}about") == links[0]]
+    if len(works) != 1 or not any(
+        link.get(f"{_RDF}resource") == about for link in works[0].findall("bf:hasInstance", _NS)
+    ):
+        return None
+    return works[0]
+
+
 def parse_frame(cn: str, payload: bytes) -> dict[str, frozenset[str]]:
     """Keep only fields with one explicit personal authority on the exact record."""
     if len(payload) > _MAX_BYTES or not _ENDPOINT.fullmatch(frame_url(cn)):
@@ -61,6 +79,8 @@ def parse_frame(cn: str, payload: bytes) -> dict[str, frozenset[str]]:
     root = ElementTree.fromstring(payload)
     instance = _record_node(root, cn, "Instance", "instances")
     work = _record_node(root, cn, "Work", "works")
+    if work is None and instance is not None:
+        work = _instance_work(root, instance)
     if instance is None or work is None or not any(
         link.get(f"{_RDF}resource") == instance.get(f"{_RDF}about")
         for link in work.findall("bf:hasInstance", _NS)

@@ -14,6 +14,7 @@ For a former owner, the JSON-LD path also needs a copy-specific public MARC 561 
 For a recipient, the job requires a letter title, the MARC genre for personal correspondence, and one explicit recipient.
 If JSON-LD gives no exact match, the stage reads NLI BIBFRAME.
 It checks the MMS ID on the Work and Instance and checks their link.
+Since December 2026 NLI gives the Work its own number. Then the exact Instance must name one Work with `bf:instanceOf`, and that Work must name the Instance with `bf:hasInstance`.
 The agent must identify a person and contain the exact MARC field and role.
 The BIBFRAME path can prove the explicit former-owner role on that field.
 The stage leaves unclear roles, analytic copy roles, and conflicting names open.

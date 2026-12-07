@@ -908,6 +908,47 @@ def test_bibframe_exact_owner_role_and_viaf_authority_close_the_audit_case():
     assert not people_role_cases(raw, final, people, linked_frames=frames, linked_viaf={aid: keys})[0]["verified"]
 
 
+def test_bibframe_work_with_its_own_number_binds_through_the_exact_instance():
+    from app.pipeline.wikidata_gila_bibframe_people import parse_frame
+    from app.pipeline.wikidata_gila_linked_people import ALMA
+
+    aid = "987007304962305171"
+    catalogue = "https://eu01.alma.exlibrisgroup.com/bf"
+    work = f"{catalogue}/works/9019491349731656825?institute=972NNL_INST"
+    other = f"{catalogue}/works/9019491349731656999?institute=972NNL_INST"
+    instance = f"{catalogue}/instances/{CONTROL}?institute=972NNL_INST"
+    authority = f"{ALMA}/authorities/{aid}.jsonld"
+
+    def frame(instance_of=work, has_instance=instance, extra=""):
+        return f"""
+        <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+            xmlns:bf="http://id.loc.gov/ontologies/bibframe/"
+            xmlns:bflc="http://id.loc.gov/ontologies/bflc/"
+            xmlns:mads="http://www.loc.gov/mads/rdf/v1#">
+          <bf:Work rdf:about="{work}">
+            <bf:hasInstance rdf:resource="{has_instance}" />
+            <bf:contribution><bf:Contribution><bf:agent><bf:Agent rdf:about="{authority}">
+              <rdf:type rdf:resource="http://id.loc.gov/ontologies/bibframe/Person" />
+              <bflc:marcKey>7001 $aOwner$ebefore</bflc:marcKey>
+              <mads:isIdentifiedByAuthority rdf:resource="{authority}" />
+            </bf:Agent></bf:agent></bf:Contribution></bf:contribution>
+          </bf:Work>
+          {extra}
+          <bf:Instance rdf:about="{instance}">
+            <bf:instanceOf rdf:resource="{instance_of}" />
+          </bf:Instance>
+        </rdf:RDF>
+        """.encode()
+
+    assert parse_frame(CONTROL, frame()) == {"7001 $aOwner$ebefore": frozenset({aid})}
+    # The Instance must name the Work, and the Work must name the exact Instance.
+    assert not parse_frame(CONTROL, frame(instance_of=other))
+    assert not parse_frame(CONTROL, frame(has_instance=instance.replace(CONTROL, "990000403370205171")))
+    assert not parse_frame("990000403370205171", frame())
+    # Two Work nodes with the same URI are not one exact Work.
+    assert not parse_frame(CONTROL, frame(extra=f'<bf:Work rdf:about="{work}" />'))
+
+
 def test_reviewed_person_keeps_credit_when_viaf_cannot_supply_evidence():
     from app.pipeline.wikidata_gila_linked_people import ALMA, bib_url
     from app.pipeline.wikidata_gila_mazal_viaf import viaf_mazal_url

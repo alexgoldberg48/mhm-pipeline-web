@@ -242,7 +242,18 @@ Requests 1, 2, 4 and 7 did not change in verified checks. The case comparison sh
   - A second audit (`e1baac7d`, 11:58 UTC) gave the same counts, so a failed NLI read is not the cause.
   - The audit of 6 December used the Studio build of 30 November (`fb0eeb3a`). The audits of 7 December use the fresh build `b71510db`. The MARC source fingerprint is the same (`74d991a1…`).
   - The new cases are former owners (MARC 700), for example Q141746853 → Q20609177. The live claims did not change.
-  - Thus the cause is the builder and approval changes of 2 December (the 15 unapproved authority rows, W-403, W-405). **Open:** check for each of the 24 former owners whether the stricter rule is correct or too strict.
+  - ~~Thus the cause is the builder and approval changes of 2 December.~~ This conclusion was wrong. See the next section.
+
+## Request 5: the real cause of the 24 cases (7 December)
+
+The 24 cases are 17 former owners, 6 authors (MARC 100) and 1 commentator (`מעיר`). The person proof code did not change after 2 December, so the stricter person rules (W-403, W-405, the 15 unapproved rows) are not the cause.
+
+- The live claims cite the NLI BIBFRAME record of the manuscript, for example `…/bf/entity/instance/990000464670205171`. The audit reads it to get the NLI authority ID of the exact MARC field.
+- NLI changed the BIBFRAME record. The Work node now has its own number (`…/bf/works/9019491349731656825`), not the record number. The Instance still has the record number.
+- `parse_frame` required `/bf/works/<record>`, so it returned nothing for all 24 records. The audit then had no proof.
+- A failed read is not saved in the authority cache, so the second audit read the same empty result. The note above that "a failed NLI read is not the cause" was also wrong: the read succeeded, but the parse failed.
+
+Fix: `parse_frame` keeps the old match. Else the exact Instance must name one Work with `bf:instanceOf`, and that Work must name the Instance with `bf:hasInstance`. With the fix, all 24 live records give one authority ID for each person field, for example Q141746853 700:2 → 987007304962305171, the P8189 of Q20609177. The fix makes no Wikidata edits.
 - Repair receipts: 129 verified (6 December: 169). The new links changed manuscripts that have older Gila receipts, so those receipts are now historical.
 - The 468 repeated reference blocks did not change.
 
@@ -288,7 +299,7 @@ Waiting for the user or the reviewer:
 
 Work, each with a plan and one item first:
 
-4. Request 5: check the 24 former owners (for example Q141746853 → Q20609177) against the person rules of 2 December (W-403, W-405, the 15 unapproved authority rows). Is the stricter rule correct or too strict?
+4. ~~Request 5: check the 24 former owners.~~ Done: the cause is the NLI BIBFRAME format change, see "Request 5: the real cause". Deploy the fix and run the audit again.
 5. The 468 repeated reference blocks on 15 manuscripts (W-323 path).
 6. Wrong author strings: 55 work items with a P2093 that the build does not give. Q141990625, Q141990649 and Q141990798 are certainly wrong (record-author fallback, W-300).
 7. Small checks: repeat the Query Service search for `(מוזכר)` links after the lag ends; the 81 build links without one QID.
