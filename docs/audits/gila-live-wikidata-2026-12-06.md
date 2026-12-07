@@ -218,3 +218,26 @@ All eight receipts are `verified` ([link_removal_receipts_2.jsonl](gila-live-wik
 A Query Service search directly after the edits still showed the nine links, because the Query Service was about 14 minutes behind. The Action API is the source for the result. Repeat the search after the lag ends.
 
 Some target works now have no backlink, for example Q141755217 (`בור סיד`). They go to the list for the second deletion request (works).
+
+## Deploy and Gila audit after the link work (7 December)
+
+- Deploy: Heroku `8b8f842a..8d35c47a` (release v938) and the Modal app `mhm-jobs` (W-243). The full backend unit suite passed (4,341 passed, 1 skipped). Docs: `blocks/wikidata-studio/rules.md`, `key-files.md`, `tests.md`.
+- Canonical Studio build `b71510db` (approved records, forced rebuild, `source-aware-works-v46`, `hmo-wikidata-v51`): 2,342 items. The build before had 2,360 items. W-408 and W-409 drop the non-works and the mentioned works.
+- Audit `08d8e6a7`, compared with `b8b5a998` of 6 December:
+
+| Gila’s request | Verified 6 Dec | Verified 7 Dec | Manual review 6 Dec | Manual review 7 Dec |
+| --- | ---: | ---: | ---: | ---: |
+| 3. Work identities and links | 680 | **708** | 352 | **317** |
+| 5. People, roles, and authority evidence | 915 | 891 | 1,573 | 1,597 |
+| 6. Contents and folios | 727 | **755** | 364 | 358 |
+| 8. Sources, bibliography, and inscriptions | 1,448 | 1,453 | 2,673 | 2,668 |
+| **All requests** | **12,192** | **12,201** | **5,831** | **5,837** |
+
+Requests 1, 2, 4 and 7 did not change in verified checks. The case comparison shows:
+
+- 28 cases `public_target_requires_resolution` (requests 3 and 6) are closed by the new links.
+- 5 cases `reviewed_work_scope_changed` (request 8) are closed.
+- 12 new cases `mentioned_work_not_contained` (request 6): the builder now reports each 740 mentioned work as a review case instead of a link (W-409).
+- 24 new cases in request 5 (`person_authority_needs_evidence`, `person_role_needs_evidence`). Verified NLI authority links went from 910 to 886. 13 of these manuscripts had no edit on 6 or 7 December, so the edits are not the cause. **Open:** check whether a failed NLI read or a change in the fresh build is the cause. Run the audit again to tell the two causes apart.
+- Repair receipts: 129 verified (6 December: 169). The new links changed manuscripts that have older Gila receipts, so those receipts are now historical.
+- The 468 repeated reference blocks did not change.
