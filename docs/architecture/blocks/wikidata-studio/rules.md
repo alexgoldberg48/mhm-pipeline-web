@@ -1485,3 +1485,8 @@ Verify jobs pass `source` (`legacy`|`canonical`) and `approved_only` with
 258. **R258 — Verify complete MARC fields only with current proof (W-399).** The packet accepts an unambiguous 001 identity or an exact single-subfield 957 proof. Additional subfields or stale public revisions keep the field open. *Why:* A checked claim does not prove that the rest of a MARC field is correct.
 
 259. **R259 — Preserve an exact person role without a name-only identity (W-400).** An original 700 occurrence can support a named unknown former owner. It cannot support a new person QID or an inferred whole-manuscript role. *Why:* An unresolved authority does not make an attested role absent.
+
+260. **R260 — A year or a person reference is never a work (W-408).** `assess_work_candidate` rejects a Hebrew year (`year_not_work`), an honorific person name without a work noun (`person_reference_not_work`), and descriptive prose with a leading `ו` or `בסוף`/`בראש`/`בתחילת`/`בשולי`/`בגליון` (`catalogue_prose`) before a known QID or a curator approval can accept it. *Why:* The project account created work items such as "שנת הת"ו" and "מהרב פנציירי" from MARC 500 phrases.
+
+261. **R261 — A mentioned work is not a contained work (W-409).** A title that ends with `(מוזכר)`, `(נזכר)` or `(mentioned)` never becomes a P1574 link (`mentioned_work_not_contained`), also with a curator approval or a known QID. *Why:* Nine live P1574 links said that a manuscript contains a work that the catalogue only mentions.
+

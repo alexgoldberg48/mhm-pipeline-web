@@ -62,6 +62,10 @@
 | `backend/app/pipeline/marc_ingest.py` | MARC ingest/normalisation — `035$a` falls back into the P3959 identity channel when `001` is absent (W-276); MARC 880 resolves as its linked tag (W-276) |
 | `backend/scripts/audit_test_wikidata_upload.py` | Test upload live-readiness audit; reference blocks remain unverified for live readiness (W-304); identifierless persons `skip_for_live` (W-195) |
 | `backend/scripts/judge_test_wikidata_live_ready.py` | LLM live-readiness judge: deterministic audit + eval-agent `wikidata_test_live_ready` on natives (never copy test Q/P); `skip_for_live` excluded from written denominator (W-195) |
+| `backend/scripts/align_legacy_work_ledger.py` | Adds the current work ledger key to a work with only an old `work:<title>:author:<author>` key, after a live title, record and creator check; writes only the project ledger (Gila check 2026-12-06) |
+| `backend/scripts/plan_missing_work_links.py` | Read-only plan of P1574 links that the canonical build has and live project manuscripts lack; holds non-works (W-264, W-408), redirects, foreign items and occurrence conflicts |
+| `backend/scripts/add_missing_work_links.py` | Revision-bound executor for the link plan: one `wbeditentity` with only the new claims, creator check, exact result check (W-307) |
+| `backend/scripts/plan_work_link_removals.py` | Read-only plan of mentioned-work (W-409) and duplicate P1574 links for `scripts/remove_wrong_authority_ids.py`, which accepts a summary for each plan item |
 | `backend/app/pipeline/wikidata_studio_build_job.py` | Background build job (`wikidata_studio_build` kind) — `reconcile=False`, threadpool canonical build (W-119); catches `JobCancelledError` and finalizes `cancelled` at phase/record boundaries (W-236), never overrides a mid-mining cancel with `succeeded` |
 | `backend/app/pipeline/wikidata_studio_batches.py` | Sharded-build loaders: CN keyset listing, streamed byte-identical fingerprint, per-slice `IN`-query inputs, `shard_slices` chunking |
 | `backend/app/pipeline/wikidata_studio_build_shard.py` | Modal shard runner, native payload transport, conflict-checked evidence merge, and orchestrator tail (W-236 / W-304) |
