@@ -275,3 +275,23 @@ The current build of their manuscripts was checked again:
 - Decisions: Q141991240 `Index` (probably an index, not a work) and the chronicle Q141990856.
 
 The request now has **333 work items**: 318 that no manuscript links, 6 of manuscripts of other accounts, 5 not works and 4 only mentioned.
+
+## Handoff: open steps (7 December)
+
+State: all Wikidata writes of 6–7 December are verified and recorded above. Heroku v938 and Modal `mhm-jobs` run commit `8d35c47a` (W-408, W-409). Later commits are documentation only. Nothing is pushed to GitHub.
+
+Waiting for the user or the reviewer:
+
+1. The persons deletion request (154 items, [created-items audit](created-items-audit-2026-12-04/deletion_request.wiki)): posted? Then check the post and record it.
+2. The works deletion request (333 items, [works_deletion_request.wiki](gila-live-wikidata-2026-12-06/works_deletion_request.wiki)): outside review, then post after the persons request.
+3. Decisions: the Hannover duplicate (Q141754492 and Q134926101); the chronicle Q141990856 (compare with Q141991992); `Index` Q141991240 (work or index?); the two Latin-script titles Q141990266 and Q141990267 on Q141747776 (link or hold).
+
+Work, each with a plan and one item first:
+
+4. Request 5: check the 24 former owners (for example Q141746853 → Q20609177) against the person rules of 2 December (W-403, W-405, the 15 unapproved authority rows). Is the stricter rule correct or too strict?
+5. The 468 repeated reference blocks on 15 manuscripts (W-323 path).
+6. Wrong author strings: 55 work items with a P2093 that the build does not give. Q141990625, Q141990649 and Q141990798 are certainly wrong (record-author fallback, W-300).
+7. Small checks: repeat the Query Service search for `(מוזכר)` links after the lag ends; the 81 build links without one QID.
+8. At the end: audit status for project decisions (about 1,900 checks), the reply to Gila, and a GitHub push when the user asks.
+
+Tools: `scripts/plan_missing_work_links.py` + `scripts/add_missing_work_links.py` (links), `scripts/plan_work_link_removals.py` + `scripts/remove_wrong_authority_ids.py` (removals), `scripts/align_legacy_work_ledger.py` (ledger). On Heroku, copy a changed script to the one-off dyno, or deploy first. The Query Service lag counts for edits; a POST read with `maxlag=0` shows it.
