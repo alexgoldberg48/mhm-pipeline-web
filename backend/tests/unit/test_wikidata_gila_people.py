@@ -1083,6 +1083,8 @@ def test_reviewed_primary_author_requires_the_same_work_and_cited_identity():
 
 
 def test_reviewed_work_title_requires_the_unique_source_link():
+    from copy import deepcopy
+
     from app.pipeline.wikidata_gila_people import _author_target, _person_occurrences
 
     cn = "990001722330205171"
@@ -1090,12 +1092,44 @@ def test_reviewed_work_title_requires_the_unique_source_link():
     record = parse_nli_records(_response(_record(fields, cn)), {cn})[cn]
     row = _person_occurrences(record)[0][0]
     work = {"id": "Q141755330", "claims": {"P1476": [_claim({"text": "דרשה", "language": "he"})]}}
-    link = _claim({"id": work["id"]})
-    link["references"][0]["snaks"]["P3959"] = [_snak(cn)]
-    manuscript = {"id": "Q10", "claims": {"P1574": [link]}}
-    assert _author_target(row, record, manuscript, {work["id"]: work}, cn) is work
-    manuscript["claims"]["P1574"].append(_claim({"id": "Q42"}))
-    assert not _author_target(row, record, manuscript, {work["id"]: work}, cn)
+    def link(qid, source=True):
+        claim = _claim({"id": qid})
+        if source:
+            claim["references"][0]["snaks"]["P3959"] = [_snak(cn)]
+        return claim
+
+    def titled(qid, text):
+        return {"id": qid, "claims": {"P1476": [_claim({"text": text, "language": "he"})]}}
+
+    manuscript = {"id": "Q10", "claims": {"P1574": [link(work["id"])]}}
+    entities = {work["id"]: work}
+    assert _author_target(row, record, manuscript, entities, cn) is work
+    # Another catalogue work with another title does not make the author ambiguous.
+    other = deepcopy(manuscript)
+    other["claims"]["P1574"].append(link("Q42"))
+    entities["Q42"] = titled("Q42", "שמן")
+    assert _author_target(row, record, other, entities, cn) is work
+    # A deprecated old link is not a live link.
+    old = link("Q43")
+    old["rank"] = "deprecated"
+    other["claims"]["P1574"].append(old)
+    entities["Q43"] = titled("Q43", "דרשה")
+    assert _author_target(row, record, other, entities, cn) is work
+    # A second linked work with the item title blocks the fallback.
+    same = deepcopy(manuscript)
+    same["claims"]["P1574"].append(link("Q44"))
+    assert not _author_target(row, record, same, {**entities, "Q44": titled("Q44", "דרשה")}, cn)
+    # One work with the exact source title is the normal match, before the fallback.
+    source = {**entities, "Q44": titled("Q44", record["title"]), "Q45": titled("Q45", record["title"])}
+    assert _author_target(row, record, same, source, cn) is source["Q44"]
+    # Two works with the source title are ambiguous, and the fallback blocks them too.
+    same["claims"]["P1574"].append(link("Q45"))
+    assert not _author_target(row, record, same, source, cn)
+    # The reviewed work needs one source-bound link.
+    unsourced = {"id": "Q10", "claims": {"P1574": [link(work["id"], source=False)]}}
+    assert not _author_target(row, record, unsourced, entities, cn)
+    twice = {"id": "Q10", "claims": {"P1574": [link(work["id"]), link(work["id"])]}}
+    assert not _author_target(row, record, twice, entities, cn)
 
 
 @pytest.mark.parametrize(("title", "genre", "accepted"), [

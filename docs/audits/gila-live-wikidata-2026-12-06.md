@@ -254,6 +254,20 @@ The 24 cases are 17 former owners, 6 authors (MARC 100) and 1 commentator (`מע
 - A failed read is not saved in the authority cache, so the second audit read the same empty result. The note above that "a failed NLI read is not the cause" was also wrong: the read succeeded, but the parse failed.
 
 Fix: `parse_frame` keeps the old match. Else the exact Instance must name one Work with `bf:instanceOf`, and that Work must name the Instance with `bf:hasInstance`. With the fix, all 24 live records give one authority ID for each person field, for example Q141746853 700:2 → 987007304962305171, the P8189 of Q20609177. The fix makes no Wikidata edits.
+
+Audit `4fc08f9d` (commit `9d36bbe8`, 7 December) after the fix:
+
+| Count | `e1baac7d` | `4fc08f9d` |
+| --- | ---: | ---: |
+| Verified claims | 12,201 | 12,223 |
+| Request 5 verified / manual review | 891 / 1,597 | 913 / 1,575 |
+| Verified NLI authority links | 886 | 908 |
+
+- 22 cases changed to verified. No other count changed. 16 not-checked passage cases on Q141747953 have new case IDs, but their count is the same.
+- 2 cases stay open: Q141747466 and Q141362080, author `חנין, יהודה בן יעקב` (MARC 100). Their cause is different:
+  - The MARC title `מנחת יהודה` differs from the item title of Q141175558, so the audit uses the reviewed work title. That fallback required that Q141175558 is the only live P1574 link. Before 6 December this was true (the old link to Q133459046 has deprecated rank).
+  - Link batch 2 of 6 December added correct catalogue works with other titles (`שמן`, `קטרת`; `אצילות הודך על מיחדך`). After that, the guard failed, although the author claim did not change.
+  - Fix: the reviewed work must have one live, source-bound link, and no other linked work can have the source title or the item title. Other works can stay on the manuscript.
 - Repair receipts: 129 verified (6 December: 169). The new links changed manuscripts that have older Gila receipts, so those receipts are now historical.
 - The 468 repeated reference blocks did not change.
 

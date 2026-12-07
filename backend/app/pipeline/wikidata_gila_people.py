@@ -242,12 +242,20 @@ def _author_target(row, record, manuscript, entities, cn):
         or [name.strip().rstrip(",") for name in marc.values(row, "a")] != [reviewed.source_author]
     ):
         return target
+    # Other catalogue works can stay on the manuscript. The reviewed work must have one
+    # source-bound link, and no other linked work can have the source or the item title.
     links = _live_claims(manuscript, "P1574")
-    if {link["value"] for link in links} != {reviewed.work} or not all(
-        _reference_status([link], cn, live=True) == "source_bound" for link in links
+    own = [link for link in links if link["value"] == reviewed.work]
+    if len(own) != 1 or _reference_status(own, cn, live=True) != "source_bound":
+        return {}
+    keys = {_work_title_key(title), _work_title_key(reviewed.item_title)}
+    if any(
+        keys & {_work_title_key(claim["value"]) for claim in _live_claims(entities.get(str(link["value"]), {}), "P1476")}
+        for link in links if link["value"] != reviewed.work
     ):
         return {}
-    return _work_target(manuscript, entities, _work_title_key(reviewed.item_title), cn)
+    target = _work_target(manuscript, entities, _work_title_key(reviewed.item_title), cn)
+    return target if target.get("id") == reviewed.work else {}
 
 
 def _actual_name(entity: Mapping, claim: Mapping) -> set[str]:
