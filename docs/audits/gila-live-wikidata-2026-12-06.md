@@ -264,3 +264,14 @@ Kept out of the request:
 - 244 candidates for review: 231 now have a backlink, 11 have the same title as a linked work (redirect candidates), 7 have P50, and 3 have an external ID or edits by other accounts. Q141754502 is a work item with a manuscript designation label.
 
 The draft text is [works_deletion_request.wiki](gila-live-wikidata-2026-12-06/works_deletion_request.wiki). It needs the same outside review as the persons request before anyone posts it. Post it after the persons request.
+
+### Update: the 17 kept works (7 December)
+
+The current build of their manuscripts was checked again:
+
+- 11 works: the build links other works from their manuscripts, not these items. The orphan check of 6 December had matched them too loosely. They are added to the request as works that no manuscript links.
+- 2 works (Q141990637, Q141992142) are mentioned works (W-409). They are added to the request.
+- 2 Latin-script titles (Q141990266 `Dialogos Burlescos`, Q141990267 `Entretenimentes Gustosos`) are link candidates on Q141747776. The link plan held them with the MARC 500 title check.
+- Decisions: Q141991240 `Index` (probably an index, not a work) and the chronicle Q141990856.
+
+The request now has **333 work items**: 318 that no manuscript links, 6 of manuscripts of other accounts, 5 not works and 4 only mentioned.

@@ -1599,25 +1599,79 @@
    "qid": "Q142031708",
    "label": "מעבר יבק",
    "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748776",
+   "label": "ספר תורה של קראים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748923",
+   "label": "פיוטים למועדים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141748937",
+   "label": "פרוש הלכות שחיטה שבמשנה תורה של הרמב\"ם בערבית",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141749626",
+   "label": "פרוש מאמרי הזהר",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141750629",
+   "label": "שטר בערבית (קטע)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141750709",
+   "label": "שירי קדש נוצריים",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754576",
+   "label": "תפלות ופיוטים ממחזור מנהג רומה בתרגום איטלקי",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754668",
+   "label": "שירה על מגלת אסתר ביידיש",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754719",
+   "label": "תורה (בראשית)",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141754974",
+   "label": "פרוש על פרוש התורה לראב\"ע",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141755043",
+   "label": "סוד שם המפורש",
+   "group": "no_longer_linked"
+  },
+  {
+   "qid": "Q141990637",
+   "label": "מרקאת",
+   "group": "mentioned_only"
+  },
+  {
+   "qid": "Q141992142",
+   "label": "תרגמאן צחאח",
+   "group": "mentioned_only"
   }
  ],
  "kept_for_linking": [
-  "Q141748776",
-  "Q141748923",
-  "Q141748937",
-  "Q141749626",
-  "Q141750629",
-  "Q141750709",
-  "Q141754576",
-  "Q141754668",
-  "Q141754719",
-  "Q141754974",
-  "Q141755043",
   "Q141990266",
-  "Q141990267",
-  "Q141990637",
-  "Q141990856",
-  "Q141991240",
-  "Q141992142"
- ]
+  "Q141990267"
+ ],
+ "decision_needed": {
+  "Q141991240": "'Index': probably an index of the manuscript, not a work",
+  "Q141990856": "chronicle: can be the same text as Q141991992"
+ }
 }
