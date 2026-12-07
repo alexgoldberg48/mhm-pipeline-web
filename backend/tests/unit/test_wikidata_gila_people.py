@@ -1125,10 +1125,12 @@ def test_reviewed_work_title_requires_the_unique_source_link():
     # Two works with the source title are ambiguous, and the fallback blocks them too.
     same["claims"]["P1574"].append(link("Q45"))
     assert not _author_target(row, record, same, source, cn)
-    # The reviewed work needs one source-bound link.
+    # Each link to the reviewed work must be source-bound. Two such links name the same work.
     unsourced = {"id": "Q10", "claims": {"P1574": [link(work["id"], source=False)]}}
     assert not _author_target(row, record, unsourced, entities, cn)
     twice = {"id": "Q10", "claims": {"P1574": [link(work["id"]), link(work["id"])]}}
+    assert _author_target(row, record, twice, entities, cn) is work
+    twice["claims"]["P1574"].append(link(work["id"], source=False))
     assert not _author_target(row, record, twice, entities, cn)
 
 

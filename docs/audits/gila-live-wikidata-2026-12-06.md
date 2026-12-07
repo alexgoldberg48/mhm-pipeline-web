@@ -267,7 +267,9 @@ Audit `4fc08f9d` (commit `9d36bbe8`, 7 December) after the fix:
 - 2 cases stay open: Q141747466 and Q141362080, author `חנין, יהודה בן יעקב` (MARC 100). Their cause is different:
   - The MARC title `מנחת יהודה` differs from the item title of Q141175558, so the audit uses the reviewed work title. That fallback required that Q141175558 is the only live P1574 link. Before 6 December this was true (the old link to Q133459046 has deprecated rank).
   - Link batch 2 of 6 December added correct catalogue works with other titles (`שמן`, `קטרת`; `אצילות הודך על מיחדך`). After that, the guard failed, although the author claim did not change.
-  - Fix: the reviewed work must have one live, source-bound link, and no other linked work can have the source title or the item title. Other works can stay on the manuscript.
+  - Fix (`cb68c647`): no other linked work can have the source title or the item title. Other works can stay on the manuscript.
+
+Audit `409a6d50` (commit `cb68c647`): verified claims 12,224, request 5 914 / 1,574, verified NLI authority links 909. The 2 Hanin cases are verified. One new case appeared: Q141747654 (`מנחם עזריה`, MARC 100). This manuscript has two live links to the same work Q141754946, which differ only in the P1932 name (`מאמר שבתות ה` and `מאמר שבתות ה'`). The first fix required exactly one link, which was too strict. The correction: each link to the reviewed work must be source-bound, as in the old guard. Two links to the same work are not ambiguous. The double link itself is a separate cleanup item.
 - Repair receipts: 129 verified (6 December: 169). The new links changed manuscripts that have older Gila receipts, so those receipts are now historical.
 - The 468 repeated reference blocks did not change.
 
