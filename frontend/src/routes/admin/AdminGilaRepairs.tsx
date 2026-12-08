@@ -281,7 +281,11 @@ function AuditResult({
 }) {
   const [exportError, setExportError] = useState("");
   const [exporting, setExporting] = useState<AuditExportKind | "evidence" | null>(null);
-  const hasRepeatedReferences = report.reference_blocks > 0;
+  const referenceSplit = report.reference_blocks_by_creator;
+  // Blocks on items of other accounts are not project work (W-324). Unchecked creators still count.
+  const hasRepeatedReferences = (referenceSplit
+    ? referenceSplit.project.blocks + referenceSplit.creator_unknown.blocks
+    : report.reference_blocks) > 0;
 
   const verified = report.email_points.filter(row => row.status === "verified").length;
   const complete = report.all_requirements_verified && !hasRepeatedReferences && !needsRecheck;
@@ -356,6 +360,13 @@ function AuditResult({
         [report.requirement_coverage.verified_claims?.toLocaleString() ?? "—", "Individual claims verified"],
         [`${report.requirement_coverage.public_reads} of ${report.record_count}`, "Manuscript mappings verified"],
         [report.reference_blocks.toLocaleString(), "Repeated references at last audit"],
+        ...(referenceSplit ? [
+          [referenceSplit.project.blocks.toLocaleString(), "Repeated references on project items"],
+          [
+            (referenceSplit.other_accounts.blocks + referenceSplit.creator_unknown.blocks).toLocaleString(),
+            "Repeated references that the project cannot edit (other or unchecked creator)",
+          ],
+        ] : []),
       ].map(([count, label]) => <div key={label} className="flex flex-col-reverse rounded-xl border border-glass-line px-3 py-3">
         <dt className="mt-1 text-xs muted">{label}</dt><dd className="text-xl font-semibold tabular-nums">{count}</dd>
       </div>)}

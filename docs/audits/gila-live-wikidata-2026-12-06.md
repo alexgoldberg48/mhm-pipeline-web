@@ -333,3 +333,19 @@ Work, each with a plan and one item first:
 8. At the end: audit status for project decisions (about 1,900 checks), the reply to Gila, and a GitHub push when the user asks.
 
 Tools: `scripts/plan_missing_work_links.py` + `scripts/add_missing_work_links.py` (links), `scripts/plan_work_link_removals.py` + `scripts/remove_wrong_authority_ids.py` (removals), `scripts/align_legacy_work_ledger.py` (ledger). On Heroku, copy a changed script to the one-off dyno, or deploy first. The Query Service lag counts for edits; a POST read with `maxlag=0` shows it.
+
+## Step 5: the repeated references (8 December)
+
+The audit count of 468 repeated reference blocks is mostly on items of other accounts:
+
+| Group | Items | Blocks | Action |
+| --- | ---: | ---: | --- |
+| Items of other accounts (16 by Lapon-Kandelshein Essi, plus Q193196 and Q299200) | 18 | 459 | None. W-324 forbids the edit. |
+| Project works in the works deletion request (audit snapshot) | 7 | 8 | None. They go with the deletion request. |
+| Not identified without the audit snapshot | — | 1 | — |
+
+A scan of all 2,507 project ledger items (read-only) found 22 more project items with repeated blocks outside the Gila audit: 14 works, 5 manuscripts (230 blocks, Q141175884 alone 119) and 3 persons (7 blocks). Their sources are in the June test runs (`48ba6c13`), not in the Gila run `47e03437`. The repeats are the same NLI citation with other retrieval dates, and some exact copies.
+
+- Preview of `scripts/run_gila_reference_queue.py` with run `48ba6c13` and build `431e497a`: all 19 items that cite an NLI record are `ready`. The 3 persons cite no NLI record; this tool does not cover them.
+- The edit waits for the Query Service lag: on 8 December the lag was 1,020 seconds, and the queue uses maxlag 5.
+- The audit now splits the count by the first creator (`reference_blocks_by_creator`). The admin page shows the project count and the count that the project cannot edit.

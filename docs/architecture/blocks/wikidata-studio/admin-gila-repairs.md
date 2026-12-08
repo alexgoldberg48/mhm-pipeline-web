@@ -49,6 +49,8 @@ The job summary contains counts and requirement states.
 The result panel states whether work remains and shows verified claims and requirements.
 The panel shows the date of the last completed audit during a new check.
 The panel uses the same audit date to show repeated references on project-created and other items.
+The audit checks the first creator of each item with repeated references and stores `reference_blocks_by_creator` (`project`, `other_accounts`, `creator_unknown`).
+Blocks on items of other accounts do not count as open project work, because the project cannot edit those items (W-324). Blocks with an unknown creator still count.
 If the remaining reference queue finishes after that audit, select **Verify repairs on Wikidata**.
 The next audit reads Wikidata again and checks all nine requirements.
 Select **Preview all repairs** to inspect the candidates without a public edit.

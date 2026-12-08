@@ -547,8 +547,29 @@ def _repeated_reference_counts(entities: PublicAuditSnapshot) -> dict[str, int]:
     }
 
 
+def reference_blocks_by_creator(duplicates, foreign, unavailable) -> dict[str, dict[str, int]]:
+    """Split the repeated reference blocks by the first creator of each item.
+
+    The project can remove only the blocks on its own items (Rule W-324).
+    """
+    groups = {"project": {}, "other_accounts": {}, "creator_unknown": {}}
+    for qid, blocks in duplicates.items():
+        group = "creator_unknown" if qid in unavailable else "other_accounts" if qid in foreign else "project"
+        groups[group][qid] = blocks
+    return {
+        name: {"items": len(rows), "blocks": sum(rows.values())} for name, rows in groups.items()
+    }
+
+
 async def _repair_creator_scope(job_id, reader, audit):
-    qids = sorted(qid for qid in candidate_repair_qids(audit) if _live_qid(qid))
+    return await _creator_scope(
+        job_id, reader, (qid for qid in candidate_repair_qids(audit) if _live_qid(qid)),
+        "repair_creators", "Check the first creator of each proposed write target.",
+    )
+
+
+async def _creator_scope(job_id, reader, candidates, phase, message):
+    qids = sorted(set(candidates))
     foreign, unavailable = set(), set()
 
     async def creator(qid):
@@ -565,9 +586,9 @@ async def _repair_creator_scope(job_id, reader, audit):
             if await is_cancel_requested(job_id):
                 raise AuditCancelledError()
             await update_job_progress(job_id, {
-                "phase": "repair_creators", "processed": offset,
+                "phase": phase, "processed": offset,
                 "total": len(qids), "unit": "items",
-                "message": "Check the first creator of each proposed write target.",
+                "message": message,
             })
             batch = qids[offset:offset + 8]
             uids = await asyncio.gather(*(creator(qid) for qid in batch))
@@ -845,6 +866,11 @@ async def _run_audit(job_id: uuid.UUID, entities: PublicAuditSnapshot) -> None:
         for point in packet["email_points"]:
             point["ready_count"] = ready_counts.get(point["point"], 0)
         duplicates = await asyncio.to_thread(_repeated_reference_counts, entities)
+        reference_foreign, reference_unknown = await _creator_scope(
+            job_id, ReferenceItemReader(), (qid for qid in duplicates if _live_qid(qid)),
+            "reference_creators", "Check the first creator of each item with repeated references.",
+        )
+        reference_split = reference_blocks_by_creator(duplicates, reference_foreign, reference_unknown)
         reference_checks = {
             row["qid"]: duplicates.get(row["qid"], 0) if row["qid"] in entities else None
             for row in inventory
@@ -912,6 +938,7 @@ async def _run_audit(job_id: uuid.UUID, entities: PublicAuditSnapshot) -> None:
                 "public_read": len(entities),
                 "reference_items": len(duplicates),
                 "reference_blocks": sum(duplicates.values()),
+                "reference_blocks_by_creator": reference_split,
                 "reviewed_reference_checks": reference_checks,
                 "case_count": len(cases),
                 "build_revision": snapshot.revision,

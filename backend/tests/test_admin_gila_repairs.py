@@ -56,6 +56,42 @@ async def test_creator_preflight_checks_the_work_that_would_receive_the_edit(mon
 
 
 @pytest.mark.asyncio
+async def test_repeated_references_are_split_by_the_first_creator(monkeypatch):
+    def claim(*days):
+        return {"references": [{"snaks": {
+            "P3959": [{"snaktype": "value", "property": "P3959", "datatype": "external-id",
+                       "datavalue": {"type": "string", "value": "990000000000205171"}}],
+            "P813": [{"snaktype": "value", "property": "P813", "datatype": "time", "datavalue": {
+                "type": "time", "value": {
+                    "time": f"+2026-09-{day:02d}T00:00:00Z", "timezone": 0, "before": 0, "after": 0,
+                    "precision": 11, "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                }}}],
+        }} for day in days]}
+
+    entities = {
+        "Q1": {"claims": {"P31": [claim(1, 2, 3)]}},
+        "Q2": {"claims": {"P31": [claim(1, 2)]}},
+        "Q3": {"claims": {"P31": [claim(1, 1)]}},
+        "Q4": {"claims": {"P31": [claim(1)]}},
+    }
+    duplicates = worker._repeated_reference_counts(entities)
+    assert duplicates == {"Q1": 2, "Q2": 1, "Q3": 1}
+    reader = SimpleNamespace(creator_uid=AsyncMock(
+        side_effect={"Q1": worker.GILA_CREATOR_UID, "Q2": 7327964, "Q3": None}.get,
+    ))
+    monkeypatch.setattr(worker, "is_cancel_requested", AsyncMock(return_value=False))
+    monkeypatch.setattr(worker, "update_job_progress", AsyncMock())
+
+    foreign, unknown = await worker._creator_scope(uuid.uuid4(), reader, duplicates, "phase", "message")
+
+    assert worker.reference_blocks_by_creator(duplicates, foreign, unknown) == {
+        "project": {"items": 1, "blocks": 2},
+        "other_accounts": {"items": 1, "blocks": 1},
+        "creator_unknown": {"items": 1, "blocks": 1},
+    }
+
+
+@pytest.mark.asyncio
 @pytest.mark.parametrize("scope", [
     {"requirement": 5}, {"scope": "people_evidence_batch"}, {"scope": "people_authority"},
     {"scope": "sources_append_only"}, {"scope": "all_requirements"},

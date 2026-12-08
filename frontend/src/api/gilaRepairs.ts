@@ -71,6 +71,11 @@ export interface GilaReport {
   public_read: number;
   reference_items: number;
   reference_blocks: number;
+  /** Older audits do not split the count. The project can repair only its own items (W-324). */
+  reference_blocks_by_creator?: Record<"project" | "other_accounts" | "creator_unknown", {
+    items: number;
+    blocks: number;
+  }>;
   case_count: number;
   contents_passage_coverage?: ContentsPassageCoverage;
   people_coverage?: {
