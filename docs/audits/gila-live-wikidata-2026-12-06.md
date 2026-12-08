@@ -327,7 +327,7 @@ Waiting for the user or the reviewer:
 Work, each with a plan and one item first:
 
 4. ~~Request 5: check the 24 former owners.~~ Done: the cause is the NLI BIBFRAME format change and the reviewed-title guard, see "Request 5: the real cause". Fixed and deployed (`95f59416`); audit `0d9e50ce` has the counts of 6 December. New small items: the double P1574 link on Q141747654, and the 6 repair receipts that changed between `4fc08f9d` and `409a6d50`.
-5. The 468 repeated reference blocks on 15 manuscripts (W-323 path).
+5. ~~The 468 repeated reference blocks.~~ Done: all 468 are on items of other accounts (audit `e92b3747`). Open: the queue edit of the 19 project items outside the Gila audit waits for the Query Service lag (one item first, Q141175538).
 6. Wrong author strings: 55 work items with a P2093 that the build does not give. Q141990625, Q141990649 and Q141990798 are certainly wrong (record-author fallback, W-300).
 7. Small checks: repeat the Query Service search for `(מוזכר)` links after the lag ends; the 81 build links without one QID.
 8. At the end: audit status for project decisions (about 1,900 checks), the reply to Gila, and a GitHub push when the user asks.
@@ -336,13 +336,15 @@ Tools: `scripts/plan_missing_work_links.py` + `scripts/add_missing_work_links.py
 
 ## Step 5: the repeated references (8 December)
 
-The audit count of 468 repeated reference blocks is mostly on items of other accounts:
+All 468 repeated reference blocks of the audit are on items of other accounts. Audit `e92b3747` (commit `a382e536`) checked the first creator of each item:
 
-| Group | Items | Blocks | Action |
-| --- | ---: | ---: | --- |
-| Items of other accounts (16 by Lapon-Kandelshein Essi, plus Q193196 and Q299200) | 18 | 459 | None. W-324 forbids the edit. |
-| Project works in the works deletion request (audit snapshot) | 7 | 8 | None. They go with the deletion request. |
-| Not identified without the audit snapshot | — | 1 | — |
+| Group | Items | Blocks |
+| --- | ---: | ---: |
+| Project items | 0 | 0 |
+| Items of other accounts | 25 | 468 |
+| Creator unknown | 0 | 0 |
+
+The 18 items of the remaining reference queue (16 by Lapon-Kandelshein Essi, plus Q193196 and Q299200) hold 459 of the blocks. The other 9 blocks are on 7 more items of other accounts. W-324 forbids these edits. All other counts of `e92b3747` are the same as in `0d9e50ce`.
 
 A scan of all 2,507 project ledger items (read-only) found 22 more project items with repeated blocks outside the Gila audit: 14 works, 5 manuscripts (230 blocks, Q141175884 alone 119) and 3 persons (7 blocks). Their sources are in the June test runs (`48ba6c13`), not in the Gila run `47e03437`. The repeats are the same NLI citation with other retrieval dates, and some exact copies.
 
