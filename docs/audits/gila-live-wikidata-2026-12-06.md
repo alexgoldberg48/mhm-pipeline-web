@@ -327,8 +327,8 @@ Waiting for the user or the reviewer:
 Work, each with a plan and one item first:
 
 4. ~~Request 5: check the 24 former owners.~~ Done: the cause is the NLI BIBFRAME format change and the reviewed-title guard, see "Request 5: the real cause". Fixed and deployed (`95f59416`); audit `0d9e50ce` has the counts of 6 December. New small items: the double P1574 link on Q141747654, and the 6 repair receipts that changed between `4fc08f9d` and `409a6d50`.
-5. ~~The 468 repeated reference blocks.~~ Done: all 468 are on items of other accounts (audit `e92b3747`). Open: the queue edit of the 19 project items outside the Gila audit waits for the Query Service lag (one item first, Q141175538).
-6. Wrong author strings: 55 work items with a P2093 that the build does not give. Q141990625, Q141990649 and Q141990798 are certainly wrong (record-author fallback, W-300).
+5. ~~The 468 repeated reference blocks.~~ Done: all 468 are on items of other accounts (audit `e92b3747`). The 19 project items outside the Gila audit are repaired (288 blocks, 8 December).
+6. ~~Wrong author strings.~~ The 3 certain strings are removed (8 December). Open: a decision on the other 269 component strings, see "Step 6".
 7. Small checks: repeat the Query Service search for `(מוזכר)` links after the lag ends; the 81 build links without one QID.
 8. At the end: audit status for project decisions (about 1,900 checks), the reply to Gila, and a GitHub push when the user asks.
 
@@ -351,3 +351,31 @@ A scan of all 2,507 project ledger items (read-only) found 22 more project items
 - Preview of `scripts/run_gila_reference_queue.py` with run `48ba6c13` and build `431e497a`: all 19 items that cite an NLI record are `ready`. The 3 persons cite no NLI record; this tool does not cover them.
 - The edit waits for the Query Service lag: on 8 December the lag was 1,020 seconds, and the queue uses maxlag 5.
 - The audit now splits the count by the first creator (`reference_blocks_by_creator`). The admin page shows the project count and the count that the project cannot edit.
+
+### Reference repairs on project items outside the Gila audit (8 December)
+
+`scripts/run_gila_reference_queue.py` (W-323) with run `48ba6c13` and build `431e497a` removed 288 repeated reference blocks from 19 project items: 14 works and 5 manuscript items (Q141175800, Q141175806, Q141175884, Q141175898, Q141175906). Each kept citation has its latest retrieval date.
+
+- One item first (Q141175538), then 18 items. All 19 items were created by Alexander Goldberg IL (user ID 6935067); the queue checks the creator again before each edit.
+- The Query Service lag was 200–1,040 seconds. The user approved one-time maxlag overrides: 150, and then 1000 for the last 11 items. The code and the defaults (5 for the queue, 50 for Studio writes) did not change. A waiting queue was stopped only while it could not send an edit, and its next item had no new revision.
+- An independent check of both revisions of each item: the editor is the project account, the parent is the planned revision, only references changed, each new reference is one of the old references, no citation is lost, and the kept block has the latest date.
+- Receipts: [reference_receipts_2026-12-08.json](gila-live-wikidata-2026-12-06/reference_receipts_2026-12-08.json).
+- Not covered: 3 person items (Q141175654, Q141175721, Q141175734, 7 blocks). Their references cite no NLI record.
+
+## Step 6: author strings (P2093) on work items (8 December)
+
+A read-only comparison of all 1,353 build works with QIDs against live Wikidata and the MARC person fields of the 897 records found 435 live P2093 claims that the current build does not give. The plan is [author_strings_plan.csv](gila-live-wikidata-2026-12-06/author_strings_plan.csv).
+
+| Class | Rows | Action |
+| --- | ---: | --- |
+| Record author (MARC 100) on a component work (500/505/740) | 272 (170 manuscripts) | Decision needed (see below) |
+| In a deletion request | 118 | None |
+| Form only (a final comma in the build) | 25 | None |
+| Record author on the main work, no build author | 7 | Keep; check the builder |
+| Manual review | 11 | Review |
+| Name-title proof in MARC (700 `$t`) | 1 | Keep |
+| Item of another account | 1 | None (W-324) |
+
+The 3 certain cases are removed (the parts of `חזוק אמונה` on Q141747170, from the old record-author fallback, W-300): Q141990625 (2564473298 → 2579380947), Q141990649 (2564473569 → 2579381125) and Q141990798 (2564474774 → 2579381159). The executor `scripts/remove_wrong_authority_ids.py` used maxlag 1000 (one-time override). An independent check of both revisions found only the planned P2093 claim removed. Receipts: [author_removal_receipts_2026-12-08.json](gila-live-wikidata-2026-12-06/author_removal_receipts_2026-12-08.json); plan: [author_removal_plan_3.json](gila-live-wikidata-2026-12-06/author_removal_plan_3.json).
+
+Open decision: the other 269 component strings. The cited NLI record does not name the author of the part, but many strings are probably true (for example Chaim Vital on the parts of his `פרי עץ חיים`). Review a sample first.

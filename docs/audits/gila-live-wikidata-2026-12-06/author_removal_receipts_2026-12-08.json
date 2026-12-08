@@ -1,0 +1,26 @@
+[
+ {
+  "qid": "Q141990625",
+  "claims": [
+   "Q141990625$DB88F471-B65F-4501-8442-2552FBF228FE"
+  ],
+  "status": "verified",
+  "revision": 2579380947
+ },
+ {
+  "qid": "Q141990649",
+  "claims": [
+   "Q141990649$7871C997-1A5D-4396-BF73-3BDB19BC9951"
+  ],
+  "status": "verified",
+  "revision": 2579381125
+ },
+ {
+  "qid": "Q141990798",
+  "claims": [
+   "Q141990798$F4293B6F-9724-4B68-BA13-87D41E88FD95"
+  ],
+  "status": "verified",
+  "revision": 2579381159
+ }
+]

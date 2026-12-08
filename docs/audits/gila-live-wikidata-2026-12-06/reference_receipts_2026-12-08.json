@@ -1,0 +1,192 @@
+[
+ {
+  "qid": "Q141175538",
+  "status": "verified",
+  "before_revision": 2543344564,
+  "after_revision": 2579325979,
+  "publication_id": "e1405ed7-0e5f-4673-8a05-cf18297e1629",
+  "execution_id": "b2e09837-2927-4502-b428-09526aaaf023",
+  "blocks_removed": 4,
+  "independent_check": "OK"
+ },
+ {
+  "qid": "Q141175542",
+  "status": "verified",
+  "before_revision": 2543344585,
+  "after_revision": 2579332169,
+  "publication_id": "e5c85b39-87f1-423b-88fa-2cd10d8fedcb",
+  "execution_id": "1ecdc2de-b3c7-4ee0-b3d2-c438ae373e09",
+  "blocks_removed": 4,
+  "independent_check": "OK"
+ },
+ {
+  "qid": "Q141175545",
+  "status": "verified",
+  "before_revision": 2543344623,
+  "after_revision": 2579332284,
+  "publication_id": "f64bef28-cde0-47fb-bf2b-67f5e8d3ab3d",
+  "execution_id": "318698f6-4a48-4127-8dd2-8d0ba06ea850",
+  "blocks_removed": 4,
+  "independent_check": "OK"
+ },
+ {
+  "qid": "Q141175548",
+  "status": "verified",
+  "before_revision": 2543344632,
+  "after_revision": 2579332844,
+  "publication_id": "de6d6ce8-b42a-448c-8868-6f14cad24aff",
+  "execution_id": "fa83e79f-7c18-4022-bfb3-0ffbdfa4a475",
+  "blocks_removed": 4,
+  "independent_check": "OK"
+ },
+ {
+  "qid": "Q141175550",
+  "status": "verified",
+  "before_revision": 2543344640,
+  "after_revision": 2579359618,
+  "publication_id": "658d44de-dd16-4d4b-b4f7-a4c9b46e721e",
+  "execution_id": "8db9f037-8a6c-47e5-b3f5-2b1dcf473d6a",
+  "blocks_removed": 4,
+  "independent_check": "OK"
+ },
+ {
+  "qid": "Q141175552",
+  "status": "verified",
+  "before_revision": 2543344647,
+  "after_revision": 2579359658,
+  "publication_id": "5ab15c37-0916-45dc-ab30-c083af6439b8",
+  "execution_id": "3a369ece-1700-431f-bd5f-b308787e9076",
+  "blocks_removed": 4,
+  "independent_check": "OK"
+ },
+ {
+  "qid": "Q141175560",
+  "status": "verified",
+  "before_revision": 2543344777,
+  "after_revision": 2579359694,
+  "publication_id": "24b105db-e6a2-4489-b7d5-6c01205c5d3d",
+  "execution_id": "9c6dea89-490b-49fd-bd4a-3fe1a144e1d1",
+  "blocks_removed": 4,
+  "independent_check": "OK"
+ },
+ {
+  "qid": "Q141175562",
+  "status": "verified",
+  "before_revision": 2543344806,
+  "after_revision": 2579359726,
+  "publication_id": "fab42d1e-fe5c-4234-80f5-4c6fabe59a01",
+  "execution_id": "c6890804-adbf-49d0-8c6f-f847e4742a67",
+  "blocks_removed": 4,
+  "independent_check": "OK"
+ },
+ {
+  "qid": "Q141175564",
+  "status": "verified",
+  "before_revision": 2543344814,
+  "after_revision": 2579381449,
+  "publication_id": "97d7d45b-3ecd-420c-8082-84f803fedee5",
+  "execution_id": "adc9f27f-0eea-4056-ae7b-91d9bd9fdb9c",
+  "blocks_removed": 4,
+  "independent_check": "OK"
+ },
+ {
+  "qid": "Q141175568",
+  "status": "verified",
+  "before_revision": 2543344849,
+  "after_revision": 2579381465,
+  "publication_id": "e18460c5-c3b8-43a6-9149-6055fd333f8f",
+  "execution_id": "b57547ce-2941-481b-a2ae-b262a17d9e4a",
+  "blocks_removed": 4,
+  "independent_check": "OK"
+ },
+ {
+  "qid": "Q141175575",
+  "status": "verified",
+  "before_revision": 2543377763,
+  "after_revision": 2579381485,
+  "publication_id": "d0191b40-9c5e-44f4-b73f-41c4323f2d75",
+  "execution_id": "6171e548-c58a-4478-a1fb-c66ea23f9a34",
+  "blocks_removed": 6,
+  "independent_check": "OK"
+ },
+ {
+  "qid": "Q141175576",
+  "status": "verified",
+  "before_revision": 2543377768,
+  "after_revision": 2579381499,
+  "publication_id": "eb32b877-27f2-486e-83a5-66862d5e5c73",
+  "execution_id": "1674430c-e236-431a-8a9f-e0c65b89e5c9",
+  "blocks_removed": 4,
+  "independent_check": "OK"
+ },
+ {
+  "qid": "Q141175579",
+  "status": "verified",
+  "before_revision": 2543377800,
+  "after_revision": 2579381534,
+  "publication_id": "c110c452-0ce1-4cb3-a21a-7c91348da0d7",
+  "execution_id": "82410228-1796-4fcc-86fe-8fe41822bcb5",
+  "blocks_removed": 4,
+  "independent_check": "OK"
+ },
+ {
+  "qid": "Q141175589",
+  "status": "verified",
+  "before_revision": 2543377855,
+  "after_revision": 2579381549,
+  "publication_id": "349c243b-4ddc-4885-aaf1-a0ece27627ba",
+  "execution_id": "1ec2dd22-ca14-4e0a-8f17-46139ee096c3",
+  "blocks_removed": 4,
+  "independent_check": "OK"
+ },
+ {
+  "qid": "Q141175800",
+  "status": "verified",
+  "before_revision": 2543236909,
+  "after_revision": 2579381601,
+  "publication_id": "8a86ee9c-0b11-42e9-a0b4-bef1fbf59477",
+  "execution_id": "3f90bcca-1f75-47b2-ba1b-2820c6eba5ed",
+  "blocks_removed": 33,
+  "independent_check": "OK"
+ },
+ {
+  "qid": "Q141175806",
+  "status": "verified",
+  "before_revision": 2543236943,
+  "after_revision": 2579381619,
+  "publication_id": "a5e88879-59e5-421c-bc39-87f4c613c8ea",
+  "execution_id": "26142aa6-64e5-474c-aeaf-422b789ad672",
+  "blocks_removed": 30,
+  "independent_check": "OK"
+ },
+ {
+  "qid": "Q141175884",
+  "status": "verified",
+  "before_revision": 2543237003,
+  "after_revision": 2579381638,
+  "publication_id": "9bdce0ff-4b7c-40f1-9df9-ed0a2a1d4e6b",
+  "execution_id": "367de7a1-6552-47c2-ba6e-d0dd91f1aab0",
+  "blocks_removed": 119,
+  "independent_check": "OK"
+ },
+ {
+  "qid": "Q141175898",
+  "status": "verified",
+  "before_revision": 2573637590,
+  "after_revision": 2579381657,
+  "publication_id": "5c58ff2c-062d-46cd-a8e9-c532d0f92055",
+  "execution_id": "db01e186-ad5d-497a-8a1e-5d8944272be9",
+  "blocks_removed": 30,
+  "independent_check": "OK"
+ },
+ {
+  "qid": "Q141175906",
+  "status": "verified",
+  "before_revision": 2543341696,
+  "after_revision": 2579381696,
+  "publication_id": "eb3e35ac-62b0-417a-8e82-a5add1245344",
+  "execution_id": "064330dc-a66e-41a0-9a6e-572ac581c3eb",
+  "blocks_removed": 18,
+  "independent_check": "OK"
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "qid": "Q141990625",
+  "lastrevid": 2564473298,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141990625$DB88F471-B65F-4501-8442-2552FBF228FE",
+    "value": "יצחק בן אברהם",
+    "kind": "record_author_on_component"
+   }
+  ],
+  "summary": "Remove the record author from a part of the manuscript: the NLI catalogue record names this person as the author of the main work only (MHM Pipeline audit 2026-12-08)",
+  "summary_marker": "Remove the record author from a part of the manuscript"
+ },
+ {
+  "qid": "Q141990649",
+  "lastrevid": 2564473569,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141990649$7871C997-1A5D-4396-BF73-3BDB19BC9951",
+    "value": "יצחק בן אברהם",
+    "kind": "record_author_on_component"
+   }
+  ],
+  "summary": "Remove the record author from a part of the manuscript: the NLI catalogue record names this person as the author of the main work only (MHM Pipeline audit 2026-12-08)",
+  "summary_marker": "Remove the record author from a part of the manuscript"
+ },
+ {
+  "qid": "Q141990798",
+  "lastrevid": 2564474774,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141990798$F4293B6F-9724-4B68-BA13-87D41E88FD95",
+    "value": "יצחק בן אברהם",
+    "kind": "record_author_on_component"
+   }
+  ],
+  "summary": "Remove the record author from a part of the manuscript: the NLI catalogue record names this person as the author of the main work only (MHM Pipeline audit 2026-12-08)",
+  "summary_marker": "Remove the record author from a part of the manuscript"
+ }
+]
