@@ -379,3 +379,15 @@ A read-only comparison of all 1,353 build works with QIDs against live Wikidata 
 The 3 certain cases are removed (the parts of `חזוק אמונה` on Q141747170, from the old record-author fallback, W-300): Q141990625 (2564473298 → 2579380947), Q141990649 (2564473569 → 2579381125) and Q141990798 (2564474774 → 2579381159). The executor `scripts/remove_wrong_authority_ids.py` used maxlag 1000 (one-time override). An independent check of both revisions found only the planned P2093 claim removed. Receipts: [author_removal_receipts_2026-12-08.json](gila-live-wikidata-2026-12-06/author_removal_receipts_2026-12-08.json); plan: [author_removal_plan_3.json](gila-live-wikidata-2026-12-06/author_removal_plan_3.json).
 
 Open decision: the other 269 component strings. The cited NLI record does not name the author of the part, but many strings are probably true (for example Chaim Vital on the parts of his `פרי עץ חיים`). Review a sample first.
+
+## Read-only checks (9 December)
+
+**Deletion requests.** The persons request was posted and processed: on 7 December at 15:32 UTC the administrator Lymantria deleted all 154 items ("RfD: Author request"). All 333 items of the works request are still live.
+
+**The 6 repair receipts.** The audit counts a receipt only while the live item is at the receipt revision. Of 190 receipts, 123 are current. 56 items have later edits, all by the project account (the person-link replacements of 2 and 5 December, the link batches of 6 December and the removals of 7 December). 11 items are deleted: 4 by Epìdosis on 2 December (notability) and 6 of the persons request on 7 December. The deletion on 7 December explains the drop from 129 to 123 between audits `4fc08f9d` and `409a6d50`.
+
+**Component author strings: a sample.** Of the 269 remaining strings, a spread sample of 20 and a title check show that most are parts of the record author's own work (for example the parts of Lonzano's `שתי ידות` or Vital's `פרי עץ חיים`). The title names another author in 5 rows, so these 5 are wrong: Q141385079 (`חברו … כמה"ר אברהם`), Q141748753 (`מפי רבני מנטובה`), Q141754930 and Q141755268 (`תלמידי דוד כרמי`), and Q141991823 (`אשר קבל הרמ"ע מפאנו מהר"ר ישראל סרוק`).
+
+**Work links on the 897 manuscripts.** No link to a mentioned work (`(מוזכר)`, `(נזכר)`) remains. 9 duplicate links remain on 7 manuscripts: a second claim to the same work with a subset of the qualifiers. The plan [link_removal_plan_3.json](gila-live-wikidata-2026-12-06/link_removal_plan_3.json) removes the claim with fewer qualifiers; all 7 manuscripts pass the creator check. 26 more pairs link the same work twice with different qualifiers (mostly distinct folios, W-305); they stay. Q141747654 links Q141754946 twice with different P1932 names; the build gives `מאמר שבתות ה'`, so `Q141747654$F4453E7E…` (`מאמר שבתות ה`) is the copy.
+
+**Build links without a QID.** 80 build links on 63 manuscripts point to build works without a Wikidata item (37 main works, 43 parts). Many of these works probably exist on Wikidata already, so a reconcile step must come before any CREATE (W-406).

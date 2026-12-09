@@ -1,0 +1,124 @@
+[
+ {
+  "qid": "Q141746944",
+  "kind": "duplicate",
+  "lastrevid": 2578602215,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746944$2E6E9956-FCE3-45CA-9AF2-57B4B6461759",
+    "value": "Q141175528",
+    "kind": "duplicate"
+   }
+  ],
+  "summary": "Remove a duplicate link to the same work with fewer qualifiers (MHM Pipeline audit 2026-12-07)",
+  "summary_marker": "Remove a duplicate link to the same work with fewer qualifiers"
+ },
+ {
+  "qid": "Q141746950",
+  "kind": "duplicate",
+  "lastrevid": 2578602283,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746950$0C017EA9-8302-4F03-A20A-DB29AD1190CA",
+    "value": "Q141748753",
+    "kind": "duplicate"
+   },
+   {
+    "claim_id": "Q141746950$583AF040-0696-48DD-B824-B94448212A2A",
+    "value": "Q141755073",
+    "kind": "duplicate"
+   }
+  ],
+  "summary": "Remove a duplicate link to the same work with fewer qualifiers (MHM Pipeline audit 2026-12-07)",
+  "summary_marker": "Remove a duplicate link to the same work with fewer qualifiers"
+ },
+ {
+  "qid": "Q141746959",
+  "kind": "duplicate",
+  "lastrevid": 2578602322,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746959$A99D5DCD-C08A-49CE-9D3C-DE839C181A09",
+    "value": "Q141755254",
+    "kind": "duplicate"
+   }
+  ],
+  "summary": "Remove a duplicate link to the same work with fewer qualifiers (MHM Pipeline audit 2026-12-07)",
+  "summary_marker": "Remove a duplicate link to the same work with fewer qualifiers"
+ },
+ {
+  "qid": "Q141746974",
+  "kind": "duplicate",
+  "lastrevid": 2578602413,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746974$540ABE97-BA2D-45A8-8C30-3B37F3D9E85C",
+    "value": "Q141990165",
+    "kind": "duplicate"
+   },
+   {
+    "claim_id": "Q141746974$E80E3FDE-5B6E-45FF-BCAF-2649D94A8237",
+    "value": "Q141991968",
+    "kind": "duplicate"
+   }
+  ],
+  "summary": "Remove a duplicate link to the same work with fewer qualifiers (MHM Pipeline audit 2026-12-07)",
+  "summary_marker": "Remove a duplicate link to the same work with fewer qualifiers"
+ },
+ {
+  "qid": "Q141747074",
+  "kind": "duplicate",
+  "lastrevid": 2573622109,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747074$C633C900-D79F-49C0-8BB8-7C31D7E246A8",
+    "value": "Q141755027",
+    "kind": "duplicate"
+   }
+  ],
+  "summary": "Remove a duplicate link to the same work with fewer qualifiers (MHM Pipeline audit 2026-12-07)",
+  "summary_marker": "Remove a duplicate link to the same work with fewer qualifiers"
+ },
+ {
+  "qid": "Q141747098",
+  "kind": "duplicate",
+  "lastrevid": 2573622202,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747098$36D9EADF-4D21-43BA-811A-9B216258D0CE",
+    "value": "Q141754992",
+    "kind": "duplicate"
+   }
+  ],
+  "summary": "Remove a duplicate link to the same work with fewer qualifiers (MHM Pipeline audit 2026-12-07)",
+  "summary_marker": "Remove a duplicate link to the same work with fewer qualifiers"
+ },
+ {
+  "qid": "Q141747213",
+  "kind": "duplicate",
+  "lastrevid": 2574405435,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747213$0AD3DA51-C407-4FD6-82B6-CD637D3E9687",
+    "value": "Q141990784",
+    "kind": "duplicate"
+   }
+  ],
+  "summary": "Remove a duplicate link to the same work with fewer qualifiers (MHM Pipeline audit 2026-12-07)",
+  "summary_marker": "Remove a duplicate link to the same work with fewer qualifiers"
+ }
+]
