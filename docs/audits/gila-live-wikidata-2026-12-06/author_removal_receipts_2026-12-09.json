@@ -1,0 +1,67 @@
+[
+ {
+  "qid": "Q141991823",
+  "claims": [
+   "Q141991823$D90AC141-5DFF-4FA6-9821-BF8212454160"
+  ],
+  "status": "verified",
+  "revision": 2579973385,
+  "before_revision": 2564504048,
+  "after_revision": 2579973385,
+  "maxlag": 1000,
+  "date": "2026-12-09",
+  "independent_check": "only the planned claims removed; parent revision = plan revision; editor Alexander Goldberg IL"
+ },
+ {
+  "qid": "Q141385079",
+  "claims": [
+   "Q141385079$B9834ACE-FB10-4660-840E-44645B51F6D8"
+  ],
+  "status": "verified",
+  "revision": 2579973719,
+  "before_revision": 2564437425,
+  "after_revision": 2579973719,
+  "maxlag": 1000,
+  "date": "2026-12-09",
+  "independent_check": "only the planned claims removed; parent revision = plan revision; editor Alexander Goldberg IL"
+ },
+ {
+  "qid": "Q141748753",
+  "claims": [
+   "Q141748753$DF53EF00-DD04-4D71-9913-A194D5556F65"
+  ],
+  "status": "verified",
+  "revision": 2579973729,
+  "before_revision": 2574537242,
+  "after_revision": 2579973729,
+  "maxlag": 1000,
+  "date": "2026-12-09",
+  "independent_check": "only the planned claims removed; parent revision = plan revision; editor Alexander Goldberg IL"
+ },
+ {
+  "qid": "Q141754930",
+  "claims": [
+   "Q141754930$0FEA147E-9401-4231-82D5-A75E57C65D91"
+  ],
+  "status": "verified",
+  "revision": 2579973751,
+  "before_revision": 2572074101,
+  "after_revision": 2579973751,
+  "maxlag": 1000,
+  "date": "2026-12-09",
+  "independent_check": "only the planned claims removed; parent revision = plan revision; editor Alexander Goldberg IL"
+ },
+ {
+  "qid": "Q141755268",
+  "claims": [
+   "Q141755268$BE50A0BC-A20E-4CDA-B16E-CAFD05467BE4"
+  ],
+  "status": "verified",
+  "revision": 2579973763,
+  "before_revision": 2572079992,
+  "after_revision": 2579973763,
+  "maxlag": 1000,
+  "date": "2026-12-09",
+  "independent_check": "only the planned claims removed; parent revision = plan revision; editor Alexander Goldberg IL"
+ }
+]

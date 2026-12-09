@@ -328,8 +328,8 @@ Work, each with a plan and one item first:
 
 4. ~~Request 5: check the 24 former owners.~~ Done: the cause is the NLI BIBFRAME format change and the reviewed-title guard, see "Request 5: the real cause". Fixed and deployed (`95f59416`); audit `0d9e50ce` has the counts of 6 December. New small items: the double P1574 link on Q141747654, and the 6 repair receipts that changed between `4fc08f9d` and `409a6d50`.
 5. ~~The 468 repeated reference blocks.~~ Done: all 468 are on items of other accounts (audit `e92b3747`). The 19 project items outside the Gila audit are repaired (288 blocks, 8 December).
-6. ~~Wrong author strings.~~ The 3 certain strings are removed (8 December). Open: a decision on the other 269 component strings, see "Step 6".
-7. Small checks: repeat the Query Service search for `(מוזכר)` links after the lag ends; the 81 build links without one QID.
+6. ~~Wrong author strings.~~ Done: 8 strings are removed (3 on 8 December, 5 on 9 December). The other 264 component strings stay (user decision, 9 December), see "Step 6" and "Removals of 9 December".
+7. ~~Small checks.~~ No `(מוזכר)` link remains; the 9 duplicate links and the copy on Q141747654 are removed (9 December). Open: the 80 build links to works without a QID, as a separate plan with a reconcile step first (W-406).
 8. At the end: audit status for project decisions (about 1,900 checks), the reply to Gila, and a GitHub push when the user asks.
 
 Tools: `scripts/plan_missing_work_links.py` + `scripts/add_missing_work_links.py` (links), `scripts/plan_work_link_removals.py` + `scripts/remove_wrong_authority_ids.py` (removals), `scripts/align_legacy_work_ledger.py` (ledger). On Heroku, copy a changed script to the one-off dyno, or deploy first. The Query Service lag counts for edits; a POST read with `maxlag=0` shows it.
@@ -393,3 +393,15 @@ Open decision: the other 269 component strings. The cited NLI record does not na
 **Build links without a QID.** 80 build links on 63 manuscripts point to build works without a Wikidata item (37 main works, 43 parts). Many of these works probably exist on Wikidata already, so a reconcile step must come before any CREATE (W-406).
 
 **Audit `93e8b4b7` (9 December).** All counts are the same as in `e92b3747`: 12,225 verified claims, request 5 915 / 1,573, 123 current receipts, and 468 repeated reference blocks, all on items of other accounts. The 3 removed author strings were on component works, and the audit has no case for a component P2093, so the counts did not change.
+
+## Removals of 9 December (maxlag 1000)
+
+The user approved proposals A, B and C, with a one-time maxlag of 1000 (the `remove150.py` wrapper; the code default stays 50). Before each run, a fresh read confirmed the planned revision, the planned claim and value, and the first creator (UID 6935067) of each item. The executor was `scripts/remove_wrong_authority_ids.py`, one item first and then the rest. An independent check compared the planned revision and the new revision of each item: the new revision is the direct child, the editor is Alexander Goldberg IL, and only the planned claims are gone. Labels, descriptions, aliases and the other claims did not change.
+
+**A. 5 component author strings (P2093).** The title of the part names another author, so the record author is wrong. Q141991823 (2564504048 → 2579973385, first item), Q141385079 (2564437425 → 2579973719), Q141748753 (2574537242 → 2579973729), Q141754930 (2572074101 → 2579973751) and Q141755268 (2572079992 → 2579973763). Q141385079 is also in the draft works deletion request. Plan: [author_removal_plan_5.json](gila-live-wikidata-2026-12-06/author_removal_plan_5.json); receipts: [author_removal_receipts_2026-12-09.json](gila-live-wikidata-2026-12-06/author_removal_receipts_2026-12-09.json).
+
+**B. The other 264 component author strings stay.** Most are parts of the record author's own work. The builder adds no new string of this type (W-300).
+
+**C. 10 duplicate work links (P1574) on 8 manuscripts.** Each removed link has a kept link to the same work with the same P1932 name and more qualifiers (P1480 or a P958 folio), and the kept link has every reference of the removed link. On Q141747654 the removed link has the name form `מאמר שבתות ה` and the kept link has the build form `מאמר שבתות ה'`. Q141746944 (2578602215 → 2579974160, first item), Q141746950 (2 links, 2578602283 → 2579974461), Q141746959 (2578602322 → 2579974475), Q141746974 (2 links, 2578602413 → 2579974491), Q141747074 (2573622109 → 2579974505), Q141747098 (2573622202 → 2579974550), Q141747213 (2574405435 → 2579974565) and Q141747654 (2574380067 → 2579974579). Plan: [link_removal_plan_4.json](gila-live-wikidata-2026-12-06/link_removal_plan_4.json); receipts: [link_removal_receipts_2026-12-09.json](gila-live-wikidata-2026-12-06/link_removal_receipts_2026-12-09.json).
+
+Effect on the audit: the 13 edits make later revisions on 13 items. If one of them has a current repair receipt, the audit no longer counts that receipt (request 9 "not checked" goes up by 1 for each). Run a new audit to see the counts.

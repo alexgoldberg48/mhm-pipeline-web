@@ -1,0 +1,108 @@
+[
+ {
+  "qid": "Q141746944",
+  "claims": [
+   "Q141746944$2E6E9956-FCE3-45CA-9AF2-57B4B6461759"
+  ],
+  "status": "verified",
+  "revision": 2579974160,
+  "before_revision": 2578602215,
+  "after_revision": 2579974160,
+  "maxlag": 1000,
+  "date": "2026-12-09",
+  "independent_check": "only the planned claims removed; parent revision = plan revision; editor Alexander Goldberg IL"
+ },
+ {
+  "qid": "Q141746950",
+  "claims": [
+   "Q141746950$0C017EA9-8302-4F03-A20A-DB29AD1190CA",
+   "Q141746950$583AF040-0696-48DD-B824-B94448212A2A"
+  ],
+  "status": "verified",
+  "revision": 2579974461,
+  "before_revision": 2578602283,
+  "after_revision": 2579974461,
+  "maxlag": 1000,
+  "date": "2026-12-09",
+  "independent_check": "only the planned claims removed; parent revision = plan revision; editor Alexander Goldberg IL"
+ },
+ {
+  "qid": "Q141746959",
+  "claims": [
+   "Q141746959$A99D5DCD-C08A-49CE-9D3C-DE839C181A09"
+  ],
+  "status": "verified",
+  "revision": 2579974475,
+  "before_revision": 2578602322,
+  "after_revision": 2579974475,
+  "maxlag": 1000,
+  "date": "2026-12-09",
+  "independent_check": "only the planned claims removed; parent revision = plan revision; editor Alexander Goldberg IL"
+ },
+ {
+  "qid": "Q141746974",
+  "claims": [
+   "Q141746974$540ABE97-BA2D-45A8-8C30-3B37F3D9E85C",
+   "Q141746974$E80E3FDE-5B6E-45FF-BCAF-2649D94A8237"
+  ],
+  "status": "verified",
+  "revision": 2579974491,
+  "before_revision": 2578602413,
+  "after_revision": 2579974491,
+  "maxlag": 1000,
+  "date": "2026-12-09",
+  "independent_check": "only the planned claims removed; parent revision = plan revision; editor Alexander Goldberg IL"
+ },
+ {
+  "qid": "Q141747074",
+  "claims": [
+   "Q141747074$C633C900-D79F-49C0-8BB8-7C31D7E246A8"
+  ],
+  "status": "verified",
+  "revision": 2579974505,
+  "before_revision": 2573622109,
+  "after_revision": 2579974505,
+  "maxlag": 1000,
+  "date": "2026-12-09",
+  "independent_check": "only the planned claims removed; parent revision = plan revision; editor Alexander Goldberg IL"
+ },
+ {
+  "qid": "Q141747098",
+  "claims": [
+   "Q141747098$36D9EADF-4D21-43BA-811A-9B216258D0CE"
+  ],
+  "status": "verified",
+  "revision": 2579974550,
+  "before_revision": 2573622202,
+  "after_revision": 2579974550,
+  "maxlag": 1000,
+  "date": "2026-12-09",
+  "independent_check": "only the planned claims removed; parent revision = plan revision; editor Alexander Goldberg IL"
+ },
+ {
+  "qid": "Q141747213",
+  "claims": [
+   "Q141747213$0AD3DA51-C407-4FD6-82B6-CD637D3E9687"
+  ],
+  "status": "verified",
+  "revision": 2579974565,
+  "before_revision": 2574405435,
+  "after_revision": 2579974565,
+  "maxlag": 1000,
+  "date": "2026-12-09",
+  "independent_check": "only the planned claims removed; parent revision = plan revision; editor Alexander Goldberg IL"
+ },
+ {
+  "qid": "Q141747654",
+  "claims": [
+   "Q141747654$F4453E7E-C71F-4C16-9748-AD566BF9E5B0"
+  ],
+  "status": "verified",
+  "revision": 2579974579,
+  "before_revision": 2574380067,
+  "after_revision": 2579974579,
+  "maxlag": 1000,
+  "date": "2026-12-09",
+  "independent_check": "only the planned claims removed; parent revision = plan revision; editor Alexander Goldberg IL"
+ }
+]

@@ -1,0 +1,77 @@
+[
+ {
+  "qid": "Q141385079",
+  "lastrevid": 2564437425,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141385079$B9834ACE-FB10-4660-840E-44645B51F6D8",
+    "value": "קרפי, יהודה חיים בן שמואל גבריאל",
+    "kind": "other_author_named_in_title"
+   }
+  ],
+  "summary": "Remove the record author from a part of the manuscript: the title of the part names another author (MHM Pipeline audit 2026-12-09)",
+  "summary_marker": "Remove the record author from a part of the manuscript"
+ },
+ {
+  "qid": "Q141748753",
+  "lastrevid": 2574537242,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748753$DF53EF00-DD04-4D71-9913-A194D5556F65",
+    "value": "בהלול, דניאל בן יהודה",
+    "kind": "other_author_named_in_title"
+   }
+  ],
+  "summary": "Remove the record author from a part of the manuscript: the title of the part names another author (MHM Pipeline audit 2026-12-09)",
+  "summary_marker": "Remove the record author from a part of the manuscript"
+ },
+ {
+  "qid": "Q141754930",
+  "lastrevid": 2572074101,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141754930$0FEA147E-9401-4231-82D5-A75E57C65D91",
+    "value": "אזובי, שלמה בן יהודה",
+    "kind": "other_author_named_in_title"
+   }
+  ],
+  "summary": "Remove the record author from a part of the manuscript: the title of the part names another author (MHM Pipeline audit 2026-12-09)",
+  "summary_marker": "Remove the record author from a part of the manuscript"
+ },
+ {
+  "qid": "Q141755268",
+  "lastrevid": 2572079992,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141755268$BE50A0BC-A20E-4CDA-B16E-CAFD05467BE4",
+    "value": "אזובי, שלמה בן יהודה",
+    "kind": "other_author_named_in_title"
+   }
+  ],
+  "summary": "Remove the record author from a part of the manuscript: the title of the part names another author (MHM Pipeline audit 2026-12-09)",
+  "summary_marker": "Remove the record author from a part of the manuscript"
+ },
+ {
+  "qid": "Q141991823",
+  "lastrevid": 2564504048,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141991823$D90AC141-5DFF-4FA6-9821-BF8212454160",
+    "value": "ויטל, חיים בן יוסף",
+    "kind": "other_author_named_in_title"
+   }
+  ],
+  "summary": "Remove the record author from a part of the manuscript: the title of the part names another author (MHM Pipeline audit 2026-12-09)",
+  "summary_marker": "Remove the record author from a part of the manuscript"
+ }
+]
