@@ -1,72 +1,105 @@
 [
- {
-  "qid": "Q141746980",
-  "targets": [
-   "Q141991841"
-  ],
-  "status": "verified",
-  "revision": 2580386874,
-  "kind": "add_link",
-  "before_revision": 2574379290,
-  "after_revision": 2580386874,
-  "maxlag": 50,
-  "date": "2026-12-10",
-  "independent_check": "parent revision = plan revision; editor Alexander Goldberg IL; only the planned claim added or removed"
- },
- {
-  "qid": "Q141747223",
-  "targets": [
-   "Q141754891"
-  ],
-  "status": "verified",
-  "revision": 2580387060,
-  "kind": "add_link",
-  "before_revision": 2571964061,
-  "after_revision": 2580387060,
-  "maxlag": 50,
-  "date": "2026-12-10",
-  "independent_check": "parent revision = plan revision; editor Alexander Goldberg IL; only the planned claim added or removed"
- },
- {
-  "qid": "Q141747604",
-  "targets": [
-   "Q141754966"
-  ],
-  "status": "verified",
-  "revision": 2580387073,
-  "kind": "add_link",
-  "before_revision": 2574406592,
-  "after_revision": 2580387073,
-  "maxlag": 50,
-  "date": "2026-12-10",
-  "independent_check": "parent revision = plan revision; editor Alexander Goldberg IL; only the planned claim added or removed"
- },
- {
-  "qid": "Q141747780",
-  "targets": [
-   "Q141754956"
-  ],
-  "status": "verified",
-  "revision": 2580387082,
-  "kind": "add_link",
-  "before_revision": 2572012428,
-  "after_revision": 2580387082,
-  "maxlag": 50,
-  "date": "2026-12-10",
-  "independent_check": "parent revision = plan revision; editor Alexander Goldberg IL; only the planned claim added or removed"
- },
- {
-  "qid": "Q141746974",
-  "claims": [
-   "Q141746974$F8A3B68C-AA5F-42AF-9E82-E7F6A24584C1"
-  ],
-  "status": "verified",
-  "revision": 2580387311,
-  "kind": "remove_link",
-  "before_revision": 2579974491,
-  "after_revision": 2580387311,
-  "maxlag": 50,
-  "date": "2026-12-10",
-  "independent_check": "parent revision = plan revision; editor Alexander Goldberg IL; only the planned claim added or removed"
- }
+  {
+    "qid": "Q141746980",
+    "targets": [
+      "Q141991841"
+    ],
+    "status": "verified",
+    "revision": 2580386874,
+    "kind": "add_link",
+    "before_revision": 2574379290,
+    "after_revision": 2580386874,
+    "maxlag": 50,
+    "date": "2026-12-10",
+    "independent_check": "parent revision = plan revision; editor Alexander Goldberg IL; only the planned claim added or removed"
+  },
+  {
+    "qid": "Q141747223",
+    "targets": [
+      "Q141754891"
+    ],
+    "status": "verified",
+    "revision": 2580387060,
+    "kind": "add_link",
+    "before_revision": 2571964061,
+    "after_revision": 2580387060,
+    "maxlag": 50,
+    "date": "2026-12-10",
+    "independent_check": "parent revision = plan revision; editor Alexander Goldberg IL; only the planned claim added or removed"
+  },
+  {
+    "qid": "Q141747604",
+    "targets": [
+      "Q141754966"
+    ],
+    "status": "verified",
+    "revision": 2580387073,
+    "kind": "add_link",
+    "before_revision": 2574406592,
+    "after_revision": 2580387073,
+    "maxlag": 50,
+    "date": "2026-12-10",
+    "independent_check": "parent revision = plan revision; editor Alexander Goldberg IL; only the planned claim added or removed"
+  },
+  {
+    "qid": "Q141747780",
+    "targets": [
+      "Q141754956"
+    ],
+    "status": "verified",
+    "revision": 2580387082,
+    "kind": "add_link",
+    "before_revision": 2572012428,
+    "after_revision": 2580387082,
+    "maxlag": 50,
+    "date": "2026-12-10",
+    "independent_check": "parent revision = plan revision; editor Alexander Goldberg IL; only the planned claim added or removed"
+  },
+  {
+    "qid": "Q141746974",
+    "claims": [
+      "Q141746974$F8A3B68C-AA5F-42AF-9E82-E7F6A24584C1"
+    ],
+    "status": "verified",
+    "revision": 2580387311,
+    "kind": "remove_link",
+    "before_revision": 2579974491,
+    "after_revision": 2580387311,
+    "maxlag": 50,
+    "date": "2026-12-10",
+    "independent_check": "parent revision = plan revision; editor Alexander Goldberg IL; only the planned claim added or removed"
+  },
+  {
+    "qid": "Q141175802",
+    "targets": [
+      "Q4764710"
+    ],
+    "status": "verified",
+    "revision": 2580420131,
+    "step": "D3",
+    "plan_revision": 2578174924,
+    "checked": "independent compare of both revisions: 1 claim added, 0 removed, 0 changed"
+  },
+  {
+    "qid": "Q141746974",
+    "targets": [
+      "Q12403414"
+    ],
+    "status": "verified",
+    "revision": 2580420208,
+    "step": "D3",
+    "plan_revision": 2580387311,
+    "checked": "independent compare of both revisions: 1 claim added, 0 removed, 0 changed"
+  },
+  {
+    "qid": "Q141747201",
+    "targets": [
+      "Q113484103"
+    ],
+    "status": "verified",
+    "revision": 2580420211,
+    "step": "D3",
+    "plan_revision": 2574021594,
+    "checked": "independent compare of both revisions: 1 claim added, 0 removed, 0 changed"
+  }
 ]

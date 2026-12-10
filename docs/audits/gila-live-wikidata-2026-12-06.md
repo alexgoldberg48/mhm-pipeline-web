@@ -416,7 +416,7 @@ A read-only reconcile of the 80 build links (67 build works, 63 manuscripts) sea
 | Manuscript of another account (Lapon-Kandelshein Essi: Q134585455, Q134619072) | 2 | None (W-324) |
 | D1: own work item, own manuscript | 2 | Added |
 | D2: own work item in the draft deletion request | 2 | Added; removed from the request |
-| D3: work item of another account (link only, the item does not change) | 7 | Waiting for a decision |
+| D3: work item of another account (link only, the item does not change) | 7 | 3 added on 10 December; 4 held (an earlier removal, see below) |
 | D4: not clear which work | 2 | Hold (`באר הגולה` on Q141748162, `כתר מלכות` on Q141747201) |
 | D5: no item on Wikidata | 2 | Hold (`ספר ההקדמות` on Q141748333, `Ledger` on Q141748440); CREATE needs W-405 and W-406 |
 
@@ -442,6 +442,16 @@ The works deletion request now has 331 items: Q141754956 and Q141754966 are out.
 | D2 Q141747604 → Q141754966, Q141747780 → Q141754956 | none | — |
 | D3 `ספר יצירה` Q1147199 on Q141746950 and Q141746902 | revisions 2565010264 and 2565010005 (5 November), bulk build updates | the new planner holds them |
 | D3 `ספר הדרושים` Q133501514 on Q141748426 and Q141175740 | revisions 2568070302 and 2568062359 (11 November), bulk build updates | the new planner holds them |
-| D3 Q12403414, Q113484103, Q4764710 | none | — |
+| D3 Q12403414, Q113484103, Q4764710 | none | added on 10 December, see below |
 
-No reviewed removal touched these links. The bulk updates of 4 to 11 November replaced the link set with each build. Q141991841 cites the record of Q141746980 (990000654070205171). Q141754891 cites the record 990000829710205171 of another manuscript; the record of Q141747223 (990000990260205171) has the same title and author in the build. So the current source supports the two links of 10 December. Q141950179 and Q141991841 are two project items `עץ חיים` (Vital): probably duplicates.
+No reviewed removal touched these links. The bulk updates of 4 to 11 November replaced the link set with each build. Q141991841 cites the record of Q141746980 (990000654070205171). Q141754891 cites the record 990000829710205171 of another manuscript; the record of Q141747223 (990000990260205171) has the same title and author in the build. So the current source supports the two links of 10 December.
+
+**D3: 3 links to work items of other accounts (10 December, approved by the user).** The links change only the project manuscripts (W-339). The 3 targets are live piyyutim (P31 Q781402), not redirects, and their Hebrew labels are the build titles. No account of the project edited them. Each claim has the build P1932 title, P1480 = Q18122778 and the NLI reference of the manuscript record. Maxlag 50; each edit checked from both revisions (1 claim added, nothing else changed):
+
+| Manuscript | Work | Revisions |
+| --- | --- | --- |
+| Q141175802 | Q4764710 `שיר הכבוד` | 2578174924 → 2580420131 |
+| Q141746974 | Q12403414 `אגדלך אלהי כל נשמה` | 2580387311 → 2580420208 |
+| Q141747201 | Q113484103 `יום אכפי הכבדתי` | 2574021594 → 2580420211 |
+
+Plan: [link_add_plan_d3_2026-12-10.json](gila-live-wikidata-2026-12-06/link_add_plan_d3_2026-12-10.json); receipts: [link_receipts_2026-12-10.json](gila-live-wikidata-2026-12-06/link_receipts_2026-12-10.json). The other 4 D3 links (Q1147199 and Q133501514, 2 each) stay held. Q141950179 and Q141991841 are two project items `עץ חיים` (Vital): probably duplicates.
