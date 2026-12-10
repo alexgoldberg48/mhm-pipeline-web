@@ -329,7 +329,7 @@ Work, each with a plan and one item first:
 4. ~~Request 5: check the 24 former owners.~~ Done: the cause is the NLI BIBFRAME format change and the reviewed-title guard, see "Request 5: the real cause". Fixed and deployed (`95f59416`); audit `0d9e50ce` has the counts of 6 December. New small items: the double P1574 link on Q141747654, and the 6 repair receipts that changed between `4fc08f9d` and `409a6d50`.
 5. ~~The 468 repeated reference blocks.~~ Done: all 468 are on items of other accounts (audit `e92b3747`). The 19 project items outside the Gila audit are repaired (288 blocks, 8 December).
 6. ~~Wrong author strings.~~ Done: 8 strings are removed (3 on 8 December, 5 on 9 December). The other 264 component strings stay (user decision, 9 December), see "Step 6" and "Removals of 9 December".
-7. ~~Small checks.~~ No `(מוזכר)` link remains; the 9 duplicate links and the copy on Q141747654 are removed (9 December). Open: the 80 build links to works without a QID, as a separate plan with a reconcile step first (W-406).
+7. ~~Small checks.~~ No `(מוזכר)` link remains; the 9 duplicate links and the copy on Q141747654 are removed (9 December). The 80 build links to works without a QID are planned and partly done (10 December), see "Step D".
 8. At the end: audit status for project decisions (about 1,900 checks), the reply to Gila, and a GitHub push when the user asks.
 
 Tools: `scripts/plan_missing_work_links.py` + `scripts/add_missing_work_links.py` (links), `scripts/plan_work_link_removals.py` + `scripts/remove_wrong_authority_ids.py` (removals), `scripts/align_legacy_work_ledger.py` (ledger). On Heroku, copy a changed script to the one-off dyno, or deploy first. The Query Service lag counts for edits; a POST read with `maxlag=0` shows it.
@@ -405,3 +405,32 @@ The user approved proposals A, B and C, with a one-time maxlag of 1000 (the `rem
 **C. 10 duplicate work links (P1574) on 8 manuscripts.** Each removed link has a kept link to the same work with the same P1932 name and more qualifiers (P1480 or a P958 folio), and the kept link has every reference of the removed link. On Q141747654 the removed link has the name form `מאמר שבתות ה` and the kept link has the build form `מאמר שבתות ה'`. Q141746944 (2578602215 → 2579974160, first item), Q141746950 (2 links, 2578602283 → 2579974461), Q141746959 (2578602322 → 2579974475), Q141746974 (2 links, 2578602413 → 2579974491), Q141747074 (2573622109 → 2579974505), Q141747098 (2573622202 → 2579974550), Q141747213 (2574405435 → 2579974565) and Q141747654 (2574380067 → 2579974579). Plan: [link_removal_plan_4.json](gila-live-wikidata-2026-12-06/link_removal_plan_4.json); receipts: [link_removal_receipts_2026-12-09.json](gila-live-wikidata-2026-12-06/link_removal_receipts_2026-12-09.json).
 
 **Audit `85ae6629` (9 December, after the 13 edits).** All counts are the same as in `93e8b4b7`: 12,225 verified claims, 8 not checked, 5,813 manual review, request 5 915 / 1,573, 123 current receipts, and 468 repeated reference blocks, all on items of other accounts. None of the 13 items had a current repair receipt, and the audit has no case for a component P2093 or a duplicate P1574 link with a subset of the qualifiers, so the counts did not change.
+
+## Step D: build links to works without a QID (10 December)
+
+A read-only reconcile of the 80 build links (67 build works, 63 manuscripts) searched Wikidata by title (`wbsearchentities` and full-text search), compared the cited NLI records, read the first creator of each manuscript and each candidate, and read the P1574 removals in each manuscript history. Plan: [links_without_qid_plan.csv](gila-live-wikidata-2026-12-06/links_without_qid_plan.csv).
+
+| Class | Links | Action |
+| --- | ---: | --- |
+| The manuscript already links the work on Wikidata | 63 | None on Wikidata; only the build ledger lacks the QID |
+| Manuscript of another account (Lapon-Kandelshein Essi: Q134585455, Q134619072) | 2 | None (W-324) |
+| D1: own work item, own manuscript | 2 | Added |
+| D2: own work item in the draft deletion request | 2 | Added; removed from the request |
+| D3: work item of another account (link only, the item does not change) | 7 | Waiting for a decision |
+| D4: not clear which work | 2 | Hold (`באר הגולה` on Q141748162, `כתר מלכות` on Q141747201) |
+| D5: no item on Wikidata | 2 | Hold (`ספר ההקדמות` on Q141748333, `Ledger` on Q141748440); CREATE needs W-405 and W-406 |
+
+No hinted ledger QID was deleted by the community: the 8 missing ones are redirects from the project's own merges.
+
+**Edits (maxlag 50).** The plan used `scripts.plan_missing_work_links` with a mapping for only the 4 approved build works; all its checks applied (manuscript creator, P3959, live project work target, work-title checks). The executor was `scripts.add_missing_work_links`, one item first. An independent check of both revisions found exactly one new P1574 claim with the build P1932 and the NLI reference of the record, and no other change.
+
+* Q141746980 → Q141991841 `עץ חיים` (2574379290 → 2580386874, first item)
+* Q141747223 → Q141754891 `מכלל יופי` (2571964061 → 2580387060)
+* Q141747604 → Q141754966 `פרוש כתובים ליפת בן עלי (שיר השירים)` (2574406592 → 2580387073)
+* Q141747780 → Q141754956 `פרוש כתובים ליפת בן עלי (תהלים, ספר ב)` (2572012428 → 2580387082)
+
+The works deletion request now has 331 items: Q141754956 and Q141754966 are out. The earlier deletion check compared by QID, and the build works of these two had no QID. A new check found no other request item that a build manuscript links, except the 4 in the group "manuscripts of another account". Q141754625 (`עזר האמונה`) stays in the request: it is a duplicate of Q141754617, which the manuscript links.
+
+**E. A catalogue note linked again.** On 26 November the project account removed the link Q141746974 → Q141990682 (`ההוראות לתפילת שחרית שלפני פסוקי דזמרא; …כבר הועתק לעיל (דף 3ב-4א)`), a note and not a work. The link batch of 6 December added it again, because the build still has this work. It is removed again: 2579974491 → 2580387311, verified from both revisions. Plans: [link_add_plan_2026-12-10.json](gila-live-wikidata-2026-12-06/link_add_plan_2026-12-10.json), [link_removal_plan_5.json](gila-live-wikidata-2026-12-06/link_removal_plan_5.json); receipts: [link_receipts_2026-12-10.json](gila-live-wikidata-2026-12-06/link_receipts_2026-12-10.json).
+
+Open: the builder still makes this note a work (500 text with `כבר הועתק לעיל`), so a later link batch can add it a third time. The link planner also does not read the removal history of a manuscript (W-402). Both need a code fix. Q141950179 and Q141991841 are two project items `עץ חיים` (Vital): probably duplicates.

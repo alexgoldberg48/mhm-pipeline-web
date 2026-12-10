@@ -726,16 +726,6 @@
    "group": "no_longer_linked"
   },
   {
-   "qid": "Q141754956",
-   "label": "פרוש כתובים ליפת בן עלי (תהלים, ספר ב)",
-   "group": "no_longer_linked"
-  },
-  {
-   "qid": "Q141754966",
-   "label": "פרוש כתובים ליפת בן עלי (שיר השירים)",
-   "group": "no_longer_linked"
-  },
-  {
    "qid": "Q141754979",
    "label": "הגהות ופרושים לתלמוד",
    "group": "no_longer_linked"
@@ -1673,5 +1663,15 @@
  "decision_needed": {
   "Q141991240": "'Index': probably an index of the manuscript, not a work",
   "Q141990856": "chronicle: can be the same text as Q141991992"
- }
+ },
+ "removed_2026_12_10": [
+  {
+   "qid": "Q141754956",
+   "reason": "the build links this work; linked from its manuscript on 2026-12-10"
+  },
+  {
+   "qid": "Q141754966",
+   "reason": "the build links this work; linked from its manuscript on 2026-12-10"
+  }
+ ]
 }

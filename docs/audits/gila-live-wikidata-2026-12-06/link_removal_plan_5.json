@@ -1,0 +1,18 @@
+[
+ {
+  "qid": "Q141746974",
+  "kind": "note_not_work",
+  "lastrevid": 2579974491,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746974$F8A3B68C-AA5F-42AF-9E82-E7F6A24584C1",
+    "value": "Q141990682",
+    "kind": "note_not_work"
+   }
+  ],
+  "summary": "Remove a link to a catalogue note that is not a work; the same link was removed on 2026-11-26 (MHM Pipeline audit 2026-12-10)",
+  "summary_marker": "Remove a link to a catalogue note that is not a work"
+ }
+]

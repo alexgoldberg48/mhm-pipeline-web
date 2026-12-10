@@ -1,0 +1,81 @@
+manuscript,record,work_title,build_local_id,class,target,note
+Q141746980,990000654070205171,עץ חיים,QDraft_Work_____by_122,D1_link_own_work,Q141991841,own work cites this record 990000654070205171; P50 Chaim Vital
+Q141747223,990000990260205171,מכלל יופי,work:מכלל_יופי,D1_link_own_work,Q141754891,"own work, same title and author (P50 Q669640); it cites the other record of the build work"
+Q141747604,990001291720205171,פרוש כתובים ליפת בן עלי (שיר השירים),work:פרוש_כתובים_ליפת_בן_עלי_(שיר_השירים),D2_keep_and_link,Q141754966,own work cites this record; remove it from the draft deletion request
+Q141747780,990001514710205171,"פרוש כתובים ליפת בן עלי (תהלים, ספר ב)",work:פרוש_כתובים_ליפת_בן_עלי_(תהלים_ספר_ב),D2_keep_and_link,Q141754956,own work cites this record; remove it from the draft deletion request
+Q141175740,990000592310205171,ספר הדרושים,QDraft_Work_____by_96,D3_foreign_work_review,Q133501514,P50 Chaim Vital = build author; Q141746927 already links it
+Q141175802,990001376840205171,שיר הכבוד,work:שיר_הכבוד,D3_foreign_work_review,Q4764710,piyyut of the Hasidei Ashkenaz
+Q141746902,990000571790205171,ספר יצירה,work:ספר_יצירה,D3_foreign_work_review,Q1147199,"Sefer Yetzirah; item of another account, link only"
+Q141746950,990000610690205171,ספר יצירה,work:ספר_יצירה,D3_foreign_work_review,Q1147199,"Sefer Yetzirah; item of another account, link only"
+Q141746974,990000649970205171,אגדלך אלהי כל נשמה,work:אגדלך_אלהי_כל_נשמה,D3_foreign_work_review,Q12403414,piyyut by Abraham ibn Ezra
+Q141747201,990000943210205171,יום אכפי הכבדתי,work:יום_אכפי_הכבדתי,D3_foreign_work_review,Q113484103,kinah for Tisha b'Av
+Q141748426,990027840460205171,ספר הדרושים,QDraft_Work_____by_96,D3_foreign_work_review,Q133501514,P50 Chaim Vital = build author; Q141746927 already links it
+Q141747201,990000943210205171,כתר מלכות,work:כתר_מלכות,D4_ambiguous,Q18387842? / Q141990204?,ibn Gabirol (another account) or the own item with author David ibn Zimra
+Q141748162,990001863380205171,באר הגולה,work:באר_הגולה,D4_ambiguous,Q54810960?,Rivkes (Shulchan Arukh) or the Maharal: needs the catalogue text
+Q141748333,990001949060205171,ספר ההקדמות,QDraft_Work_____by_97,D5_no_item,,"no item on Wikidata; CREATE needs reconcile and notability review (W-405, W-406)"
+Q141748440,990034376070205171,Ledger,work:ledger,D5_no_item,,no item on Wikidata; main title in English; hold
+Q134585455,990001188700205171,עץ חיים,QDraft_Work_____by_122,excluded_other_creator,,first creator Lapon-Kandelshein Essi (W-324)
+Q134619072,990000533850205171,שערי ציון,QDraft_Work_____by_147,excluded_other_creator,,first creator Lapon-Kandelshein Essi (W-324)
+Q141175794,990001205840205171,מחברת התיג'אן,work:מחברת_התיג'אן:source:990001205840205171,live_already_linked,Q131447887,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141175902,990038692590205171,"זה הקונדריס מדבר בדברי מוסר וצוואה שצוה הרב הגדול רבינו משה בן מימון ז""ל לבנו החכם ר' אברהם ומקצתו כתוב בו שאלות ותשובות מהרב הנזכר ז""ל",work:זה_הקונדריס_מדבר_בדברי_מוסר_וצוואה_שצוה_הרב_הגדול_רבינו_משה_בן_מימון_ז_ל_לבנו_החכם_ר'_אברהם_ומקצתו_כתוב_בו_שאלות_ותשובות_מהרב_הנזכר_ז_ל:source:990038692590205171,live_already_linked,Q141990791,the manuscript links the ledger QID (or its redirect target); only the build ledger lacks the QID
+Q141362080,990001238980205171,מנחת יהודה,QDraft_Work_____by_76,live_already_linked,Q133459046,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141746848,990000454350205171,ספר חבצלת השרון,work:ספר_חבצלת_השרון:source:990000454350205171,live_already_linked,Q141990811,the manuscript links the ledger QID (or its redirect target); only the build ledger lacks the QID
+Q141746860,990000543450205171,"תשובות על הלכות שחיטה, ושאלות",work:תשובות_על_הלכות_שחיטה_ושאלות:source:990000543450205171,live_already_linked,Q141754661,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141746860,990000543450205171,תשובות נוספות בכתיבה רהוטה,work:תשובות_נוספות_בכתיבה_רהוטה:source:990000543450205171,live_already_linked,Q141754656,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141746879,990000561280205171,דרך חיים,work:דרך_חיים:source:990000561280205171,live_already_linked,Q141989823,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141746879,990000561280205171,משלי מנחם,work:משלי_מנחם:source:990000561280205171,live_already_linked,Q141748731,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141746879,990000561280205171,עבודת מקדש,work:עבודת_מקדש:source:990000561280205171,live_already_linked,Q141748778,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141746879,990000561280205171,משלי מנחם,work:משלי_מנחם,live_already_linked,Q141748731,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141746879,990000561280205171,דרך חיים,work:דרך_חיים,live_already_linked,Q141989823,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141746879,990000561280205171,עבודת מקדש,work:עבודת_מקדש,live_already_linked,Q141748778,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141746903,990000572680205171,חושבי שמו,QDraft_Work_____by_42,live_already_linked,Q141755364,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141746905,990000572690205171,חושבי שמו,QDraft_Work_____by_42,live_already_linked,Q141755364,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141746927,990000580410205171,ספר הדרושים,QDraft_Work_____by_96,live_already_linked,Q133501514,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141746943,990000595490205171,אדם הרוצה ליכנס בפרדס הקבלה,work:אדם_הרוצה_ליכנס_בפרדס_הקבלה:source:990000595490205171,live_already_linked,Q141748536,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141746951,990000610900205171,זהר (ספר בראשית) פרשנות,work:זהר_(ספר_בראשית)_פרשנות:_איסרליש_משה_בן_ישראל,live_already_linked,Q141990847,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141746966,990000633940205171,כתר מלכות,work:כתר_מלכות,live_already_linked,Q141990204,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141746973,990000645310205171,זבחי שלמי,work:זבחי_שלמי,live_already_linked,Q141754916,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141746974,990000649970205171,כתר מלכות,work:כתר_מלכות,live_already_linked,Q18387842,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141746981,990000654100205171,עץ חיים,QDraft_Work_____by_122,live_already_linked,Q141950179;Q141991841,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141746983,990000656400205171,קצור ספר הדרושים,work:קצור_ספר_הדרושים,live_already_linked,Q141755010,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747005,990000694400205171,מדרש החכמה,work:מדרש_החכמה,live_already_linked,Q121816305,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747017,990000738230205171,מפתח הזהר,work:מפתח_הזהר,live_already_linked,Q141754954,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747081,990000789300205171,שער הקריאה,work:שער_הקריאה:source:990000789300205171,live_already_linked,Q141750718,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747081,990000789300205171,שער המלות,work:שער_המלות:source:990000789300205171,live_already_linked,Q141750713,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747081,990000789300205171,שער השמושים,work:שער_השמושים:source:990000789300205171,live_already_linked,Q141750719,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747088,990000798840205171,הספד,work:הספד:_הדרש_שדרשתי_על_שמועת_פטירת_החכם:source:990000798840205171,live_already_linked,Q141754619,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747088,990000798840205171,דרש תלמידי דוד בר' יוסף כרמי,work:דרש_תלמידי_דוד_בר'_יוסף_כרמי:source:990000798840205171,live_already_linked,Q141754930,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747093,990000798890205171,"ליום א' של סוכות השצ""ה",work:ליום_א'_של_סוכות_השצ_ה:source:990000798890205171,live_already_linked,Q141755140,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747148,990000824830205171,עזר האמונה,work:עזר_האמונה,live_already_linked,Q141754617,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747166,990000861670205171,מדרש דוד (בראשית),work:מדרש_דוד_(בראשית),live_already_linked,Q141754963,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747178,990000896070205171,חדושים על התלמוד (סדר מועד),work:חדושים_על_התלמוד_(סדר_מועד),live_already_linked,Q141754945,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747186,990000904290205171,דרכי משה הארוך (חשן משפט),work:דרכי_משה_הארוך_(חשן_משפט),live_already_linked,Q141754978,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747199,990000942930205171,מגלת בני חשמונאי,work:מגלת_בני_חשמונאי:source:990000942930205171,live_already_linked,Q141755152,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747253,990001028930205171,בעל הרמזים,work:בעל_הרמזים,live_already_linked,Q141755028,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747265,990001041130205171,לחם שלמה,work:לחם_שלמה,live_already_linked,Q141754851,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747455,990001171750205171,שיר ידידות,work:שיר_ידידות:source:990001171750205171,live_already_linked,Q55649399,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747455,990001171750205171,שיר ידידות,work:שיר_ידידות,live_already_linked,Q55649399,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747463,990001190680205171,אדרת האזינו,work:אדרת_האזינו,live_already_linked,Q141755369,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747463,990001190680205171,זהר (אדרת האזינו) פרשנות,work:זהר_(אדרת_האזינו)_פרשנות:_צמח_יעקב_בן_חיים,live_already_linked,Q141755369,the manuscript links the ledger QID (or its redirect target); only the build ledger lacks the QID
+Q141747466,990001191230205171,מנחת יהודה,QDraft_Work_____by_76,live_already_linked,Q133459046,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747481,990001206550205171,גדר פרץ,work:גדר_פרץ,live_already_linked,Q16132754,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747488,990001210020205171,מדרש דוד (בראשית),work:מדרש_דוד_(בראשית),live_already_linked,Q141754963,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747489,990001210060205171,מדרש דוד (דברים),work:מדרש_דוד_(דברים),live_already_linked,Q141754981,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747501,990001218770205171,זמירות הלוי,work:זמירות_הלוי,live_already_linked,Q141754943,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747634,990001345390205171,הליכות עולם,work:הליכות_עולם,live_already_linked,Q25489503,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747638,990001347920205171,דרכי משה הארוך (אורח חיים ויורה דעה),work:דרכי_משה_הארוך_(אורח_חיים_ויורה_דעה),live_already_linked,Q141754713,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747680,990001375760205171,מספר הכוכבים ושמותיהן לר' אברהם בר חייא,work:מספר_הכוכבים_ושמותיהן_לר'_אברהם_בר_חייא:source:990001375760205171,live_already_linked,Q141991868,the manuscript links the ledger QID (or its redirect target); only the build ledger lacks the QID
+Q141747680,990001375760205171,מספר כוכבי שבת שחקקו הקדמונים,work:מספר_כוכבי_שבת_שחקקו_הקדמונים,live_already_linked,Q141991868,the manuscript links the ledger QID (or its redirect target); only the build ledger lacks the QID
+Q141747691,990001398050205171,צורת הארץ,work:צורת_הארץ,live_already_linked,Q12410873,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747695,990001406740205171,עץ חיים,QDraft_Work_____by_122,live_already_linked,Q141991841,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141747783,990001625330205171,דרכי משה (חשן משפט),work:דרכי_משה_(חשן_משפט),live_already_linked,Q141754903,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141748058,990001731860205171,ספר הלקוטים,QDraft_Work_____by_103,live_already_linked,Q134605279,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141748075,990001761710205171,נחמת הפילוסופיה,QDraft_Work_____by_87,live_already_linked,Q861927,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141748101,990001793970205171,60 דרושים,work:60_דרושים:source:990001793970205171,live_already_linked,Q141754718,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141748161,990001861820205171,גלי רזיא,work:גלי_רזיא,live_already_linked,Q141754941,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141748413,990025887520205171,מסכת אבות,work:מסכת_אבות:source:990025887520205171,live_already_linked,Q40157677,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141748413,990025887520205171,ברכות המילה,work:ברכות_המילה:source:990025887520205171,live_already_linked,Q141755229,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141748413,990025887520205171,עבור השנים,work:עבור_השנים:source:990025887520205171,live_already_linked,Q141990967,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141748437,990034232700205171,כתר מלכות,work:כתר_מלכות,live_already_linked,Q141990204,the manuscript links a live work with this title; only the build ledger lacks the QID
+Q141748437,990034232700205171,אתה הוא יסוד היסודות,work:אתה_הוא_יסוד_היסודות,live_already_linked,Q141990204,the manuscript links the ledger QID (or its redirect target); only the build ledger lacks the QID
+Q141748442,990035802410205171,כתר מלכות,work:כתר_מלכות,live_already_linked,Q18387842,the manuscript links a live work with this title; only the build ledger lacks the QID

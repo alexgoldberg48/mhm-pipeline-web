@@ -172,8 +172,8 @@ Q141754919,"דרך חיים (שמות, אסתר)",delete,,builder_dropped_it,own
 Q141754924,דרכי התשובה,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
 Q141754933,אגרות ביידיש ובעברית,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2888|P31
 Q141754950,"הגהות, הערות ובאורים למכילתא",delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
-Q141754956,"פרוש כתובים ליפת בן עלי (תהלים, ספר ב)",delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P2888|P31
-Q141754966,פרוש כתובים ליפת בן עלי (שיר השירים),delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P2888|P31
+Q141754956,"פרוש כתובים ליפת בן עלי (תהלים, ספר ב)",keep_linked,,manuscript_not_in_build,not_in_build,,P1476|P2093|P2888|P31
+Q141754966,פרוש כתובים ליפת בן עלי (שיר השירים),keep_linked,,manuscript_not_in_build,not_in_build,,P1476|P2093|P2888|P31
 Q141754974,"פרוש על פרוש התורה לראב""ע",delete,,builder_links_it,own_manuscript_link_missing,,P1476|P2093|P2888|P31
 Q141754979,הגהות ופרושים לתלמוד,delete,,manuscript_not_in_build,not_in_build,,P1476|P2093|P2888|P31
 Q141755005,תכלאל,delete,,builder_dropped_it,own_manuscript_link_missing,,P1476|P1680|P2093|P2888|P31

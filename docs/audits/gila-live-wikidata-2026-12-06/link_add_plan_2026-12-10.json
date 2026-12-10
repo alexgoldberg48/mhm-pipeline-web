@@ -1,0 +1,463 @@
+{
+ "summary": {
+  "build_links": 1413,
+  "unresolved": 73,
+  "manuscripts_with_missing_links": 4,
+  "links_to_add": 4,
+  "links_held": 0,
+  "manuscripts_with_adds": 4
+ },
+ "held_reasons": {},
+ "items": [
+  {
+   "qid": "Q141746980",
+   "record": "990000654070205171",
+   "adds": [
+    {
+     "target": "Q141991841",
+     "title": "עץ חיים",
+     "folios": "",
+     "claim": {
+      "type": "statement",
+      "rank": "normal",
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P1574",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 141991841,
+         "id": "Q141991841"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      "qualifiers": {
+       "P1932": [
+        {
+         "snaktype": "value",
+         "property": "P1932",
+         "datavalue": {
+          "value": "עץ חיים",
+          "type": "string"
+         },
+         "datatype": "string"
+        }
+       ],
+       "P1480": [
+        {
+         "snaktype": "value",
+         "property": "P1480",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 18122778,
+           "id": "Q18122778"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "references": [
+       {
+        "snaks": {
+         "P248": [
+          {
+           "snaktype": "value",
+           "property": "P248",
+           "datavalue": {
+            "value": {
+             "entity-type": "item",
+             "numeric-id": 118384267,
+             "id": "Q118384267"
+            },
+            "type": "wikibase-entityid"
+           },
+           "datatype": "wikibase-item"
+          }
+         ],
+         "P3959": [
+          {
+           "snaktype": "value",
+           "property": "P3959",
+           "datavalue": {
+            "value": "990000654070205171",
+            "type": "string"
+           },
+           "datatype": "external-id"
+          }
+         ],
+         "P854": [
+          {
+           "snaktype": "value",
+           "property": "P854",
+           "datavalue": {
+            "value": "https://www.nli.org.il/en/discover/manuscripts/hebrew-manuscripts/viewerpage?vid=NNL_ALEPH990000654070205171",
+            "type": "string"
+           },
+           "datatype": "url"
+          }
+         ],
+         "P813": [
+          {
+           "snaktype": "value",
+           "property": "P813",
+           "datavalue": {
+            "value": {
+             "time": "+2026-12-10T00:00:00Z",
+             "timezone": 0,
+             "before": 0,
+             "after": 0,
+             "precision": 11,
+             "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+            },
+            "type": "time"
+           },
+           "datatype": "time"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ],
+   "held": [],
+   "reasons": [],
+   "lastrevid": 2574379290
+  },
+  {
+   "qid": "Q141747223",
+   "record": "990000990260205171",
+   "adds": [
+    {
+     "target": "Q141754891",
+     "title": "מכלל יופי",
+     "folios": "",
+     "claim": {
+      "type": "statement",
+      "rank": "normal",
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P1574",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 141754891,
+         "id": "Q141754891"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      "qualifiers": {
+       "P1932": [
+        {
+         "snaktype": "value",
+         "property": "P1932",
+         "datavalue": {
+          "value": "מכלל יופי",
+          "type": "string"
+         },
+         "datatype": "string"
+        }
+       ],
+       "P1480": [
+        {
+         "snaktype": "value",
+         "property": "P1480",
+         "datavalue": {
+          "value": {
+           "entity-type": "item",
+           "numeric-id": 18122778,
+           "id": "Q18122778"
+          },
+          "type": "wikibase-entityid"
+         },
+         "datatype": "wikibase-item"
+        }
+       ]
+      },
+      "references": [
+       {
+        "snaks": {
+         "P248": [
+          {
+           "snaktype": "value",
+           "property": "P248",
+           "datavalue": {
+            "value": {
+             "entity-type": "item",
+             "numeric-id": 118384267,
+             "id": "Q118384267"
+            },
+            "type": "wikibase-entityid"
+           },
+           "datatype": "wikibase-item"
+          }
+         ],
+         "P3959": [
+          {
+           "snaktype": "value",
+           "property": "P3959",
+           "datavalue": {
+            "value": "990000990260205171",
+            "type": "string"
+           },
+           "datatype": "external-id"
+          }
+         ],
+         "P854": [
+          {
+           "snaktype": "value",
+           "property": "P854",
+           "datavalue": {
+            "value": "https://www.nli.org.il/en/discover/manuscripts/hebrew-manuscripts/viewerpage?vid=NNL_ALEPH990000990260205171",
+            "type": "string"
+           },
+           "datatype": "url"
+          }
+         ],
+         "P813": [
+          {
+           "snaktype": "value",
+           "property": "P813",
+           "datavalue": {
+            "value": {
+             "time": "+2026-12-10T00:00:00Z",
+             "timezone": 0,
+             "before": 0,
+             "after": 0,
+             "precision": 11,
+             "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+            },
+            "type": "time"
+           },
+           "datatype": "time"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ],
+   "held": [],
+   "reasons": [],
+   "lastrevid": 2571964061
+  },
+  {
+   "qid": "Q141747604",
+   "record": "990001291720205171",
+   "adds": [
+    {
+     "target": "Q141754966",
+     "title": "פרוש כתובים ליפת בן עלי (שיר השירים)",
+     "folios": "",
+     "claim": {
+      "type": "statement",
+      "rank": "normal",
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P1574",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 141754966,
+         "id": "Q141754966"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      "qualifiers": {
+       "P1932": [
+        {
+         "snaktype": "value",
+         "property": "P1932",
+         "datavalue": {
+          "value": "פרוש כתובים ליפת בן עלי (שיר השירים)",
+          "type": "string"
+         },
+         "datatype": "string"
+        }
+       ]
+      },
+      "references": [
+       {
+        "snaks": {
+         "P248": [
+          {
+           "snaktype": "value",
+           "property": "P248",
+           "datavalue": {
+            "value": {
+             "entity-type": "item",
+             "numeric-id": 118384267,
+             "id": "Q118384267"
+            },
+            "type": "wikibase-entityid"
+           },
+           "datatype": "wikibase-item"
+          }
+         ],
+         "P3959": [
+          {
+           "snaktype": "value",
+           "property": "P3959",
+           "datavalue": {
+            "value": "990001291720205171",
+            "type": "string"
+           },
+           "datatype": "external-id"
+          }
+         ],
+         "P854": [
+          {
+           "snaktype": "value",
+           "property": "P854",
+           "datavalue": {
+            "value": "https://www.nli.org.il/en/discover/manuscripts/hebrew-manuscripts/viewerpage?vid=NNL_ALEPH990001291720205171",
+            "type": "string"
+           },
+           "datatype": "url"
+          }
+         ],
+         "P813": [
+          {
+           "snaktype": "value",
+           "property": "P813",
+           "datavalue": {
+            "value": {
+             "time": "+2026-12-10T00:00:00Z",
+             "timezone": 0,
+             "before": 0,
+             "after": 0,
+             "precision": 11,
+             "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+            },
+            "type": "time"
+           },
+           "datatype": "time"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ],
+   "held": [],
+   "reasons": [],
+   "lastrevid": 2574406592
+  },
+  {
+   "qid": "Q141747780",
+   "record": "990001514710205171",
+   "adds": [
+    {
+     "target": "Q141754956",
+     "title": "פרוש כתובים ליפת בן עלי (תהלים, ספר ב)",
+     "folios": "",
+     "claim": {
+      "type": "statement",
+      "rank": "normal",
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P1574",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 141754956,
+         "id": "Q141754956"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      },
+      "qualifiers": {
+       "P1932": [
+        {
+         "snaktype": "value",
+         "property": "P1932",
+         "datavalue": {
+          "value": "פרוש כתובים ליפת בן עלי (תהלים, ספר ב)",
+          "type": "string"
+         },
+         "datatype": "string"
+        }
+       ]
+      },
+      "references": [
+       {
+        "snaks": {
+         "P248": [
+          {
+           "snaktype": "value",
+           "property": "P248",
+           "datavalue": {
+            "value": {
+             "entity-type": "item",
+             "numeric-id": 118384267,
+             "id": "Q118384267"
+            },
+            "type": "wikibase-entityid"
+           },
+           "datatype": "wikibase-item"
+          }
+         ],
+         "P3959": [
+          {
+           "snaktype": "value",
+           "property": "P3959",
+           "datavalue": {
+            "value": "990001514710205171",
+            "type": "string"
+           },
+           "datatype": "external-id"
+          }
+         ],
+         "P854": [
+          {
+           "snaktype": "value",
+           "property": "P854",
+           "datavalue": {
+            "value": "https://www.nli.org.il/en/discover/manuscripts/hebrew-manuscripts/viewerpage?vid=NNL_ALEPH990001514710205171",
+            "type": "string"
+           },
+           "datatype": "url"
+          }
+         ],
+         "P813": [
+          {
+           "snaktype": "value",
+           "property": "P813",
+           "datavalue": {
+            "value": {
+             "time": "+2026-12-10T00:00:00Z",
+             "timezone": 0,
+             "before": 0,
+             "after": 0,
+             "precision": 11,
+             "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+            },
+            "type": "time"
+           },
+           "datatype": "time"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ],
+   "held": [],
+   "reasons": [],
+   "lastrevid": 2572012428
+  }
+ ]
+}
