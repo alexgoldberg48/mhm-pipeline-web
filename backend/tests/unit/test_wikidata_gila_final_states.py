@@ -1,0 +1,221 @@
+"""Final states must have evidence and can never hide an open case (Rule W-411)."""
+
+import asyncio
+import json
+
+import httpx
+import pytest
+
+from app.pipeline.wikidata_gila_final_states import (
+    apply_final_states,
+    case_final_state,
+    load_final_decisions,
+    passage_final_states,
+    point_status,
+    superseded_receipts,
+)
+from app.pipeline.wikidata_reference_reader import ReferenceItemReader
+
+_NONE = {"deletion_requests": {}, "decisions": {}}
+
+
+def _packet(cases, passages=(), receipts=()):
+    counts: dict[int, dict[str, int]] = {point: {} for point in range(1, 10)}
+    totals: dict[str, int] = {}
+    for row in cases:
+        for point in row["points"]:
+            counts[point][row["disposition"]] = counts[point].get(row["disposition"], 0) + 1
+        totals[row["disposition"]] = totals.get(row["disposition"], 0) + 1
+    for row in passages:
+        counts[9][row["disposition"]] = counts[9].get(row["disposition"], 0) + 1
+    for _ in receipts:
+        counts[9]["not_checked"] = counts[9].get("not_checked", 0) + 1
+    return {
+        "cases": list(cases),
+        "source_passages": list(passages),
+        "receipts_requiring_verification": list(receipts),
+        "checked_manuscripts": [{"control_number": "cn1", "qid": "Q1"}],
+        "disposition_counts": totals,
+        "requirement_coverage": {},
+        "email_points": [
+            {"point": point, "title": str(point), "status": "", "counts": counts[point]}
+            for point in range(1, 10)
+        ],
+    }
+
+
+def _case(case_id="source:cn1:1", disposition="manual_review", **changes):
+    return {"case_id": case_id, "control_number": "cn1", "qid": "Q1", "points": [5],
+            "disposition": disposition, "reason": "person_role_needs_evidence", **changes}
+
+
+def _passage(key="700:1", tag="700", disposition="not_checked"):
+    return {"passage_id": key, "control_number": "cn1", "source_field": tag, "source_key": key,
+            "disposition": disposition, "points": [5]}
+
+
+def test_a_case_on_an_item_of_another_account_is_outside_the_write_scope() -> None:
+    row = _case(repair_target_qid="Q9", disposition="repair_required")
+    assert case_final_state(row, foreign=frozenset({"Q9"}), deletion={}, decisions={}) == (
+        "outside_scope", "item_has_other_creator",
+    )
+
+
+def test_a_case_on_an_item_in_a_deletion_request_is_outside_the_write_scope() -> None:
+    row = _case(source_repair={"qid": "Q7"}, disposition="repair_required")
+    assert case_final_state(row, foreign=frozenset(), deletion={"Q7": "works"}, decisions={}) == (
+        "outside_scope", "item_in_deletion_request",
+    )
+
+
+def test_a_builder_rejection_closes_a_review_case_but_never_a_repair() -> None:
+    review = _case(reason="cross_reference_note")
+    repair = _case(reason="cross_reference_note", disposition="repair_required")
+    assert case_final_state(review, foreign=frozenset(), deletion={}, decisions={}) == (
+        "closed", "closed_by_source_W-410",
+    )
+    assert case_final_state(repair, foreign=frozenset(), deletion={}, decisions={}) is None
+
+
+def test_a_source_gap_is_closed_by_source() -> None:
+    row = _case(classification="absent_in_source", reason="no_physical_extent_in_source")
+    assert case_final_state(row, foreign=frozenset(), deletion={}, decisions={}) == (
+        "closed", "source_has_no_value",
+    )
+
+
+def test_a_decision_is_void_when_the_item_revision_changes() -> None:
+    decision = {"case_id": "source:cn1:1", "state": "closed", "reason": "reviewed",
+                "reviewer": "admin", "date": "2026-12-10", "live_revision": 5}
+    current = _case(live_revision=5)
+    changed = _case(live_revision=6)
+    reviewed = {"source:cn1:1": decision}
+    assert case_final_state(current, foreign=frozenset(), deletion={}, decisions=reviewed) == (
+        "closed", "closed_by_decision:reviewed",
+    )
+    assert case_final_state(changed, foreign=frozenset(), deletion={}, decisions=reviewed) is None
+
+
+def test_an_open_review_case_stays_open() -> None:
+    assert case_final_state(_case(), foreign=frozenset(), deletion={}, decisions={}) is None
+
+
+def test_a_passage_is_verified_only_when_every_case_of_its_occurrence_is_verified() -> None:
+    passages = [_passage("700:1"), _passage("700:2")]
+    cases = [
+        _case("a", "verified", occurrence="700:1"),
+        _case("b", "verified", occurrence="700:2"),
+        _case("c", "manual_review", occurrence="700:2"),
+    ]
+    passage_final_states(passages, cases)
+    assert passages[0]["disposition"] == "verified"
+    assert passages[0]["proof_case_ids"] == ["a"]
+    assert passages[1]["disposition"] == "not_checked"
+    assert passages[1]["reason"] == "source_case_open"
+
+
+def test_a_subfield_occurrence_links_to_its_field_occurrence() -> None:
+    passages = [_passage("650:1", "650")]
+    passage_final_states(passages, [_case("a", "verified", occurrence="650:1:1")])
+    assert passages[0]["disposition"] == "verified"
+
+
+def test_a_field_level_case_links_only_to_a_single_occurrence_of_the_field() -> None:
+    single = [_passage("300:1", "300")]
+    repeated = [_passage("500:1", "500"), _passage("500:2", "500")]
+    passage_final_states(single, [_case("a", "verified", source_field="300/655")])
+    passage_final_states(repeated, [_case("b", "verified", source_field="500")])
+    assert single[0]["disposition"] == "verified"
+    assert {row["disposition"] for row in repeated} == {"not_checked"}
+    assert {row["reason"] for row in repeated} == {"no_case_for_passage"}
+
+
+def test_a_passage_with_final_cases_is_closed_and_not_verified() -> None:
+    passages = [_passage()]
+    passage_final_states(passages, [_case("a", "verified", occurrence="700:1"),
+                                    _case("b", "outside_scope", occurrence="700:1")])
+    assert passages[0]["disposition"] == "closed"
+
+
+def test_an_evidence_field_without_a_case_is_closed_by_its_field_fate() -> None:
+    passages = [_passage("590:1", "590")]
+    passage_final_states(passages, [])
+    assert passages[0]["disposition"] == "closed"
+    assert passages[0]["reason"] == "field_fate_evidence"
+
+
+def test_only_project_revisions_after_a_receipt_supersede_it() -> None:
+    receipts = [{"qid": "Q1"}, {"qid": "Q2"}, {"qid": "Q3"}, {"qid": "Q4"}]
+    users = {"Q1": [6935067, 6935067], "Q2": [6935067, 99], "Q3": None, "Q4": [6935067]}
+    assert superseded_receipts(receipts, users, 6935067, {"Q4"}) == {"Q1"}
+
+
+def test_a_point_is_complete_only_when_every_state_is_final() -> None:
+    assert point_status({"verified": 3}) == "verified"
+    assert point_status({"verified": 3, "closed": 1, "outside_scope": 2}) == "complete"
+    assert point_status({"verified": 3, "closed": 1, "manual_review": 1}) == "manual_review"
+    assert point_status({"closed": 1, "not_checked": 1, "repair_required": 1}) == "not_checked"
+
+
+def test_apply_moves_the_counts_of_each_point() -> None:
+    cases = [_case("a", reason="cross_reference_note", points=[3, 6]), _case("b")]
+    passages = [_passage("700:9"), _passage("700:1", disposition="verified")]
+    packet = _packet(cases, passages, receipts=[{"qid": "Q1"}])
+    moves = apply_final_states(packet, [], foreign=frozenset(), decisions=_NONE,
+                               superseded={"Q1"})
+    points = {row["point"]: row for row in packet["email_points"]}
+    assert points[3]["counts"] == {"closed": 1}
+    assert points[3]["status"] == "complete"
+    assert points[5]["counts"] == {"manual_review": 1}
+    assert points[9]["counts"] == {"not_checked": 1, "verified": 1, "closed": 1}
+    assert packet["disposition_counts"] == {"closed": 1, "manual_review": 1}
+    assert packet["requirement_coverage"]["superseded_repair_receipts"] == 1
+    assert packet["requirement_coverage"]["repair_receipts_needing_review"] == 0
+    assert packet["all_requirements_final"] is False
+    assert moves == {"case_closed": 1, "receipt_closed": 1}
+
+
+def test_the_reviewed_decision_file_is_valid() -> None:
+    data = load_final_decisions()
+    assert len(data["deletion_requests"]) == 485
+    # Removed from the works request on 10 December: the build links these works.
+    assert {"Q141754956", "Q141754966"}.isdisjoint(data["deletion_requests"])
+
+
+def test_the_decision_file_rejects_a_decision_without_a_reviewer(tmp_path) -> None:
+    path = tmp_path / "decisions.json"
+    path.write_text(json.dumps({
+        "version": 1, "deletion_requests": {"items": []},
+        "decisions": [{"case_id": "x", "state": "closed", "reason": "r", "date": "d"}],
+    }))
+    with pytest.raises(ValueError, match="reviewer"):
+        load_final_decisions(path)
+
+
+def _history_reader(payload):
+    def handler(request: httpx.Request) -> httpx.Response:
+        assert request.url.params["rvstartid"] == "10"
+        return httpx.Response(200, json=payload)
+
+    return ReferenceItemReader(
+        client_factory=lambda: httpx.AsyncClient(transport=httpx.MockTransport(handler)),
+    )
+
+
+def _history(*rows, more=False):
+    page = {"title": "Q1", "ns": 0, "pageid": 1, "revisions": list(rows)}
+    return {"query": {"pages": [page]}, **({"continue": {"rvcontinue": "x"}} if more else {})}
+
+
+def test_the_history_read_returns_the_users_after_the_revision() -> None:
+    reader = _history_reader(_history({"revid": 10, "userid": 1}, {"revid": 11, "userid": 6935067}))
+    assert asyncio.run(reader.later_revision_users("Q1", 10)) == [6935067]
+
+
+@pytest.mark.parametrize("payload", [
+    _history({"revid": 9, "userid": 1}),
+    _history({"revid": 10, "userid": 1}, {"revid": 11, "userhidden": True}),
+    _history({"revid": 10, "userid": 1}, more=True),
+])
+def test_the_history_read_fails_closed(payload) -> None:
+    assert asyncio.run(_history_reader(payload).later_revision_users("Q1", 10)) is None

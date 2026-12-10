@@ -44,8 +44,10 @@ router = APIRouter(prefix="/admin/wikidata-gila-repairs", tags=["admin"])
 Admin = Annotated[AuthContext, Depends(require_admin)]
 Database = Annotated[AsyncSession, Depends(get_session)]
 CaseStatus = Literal[
-    "repair_required", "manual_review", "not_checked", "absent_in_source", "ready_to_prepare"
+    "repair_required", "manual_review", "not_checked", "absent_in_source", "ready_to_prepare",
+    "closed", "outside_scope",
 ]
+_FINAL_CASE_STATES = {"closed", "outside_scope"}
 
 
 class AuditSelection(BaseModel):
@@ -355,7 +357,7 @@ async def cases(
         for row in gila_cases(report)
         if (point is None or point in row["points"])
         and (
-            disposition is None
+            (disposition is None and row["disposition"] not in _FINAL_CASE_STATES)
             or (disposition == "ready_to_prepare" and row.get("can_prepare") is True)
             or (
                 row.get("classification") == "absent_in_source"

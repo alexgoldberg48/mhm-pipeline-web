@@ -4921,3 +4921,18 @@ The fix:
 - `source-aware-works-v47` and canonical salt `hmo-wikidata-v52` invalidate the earlier builds.
 
 Tests: `tests/unit/test_wikidata_work_candidates.py`, `tests/unit/test_plan_missing_work_links.py`.
+
+## Rule W-411 — Each audit case has a final state with evidence, and a final state never hides an open case
+
+On 2026-12-10 the Gila audit `b2e3df8c` had 12,225 verified claims, 5,812 cases for review, and 20,266 source passages without proof. The audit knew only four states, and only "verified" was final. A case that the project must not edit, a builder rejection, and a source gap stayed open forever. The audit had a passage proof only for MARC `001` and `957`, so each other passage counted as "not checked" also when every case from the same MARC occurrence was verified (`docs/audits/gila-100-percent-plan-2026-12-10.md`).
+
+The rule:
+
+- The audit has two more final states. `closed` means that the source has no value, a builder rule rejects the text, or a reviewed decision closes the case. `outside_scope` means that another account created the target item (W-324), or the item is in a deletion request. The project reports these cases and does not edit the items.
+- `app/pipeline/wikidata_gila_final_states.py` gives the states after the audit compares the source with Wikidata. A `repair_required` case never closes by a builder rule. A decision in `app/data/gila_final_decisions.json` needs a case ID, a state, a reason, a reviewer and a date. A decision with `live_revision`, `source_value` or `control_number` is void when the case has a different value.
+- A passage gets its state from the cases of the same MARC occurrence (`700:2` and `650:1:1` link to the passages `700:2` and `650:1`). A case with only a field tag links to a passage only when the record has one occurrence of that field. A passage is verified only when each linked case is verified, and closed only when each linked case is final. A passage without a case is closed only when `marc_field_map.py` gives its field the fate `evidence` or `out_of_model`. Each other passage stays open with the reason `source_case_open` or `no_case_for_passage`.
+- A repair receipt with later revisions is closed when only the project account made each later revision and the item has no open repair. A hidden user, an unreadable history, or more than 50 later revisions keep it open.
+- The audit reads the first revision of each item with an open case. The first revision of an item never changes, so the audit saves the user IDs in `_gila_item_creators` and reads only new items in the next audit.
+- A requirement is `complete` when each case is final, and `verified` only when each case is verified. `all_requirements_final` reports the first, and `all_requirements_verified` keeps its meaning.
+
+Tests: `tests/unit/test_wikidata_gila_final_states.py`, `tests/test_admin_gila_repairs.py`.

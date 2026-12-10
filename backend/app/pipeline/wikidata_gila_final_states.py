@@ -1,0 +1,296 @@
+"""Give each open case of Gila's audit a final state that has evidence (Rule W-411).
+
+The audit keeps four final states:
+
+* ``verified``: the public item has the claim at the current revision.
+* ``closed``: the source has no value, a builder rule rejects the text, or a
+  reviewed decision closes the case.
+* ``outside_scope``: another account created the target item, or the item is in
+  a deletion request. The project reports the case and does not edit the item.
+
+A state never becomes better than the evidence. A passage is never better than
+the cases from the same MARC occurrence, so this module cannot hide an open case.
+"""
+
+from __future__ import annotations
+
+import json
+from collections import Counter, defaultdict
+from collections.abc import Iterable, Mapping
+from pathlib import Path
+
+from converter.wikidata.marc_field_map import EVIDENCE, MARC_FIELD_TARGETS, OUT_OF_MODEL
+
+FINAL = frozenset({"verified", "closed", "outside_scope"})
+OPEN_SEVERITY = {"manual_review": 1, "repair_required": 2, "not_checked": 3}
+
+# A builder rule rejects the text, or the source has no value. No public claim is correct.
+SOURCE_CLOSURES = {
+    "mentioned_work_not_contained": "W-409",
+    "generic_manuscript_title": "W-264",
+    "folio_range_title": "W-264",
+    "person_name_not_work": "W-264",
+    "descriptive_note": "W-408",
+    "bibliographic_fragment": "W-408",
+    "catalogue_prose": "W-408",
+    "year_not_work": "W-408",
+    "person_reference_not_work": "W-408",
+    "cross_reference_note": "W-410",
+    "catalogue_noise_title": "W-408",
+    "no_physical_extent_in_source": "source_gap",
+    "no_current_942_shelfmark_in_source": "source_gap",
+    "image_name_does_not_prove_form": "source_gap",
+}
+_DATA = Path(__file__).resolve().parents[1] / "data" / "gila_final_decisions.json"
+_DECISION_STATES = {"closed", "outside_scope"}
+
+
+def load_final_decisions(path: Path = _DATA) -> dict[str, object]:
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if data.get("version") != 1:
+        raise ValueError("The decision file needs version 1.")
+    deletion = {}
+    for row in data["deletion_requests"]["items"]:
+        qid = str(row.get("qid") or "")
+        if not qid.startswith("Q") or not qid[1:].isdigit() or qid in deletion:
+            raise ValueError("Each deletion request item needs one exact QID.")
+        deletion[qid] = str(row["request"])
+    decisions = {}
+    for row in data["decisions"]:
+        case_id = str(row.get("case_id") or "")
+        if (
+            not case_id or case_id in decisions or row.get("state") not in _DECISION_STATES
+            or not row.get("reason") or not row.get("reviewer") or not row.get("date")
+        ):
+            raise ValueError(
+                "Each decision needs a case ID, a state, a reason, a reviewer and a date."
+            )
+        decisions[case_id] = dict(row)
+    return {"deletion_requests": deletion, "decisions": decisions}
+
+
+def item_qids(row: Mapping[str, object]) -> set[str]:
+    """Return each item that a repair of this case would edit."""
+    qids = {str(row.get(key) or "") for key in ("qid", "repair_target_qid")}
+    qids.update(str(qid) for qid in row.get("qids") or ())
+    repair = row.get("source_repair")
+    if isinstance(repair, Mapping):
+        qids.add(str(repair.get("qid") or ""))
+    return {qid for qid in qids if qid.startswith("Q") and qid[1:].isdigit()}
+
+
+def _decision_matches(decision: Mapping[str, object], row: Mapping[str, object]) -> bool:
+    return all(
+        decision[key] == row.get(key)
+        for key in ("live_revision", "source_value", "control_number")
+        if key in decision
+    )
+
+
+def case_final_state(
+    row: Mapping[str, object],
+    *,
+    foreign: frozenset[str],
+    deletion: Mapping[str, str],
+    decisions: Mapping[str, Mapping[str, object]],
+) -> tuple[str, str] | None:
+    """Return (state, reason) for an open case, or None when the case stays open."""
+    if row.get("disposition") in FINAL:
+        return None
+    targets = item_qids(row)
+    if targets & deletion.keys():
+        return "outside_scope", "item_in_deletion_request"
+    if targets & foreign:
+        return "outside_scope", "item_has_other_creator"
+    if row.get("classification") == "absent_in_source":
+        return "closed", "source_has_no_value"
+    rule = SOURCE_CLOSURES.get(str(row.get("reason") or ""))
+    if rule and row.get("disposition") != "repair_required":
+        return "closed", f"closed_by_source_{rule}"
+    decision = decisions.get(str(row.get("case_id") or ""))
+    if decision and _decision_matches(decision, row):
+        return str(decision["state"]), f"closed_by_decision:{decision['reason']}"
+    return None
+
+
+def _field_fate(tag: str) -> str | None:
+    fates = {target.fate for target in MARC_FIELD_TARGETS if target.tag[:3] == tag}
+    if fates and fates <= {EVIDENCE, OUT_OF_MODEL}:
+        return EVIDENCE if EVIDENCE in fates else OUT_OF_MODEL
+    return None
+
+
+def _field_tags(row: Mapping[str, object]) -> set[str]:
+    text = str(row.get("source_field") or "").replace("$", "/")
+    return {part[:3] for part in text.split("/") if part[:3].isdigit()}
+
+
+def passage_final_states(
+    passages: list[dict[str, object]],
+    cases: Iterable[Mapping[str, object]],
+    *,
+    foreign_controls: frozenset[str] = frozenset(),
+) -> None:
+    """Derive each unverified passage state from the cases of the same MARC occurrence.
+
+    A case with an ``occurrence`` links to its own occurrence. A case with only a
+    field tag links to the passage only when the record has one occurrence of that
+    field, because otherwise the case cannot name its passage.
+    """
+    by_occurrence: dict[tuple[str, str], list[Mapping[str, object]]] = defaultdict(list)
+    by_field: dict[tuple[str, str], list[Mapping[str, object]]] = defaultdict(list)
+    for row in cases:
+        cn = str(row.get("control_number") or "")
+        occurrence = str(row.get("occurrence") or "")
+        if occurrence:
+            parts = occurrence.split(":")
+            by_occurrence[(cn, ":".join(parts[:2]))].append(row)
+        else:
+            for tag in _field_tags(row):
+                by_field[(cn, tag)].append(row)
+    field_counts = Counter(
+        (str(row.get("control_number") or ""), str(row.get("source_field") or ""))
+        for row in passages
+    )
+    for passage in passages:
+        if passage.get("disposition") == "verified":
+            continue
+        cn = str(passage.get("control_number") or "")
+        tag = str(passage.get("source_field") or "")
+        key = str(passage.get("source_key") or "")
+        linked = by_occurrence.get((cn, key)) or (
+            by_field.get((cn, tag), []) if field_counts[(cn, tag)] == 1 else []
+        )
+        states = {str(row.get("disposition")) for row in linked}
+        case_ids = sorted(str(row.get("case_id")) for row in linked)
+        if linked and states == {"verified"}:
+            update = {"disposition": "verified", "status": "verified_passage",
+                      "reason": "every_source_case_verified", "proof_case_ids": case_ids}
+        elif linked and states <= FINAL:
+            update = {"disposition": "closed", "status": "closed_passage",
+                      "reason": "every_source_case_final", "proof_case_ids": case_ids}
+        elif cn in foreign_controls:
+            update = {"disposition": "outside_scope", "status": "outside_scope_passage",
+                      "reason": "item_has_other_creator"}
+        elif not linked and (fate := _field_fate(tag)):
+            update = {"disposition": "closed", "status": "closed_passage",
+                      "reason": f"field_fate_{fate}"}
+        elif linked:
+            update = {"reason": "source_case_open", "open_case_ids": case_ids}
+        else:
+            update = {"reason": "no_case_for_passage"}
+        passage.update(update)
+
+
+def superseded_receipts(
+    unproven: list[Mapping[str, object]],
+    later_users: Mapping[str, list[int] | None],
+    creator_uid: int,
+    open_repair_qids: set[str],
+) -> set[str]:
+    """A receipt is historical when only the project account edited the item later.
+
+    The audit then checks the current revision with its own cases, so an open
+    repair on the same item keeps the receipt open.
+    """
+    return {
+        str(row["qid"])
+        for row in unproven
+        if (users := later_users.get(str(row["qid"]))) is not None
+        and users
+        and set(users) == {creator_uid}
+        and str(row["qid"]) not in open_repair_qids
+    }
+
+
+def point_status(counts: Mapping[str, int]) -> str:
+    open_states = [state for state in counts if counts[state] and state not in FINAL]
+    if open_states:
+        return max(open_states, key=OPEN_SEVERITY.__getitem__)
+    if not any(counts.values()):
+        return "not_checked"
+    present = {state for state in counts if counts[state]}
+    return "verified" if present == {"verified"} else "complete"
+
+
+def apply_final_states(
+    packet: dict[str, object],
+    additional_cases: list[dict[str, object]],
+    *,
+    foreign: frozenset[str],
+    decisions: Mapping[str, object],
+    superseded: set[str] = frozenset(),
+) -> dict[str, int]:
+    """Move open cases, passages and receipts to final states, and recount each point."""
+    deletion = decisions["deletion_requests"]
+    reviewed = decisions["decisions"]
+    points = {row["point"]: row for row in packet["email_points"]}
+    totals = packet["disposition_counts"]
+    moved: Counter = Counter()
+
+    def move(row, old, new):
+        for point in row.get("points") or ():
+            counts = points[point]["counts"]
+            counts[old] -= 1
+            if not counts[old]:
+                del counts[old]
+            counts[new] = counts.get(new, 0) + 1
+
+    for row in [*packet["cases"], *additional_cases]:
+        result = case_final_state(row, foreign=foreign, deletion=deletion, decisions=reviewed)
+        if result is None:
+            continue
+        state, reason = result
+        old = str(row["disposition"])
+        move(row, old, state)
+        totals[old] -= 1
+        if not totals[old]:
+            del totals[old]
+        totals[state] = totals.get(state, 0) + 1
+        row["disposition"] = state
+        row["completion_reason"] = reason
+        moved[f"case_{state}"] += 1
+
+    records = {row["control_number"]: row.get("qid") for row in packet["checked_manuscripts"]}
+    foreign_controls = frozenset(cn for cn, qid in records.items() if qid in foreign)
+    passages = packet["source_passages"]
+    before = Counter(str(row["disposition"]) for row in passages)
+    passage_final_states(passages, [*packet["cases"], *additional_cases],
+                         foreign_controls=foreign_controls)
+    after = Counter(str(row["disposition"]) for row in passages)
+    counts = points[9]["counts"]
+    for state in set(before) | set(after):
+        delta = after[state] - before[state]
+        counts[state] = counts.get(state, 0) + delta
+        if not counts[state]:
+            del counts[state]
+        if state != "not_checked" and delta > 0:
+            moved[f"passage_{state}"] += delta
+
+    receipts = packet["receipts_requiring_verification"]
+    for row in receipts:
+        if row["qid"] in superseded:
+            row["reason"] = "receipt_superseded_by_project_revisions"
+            counts["not_checked"] -= 1
+            if not counts["not_checked"]:
+                del counts["not_checked"]
+            counts["closed"] = counts.get("closed", 0) + 1
+            moved["receipt_closed"] += 1
+
+    for row in packet["email_points"]:
+        row["status"] = point_status(row["counts"])
+    coverage = packet["requirement_coverage"]
+    coverage["verified_passages"] = after["verified"]
+    coverage["unchecked_passages"] = after["not_checked"]
+    coverage["closed_passages"] = after["closed"]
+    coverage["outside_scope_passages"] = after["outside_scope"]
+    coverage["superseded_repair_receipts"] = len(superseded & {row["qid"] for row in receipts})
+    coverage["repair_receipts_needing_review"] = (
+        len(receipts) - coverage["superseded_repair_receipts"]
+    )
+    coverage["closed_cases"] = totals.get("closed", 0)
+    coverage["outside_scope_cases"] = totals.get("outside_scope", 0)
+    packet["all_requirements_final"] = all(
+        row["status"] in {"verified", "complete"} for row in packet["email_points"]
+    )
+    return dict(moved)

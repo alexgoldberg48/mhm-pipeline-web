@@ -1,7 +1,8 @@
 import {api} from "@/api/client";
 import type {RunJobSnapshot} from "@/api/runJobs";
 
-export type AuditDisposition = "verified" | "repair_required" | "manual_review" | "not_checked";
+export type AuditDisposition = "verified" | "repair_required" | "manual_review" | "not_checked" | "closed" | "outside_scope";
+export type PointStatus = AuditDisposition | "complete";
 export type CaseFilter = Exclude<AuditDisposition, "verified"> | "absent_in_source" | "ready_to_prepare";
 
 export interface GilaCase {
@@ -86,6 +87,7 @@ export interface GilaReport {
     uncertainty_preserved: number;
   };
   all_requirements_verified: boolean;
+  all_requirements_final?: boolean;
   audit_exports?: {verified_statements: number; proven_claim_errors: number};
   requirement_coverage: {
     public_reads: number;
@@ -94,10 +96,15 @@ export interface GilaReport {
     unchecked_passages: number;
     verified_repair_receipts?: number;
     repair_receipts_needing_review?: number;
+    superseded_repair_receipts?: number;
+    closed_cases?: number;
+    outside_scope_cases?: number;
+    closed_passages?: number;
+    outside_scope_passages?: number;
     model_decision: string;
   };
   email_points: Array<{
-    point: number; title: string; status: AuditDisposition;
+    point: number; title: string; status: PointStatus;
     counts: Partial<Record<AuditDisposition, number>>;
     ready_count?: number;
   }>;

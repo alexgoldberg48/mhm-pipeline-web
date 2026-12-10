@@ -118,6 +118,38 @@ class ReferenceItemReader:
             return None
         return uid
 
+    async def later_revision_users(self, qid: str, revision: int) -> list[int] | None:
+        """Return the user ID of each revision after an exact revision, oldest first.
+
+        Return None when the revision is not on the item, a later user is hidden,
+        or the item has more later revisions than one read returns.
+        """
+        if not _QID.fullmatch(qid) or type(revision) is not int or revision <= 0:
+            raise ValueError("The history check requires an exact QID and revision.")
+        async with self._client_factory() as client:
+            payload = await self._get(client, _API, {
+                "action": "query", "titles": qid, "prop": "revisions", "rvdir": "newer",
+                "rvstartid": str(revision), "rvlimit": "50", "rvprop": "ids|userid",
+                "format": "json", "formatversion": "2", "maxage": "0", "smaxage": "0",
+            })
+        query = payload.get("query", {})
+        pages = query.get("pages", [])
+        if "continue" in payload or len(pages) != 1 or query.get("redirects"):
+            return None
+        page = pages[0]
+        revisions = page.get("revisions", [])
+        if page.get("title") != qid or page.get("redirect") or not revisions:
+            return None
+        if revisions[0].get("revid") != revision:
+            return None
+        users = []
+        for row in revisions[1:]:
+            uid = row.get("userid")
+            if type(uid) is not int or uid <= 0 or "userhidden" in row:
+                return None
+            users.append(uid)
+        return users
+
     async def current_revision(self, qid: str) -> int:
         if not _QID.fullmatch(qid):
             raise ValueError("The revision check requires an exact item QID.")

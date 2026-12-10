@@ -1,0 +1,1953 @@
+{
+ "version": 1,
+ "description": "Reviewed final states for Gila's audit (Rule W-411). Each entry is a reviewed decision. A decision with a revision or a source value is void when the case changes.",
+ "deletion_requests": {
+  "sources": {
+   "works": "docs/audits/gila-live-wikidata-2026-12-06/works_deletion_request.json",
+   "persons": "docs/audits/created-items-audit-2026-12-04/deletion_request.json"
+  },
+  "items": [
+   {
+    "qid": "Q141175512",
+    "request": "works"
+   },
+   {
+    "qid": "Q141175519",
+    "request": "works"
+   },
+   {
+    "qid": "Q141175522",
+    "request": "works"
+   },
+   {
+    "qid": "Q141175544",
+    "request": "works"
+   },
+   {
+    "qid": "Q141175594",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175595",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175597",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175599",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175601",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175648",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175649",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175651",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175653",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175658",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175659",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175664",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175694",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175696",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175697",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175700",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175703",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175705",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175706",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175708",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175711",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175715",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175716",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175718",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175725",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141175732",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141362084",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141362085",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141362086",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141362087",
+    "request": "works"
+   },
+   {
+    "qid": "Q141362088",
+    "request": "works"
+   },
+   {
+    "qid": "Q141362089",
+    "request": "works"
+   },
+   {
+    "qid": "Q141362091",
+    "request": "works"
+   },
+   {
+    "qid": "Q141362092",
+    "request": "works"
+   },
+   {
+    "qid": "Q141362093",
+    "request": "works"
+   },
+   {
+    "qid": "Q141362099",
+    "request": "works"
+   },
+   {
+    "qid": "Q141362100",
+    "request": "works"
+   },
+   {
+    "qid": "Q141362101",
+    "request": "works"
+   },
+   {
+    "qid": "Q141362103",
+    "request": "works"
+   },
+   {
+    "qid": "Q141362104",
+    "request": "works"
+   },
+   {
+    "qid": "Q141362106",
+    "request": "works"
+   },
+   {
+    "qid": "Q141362109",
+    "request": "works"
+   },
+   {
+    "qid": "Q141362110",
+    "request": "works"
+   },
+   {
+    "qid": "Q141362111",
+    "request": "works"
+   },
+   {
+    "qid": "Q141362112",
+    "request": "works"
+   },
+   {
+    "qid": "Q141362120",
+    "request": "works"
+   },
+   {
+    "qid": "Q141362895",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141362896",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141362897",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141366526",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141366527",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141366528",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141384817",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141384818",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141384819",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141384820",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141385021",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141385035",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141385038",
+    "request": "works"
+   },
+   {
+    "qid": "Q141385039",
+    "request": "works"
+   },
+   {
+    "qid": "Q141385079",
+    "request": "works"
+   },
+   {
+    "qid": "Q141389709",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141389718",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141389731",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141412148",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141412151",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141412155",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141412156",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141748463",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141748465",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141748466",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141748467",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141748469",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141748471",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141748472",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141748474",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141748475",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141748477",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141748478",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141748479",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141748500",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141748501",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141748503",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141748504",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141748509",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141748510",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141748515",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748516",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748517",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748518",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748519",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748520",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748521",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748523",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748524",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748526",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748527",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748528",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748531",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748537",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748539",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748540",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748542",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748543",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748686",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748687",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748693",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748694",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748695",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748697",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748698",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748700",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748701",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748702",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748703",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748704",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748705",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748707",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748708",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748710",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748711",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748712",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748714",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748715",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748716",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748717",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748718",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748719",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748721",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748722",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748726",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748733",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748735",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748736",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748738",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748739",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748740",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748741",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748742",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748743",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748744",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748746",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748748",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748749",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748750",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748751",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748756",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748760",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748761",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748762",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748776",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748777",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748923",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748924",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748925",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748927",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748929",
+    "request": "works"
+   },
+   {
+    "qid": "Q141748937",
+    "request": "works"
+   },
+   {
+    "qid": "Q141749416",
+    "request": "works"
+   },
+   {
+    "qid": "Q141749498",
+    "request": "works"
+   },
+   {
+    "qid": "Q141749499",
+    "request": "works"
+   },
+   {
+    "qid": "Q141749500",
+    "request": "works"
+   },
+   {
+    "qid": "Q141749626",
+    "request": "works"
+   },
+   {
+    "qid": "Q141749717",
+    "request": "works"
+   },
+   {
+    "qid": "Q141749720",
+    "request": "works"
+   },
+   {
+    "qid": "Q141749919",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141749982",
+    "request": "works"
+   },
+   {
+    "qid": "Q141750036",
+    "request": "works"
+   },
+   {
+    "qid": "Q141750404",
+    "request": "works"
+   },
+   {
+    "qid": "Q141750409",
+    "request": "works"
+   },
+   {
+    "qid": "Q141750508",
+    "request": "works"
+   },
+   {
+    "qid": "Q141750511",
+    "request": "works"
+   },
+   {
+    "qid": "Q141750514",
+    "request": "works"
+   },
+   {
+    "qid": "Q141750629",
+    "request": "works"
+   },
+   {
+    "qid": "Q141750681",
+    "request": "works"
+   },
+   {
+    "qid": "Q141750709",
+    "request": "works"
+   },
+   {
+    "qid": "Q141750721",
+    "request": "works"
+   },
+   {
+    "qid": "Q141750756",
+    "request": "works"
+   },
+   {
+    "qid": "Q141750758",
+    "request": "works"
+   },
+   {
+    "qid": "Q141750810",
+    "request": "works"
+   },
+   {
+    "qid": "Q141750822",
+    "request": "works"
+   },
+   {
+    "qid": "Q141750825",
+    "request": "works"
+   },
+   {
+    "qid": "Q141750850",
+    "request": "works"
+   },
+   {
+    "qid": "Q141750854",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754512",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754513",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754515",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754516",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754517",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754519",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754521",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754524",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754525",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754526",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754528",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754529",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754531",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754532",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754534",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754535",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754536",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754538",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754540",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754541",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754542",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754571",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754572",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754573",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754576",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754577",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754579",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754581",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754582",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754583",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754584",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754585",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754586",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754587",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754589",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754590",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754599",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754602",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754608",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754614",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754615",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754616",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754620",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754625",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754627",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754641",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754651",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754667",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754668",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754686",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754688",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754696",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754697",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754703",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754711",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141754712",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754719",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754728",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754915",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754919",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754924",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754933",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754950",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754974",
+    "request": "works"
+   },
+   {
+    "qid": "Q141754979",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755005",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755009",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755012",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755015",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755017",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755018",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755021",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755026",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755029",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755041",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755043",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755044",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755046",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755047",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755048",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755049",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755050",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755051",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755054",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755055",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755056",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755058",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755061",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755063",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755065",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755066",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755068",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755069",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755071",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755072",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755074",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755075",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755076",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755077",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755078",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755079",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755080",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755081",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755082",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755084",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755085",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755086",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755087",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755088",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755089",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755090",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755091",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755092",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755093",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755095",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755096",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755097",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755098",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755099",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755102",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755105",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755106",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755107",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755108",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755109",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755110",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755111",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755112",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755113",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755117",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755120",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755121",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755122",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755124",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755126",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755129",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755131",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755132",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755134",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755135",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755138",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755141",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755143",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755144",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755145",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755146",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755149",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755150",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755151",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755154",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755157",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755158",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755160",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755164",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755167",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755171",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755172",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755173",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755176",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755178",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755181",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755182",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755186",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755187",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755188",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755190",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755191",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755193",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755197",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755199",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755200",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755203",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755206",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755207",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755211",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755213",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755215",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755221",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755225",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755227",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755228",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755230",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755232",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755235",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755240",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755245",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755248",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755249",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755251",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755253",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755255",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755256",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755257",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755258",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755259",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755261",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755263",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755264",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755265",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755269",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755272",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755329",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755336",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755338",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755351",
+    "request": "works"
+   },
+   {
+    "qid": "Q141755361",
+    "request": "works"
+   },
+   {
+    "qid": "Q141756844",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141756846",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141756847",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141756848",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141756850",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141756851",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141756853",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141756855",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141756856",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141756857",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141756860",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141756862",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141756863",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141756864",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141756865",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141756867",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757022",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757058",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757059",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757060",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757061",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757062",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757063",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757064",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757066",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757067",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757068",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757069",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757070",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757073",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757075",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757076",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757077",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757105",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757108",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757109",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757262",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757270",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757272",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757277",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757512",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757514",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141757518",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141758222",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141950165",
+    "request": "works"
+   },
+   {
+    "qid": "Q141950168",
+    "request": "works"
+   },
+   {
+    "qid": "Q141950181",
+    "request": "works"
+   },
+   {
+    "qid": "Q141950388",
+    "request": "works"
+   },
+   {
+    "qid": "Q141951707",
+    "request": "works"
+   },
+   {
+    "qid": "Q141952968",
+    "request": "works"
+   },
+   {
+    "qid": "Q141952972",
+    "request": "works"
+   },
+   {
+    "qid": "Q141952975",
+    "request": "works"
+   },
+   {
+    "qid": "Q141952979",
+    "request": "works"
+   },
+   {
+    "qid": "Q141953226",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141953237",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141953240",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141953242",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141953247",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141953248",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141953249",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141953250",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141953251",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141953253",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141953261",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141953262",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141953264",
+    "request": "persons"
+   },
+   {
+    "qid": "Q141989651",
+    "request": "works"
+   },
+   {
+    "qid": "Q141990005",
+    "request": "works"
+   },
+   {
+    "qid": "Q141990010",
+    "request": "works"
+   },
+   {
+    "qid": "Q141990032",
+    "request": "works"
+   },
+   {
+    "qid": "Q141990229",
+    "request": "works"
+   },
+   {
+    "qid": "Q141990269",
+    "request": "works"
+   },
+   {
+    "qid": "Q141990296",
+    "request": "works"
+   },
+   {
+    "qid": "Q141990626",
+    "request": "works"
+   },
+   {
+    "qid": "Q141990630",
+    "request": "works"
+   },
+   {
+    "qid": "Q141990637",
+    "request": "works"
+   },
+   {
+    "qid": "Q141990697",
+    "request": "works"
+   },
+   {
+    "qid": "Q141990764",
+    "request": "works"
+   },
+   {
+    "qid": "Q141990767",
+    "request": "works"
+   },
+   {
+    "qid": "Q141990795",
+    "request": "works"
+   },
+   {
+    "qid": "Q141990827",
+    "request": "works"
+   },
+   {
+    "qid": "Q141990839",
+    "request": "works"
+   },
+   {
+    "qid": "Q141990951",
+    "request": "works"
+   },
+   {
+    "qid": "Q141991843",
+    "request": "works"
+   },
+   {
+    "qid": "Q141991844",
+    "request": "works"
+   },
+   {
+    "qid": "Q141992142",
+    "request": "works"
+   },
+   {
+    "qid": "Q142031617",
+    "request": "works"
+   },
+   {
+    "qid": "Q142031664",
+    "request": "works"
+   },
+   {
+    "qid": "Q142031692",
+    "request": "works"
+   },
+   {
+    "qid": "Q142031693",
+    "request": "works"
+   },
+   {
+    "qid": "Q142031708",
+    "request": "works"
+   }
+  ]
+ },
+ "decisions": []
+}

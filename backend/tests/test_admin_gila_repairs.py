@@ -510,6 +510,10 @@ async def test_worker_streams_the_canonical_source_and_saves_read_only_report(
     assert stale_edit["disposition"] == "manual_review"
     assert stale_edit["can_prepare"] is False
     assert job.result["email_points"][5]["counts"]["manual_review"] >= 1
+    # The first-revision reads are saved for the next audit (Rule W-411).
+    assert job.params["_gila_item_creators"] == {"Q42": 6935067}
+    assert job.result["all_requirements_final"] is False
+    assert isinstance(job.result["final_state_moves"], dict)
     batch.assert_awaited_once()
     assert timeout_values == [wikidata_studio.STUDIO_JOB_FRESHNESS_TIMEOUT_SECONDS] * 2
 

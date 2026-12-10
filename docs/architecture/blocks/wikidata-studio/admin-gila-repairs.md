@@ -61,6 +61,14 @@ The **Ready to prepare** filter shows only cases with evidence for a repair rele
 Cases on items with a known different creator stay in manual review.
 The manuscript and work model has its own review case under point 2. See also [Kimi case review](gila-case-review.md).
 
+Each open case gets a final state when it has evidence (W-411).
+`Closed with evidence` means that the source has no value, a builder rule rejects the text, or a reviewed decision in `app/data/gila_final_decisions.json` closes the case.
+`Outside the write scope` means that another account created the target item, or the item is in a deletion request.
+**All open cases** omits both final states. Select the status filter to list them.
+A passage takes its state from the cases of the same MARC occurrence and is never better than them.
+A requirement is `Complete` when each case is final.
+The audit saves the first-revision user ID of each item and reads only new items in the next audit.
+
 Select **Download audit evidence** to export checked manuscript IDs and revisions, open review cases, and verified reference queue receipts.
 The export keeps the audit date and the receipt dates.
 Older audit reports show an empty mapping field until a new audit saves the checked manuscripts.

@@ -33,6 +33,12 @@ from app.pipeline.wikidata_gila_completion import (
     candidate_repair_qids,
 )
 from app.pipeline.wikidata_gila_exports import proven_claim_errors, verified_export
+from app.pipeline.wikidata_gila_final_states import (
+    apply_final_states,
+    item_qids,
+    load_final_decisions,
+    superseded_receipts,
+)
 from app.pipeline.wikidata_qid_ledger import (
     ledger_key_for_item,
     load_global_ledger,
@@ -425,13 +431,16 @@ def _case_inventory(packet, audit):
             {
                 "case_id": f"passage:{row['passage_id']}",
                 "points": row.get("points") or [9],
-                "disposition": "not_checked",
+                "disposition": row["disposition"],
                 "qid": row.get("qid"),
                 "control_number": row["control_number"],
                 "source_field": row.get("source_field"),
+                "source_key": row.get("source_key"),
                 "source_value": row.get("source_text"),
                 "local_id": local_ids.get(row["control_number"]),
-                "reason": "passage_requires_exact_scope_and_public_reference_proof",
+                "reason": row.get("reason")
+                or "passage_requires_exact_scope_and_public_reference_proof",
+                **{key: row[key] for key in ("proof_case_ids", "open_case_ids") if row.get(key)},
             }
         )
     return items
@@ -598,6 +607,73 @@ async def _creator_scope(job_id, reader, candidates, phase, message):
                 elif uid != GILA_CREATOR_UID:
                     foreign.add(qid)
     return frozenset(foreign), frozenset(unavailable)
+
+
+async def _cached_item_creators(run_id: uuid.UUID) -> dict[str, int]:
+    """The first revision of an item never changes, so a read from an earlier audit stays valid."""
+    async with session_scope() as db:
+        rows = await db.scalars(select(RunJob.params["_gila_item_creators"]).where(
+            RunJob.run_id == run_id,
+            RunJob.kind == KIND,
+            RunJob.status == "succeeded",
+        ).order_by(RunJob.finished_at.desc()).limit(10))
+        stored = next((row for row in rows if isinstance(row, dict)), None)
+    if stored is None:
+        return {}
+    return {
+        qid: uid for qid, uid in stored.items()
+        if _live_qid(qid) and type(uid) is int and uid > 0
+    }
+
+
+async def _item_creators(job_id, reader, qids, cached):
+    """Return the first-revision user ID of each item; None when the read failed."""
+    creators: dict[str, int | None] = {qid: cached[qid] for qid in qids if qid in cached}
+    missing = sorted(set(qids) - creators.keys())
+
+    async def creator(qid):
+        try:
+            return await reader.creator_uid(qid)
+        except (ValueError, RuntimeError) as exc:
+            logger.warning(
+                "The audit could not check the creator of %s: %s", qid, type(exc).__name__,
+            )
+            return None
+
+    with paced_wikidata_evidence_reads():
+        for offset in range(0, len(missing), 8):
+            if await is_cancel_requested(job_id):
+                raise AuditCancelledError()
+            await update_job_progress(job_id, {
+                "phase": "item_creators", "processed": offset, "total": len(missing),
+                "unit": "items",
+                "message": "Check the first creator of each item with an open case.",
+            })
+            batch = missing[offset:offset + 8]
+            uids = await asyncio.gather(*(creator(qid) for qid in batch))
+            creators.update(zip(batch, uids, strict=True))
+    return creators
+
+
+async def _later_revision_users(job_id, reader, receipts):
+    """Read the users of the revisions after each receipt that needs a new check."""
+    users: dict[str, list[int] | None] = {}
+    with paced_wikidata_evidence_reads():
+        for row in receipts:
+            qid, revision = str(row.get("qid") or ""), row.get("receipt_after_revision")
+            if await is_cancel_requested(job_id):
+                raise AuditCancelledError()
+            if not _live_qid(qid) or type(revision) is not int or revision <= 0:
+                users[qid] = None
+                continue
+            try:
+                users[qid] = await reader.later_revision_users(qid, revision)
+            except (ValueError, RuntimeError) as exc:
+                logger.warning(
+                    "The audit could not read the history of %s: %s", qid, type(exc).__name__,
+                )
+                users[qid] = None
+    return users
 
 
 async def run_gila_audit_job(job_id: uuid.UUID) -> None:
@@ -810,7 +886,6 @@ async def _run_audit(job_id: uuid.UUID, entities: PublicAuditSnapshot) -> None:
             unavailable_creator_qids=unavailable,
         )
         packet["requirement_coverage"]["reconciled_legacy_citations"] = len(citation_reconciliations)
-        cases = _case_inventory(packet, audit)
         person_cases = [row for record in audit["records"] for row in record["cases"] if row.get("person_role")]
         people_summary = {
             "records_with_full_marc": len(people_marc),
@@ -827,10 +902,8 @@ async def _run_audit(job_id: uuid.UUID, entities: PublicAuditSnapshot) -> None:
             disposition = case["disposition"]
             if disposition == "verified":
                 packet["requirement_coverage"]["verified_claims"] += 1
-            else:
-                cases.append(case)
-                if disposition == "repair_required":
-                    packet["requirement_coverage"]["pending_repairs"] += 1
+            elif disposition == "repair_required":
+                packet["requirement_coverage"]["pending_repairs"] += 1
             point = packet["email_points"][case["points"][0] - 1]
             counts = point["counts"]
             counts[disposition] = counts.get(disposition, 0) + 1
@@ -843,6 +916,34 @@ async def _run_audit(job_id: uuid.UUID, entities: PublicAuditSnapshot) -> None:
             packet["disposition_counts"][disposition] = (
                 packet["disposition_counts"].get(disposition, 0) + 1
             )
+        decisions = load_final_decisions()
+        open_rows = [
+            row for row in (*packet["cases"], *additional_cases) if row["disposition"] != "verified"
+        ]
+        creators = await _item_creators(
+            job_id, ReferenceItemReader(), {
+                *(qid for row in open_rows for qid in item_qids(row)),
+                *(row["qid"] for row in packet["checked_manuscripts"] if _live_qid(row["qid"])),
+            } - decisions["deletion_requests"].keys(),
+            await _cached_item_creators(run_id),
+        )
+        item_foreign = frozenset(
+            qid for qid, uid in creators.items() if uid is not None and uid != GILA_CREATOR_UID
+        )
+        superseded = superseded_receipts(
+            packet["receipts_requiring_verification"],
+            await _later_revision_users(job_id, ReferenceItemReader(),
+                                        packet["receipts_requiring_verification"]),
+            GILA_CREATOR_UID,
+            {qid for row in open_rows if row["disposition"] == "repair_required"
+             for qid in item_qids(row)},
+        )
+        final_moves = apply_final_states(
+            packet, additional_cases, foreign=item_foreign, decisions=decisions,
+            superseded=superseded,
+        )
+        cases = _case_inventory(packet, audit)
+        cases.extend(row for row in additional_cases if row["disposition"] != "verified")
         exports = {
             "verified": verified_export(packet, additional_cases),
             "proven-claim-errors": await proven_claim_errors(packet, entities, people_marc),
@@ -905,6 +1006,9 @@ async def _run_audit(job_id: uuid.UUID, entities: PublicAuditSnapshot) -> None:
                     people_marc, ensure_ascii=False, separators=(",", ":"),
                 ).encode())).decode(),
                 "_gila_checked_manuscripts": packet["checked_manuscripts"],
+                "_gila_item_creators": {
+                    qid: uid for qid, uid in creators.items() if uid is not None
+                },
                 "_gila_source_fingerprint": digest,
                 "_gila_build_revision": snapshot.revision,
                 "_gila_build_digest": snapshot.digest,
@@ -920,6 +1024,7 @@ async def _run_audit(job_id: uuid.UUID, entities: PublicAuditSnapshot) -> None:
                     "record_count",
                     "all_records_read",
                     "all_requirements_verified",
+                    "all_requirements_final",
                     "email_points",
                     "requirement_coverage",
                     "disposition_counts",
@@ -941,6 +1046,7 @@ async def _run_audit(job_id: uuid.UUID, entities: PublicAuditSnapshot) -> None:
                 "reference_blocks_by_creator": reference_split,
                 "reviewed_reference_checks": reference_checks,
                 "case_count": len(cases),
+                "final_state_moves": final_moves,
                 "build_revision": snapshot.revision,
             },
             progress={

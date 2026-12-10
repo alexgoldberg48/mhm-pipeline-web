@@ -41,6 +41,7 @@ function readCaseReview(result: Record<string, unknown> | null): GilaCaseReview 
 const labels = {
   verified: "Verified", repair_required: "Repair needed", manual_review: "Needs review",
   not_checked: "Needs evidence", absent_in_source: "Absent from source",
+  closed: "Closed with evidence", outside_scope: "Outside the write scope", complete: "Complete",
 };
 const phases: Record<string, string> = {
   queued: "Wait for a worker",
@@ -111,6 +112,10 @@ const explanations: Record<string, string> = {
 
 function failureText(error: unknown) {
   return error instanceof ApiError ? error.detail : error instanceof Error ? error.message : "The request failed.";
+}
+
+function finalCount(counts: Partial<Record<AuditDisposition, number>> | undefined) {
+  return (counts?.verified ?? 0) + (counts?.closed ?? 0) + (counts?.outside_scope ?? 0);
 }
 
 function coverageText(counts: Partial<Record<AuditDisposition, number>>) {
@@ -550,7 +555,8 @@ function Cases({report, runId, point, initialFilter, actions}: {
           onChange={event => {
             const value = event.target.value;
             if (value === "" || value === "ready_to_prepare" || value === "repair_required" || value === "manual_review"
-              || value === "not_checked" || value === "absent_in_source") setFilter(value);
+              || value === "not_checked" || value === "absent_in_source" || value === "closed"
+              || value === "outside_scope") setFilter(value);
             setOffset(0);
           }}>
           <option value="">All open cases</option>
@@ -559,6 +565,8 @@ function Cases({report, runId, point, initialFilter, actions}: {
           <option value="manual_review">Needs review</option>
           <option value="not_checked">Needs evidence</option>
           <option value="absent_in_source">Absent from source</option>
+          <option value="closed">Closed with evidence</option>
+          <option value="outside_scope">Outside the write scope</option>
         </select>
       </div>
     </div>
@@ -1012,8 +1020,14 @@ export default function AdminGilaRepairs() {
                 {Boolean(report.requirement_coverage.repair_receipts_needing_review) && <span className="block">
                   {report.requirement_coverage.repair_receipts_needing_review?.toLocaleString()} repair receipts need a new check
                 </span>}
+                {Boolean(report.requirement_coverage.superseded_repair_receipts) && <span className="block">
+                  {report.requirement_coverage.superseded_repair_receipts?.toLocaleString()} repair receipts replaced by later project revisions
+                </span>}
               </span> : total > 0 && <span className="mt-1 block text-xs muted">
                 {verified.toLocaleString()} / {total.toLocaleString()} cases verified ({(verified / total * 100).toFixed(1)}%)
+                {finalCount(row.counts) > verified && <span className="block">
+                  {finalCount(row.counts).toLocaleString()} / {total.toLocaleString()} cases final
+                </span>}
               </span>}
               {row.ready_count != null && row.ready_count > 0 && <span className="mt-1 block text-xs muted">
                 {row.ready_count.toLocaleString()} {row.ready_count === 1 ? "case" : "cases"} ready for the creator check
