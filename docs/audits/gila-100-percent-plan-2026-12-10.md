@@ -137,6 +137,30 @@ Rule W-411. Files: `backend/app/pipeline/wikidata_gila_final_states.py`, `backen
 
 Estimate from the data of audit `b2e3df8c` (the next audit gives the real counts): about 1,800 passages are verified through the exact occurrence, and about 4,000 more through a single field occurrence. About 540 cases and passages move to `outside_scope`. About 290 cases close by source (187 source gaps and image names, and about 100 builder rejections). The passages without a case (`008`, most of `500`, `710`, `740`, `561`, `340`) stay open with the reason `no_case_for_passage`. They need new audit cases, not a Wikidata edit.
 
+### Measured result: audit `6d49ba1d` (10 December, 20:30–20:56 UTC, release v944)
+
+The code `383069de` is deployed. The audit read the creators of 908 items: 883 are project items, and 25 are items of other accounts.
+
+| Result | Audit `b2e3df8c` | Audit `6d49ba1d` |
+| --- | ---: | ---: |
+| Verified cases | 12,225 | 12,225 |
+| Manual review | 5,812 | 5,358 |
+| Repair required | 1 | 1 |
+| Not checked | 8 | 8 |
+| Closed (cases) | — | 285 |
+| Outside the write scope (cases) | — | 169 |
+| Verified passages | 1,196 | 7,601 |
+| Closed passages | — | 133 |
+| Outside the write scope (passages) | — | 169 |
+| Passages without proof | 20,266 | 13,559 |
+| Receipts that need a new check | 67 | 10 (57 replaced by later project revisions) |
+
+The verified case count did not change, so no case became verified by the new code. Closed cases by reason: 93 image names without an extent (request 2), 87 source gaps, 84 builder rejections of W-408, 15 of W-409, 4 of W-264, and 2 of W-410. The 338 `outside_scope` rows are cases and passages on items of other accounts. No open case is on an item in a deletion request.
+
+Status of each request: 1 `not_checked` (the Hannover record), 2 `not_checked` (the Hannover record; 1 model decision remains), 3 `manual_review` (265), 4 `not_checked` (the Hannover record), 5 `manual_review` (1,524), 6 `manual_review` (241), 7 `not_checked` (the Hannover record; 655 for review), 8 `repair_required` (the Karaites case; 2,585 for review), 9 `not_checked` (13,559 passages, 10 receipts).
+
+Open passages by field and reason: `500` 4,137 without a case; `700` 1,274 with an open case; `942` 1,256 without a case; `710` 966 without a case; `650` 893 with an open case; `008` 882 without a case; `740` 671 without a case; `561` 584 without a case; `581` 534 with an open case; `590` 456 with an open case; `957` 407 with an open case; `751` 302 with an open case and 240 without a case; others 1,957.
+
 ## 4. Items that the project cannot close alone
 
 - **The model decision (request 2).** Gila asked for one item for the manuscript and the work. The project uses two items. Only Gila can accept this.
