@@ -64,7 +64,8 @@ logger = logging.getLogger(__name__)
 # (Rule W-300) — cached rows built before those fixes must not upload.
 # v45: year and person references are not work candidates (Rule W-408).
 # v46: a mentioned work (מוזכר) is not a contained work (Rule W-409).
-WIKIDATA_STUDIO_BUILD_SCHEMA = "source-aware-works-v46"
+# v47: a catalogue cross-reference (הועתק לעיל) is not a work (Rule W-410).
+WIKIDATA_STUDIO_BUILD_SCHEMA = "source-aware-works-v47"
 
 
 def _fingerprint_hash(value: Any) -> str:

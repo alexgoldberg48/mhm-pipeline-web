@@ -4905,3 +4905,19 @@ The link plan of 2026-12-06 had five P1574 links to works with `(מוזכר)` ("
 - `source-aware-works-v46` and canonical salt `hmo-wikidata-v51` invalidate the earlier builds.
 
 Tests: `tests/unit/test_wikidata_work_candidates.py`.
+
+## Rule W-410 — A catalogue cross-reference is never a work, and a removed link is never planned again
+
+On 2026-11-26 the project account removed the link Q141746974 → Q141990682. The target is the MARC 500 note "ההוראות לתפילת שחרית שלפני פסוקי דזמרא; סדר המערכה, סדר קרבן התמיד ופרק איזהו מקומן כבר הועתק לעיל (דף 3ב-4א)". The note says that the texts were copied earlier in the manuscript, so it is not a work. The link batch of 2026-12-06 added the link again, and the audit of 2026-12-10 removed it again (`docs/audits/gila-live-wikidata-2026-12-06.md`, step D/E). Two defects caused this:
+
+- `assess_work_candidate` accepted the note as `named_work_in_500`.
+- `scripts/plan_missing_work_links.py` did not read the manuscript history. The W-402 removal ledger (`converter/wikidata/removal_ledger.py`) reads only removals by other editors, and this removal was by the project account.
+
+The fix:
+
+- `cross_reference_note` rejects a title with a reference verb (`הועתק`, `נעתק`, `נכתב`, `נזכר`, `מופיע`, `ראה`, `עיין`, `עי'`, and their forms), an optional `כבר`, and `לעיל`, `להלן`, `למעלה` or `למטה`. The check runs before a known QID or a curator approval can accept the candidate. In the build snapshot of 2026-11-17 (1,408 works), it rejects only this note.
+- The link planner reads the history of each manuscript. It holds a link when any revision, by any account, removed a P1574 to the same target. A summary `wbremoveclaims-remove:1` names the target. For every other edit that can remove a claim (`wbeditentity-update…`, `wbremoveclaims-update`, a revert, a merge), the planner compares the P1574 targets of the revision and its parent. A known additive edit (`wbsetclaim-create`, a reference, qualifier, label or description edit) needs no comparison. When a revision cannot be read, the planner holds every link of the manuscript.
+- The held reason names the revision that removed the link, for review. A removal by a bulk build update (for example the updates of 2026-11-04 to 2026-11-11) is also held. A person decides whether the current source supports the link.
+- `source-aware-works-v47` and canonical salt `hmo-wikidata-v52` invalidate the earlier builds.
+
+Tests: `tests/unit/test_wikidata_work_candidates.py`, `tests/unit/test_plan_missing_work_links.py`.

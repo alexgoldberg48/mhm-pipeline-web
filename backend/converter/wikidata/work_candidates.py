@@ -37,6 +37,11 @@ _HONORIFIC_SUFFIX_RE = re.compile(
 )
 _COMMENTARY_PREFIX_RE = re.compile(r"^פי['׳]\s")
 _MENTIONED_SUFFIX_RE = re.compile(r"\((?:מוזכר|נזכר|mentioned)\)\s*$", re.IGNORECASE)
+_CROSS_REFERENCE_RE = re.compile(
+    r"(?:^|\s)(?:כבר\s+)?(?:הועתק|הועתקה|הועתקו|נעתק|נעתקה|נעתקו|נכתב|נכתבה|נכתבו|"
+    r"נזכר|נזכרה|נזכרו|מופיע|מופיעה|מופיעים|ראה|ראו|עיין|עי['׳]|ע['׳])"
+    r"\s+(?:כבר\s+)?(?:לעיל|להלן|למעלה|למטה)(?=$|[\s,.;:()])"
+)
 _FOLIO_TITLE_LETTER_RE = re.compile(r"[^\u0590-\u05ffA-Za-z]")
 _DIGIT_RE = re.compile(r"\d")
 _GENEOLOGY_CONNECTOR_RE = re.compile(
@@ -151,6 +156,8 @@ def assess_work_candidate(
         return decision(False, "bibliographic_fragment")
     if _PROSE_PREFIX_RE.search(cleaned):
         return decision(False, "catalogue_prose")
+    if _CROSS_REFERENCE_RE.search(cleaned):
+        return decision(False, "cross_reference_note")
     if _YEAR_TITLE_RE.search(cleaned):
         return decision(False, "year_not_work")
     if _person_reference(cleaned):

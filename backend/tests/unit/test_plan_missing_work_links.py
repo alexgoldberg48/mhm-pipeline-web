@@ -46,7 +46,7 @@ def _plan(entity: dict, *, user: str = CREATOR, target: dict | None = None,
           target_user: str = CREATOR) -> dict:
     return pl.plan_manuscript(
         "Q1", RECORD, entity, user, [{"target": "Q2", "qualifiers": QUALIFIERS}],
-        {"Q2": target or _work()}, {"Q2": target_user},
+        {"Q2": target or _work()}, {"Q2": target_user}, {},
     )
 
 
@@ -97,3 +97,64 @@ def test_a_foreign_target_or_a_non_work_is_held() -> None:
 def test_a_redirected_target_is_held() -> None:
     held = _plan(_manuscript(), target={"id": "Q2", "redirects": {"to": "Q3"}})["held"]
     assert held[0]["reasons"] == ["the target is missing or a redirect"]
+
+
+# The history of Q141746974: the project account removed the note link on 26 November,
+# a link batch added it again on 6 December, and a duplicate removal on 9 December
+# kept the target (Rule W-402, W-410).
+HISTORY = [
+    {"revid": 1, "parentid": 0, "user": CREATOR,
+     "comment": "/* wbeditentity-create-item:0| */ MHM Pipeline publication"},
+    {"revid": 2, "parentid": 1, "user": CREATOR,
+     "comment": "/* wbeditentity-statements-multiple-properties-update:0||18 */ Update"},
+    {"revid": 3, "parentid": 2, "user": CREATOR,
+     "comment": "/* wbsetclaim-update-references:1||1|2 */ [[Property:P1574]]: [[Q5]], fix"},
+    {"revid": 4, "parentid": 3, "user": CREATOR,
+     "comment": "/* wbremoveclaims-remove:1| */ [[Property:P1574]]: [[Q2]], Correct links"},
+    {"revid": 5, "parentid": 4, "user": CREATOR,
+     "comment": "/* wbsetclaim-create:1||1 */ [[Property:P1574]]: [[Q2]], Link the work items"},
+    {"revid": 6, "parentid": 5, "user": CREATOR,
+     "comment": "/* wbremoveclaims-update:0| */ Remove a duplicate link to the same work"},
+]
+CONTENTS = {1: set(), 2: {"Q2", "Q5", "Q7"}, 5: {"Q2", "Q5", "Q7"}, 6: {"Q2", "Q5"}}
+
+
+def test_the_history_names_every_removed_link_of_any_account() -> None:
+    assert pl.comparisons(HISTORY) == [1, 2, 5, 6]
+    assert pl.removed_links(HISTORY, CONTENTS.__getitem__) == {"Q2": 4, "Q7": 6}
+
+
+def test_a_duplicate_removal_that_keeps_the_target_is_not_a_removal() -> None:
+    contents = {**CONTENTS, 6: {"Q2", "Q5", "Q7"}}
+    assert pl.removed_links(HISTORY[5:], contents.__getitem__) == {}
+
+
+def test_an_unreadable_revision_stops_the_check() -> None:
+    try:
+        pl.removed_links(HISTORY, {1: set()}.__getitem__)
+    except KeyError:
+        return
+    raise AssertionError("an unreadable revision must raise")
+
+
+def test_a_removed_link_is_held_and_not_added_again() -> None:
+    item = pl.plan_manuscript(
+        "Q1", RECORD, _manuscript(), CREATOR, [{"target": "Q2", "qualifiers": QUALIFIERS}],
+        {"Q2": _work()}, {"Q2": CREATOR}, {"Q2": 4},
+    )
+    assert item["adds"] == []
+    assert item["held"][0]["reasons"] == ["revision 4 of the manuscript removed this link (W-402)"]
+
+
+def test_an_unread_history_holds_every_link() -> None:
+    item = pl.plan_manuscript(
+        "Q1", RECORD, _manuscript(), CREATOR, [{"target": "Q2", "qualifiers": QUALIFIERS}],
+        {"Q2": _work()}, {"Q2": CREATOR}, None,
+    )
+    assert item["adds"] == [] and item["reasons"] == ["the manuscript history cannot be read"]
+
+
+def test_a_cross_reference_note_target_is_held() -> None:
+    title = "סדר קרבן התמיד ופרק איזהו מקומן כבר הועתק לעיל (דף 3ב-4א)"
+    held = _plan(_manuscript(), target=_work(title=title))["held"][0]["reasons"]
+    assert held == ["the target title fails the work check (cross_reference_note)"]

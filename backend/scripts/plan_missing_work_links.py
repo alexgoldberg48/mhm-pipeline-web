@@ -10,6 +10,8 @@ A link goes into the plan only when:
 * the build target resolves to one QID through the ledger,
 * the live manuscript has no P1574 to that QID and no P1574 with the same occurrence
   (same P1932 and P958) to another item,
+* no revision of the manuscript removed a P1574 to that QID, by any account, the
+  project account included (Rule W-402, W-410),
 * the target is a live work (not a redirect, not a manuscript) that the project
   account created, and its title passes the work-candidate checks (W-264, W-408),
 * every qualifier has a supported datatype.
@@ -26,10 +28,11 @@ from __future__ import annotations
 import argparse
 import asyncio
 import json
+import re
 import time
 import uuid
 from collections import Counter
-from collections.abc import Mapping
+from collections.abc import Callable, Mapping
 from pathlib import Path
 from typing import Any
 from unicodedata import normalize
@@ -43,6 +46,16 @@ _WORK_CLASSES = {"Q47461344", "Q7725634", "Q571"}
 _MANUSCRIPT = "Q87167"
 _STRING_TYPES = {"string": "string", "external-id": "string", "url": "string"}
 _GREGORIAN = "http://www.wikidata.org/entity/Q1985727"
+_ONE_LINK_REMOVAL = re.compile(
+    r"^/\* wbremoveclaims-remove:1\| \*/ \[\[Property:P1574\]\]: \[\[(Q[1-9][0-9]*)\]\]"
+)
+# Edits that cannot remove a claim. Every other edit is compared with its parent.
+_KEEPS_CLAIMS = re.compile(
+    r"^/\* (?:wbeditentity-create|wbsetclaim-create|wbcreateclaim-create|wbsetreference-|"
+    r"wbsetqualifier-|wbremovereferences-|wbremovequalifiers-|wbsetclaim-update-references|"
+    r"wbsetclaim-update-qualifiers|wbsetlabel-|wbsetdescription-|wbsetaliases-|wbsetsitelink-|"
+    r"wbsetlabeldescriptionaliases)"
+)
 
 
 def _text(value: object) -> str:
@@ -144,6 +157,49 @@ def target_reasons(entity: Mapping[str, Any] | None, first_user: str | None) -> 
     return reasons
 
 
+def link_targets(entity: Mapping[str, Any]) -> set[str]:
+    return {
+        target for c in entity.get("claims", {}).get("P1574", [])
+        if (target := _value_id(c.get("mainsnak", {})))
+    }
+
+
+def comparisons(revisions: list[Mapping[str, Any]]) -> list[int]:
+    """The revision IDs whose content the removal check needs: each edit and its parent."""
+    ids: list[int] = []
+    for revision in revisions:
+        comment = str(revision.get("comment") or "")
+        if _ONE_LINK_REMOVAL.match(comment) or _KEEPS_CLAIMS.match(comment):
+            continue
+        if revision.get("parentid"):
+            ids += [int(revision["parentid"]), int(revision["revid"])]
+    return ids
+
+
+def removed_links(
+    revisions: list[Mapping[str, Any]], targets_at: Callable[[int], set[str]]
+) -> dict[str, int]:
+    """Each P1574 target that a revision of any account removed, with the last such revision.
+
+    Rule W-402. A single removal names its target in the summary. For every other edit
+    that can remove a claim, the targets of the parent revision that the edit no longer
+    has count as removed. ``targets_at`` raises when it cannot read a revision.
+    """
+    removed: dict[str, int] = {}
+    for revision in revisions:
+        comment = str(revision.get("comment") or "")
+        revid = int(revision["revid"])
+        single = _ONE_LINK_REMOVAL.match(comment)
+        if single:
+            removed[single.group(1)] = revid
+            continue
+        if _KEEPS_CLAIMS.match(comment) or not revision.get("parentid"):
+            continue
+        for target in targets_at(int(revision["parentid"])) - targets_at(revid):
+            removed[target] = revid
+    return removed
+
+
 def plan_manuscript(
     qid: str,
     record: str,
@@ -152,7 +208,9 @@ def plan_manuscript(
     wanted: list[dict[str, Any]],
     targets: Mapping[str, Mapping[str, Any]],
     target_users: Mapping[str, str | None],
+    removed: Mapping[str, int] | None = None,
 ) -> dict[str, Any]:
+    """Plan the links of one manuscript. ``removed`` is None when its history is unread."""
     item: dict[str, Any] = {"qid": qid, "record": record, "adds": [], "held": [], "reasons": []}
     if not entity or "claims" not in entity:
         item["reasons"].append("the manuscript is missing")
@@ -161,6 +219,9 @@ def plan_manuscript(
     claims = entity["claims"]
     if first_user != CREATOR:
         item["reasons"].append("another account created the manuscript")
+    if removed is None:
+        item["reasons"].append("the manuscript history cannot be read")
+        removed = {}
     sources = {c["mainsnak"].get("datavalue", {}).get("value") for c in claims.get("P3959", [])}
     if sources != {record}:
         item["reasons"].append("the manuscript P3959 is not exactly the record")
@@ -175,6 +236,10 @@ def plan_manuscript(
         if target in linked or target in planned:
             continue
         reasons = list(target_reasons(targets.get(target), target_users.get(target)))
+        if target in removed:
+            reasons.append(
+                f"revision {removed[target]} of the manuscript removed this link (W-402)"
+            )
         occ = occurrence(row["qualifiers"])
         if occ != ("", "") and occupied.get(occ) not in (None, target):
             reasons.append(f"the same occurrence links {occupied[occ]}")
@@ -202,13 +267,50 @@ def _fetch(reader: Any, qids: list[str], props: str) -> dict[str, Any]:
     return out
 
 
-def _creators(reader: Any, qids: list[str]) -> dict[str, str | None]:
-    users = {}
+def _histories(reader: Any, qids: list[str]) -> dict[str, list[dict[str, Any]]]:
+    out = {}
     for qid in qids:
-        revisions = history(reader, qid)
-        users[qid] = revisions[0].get("user") if revisions else None
+        out[qid] = history(reader, qid)
         time.sleep(0.2)
-    return users
+    return out
+
+
+def _revision_targets(reader: Any, revids: list[int]) -> dict[int, set[str]]:
+    """The P1574 targets of each revision. A revision without readable content is absent."""
+    out: dict[int, set[str]] = {}
+    unique = sorted(set(revids))
+    for start in range(0, len(unique), 10):
+        params = {
+            "action": "query", "prop": "revisions", "formatversion": "2",
+            "revids": "|".join(str(r) for r in unique[start:start + 10]),
+            "rvprop": "ids|content", "rvslots": "main",
+        }
+        while True:
+            data = reader.wiki(**params)
+            for page in data.get("query", {}).get("pages", []):
+                for revision in page.get("revisions", []):
+                    content = revision.get("slots", {}).get("main", {}).get("content")
+                    if isinstance(content, str):
+                        out[int(revision["revid"])] = link_targets(json.loads(content))
+            if "continue" not in data:
+                break
+            params.update(data["continue"])
+    return out
+
+
+def removals(reader: Any, revisions: list[dict[str, Any]]) -> dict[str, int] | None:
+    """The removed P1574 targets of one manuscript, or None when a revision is unreadable."""
+    contents = _revision_targets(reader, comparisons(revisions))
+
+    def targets_at(revid: int) -> set[str]:
+        if revid not in contents:
+            raise KeyError(revid)
+        return contents[revid]
+
+    try:
+        return removed_links(revisions, targets_at)
+    except KeyError:
+        return None
 
 
 async def _wanted_links() -> tuple[dict[str, tuple[str, list[dict[str, Any]]]], Counter]:
@@ -277,10 +379,12 @@ def build_plan() -> dict[str, Any]:
     counts["manuscripts_with_missing_links"] = len(missing)
     target_ids = sorted({row["target"] for rows in missing.values() for row in rows})
     targets = _fetch(reader, target_ids, "info|claims|labels")
-    users = _creators(reader, sorted(set(missing) | set(target_ids)))
+    histories = _histories(reader, sorted(set(missing) | set(target_ids)))
+    users = {q: (revs[0].get("user") if revs else None) for q, revs in histories.items()}
     items = [
         plan_manuscript(
             qid, wanted[qid][0], manuscripts.get(qid), users.get(qid), rows, targets, users,
+            removals(reader, histories[qid]),
         )
         for qid, rows in sorted(missing.items())
     ]

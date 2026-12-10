@@ -174,3 +174,23 @@ def test_excerpts_and_words_with_the_same_root_stay_works() -> None:
     ]
     for title in titles:
         assert assess_work_candidate(title, source_field="740", approved=True).accepted, title
+
+
+def test_a_catalogue_cross_reference_is_not_a_work() -> None:
+    titles = [
+        "ההוראות לתפילת שחרית שלפני פסוקי דזמרא; סדר המערכה, סדר קרבן התמיד ופרק איזהו מקומן"
+        " כבר הועתק לעיל (דף 3ב-4א)",
+        "סדר המערכה נעתק לעיל",
+        "פרק שירה, ראה להלן",
+        "תפלת הדרך עי' לעיל",
+    ]
+    for title in titles:
+        for kwargs in ({"approved": True}, {"known_qid": "Q141990682"}, {}):
+            decision = assess_work_candidate(title, source_field="500", **kwargs)
+            assert not decision.accepted, (title, kwargs)
+            assert decision.reason == "cross_reference_note"
+
+
+def test_words_near_lail_without_a_reference_verb_stay_works() -> None:
+    for title in ["פרוש על התורה לעיל ולמטה", "שיר הכבוד", "ספר הנזכרים"]:
+        assert assess_work_candidate(title, source_field="740", approved=True).accepted, title

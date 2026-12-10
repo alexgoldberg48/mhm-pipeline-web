@@ -433,4 +433,15 @@ The works deletion request now has 331 items: Q141754956 and Q141754966 are out.
 
 **E. A catalogue note linked again.** On 26 November the project account removed the link Q141746974 → Q141990682 (`ההוראות לתפילת שחרית שלפני פסוקי דזמרא; …כבר הועתק לעיל (דף 3ב-4א)`), a note and not a work. The link batch of 6 December added it again, because the build still has this work. It is removed again: 2579974491 → 2580387311, verified from both revisions. Plans: [link_add_plan_2026-12-10.json](gila-live-wikidata-2026-12-06/link_add_plan_2026-12-10.json), [link_removal_plan_5.json](gila-live-wikidata-2026-12-06/link_removal_plan_5.json); receipts: [link_receipts_2026-12-10.json](gila-live-wikidata-2026-12-06/link_receipts_2026-12-10.json).
 
-Open: the builder still makes this note a work (500 text with `כבר הועתק לעיל`), so a later link batch can add it a third time. The link planner also does not read the removal history of a manuscript (W-402). Both need a code fix. Q141950179 and Q141991841 are two project items `עץ חיים` (Vital): probably duplicates.
+**Code fix (Rule W-410, not deployed yet).** The builder rejects a catalogue cross-reference such as `כבר הועתק לעיל` (`cross_reference_note`). The link planner reads the history of each manuscript and holds a link that any revision removed, also a removal by the project account. A read-only run of the new check on the 11 manuscripts of D1 to D3 gave this result:
+
+| Link | Earlier removal | Result |
+| --- | --- | --- |
+| D1 Q141746980 → Q141991841 | revision 2568069830 (11 November, bulk build update) | added again on 10 December |
+| D2 Q141747223 → Q141754891 | revisions 2565014959 (5 November) and 2568069870 (11 November), bulk build updates | added again on 10 December |
+| D2 Q141747604 → Q141754966, Q141747780 → Q141754956 | none | — |
+| D3 `ספר יצירה` Q1147199 on Q141746950 and Q141746902 | revisions 2565010264 and 2565010005 (5 November), bulk build updates | the new planner holds them |
+| D3 `ספר הדרושים` Q133501514 on Q141748426 and Q141175740 | revisions 2568070302 and 2568062359 (11 November), bulk build updates | the new planner holds them |
+| D3 Q12403414, Q113484103, Q4764710 | none | — |
+
+No reviewed removal touched these links. The bulk updates of 4 to 11 November replaced the link set with each build. Q141991841 cites the record of Q141746980 (990000654070205171). Q141754891 cites the record 990000829710205171 of another manuscript; the record of Q141747223 (990000990260205171) has the same title and author in the build. So the current source supports the two links of 10 December. Q141950179 and Q141991841 are two project items `עץ חיים` (Vital): probably duplicates.
