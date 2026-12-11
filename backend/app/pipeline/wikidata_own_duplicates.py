@@ -31,6 +31,9 @@ _QID = re.compile(r"Q[1-9][0-9]*\Z")
 _NAME_PUNCTUATION = re.compile(r"[,;:.()\[\]{}!?־–—-]+")
 _SEARCH_UNSAFE = re.compile(r'["\\]')
 
+# Each value of these properties names one entity, for every item type (Rule W-415).
+IDENTIFIER_PIDS = ("P3959", "P214", "P8189", "P244", "P227", "P213", "P268")
+
 ApiGet = Callable[[Mapping[str, str]], Mapping[str, object]]
 
 
@@ -89,6 +92,18 @@ def _active_values(item: WikidataItem, pid: str) -> list[str]:
     ]
 
 
+def _collections(item: WikidataItem) -> set[str]:
+    """Return each holder that the item names: P195, and P195 on a shelfmark."""
+    found = set(_active_values(item, "P195"))
+    for statement in item.statements:
+        if statement.property_id == "P217" and statement.rank != "deprecated":
+            found.update(
+                _nfc(row.get("value")) for row in statement.qualifiers or ()
+                if row.get("property") == "P195" and row.get("value")
+            )
+    return found
+
+
 def _names(item: WikidataItem) -> list[str]:
     names = [label for label in item.labels.values() if _nfc(label)]
     names.extend(alias for aliases in item.aliases.values() for alias in aliases if _nfc(alias))
@@ -106,8 +121,11 @@ def _work_key(item: WikidataItem) -> tuple[str, ...] | None:
 def identity_keys(item: WikidataItem) -> list[tuple[str, ...]]:
     """Return the keys that identify the item in the memory of CREATE writes."""
     keys: list[tuple[str, ...]] = [("P2888", uri) for uri in _active_values(item, "P2888")]
-    if item.entity_type == "manuscript":
-        keys.extend(("P3959", value) for value in _active_values(item, "P3959"))
+    keys.extend((pid, value) for pid in IDENTIFIER_PIDS for value in _active_values(item, pid))
+    if item.entity_type == "manuscript" and (collections := _collections(item)):
+        keys.extend(
+            ("P217", value, *sorted(collections)) for value in _active_values(item, "P217")
+        )
     if item.entity_type == "person":
         keys.extend(("person", *sorted(key)) for name in _names(item) if (key := name_key(name)))
     if item.entity_type == "work" and (work_key := _work_key(item)):
@@ -252,6 +270,64 @@ def _statement_search(api_get: ApiGet, pid: str, values: list[str]) -> ExistingI
     return None
 
 
+def _identifier_search(api_get: ApiGet, item: WikidataItem) -> ExistingIdentity | None:
+    """Search each identifier of the item. Several items with its identifiers need a review."""
+    hits: dict[str, str] = {}
+    for pid in IDENTIFIER_PIDS:
+        for value in _active_values(item, pid):
+            if _SEARCH_UNSAFE.search(value):
+                raise ReconciliationUnavailableError(f"The {pid} value cannot be searched safely.")
+            for qid in _search(api_get, f'haswbstatement:"{pid}={value}"'):
+                hits.setdefault(qid, f"search_{pid.lower()}")
+    if not hits:
+        return None
+    qids = tuple(sorted(hits, key=lambda qid: int(qid[1:])))
+    if len(qids) == 1:
+        return ExistingIdentity(qid=qids[0], method=hits[qids[0]])
+    return ExistingIdentity(candidates=qids, method=hits[qids[0]])
+
+
+def _entity_collections(entity: Mapping[str, object]) -> set[str]:
+    claims = entity.get("claims")
+    if not isinstance(claims, Mapping):
+        return set()
+
+    def item_id(snak: object) -> str:
+        value = (snak.get("datavalue") or {}).get("value") if isinstance(snak, Mapping) else None
+        return str(value.get("id") or "") if isinstance(value, Mapping) else ""
+
+    found = {item_id(row.get("mainsnak")) for row in claims.get("P195") or ()}
+    for row in claims.get("P217") or ():
+        qualifiers = row.get("qualifiers") if isinstance(row, Mapping) else None
+        if isinstance(qualifiers, Mapping):
+            found.update(item_id(snak) for snak in qualifiers.get("P195") or ())
+    return found - {""}
+
+
+def _shelfmark_search(api_get: ApiGet, item: WikidataItem) -> ExistingIdentity | None:
+    """An item with the same shelfmark in the same collection needs a review.
+
+    A shelfmark is not a global identifier, so a match never adopts the item. When
+    one side does not name its collection, the match is also held (fail closed).
+    """
+    ours = _collections(item)
+    hits: set[str] = set()
+    for value in _active_values(item, "P217"):
+        if _SEARCH_UNSAFE.search(value):
+            raise ReconciliationUnavailableError("The shelfmark cannot be searched safely.")
+        hits.update(_search(api_get, f'haswbstatement:"P217={value}"'))
+    if not hits:
+        return None
+    candidates = tuple(
+        qid
+        for qid, entity in sorted(_entities(api_get, hits).items(), key=lambda row: int(row[0][1:]))
+        if not ours or not (theirs := _entity_collections(entity)) or ours & theirs
+    )
+    if not candidates:
+        return None
+    return ExistingIdentity(candidates=candidates, method="search_shelfmark")
+
+
 def _person_search(api_get: ApiGet, item: WikidataItem) -> ExistingIdentity | None:
     ours = {key for name in _names(item) if (key := name_key(name))}
     if not ours:
@@ -327,8 +403,10 @@ def find_existing_identity(
         return found
     if found := _statement_search(get, "P2888", _active_values(item, "P2888")):
         return found
+    if found := _identifier_search(get, item):
+        return found
     if item.entity_type == "manuscript":
-        found = _statement_search(get, "P3959", _active_values(item, "P3959"))
+        found = _shelfmark_search(get, item)
     elif item.entity_type == "person":
         found = _person_search(get, item)
     elif item.entity_type == "work":

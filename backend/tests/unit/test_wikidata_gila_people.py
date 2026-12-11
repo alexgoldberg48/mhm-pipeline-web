@@ -127,12 +127,13 @@ def _owner_record():
 
 def test_a_planned_named_unknown_owner_closes_the_audit_case_by_w413():
     from app.pipeline.wikidata_gila_final_states import case_final_state
-    from app.pipeline.wikidata_gila_named_roles import named_unknown_role_plans
+    from app.pipeline.wikidata_gila_named_roles import history_role_names, named_unknown_role_plans
     from app.pipeline.wikidata_gila_people_batch import repair_claim_builder
 
     record = _owner_record()
     manuscript = {"id": "Q1", "lastrevid": 5, "claims": {"P3959": [_claim(CONTROL)]}}
-    history = [{"revid": 5, "claims": manuscript["claims"]}]
+    history = history_role_names([{"revid": 5, "claims": manuscript["claims"]}])
+    assert history == set()
     plan, = named_unknown_role_plans(
         [_owner_case()], {CONTROL: record}, {"Q1": manuscript}, {"Q1": history}, repair_claim_builder(),
     )
@@ -149,14 +150,16 @@ def test_a_planned_named_unknown_owner_closes_the_audit_case_by_w413():
 
 
 def test_a_named_owner_is_held_when_a_revision_had_it_or_the_history_is_unreadable():
-    from app.pipeline.wikidata_gila_named_roles import named_unknown_role_plans
+    from app.pipeline.wikidata_gila_named_roles import history_role_names, named_unknown_role_plans
     from app.pipeline.wikidata_gila_people_batch import repair_claim_builder
 
     record = _owner_record()
     manuscript = {"id": "Q1", "lastrevid": 5, "claims": {"P3959": [_claim(CONTROL)]}}
     removed = _claim(None, qualifiers={"P3831": {"id": Q_FORMER_OWNER_ROLE}, "P1932": "Source Person"})
     removed["mainsnak"] = {"snaktype": "somevalue"}
-    history = [{"revid": 4, "claims": {"P3342": [removed]}}, {"revid": 5, "claims": manuscript["claims"]}]
+    history = history_role_names(
+        [{"revid": 4, "claims": {"P3342": [removed]}}, {"revid": 5, "claims": manuscript["claims"]}],
+    )
     for histories, reason in (({"Q1": history}, "removed_role_W-402"), ({"Q1": None}, "manuscript_history_unavailable")):
         inventory = {"owner": {}}
         assert named_unknown_role_plans(

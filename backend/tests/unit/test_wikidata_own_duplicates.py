@@ -166,11 +166,82 @@ def test_a_create_in_this_process_blocks_the_same_identity_without_a_search() ->
     assert found == own.ExistingIdentity(qid="Q142034014", method="recent_create")
 
 
+def _without_viaf(person: WikidataItem) -> WikidataItem:
+    person.statements = [row for row in person.statements if row.property_id != "P214"]
+    return person
+
+
 def test_a_remembered_person_name_needs_review() -> None:
-    own.remember_created(_bassani(), "Q141748478")
-    found = own.find_existing_identity(_bassani(), api_get=lambda params: {})
+    own.remember_created(_without_viaf(_bassani()), "Q141748478")
+    found = own.find_existing_identity(_without_viaf(_bassani()), api_get=lambda params: {})
     assert found.candidates == ("Q141748478",)
     assert found.qid is None
+
+
+def test_a_remembered_authority_id_proves_the_person() -> None:
+    own.remember_created(_bassani(), "Q141748478")
+    other_name = _bassani()
+    other_name.labels = {"he": "שם אחר"}
+    found = own.find_existing_identity(other_name, api_get=lambda params: {})
+    assert found == own.ExistingIdentity(qid="Q141748478", method="recent_create")
+
+
+def test_an_authority_id_on_an_existing_person_proves_the_identity() -> None:
+    api = _FakeApi({'haswbstatement:"P214=61512894"': ["Q118924043"]}, {})
+    found = own.find_existing_identity(_bassani(), api_get=api)
+    assert found == own.ExistingIdentity(qid="Q118924043", method="search_p214")
+
+
+def _manuscript(*, collection: str | None = "Q1549023") -> WikidataItem:
+    statements = [
+        WikidataStatement("P31", "Q87167", "item"),
+        WikidataStatement("P3959", "990001680850205171", "external-id"),
+        WikidataStatement("P217", "Ms. Cod. Br. 23", "string"),
+    ]
+    if collection:
+        statements.append(WikidataStatement("P195", collection, "item"))
+    return WikidataItem(
+        local_id="QDraft_MS_990001680850205171", entity_type="manuscript",
+        labels={"en": "Hebrew manuscript"}, descriptions={"en": "Hebrew manuscript"},
+        statements=statements,
+    )
+
+
+def _held(qid: str, collection: str | None) -> dict:
+    snak = {"datavalue": {"value": {"entity-type": "item", "id": collection}}}
+    return {"id": qid, "labels": {}, "aliases": {}, "descriptions": {},
+            "claims": {"P195": [{"mainsnak": snak}]} if collection else {}}
+
+
+def test_two_items_with_the_nli_id_need_a_review() -> None:
+    api = _FakeApi({'haswbstatement:"P3959=990001680850205171"': ["Q141754492", "Q134926101"]}, {})
+    found = own.find_existing_identity(_manuscript(), api_get=api)
+    assert found.qid is None
+    assert found.candidates == ("Q134926101", "Q141754492")
+
+
+def test_a_shelfmark_in_the_same_collection_needs_a_review() -> None:
+    api = _FakeApi(
+        {'haswbstatement:"P217=Ms. Cod. Br. 23"': ["Q1", "Q2", "Q3"]},
+        {"Q1": _held("Q1", "Q1549023"), "Q2": _held("Q2", "Q999"), "Q3": _held("Q3", None)},
+    )
+    found = own.find_existing_identity(_manuscript(), api_get=api)
+    assert found == own.ExistingIdentity(candidates=("Q1", "Q3"), method="search_shelfmark")
+
+
+def test_a_shelfmark_without_a_named_collection_holds_each_match() -> None:
+    api = _FakeApi(
+        {'haswbstatement:"P217=Ms. Cod. Br. 23"': ["Q2"]}, {"Q2": _held("Q2", "Q999")},
+    )
+    found = own.find_existing_identity(_manuscript(collection=None), api_get=api)
+    assert found.candidates == ("Q2",)
+
+
+def test_a_manuscript_with_no_match_can_be_created() -> None:
+    api = _FakeApi({}, {})
+    assert own.find_existing_identity(_manuscript(), api_get=api) == own.ExistingIdentity()
+    assert 'haswbstatement:"P3959=990001680850205171"' in api.queries
+    assert 'haswbstatement:"P217=Ms. Cod. Br. 23"' in api.queries
 
 
 def test_a_search_failure_blocks_the_create() -> None:

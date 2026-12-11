@@ -45,6 +45,21 @@ def _role_names(claims: Mapping[str, object], pid: str, role_qid: str) -> set[st
     }
 
 
+def history_role_names(revisions) -> set[tuple[str, str, str]] | None:
+    """Reduce a history to the (property, role, name) keys that any revision had.
+
+    The planner keeps only these keys, because the full history of each manuscript
+    does not fit in the memory of the dyno.
+    """
+    if revisions is None:
+        return None
+    return {
+        (ROLE_PROPERTIES[role], _ROLE_QUALIFIERS[role], name)
+        for row in revisions for role in NAMED_UNKNOWN_ROLES
+        for name in _role_names(row["claims"], ROLE_PROPERTIES[role], _ROLE_QUALIFIERS[role])
+    }
+
+
 def named_unknown_role_plans(cases, records, entities, histories, build_claim, inventory=None):
     """Return one append-only plan for each manuscript, or hold the case with a reason."""
     groups: dict[str, dict] = defaultdict(dict)
@@ -71,7 +86,7 @@ def named_unknown_role_plans(cases, records, entities, histories, build_claim, i
                 inventory, case["case_id"], "manuscript_history_unavailable", review=True,
             )
             continue
-        if any(name in _role_names(row["claims"], pid, role_qid) for row in history):
+        if (pid, role_qid, name) in history:
             _preflight_reason(inventory, case["case_id"], "removed_role_W-402", review=True)
             continue
         key = (pid, role_qid, name)
@@ -114,7 +129,7 @@ async def plan_named_unknown_roles(
     for qid in qids:
         await check()
         try:
-            histories[qid] = await reader.revision_claims(qid)
+            histories[qid] = history_role_names(await reader.revision_claims(qid))
         except ValueError:
             histories[qid] = None
     return named_unknown_role_plans(cases, records, entities, histories, build_claim, inventory)

@@ -4976,3 +4976,17 @@ The audit `c5c42241` (2026-12-10) had 538 place cases from MARC 751. Each was an
 The normal comparison then checks the value and the reference. A related place, a second place of writing, a transliteration that differs from every label, and a P1071 for a different place stay open. On the 2026-12-10 data the proof holds for 185 cases.
 
 Tests: `tests/unit/test_wikidata_gila_place_proof.py`.
+
+## Rule W-415 — The CREATE check searches each identifier and the shelfmark
+
+On 2026-10-17 the project created the manuscript Q141754492 with the NLI ID `990001680850205171`. Another account had created Q134926101 with the same ID and the same shelfmark on 2025-06-15. The check of Rule W-406 searched P3959 only for a manuscript, authority IDs only through WDQS (which can lag by hours), and no shelfmark.
+
+`app/pipeline/wikidata_own_duplicates.py` now does these checks through the search API, before each public CREATE and for each item type:
+
+- **Identifiers:** P3959 (NLI ID), P214 (VIAF), P8189 (J9U), P244 (LC), P227 (GND), P213 (ISNI) and P268 (BnF). One item with an identifier of the draft is the same entity, and the CREATE becomes an update that the creator guard of W-324 checks. Two or more items stop the CREATE for a review.
+- **Shelfmark:** a manuscript with the same P217 value in the same collection (P195, or P195 on the shelfmark) stops the CREATE for a review. A shelfmark never adopts an item. When one side does not name its collection, the match is also held.
+- **Memory of this process:** each identifier is a key, and a shelfmark with its collection is a key, so a second CREATE in the same upload sees the first at once.
+
+A failed search still blocks the CREATE (fail closed).
+
+Tests: `tests/unit/test_wikidata_own_duplicates.py`.
