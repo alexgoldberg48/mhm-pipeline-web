@@ -245,3 +245,9 @@ Cases: 12,753 verified, 1,979 closed, 174 outside the write scope, 3,138 manual 
 - **Q141747170:** the subject `Jewish sermons, Hebrew` and the genre `Personal correspondence` stay removed. Two reviewed decisions in `app/data/gila_final_decisions.json` close the cases; each binds the record and the source value.
 - **Other roles:** publish a mentioned person and a sender as a named unknown value. A sender needs letter evidence (W-391). Only 5 of the 175 sender cases have it; the other 170 stay open, because `ממנו` without a letter does not state a sender.
 - **Bibliography and inscriptions:** wait; passage rules first.
+
+## Mentioned people and senders (11 December, 14:24–15:42 UTC)
+
+Preview `bcffa1ad`: 121 claims on 73 project manuscripts (116 mentioned people, 5 senders with letter evidence); the W-402 guard held 10 claims. One item first (Q141175745, verified), then batches of 50 and 22: 73 edits on 73 manuscripts, each receipt verified, and no edit outside the batches. Receipts: [mentioned_sender_receipts_2026-12-11.json](gila-live-wikidata-2026-12-06/mentioned_sender_receipts_2026-12-11.json).
+
+Audit `44665159` (15:41 UTC): 12,753 verified, 2,102 closed, 174 outside the write scope, 3,017 manual review, 0 repair required. Passages: 8,970 verified, 1,940 closed, 10,393 without proof. Request 5: 740 for review. Requests 1 to 8 have no status `not_checked` or `repair_required`.
