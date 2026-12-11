@@ -265,3 +265,22 @@ Cases: 12,753 verified, 2,102 closed, 174 outside the write scope, 3,017 manual 
 ## Review tables (11 December)
 
 [review_tables_2026-12-11.html](gila-live-wikidata-2026-12-06/review_tables_2026-12-11.html) lists the 7,159 open items of audit `2dc35c99` in 20 classes, each with a proposed decision, for the user and Gila. It has the 3,018 cases for review and the 4,141 MARC 500 notes without a case. A class closes only after a person reviews it; the decision then goes into `app/data/gila_final_decisions.json` or into an audit rule.
+
+## Audit `a9c174e8` (11 December, 19:34 UTC, release v954, rules W-419 to W-421)
+
+Former holdings so far: one item (Q141175738) and batch 1 (50 manuscripts), each receipt verified; batch 2 (35 manuscripts) waits for a sign-in.
+
+Cases: 12,885 verified, 2,892 closed, 171 outside the write scope, 2,098 manual review, 0 repair required. Passages: 10,355 verified, 2,727 closed, 8,241 without proof.
+
+| Request | Verified | Closed | Outside scope | For review |
+| --- | ---: | ---: | ---: | ---: |
+| 1 | 2,921 | 7 | 9 | 117 |
+| 2 | 1,680 | 92 | 6 | 1 |
+| 3 | 708 | 44 | 7 | 265 |
+| 4 | 896 | 0 | 1 | 0 |
+| 5 | 916 | 1,038 | 49 | 485 |
+| 6 | 755 | 105 | 13 | 241 |
+| 7 | 3,794 | 79 | 13 | 470 |
+| 8 | 1,923 | 1,571 | 76 | 551 |
+
+Rule W-421 verified 133 colophon notes (the estimate was about 230; the others have two equal claims or a claim without the record reference). Request 5 has one verified case less than in `2dc35c99` (916, was 917); the cause is not yet checked.
