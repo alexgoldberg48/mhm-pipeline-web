@@ -43,6 +43,9 @@ SOURCE_CLOSURES = {
     "generic_subject_withheld": "W-138",
     # MARC 590 has the fate `evidence` in marc_field_map.py: a local note, never a claim.
     "catalogue_status_evidence": "field_fate_evidence",
+    # Decision of 2026-12-11: a free-text bibliography note (MARC 581, 510) without a
+    # known publication item is catalogue evidence. A catalogue code stays in P528.
+    "bibliographic_source_identity_unresolved": "bibliography_note_evidence",
     "no_physical_extent_in_source": "source_gap",
     "no_current_942_shelfmark_in_source": "source_gap",
     "image_name_does_not_prove_form": "source_gap",
@@ -51,6 +54,13 @@ _DATA = Path(__file__).resolve().parents[1] / "data" / "gila_final_decisions.jso
 _DECISION_STATES = {"closed", "outside_scope"}
 # The role is on Wikidata with the credited name and a record reference, and no public
 # person has proof. W-400 forbids a guessed identity, and W-405 forbids a new person item.
+# Decisions of 2026-12-11. A MARC 700 field without a role term states no role, and a
+# MARC 600 person is a subject only through a proved person item (W-405 forbids a new one).
+# A proved role or item changes the reason, so the case then leaves this closure.
+_ROLE_CLOSURES = {
+    "unassigned": "no_role_in_source_decision_2026-12-11",
+    "subject": "subject_person_without_proved_item_decision_2026-12-11",
+}
 _NAMED_UNKNOWN_REASONS = {"person_authority_needs_evidence", "named_scribe_identity_unresolved"}
 
 
@@ -125,6 +135,10 @@ def case_final_state(
         return "closed", "source_has_no_value"
     if row.get("role_value") == "somevalue" and row.get("reason") in _NAMED_UNKNOWN_REASONS:
         return "closed", "role_published_without_public_person_W-413"
+    if row.get("reason") == "person_role_needs_evidence" and (
+        closure := _ROLE_CLOSURES.get(str(row.get("person_role") or ""))
+    ):
+        return "closed", closure
     rule = SOURCE_CLOSURES.get(str(row.get("reason") or ""))
     if rule and row.get("disposition") != "repair_required":
         return "closed", f"closed_by_source_{rule}"

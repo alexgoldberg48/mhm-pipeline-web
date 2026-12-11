@@ -383,3 +383,17 @@ def test_a_holder_field_is_proved_only_by_a_claim_for_its_role() -> None:
         rows = [field(role)]
         passage_final_states(rows, [], entities=entities)
         assert rows[0]["disposition"] == "not_checked"
+
+
+def test_the_decisions_of_11_december_close_roles_without_a_claim_and_bibliography_notes() -> None:
+    def state(**changes):
+        return case_final_state(_case(**changes), foreign=frozenset(), deletion={}, decisions={})
+
+    assert state(person_role="unassigned") == ("closed", "no_role_in_source_decision_2026-12-11")
+    assert state(person_role="subject")[1] == "subject_person_without_proved_item_decision_2026-12-11"
+    assert state(person_role="sender") is None
+    assert state(person_role="unassigned", reason="person_authority_needs_evidence") is None
+    note = state(reason="bibliographic_source_identity_unresolved")
+    assert note == ("closed", "closed_by_source_bibliography_note_evidence")
+    assert state(reason="bibliographic_source_identity_unresolved",
+                 disposition="repair_required") is None

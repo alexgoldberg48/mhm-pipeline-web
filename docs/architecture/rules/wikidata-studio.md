@@ -5027,3 +5027,14 @@ About 730 MARC 942 passages name a former holder and its old shelfmark that Wiki
 - `confirm_corpus_plans` checks the creator of each manuscript (W-324) and the removal history of each new claim (W-402).
 
 Tests: `tests/unit/test_wikidata_gila_former_holdings.py`.
+
+## Rule W-420 — Decisions of 2026-12-11 for people without a claim, other roles, and bibliography notes
+
+The user decided these classes of the Gila audit on 2026-12-11 (`docs/audits/gila-remaining-plan-2026-12-11.md`):
+
+- **Other roles:** the named-role planner (W-413) also publishes a signatory (`חותם`, P1891) and an annotator (`מעיר`, P11105) with the credited name, and a translator (Q333634), a censor (Q12377291), an editor (Q1607826), a witness (Q196939) and a compiler (Q29514511) as P3342 with the role in P3831. The role items were verified live on 2026-12-11 (W-26). An approver (`מסכים`) has no suitable role item and stays open. An attributed or presumed author is an author question and follows the work decisions.
+- **No role term:** a MARC 700 field without a role term (`unassigned`) states no role. Its case closes with `no_role_in_source_decision_2026-12-11`.
+- **Subject person:** a MARC 600 person without a proved person item closes with `subject_person_without_proved_item_decision_2026-12-11`; W-405 forbids a new person item. A proved item changes the reason of the case, so the case leaves the closure.
+- **Bibliography notes:** a free-text MARC 581 or 510 note without a known publication item closes as catalogue evidence (`bibliography_note_evidence`). A catalogue code stays in P528, and a note with a reviewed publication item stays a repair.
+
+Tests: `tests/unit/test_wikidata_gila_final_states.py`, `tests/unit/test_wikidata_gila_people.py`.

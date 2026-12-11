@@ -42,6 +42,11 @@ from converter.wikidata.content_projection import _work_title_key
 from converter.wikidata.item_models import WikidataStatement, merge_statement_references
 from converter.wikidata.property_mapping import (
     P_FOLIO, Q_ADDRESSEE_ROLE, Q_FORMER_OWNER_ROLE, Q_SENDER_ROLE, nli_catalog_url, nli_reference,
+    Q_CENSOR_ROLE,
+    Q_COMPILER_ROLE,
+    Q_EDITOR_ROLE,
+    Q_TRANSLATOR_ROLE,
+    Q_WITNESS_ROLE,
 )
 from converter.wikidata.role_normalize import marc_relator_code
 
@@ -61,6 +66,9 @@ _RELATORS = {
 }
 _ROLE_QUALIFIERS = {
     "former owner": Q_FORMER_OWNER_ROLE, "sender": Q_SENDER_ROLE, "recipient": Q_ADDRESSEE_ROLE,
+    # Rule W-413 (decision of 2026-12-11): other attested roles of a named unknown person.
+    "מתרגם": Q_TRANSLATOR_ROLE, "translator": Q_TRANSLATOR_ROLE, "censor": Q_CENSOR_ROLE,
+    "עורך": Q_EDITOR_ROLE, "עד": Q_WITNESS_ROLE, "מלקט": Q_COMPILER_ROLE,
 }
 _DATED_AUTHORITY_ROLES = {"author", "scribe", "former owner", "sender", "recipient", "mentioned"}
 _AUTHORITY_PATTERNS = (

@@ -31,7 +31,12 @@ from app.pipeline.wikidata_source_choices import _claim_values
 from converter.wikidata.item_models import WikidataStatement
 from converter.wikidata.property_mapping import nli_reference
 
-NAMED_UNKNOWN_ROLES = frozenset({"former owner", "recipient", "sender", "mentioned"})
+NAMED_UNKNOWN_ROLES = frozenset({
+    "former owner", "recipient", "sender", "mentioned",
+    # Decision of 2026-12-11: a signatory and an annotator have their own property;
+    # the other roles are P3342 with a role item.
+    "חותם", "מעיר", "מתרגם", "translator", "censor", "עורך", "עד", "מלקט",
+})
 _QUALIFYING_SUBFIELDS = ("0", "1", "3", "5", "j", "n", "p", "t", "u", "x", "y", "z")
 
 
@@ -50,14 +55,14 @@ def _has_letter_evidence(record) -> bool:
 
 
 def _eligible_named_role(record, field, variants, role) -> bool:
-    if role != "sender":
+    if role in ROLE_PROPERTIES:
         return _eligible_role(field, variants, role)
     return (
         field["tag"] == "700" and field["indicators"][1] != "2"
         and role in _row_roles(field, variants)
         and not any(marc.values(v, code) for v in variants for code in _QUALIFYING_SUBFIELDS)
         and not any("?" in name or "？" in name for v in variants for name in marc.values(v, "a"))
-        and _has_letter_evidence(record)
+        and (role != "sender" or _has_letter_evidence(record))
     )
 
 

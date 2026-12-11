@@ -315,6 +315,12 @@ Q_TITLE_PAGE = "Q1339862"  # title page (P3831 role on P1684)
 Q_FORMER_OWNER_ROLE = "Q136357543"  # former owner (P3831 role on P3342)
 Q_SENDER_ROLE = "Q10359183"  # sender (P3831 role on P3342)
 Q_ADDRESSEE_ROLE = "Q28008314"  # addressee (P3831 role on P3342)
+# P3831 roles on P3342 for other attested MARC 700 roles. Verified live on 2026-12-11 (Rule W-26).
+Q_TRANSLATOR_ROLE = "Q333634"  # translator
+Q_CENSOR_ROLE = "Q12377291"  # censor
+Q_EDITOR_ROLE = "Q1607826"  # editor
+Q_WITNESS_ROLE = "Q196939"  # witness
+Q_COMPILER_ROLE = "Q29514511"  # compiler
 Q_PLACE_OF_ATTESTATION = "Q127695525"  # place of attestation (P3831 role on P7153)
 
 # WPM discourages these as primary manuscript P31 values (prefer Q87167 + genre).

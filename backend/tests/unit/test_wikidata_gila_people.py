@@ -1412,3 +1412,19 @@ def test_a_sender_needs_a_correspondence_record():
     assert plans == [] and held["reason"] == "named_role_scope_unproven"
     (plan,), _, _ = _plan_role("sender", _role_record("ממנו", correspondence=True))
     assert set(plan.patches[0]["qualifiers"]) == {"P1932", "P3831"}
+
+
+def test_a_translator_gets_a_role_item_and_a_signatory_its_own_property():
+    from converter.wikidata.property_mapping import Q_TRANSLATOR_ROLE
+
+    (plan,), _, manuscript = _plan_role("מתרגם", _role_record("מתרגם"))
+    patch, = plan.patches
+    assert patch["mainsnak"]["property"] == "P3342"
+    assert patch["qualifiers"]["P3831"][0]["datavalue"]["value"]["id"] == Q_TRANSLATOR_ROLE
+    after = {**manuscript, "claims": {**manuscript["claims"], "P3342": [{**patch, "id": "Q1$t"}]}}
+    case, = people_role_cases(_role_record("מתרגם"), after, {})
+    assert case["role_value"] == "somevalue"
+
+    (plan,), _, _ = _plan_role("חותם", _role_record("חותם"))
+    assert plan.patches[0]["mainsnak"]["property"] == "P1891"
+    assert set(plan.patches[0]["qualifiers"]) == {"P1932"}
