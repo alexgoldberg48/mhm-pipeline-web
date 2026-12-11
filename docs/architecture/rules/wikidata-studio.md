@@ -5013,3 +5013,17 @@ Tests: `tests/unit/test_wikidata_gila_final_states.py`.
 A MARC 710 field names a holder with the role `current owner` or `former owner` in `$e`. The audit `eb5a13ba` (2026-12-11) had 965 open 710 passages without a case. The proof of W-417 applies with a limit on the property: a current owner needs P195, P127 or P276, and a former owner needs P3342 or P127. The claim must cite the record and name the holder (the audited holder table, the credited name, or a label of the target). A 710 with another role stays open. On the data of 2026-12-11 the proof holds for about 620 passages.
 
 Tests: `tests/unit/test_wikidata_gila_final_states.py`.
+
+## Rule W-419 — A former holding from MARC 942 is published once, with its old shelfmark
+
+About 730 MARC 942 passages name a former holder and its old shelfmark that Wikidata did not have (audit `2dc35c99`, 2026-12-11). The user approved their publication on 2026-12-11.
+
+`app/pipeline/wikidata_gila_former_holdings.py` plans them on project manuscripts:
+
+- A 942 holder is a former holder only when a MARC 710 or 700 field with the same name has the role `former owner` and no field gives that name the role `current owner` (the rule of `_extract_942_holdings`).
+- A holding that a claim already proves (W-417) makes no patch.
+- When one former-owner claim for the same holder exists without a shelfmark, the plan adds the shelfmark (P217) to that claim. It never makes a second claim for the same owner. A claim with a different shelfmark, or two such claims, hold the holding for review.
+- Otherwise the plan adds P3342 with the role `former owner` (P3831), the credited name (P1932), the shelfmark (P217) and the record reference. The value is the item of the audited holder table (W-143), or an unknown value. No item is created.
+- `confirm_corpus_plans` checks the creator of each manuscript (W-324) and the removal history of each new claim (W-402).
+
+Tests: `tests/unit/test_wikidata_gila_former_holdings.py`.

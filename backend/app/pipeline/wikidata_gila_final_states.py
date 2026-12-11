@@ -164,6 +164,26 @@ def _entity_names(entity: object) -> set[frozenset[str]]:
     return {_name_words(name) for name in names if name}
 
 
+def cited_claims(entity, pid: str, cn: str) -> list:
+    """Return the active claims of a property that cite the record."""
+    return [
+        claim for claim in (entity.get("claims") or {}).get(pid, [])
+        if claim.get("rank") != "deprecated"
+        and any(reference_control_numbers([ref]) == {cn} for ref in claim.get("references", []))
+    ]
+
+
+def claim_names_holder(claim, holder: frozenset[str], holder_qid, entities) -> bool:
+    """The audited holder table, the credited name, or a label of the target names the holder."""
+    target = _snak_text(claim.get("mainsnak"))
+    credited = [_snak_text(s) for s in (claim.get("qualifiers") or {}).get("P1932", [])]
+    return bool(
+        (holder_qid and target == holder_qid)
+        or any(_name_words(name) == holder for name in credited)
+        or holder in _entity_names((entities or {}).get(target))
+    )
+
+
 _HOLDER_PROPERTIES = ("P195", "P3342", "P127", "P276")
 # MARC 710 `$e`: the properties that state this holder role (Rule W-418).
 _HOLDER_ROLE_PROPERTIES = {
@@ -200,25 +220,14 @@ def holding_passage_proof(
         return None
     holder, mark = _name_words(holders[0]), (marks[0] if marks else "")
     holder_qid = resolve_holder(holders[0]).qid
-    claims = entity.get("claims") or {}
-
     def active(pid):
-        return [
-            claim for claim in claims.get(pid, [])
-            if claim.get("rank") != "deprecated"
-            and any(reference_control_numbers([ref]) == {cn} for ref in claim.get("references", []))
-        ]
+        return cited_claims(entity, pid, cn)
 
     def qualifiers(claim, pid):
         return [_snak_text(snak) for snak in (claim.get("qualifiers") or {}).get(pid, [])]
 
     def names_holder(claim):
-        target = _snak_text(claim.get("mainsnak"))
-        return bool(
-            (holder_qid and target == holder_qid)
-            or any(_name_words(name) == holder for name in qualifiers(claim, "P1932"))
-            or holder in _entity_names((entities or {}).get(target))
-        )
+        return claim_names_holder(claim, holder, holder_qid, entities)
 
     for pid in properties:
         for claim in active(pid):
