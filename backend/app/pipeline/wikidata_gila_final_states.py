@@ -37,12 +37,18 @@ SOURCE_CLOSURES = {
     "person_reference_not_work": "W-408",
     "cross_reference_note": "W-410",
     "catalogue_noise_title": "W-408",
+    "generic_subject_withheld": "W-138",
+    # MARC 590 has the fate `evidence` in marc_field_map.py: a local note, never a claim.
+    "catalogue_status_evidence": "field_fate_evidence",
     "no_physical_extent_in_source": "source_gap",
     "no_current_942_shelfmark_in_source": "source_gap",
     "image_name_does_not_prove_form": "source_gap",
 }
 _DATA = Path(__file__).resolve().parents[1] / "data" / "gila_final_decisions.json"
 _DECISION_STATES = {"closed", "outside_scope"}
+# The role is on Wikidata with the credited name and a record reference, and no public
+# person has proof. W-400 forbids a guessed identity, and W-405 forbids a new person item.
+_NAMED_UNKNOWN_REASONS = {"person_authority_needs_evidence", "named_scribe_identity_unresolved"}
 
 
 def load_final_decisions(path: Path = _DATA) -> dict[str, object]:
@@ -50,11 +56,14 @@ def load_final_decisions(path: Path = _DATA) -> dict[str, object]:
     if data.get("version") != 1:
         raise ValueError("The decision file needs version 1.")
     deletion = {}
+    deletion_controls = set()
     for row in data["deletion_requests"]["items"]:
         qid = str(row.get("qid") or "")
         if not qid.startswith("Q") or not qid[1:].isdigit() or qid in deletion:
             raise ValueError("Each deletion request item needs one exact QID.")
         deletion[qid] = str(row["request"])
+        if control := str(row.get("control_number") or ""):
+            deletion_controls.add(control)
     decisions = {}
     for row in data["decisions"]:
         case_id = str(row.get("case_id") or "")
@@ -66,7 +75,11 @@ def load_final_decisions(path: Path = _DATA) -> dict[str, object]:
                 "Each decision needs a case ID, a state, a reason, a reviewer and a date."
             )
         decisions[case_id] = dict(row)
-    return {"deletion_requests": deletion, "decisions": decisions}
+    return {
+        "deletion_requests": deletion,
+        "deletion_controls": frozenset(deletion_controls),
+        "decisions": decisions,
+    }
 
 
 def item_qids(row: Mapping[str, object]) -> set[str]:
@@ -93,17 +106,22 @@ def case_final_state(
     foreign: frozenset[str],
     deletion: Mapping[str, str],
     decisions: Mapping[str, Mapping[str, object]],
+    deletion_controls: frozenset[str] = frozenset(),
 ) -> tuple[str, str] | None:
     """Return (state, reason) for an open case, or None when the case stays open."""
     if row.get("disposition") in FINAL:
         return None
     targets = item_qids(row)
-    if targets & deletion.keys():
+    # A record whose project item is in a deletion request (for a duplicate of another
+    # account's item, the audit cannot resolve one QID for the record).
+    if targets & deletion.keys() or str(row.get("control_number") or "") in deletion_controls:
         return "outside_scope", "item_in_deletion_request"
     if targets & foreign:
         return "outside_scope", "item_has_other_creator"
     if row.get("classification") == "absent_in_source":
         return "closed", "source_has_no_value"
+    if row.get("role_value") == "somevalue" and row.get("reason") in _NAMED_UNKNOWN_REASONS:
+        return "closed", "role_published_without_public_person_W-413"
     rule = SOURCE_CLOSURES.get(str(row.get("reason") or ""))
     if rule and row.get("disposition") != "repair_required":
         return "closed", f"closed_by_source_{rule}"
@@ -237,7 +255,10 @@ def apply_final_states(
             counts[new] = counts.get(new, 0) + 1
 
     for row in [*packet["cases"], *additional_cases]:
-        result = case_final_state(row, foreign=foreign, deletion=deletion, decisions=reviewed)
+        result = case_final_state(
+            row, foreign=foreign, deletion=deletion, decisions=reviewed,
+            deletion_controls=decisions.get("deletion_controls", frozenset()),
+        )
         if result is None:
             continue
         state, reason = result
@@ -252,7 +273,9 @@ def apply_final_states(
         moved[f"case_{state}"] += 1
 
     records = {row["control_number"]: row.get("qid") for row in packet["checked_manuscripts"]}
-    foreign_controls = frozenset(cn for cn, qid in records.items() if qid in foreign)
+    foreign_controls = frozenset(cn for cn, qid in records.items() if qid in foreign) | frozenset(
+        decisions.get("deletion_controls", ()),
+    )
     passages = packet["source_passages"]
     before = Counter(str(row["disposition"]) for row in passages)
     passage_final_states(passages, [*packet["cases"], *additional_cases],

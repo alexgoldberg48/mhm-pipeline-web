@@ -4936,3 +4936,43 @@ The rule:
 - A requirement is `complete` when each case is final, and `verified` only when each case is verified. `all_requirements_final` reports the first, and `all_requirements_verified` keeps its meaning.
 
 Tests: `tests/unit/test_wikidata_gila_final_states.py`, `tests/test_admin_gila_repairs.py`.
+
+## Rule W-412 — A subject or genre heading is checked on the item that it describes
+
+The audit `c5c42241` (2026-12-10) had 892 open subject cases and 222 open genre cases. The audit looked for P921 or P136 only on a single source work, and only for a heading without subdivisions. On 330 cases the manuscript already had the mapped claim with a reference to its own NLI record, so the data was on Wikidata but the audit could not see it. 569 cases were the headings `Judaism` and `Jews`, which `_TOO_GENERIC_SUBJECT_TERMS` withholds by Rule W-138.
+
+The rule:
+
+- A MARC 650 heading in `_TOO_GENERIC_SUBJECT_TERMS` becomes the case `generic_subject_withheld`. It closes by Rule W-138 and is never a claim.
+- A manuscript with one single source work takes an unqualified heading on that work, as before. Otherwise the heading describes the manuscript: the audit checks the claim on the manuscript, and `$a` names the main subject or genre. A heading with a copy limit (`$3`, `$5`) stays a review case.
+- The claim verifies only with an exact reference to the record. A missing claim on a project manuscript becomes an append-only repair; the creator guard of W-324 applies.
+- A MARC 590 note has the fate `evidence` in `marc_field_map.py`. Its case `catalogue_status_evidence` closes by that fate.
+
+Tests: `tests/unit/test_wikidata_gila_corpus_repair.py`, `tests/unit/test_wikidata_gila_final_states.py`.
+
+## Rule W-413 — A published role with a named unknown value is final
+
+Rule W-400 publishes an attested MARC role whose person has no proof as a named unknown value: the role property, `somevalue`, the exact credited name in P1932, the role in P3831, and the record reference. Rule W-405 forbids a new person item without notability evidence. The audit kept such a role open as `person_authority_needs_evidence` or `named_scribe_identity_unresolved`, so request 5 could never become final.
+
+The rule:
+
+- The audit records `role_value: somevalue` when the one matched role claim is a named unknown value with an exact reference to the record, and the source has no uncertainty mark.
+- Such a case closes with the reason `role_published_without_public_person_W-413`.
+- A role claim that links a person item without proof stays open, because it can name the wrong person. A missing role (`person_role_needs_evidence`) stays open until the role is published.
+- `app/pipeline/wikidata_gila_named_roles.py` publishes a missing former owner or recipient of a project manuscript in this form. It runs after the other repair planners and skips each case that another plan covers, so a case never gets a second role claim. It requires the exact MARC 700 field (`_eligible_role`) and the exact P3959. It holds the case when any earlier revision had a role claim with the same name (W-402) or when the history cannot be read. A sender needs letter evidence (W-391) and stays out.
+
+Tests: `tests/unit/test_wikidata_gila_final_states.py`, `tests/unit/test_wikidata_gila_people.py`.
+
+## Rule W-414 — A place of writing verifies with one source place and one cited live claim
+
+The audit `c5c42241` (2026-12-10) had 538 place cases from MARC 751. Each was an evidence-only fact with no property, so none could verify, although 264 manuscripts had P1071 with a reference to their record.
+
+`proved_place_of_writing` in `app/pipeline/wikidata_gila_facts.py` turns the fact into a normal P1071 fact only when all of these hold:
+
+- The full MARC record has exactly one 751 with the role `place of writing`, and its `$a` is the source value.
+- The manuscript has exactly one P1071, and that claim cites the record.
+- A label or an alias of the target, in any language, equals `$a` without its final parenthetical qualifier (NFC, case-insensitive).
+
+The normal comparison then checks the value and the reference. A related place, a second place of writing, a transliteration that differs from every label, and a P1071 for a different place stay open. On the 2026-12-10 data the proof holds for 185 cases.
+
+Tests: `tests/unit/test_wikidata_gila_place_proof.py`.

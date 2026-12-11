@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-10",
+ "preview_job": "8a474d89-7620-44a8-9059-19b62de72270",
+ "repair_job": "9a69dc41-9246-4a37-b117-ce4e8b4dd7f0",
+ "initial_audit": "42742f30-d03c-4bdc-a536-d051506fdba9",
+ "final_audit": "c5c42241-24d0-4cb8-98c5-f20e530c9ef0",
+ "maxlag": "Studio default (W-353)",
+ "contribution_check": "usercontribs of Alexander Goldberg IL from 2026-12-10T21:37Z: 2 edits, Q141754956 and Q141754966 only",
+ "receipts": [
+  {
+   "qid": "Q141754956",
+   "record": "990001514710205171",
+   "before_revision": 2564458469,
+   "after_revision": 2580707373,
+   "claims": [
+    "P921 = Q208398 (Karaite Judaism), MARC 650:1",
+    "P50 = Q194803 (Yefet ben Ali) with P1932 'יפת בן עלי', MARC 100:1"
+   ],
+   "creator_uid": 6935067,
+   "status": "verified"
+  },
+  {
+   "qid": "Q141754966",
+   "record": "990001291720205171",
+   "before_revision": 2564458866,
+   "after_revision": 2580707388,
+   "claims": [
+    "P50 = Q194803 (Yefet ben Ali) with P1932 'יפת בן עלי', MARC 100:1"
+   ],
+   "creator_uid": 6935067,
+   "status": "verified"
+  }
+ ]
+}

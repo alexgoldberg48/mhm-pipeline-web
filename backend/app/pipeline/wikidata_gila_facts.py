@@ -7,6 +7,7 @@ from collections import Counter
 from collections.abc import Iterable, Mapping
 from dataclasses import dataclass, field, replace
 from decimal import Decimal, InvalidOperation
+from unicodedata import normalize
 from urllib.parse import urlsplit
 
 from wikibaseintegrator.wbi_config import config as wikibase_config
@@ -358,6 +359,54 @@ def _source_facts(record: Mapping[str, object], *, catalog_choices=None) -> list
                 )
             )
     return facts
+
+
+_PLACE_QUALIFIER = re.compile(r"\s*\([^()]*\)\s*$")
+
+
+def _place_names(entity: Mapping[str, object]) -> set[str]:
+    names = {
+        str(row.get("value") or "") for row in (entity.get("labels") or {}).values()
+        if isinstance(row, Mapping)
+    }
+    names.update(
+        str(row.get("value") or "") for rows in (entity.get("aliases") or {}).values()
+        for row in rows if isinstance(row, Mapping)
+    )
+    return {" ".join(normalize("NFC", name).casefold().split()) for name in names if name}
+
+
+def proved_place_of_writing(record, place, entity, entities, cn) -> str | None:
+    """Return the P1071 target only when the source and the live claim name one place.
+
+    The record has one MARC 751 with the role "place of writing" and this `$a`.
+    The manuscript has one P1071 with a reference to this record, and a label or an
+    alias of the target equals `$a` without its parenthetical qualifier (Rule W-414).
+    """
+    if not record or not entity or entities is None:
+        return None
+    source = dict(record)
+    marc.attach(source)
+    rows = [
+        row for row in marc.occurrences(source)
+        if row["tag"] == "751"
+        and [value.strip().casefold() for value in marc.values(row, "e")] == ["place of writing"]
+    ]
+    names = [value.strip() for value in marc.values(rows[0], "a")] if len(rows) == 1 else []
+    if names != [str(place).strip()]:
+        return None
+    claims = [
+        claim for claim in _live_claims(entity, "P1071")
+        if any(reference_control_numbers([ref]) == {cn} for ref in claim["references"])
+    ]
+    if len(claims) != 1 or len(_live_claims(entity, "P1071")) != 1:
+        return None
+    target_qid = str(claims[0]["value"] or "")
+    target = entities.get(target_qid)
+    name = " ".join(normalize("NFC", _PLACE_QUALIFIER.sub("", str(place))).casefold().split())
+    if not isinstance(target, Mapping) or not name or name not in _place_names(target):
+        return None
+    return target_qid
 
 
 def _snak_value(snak: object) -> str:
@@ -798,6 +847,13 @@ def compare_gila_source_facts(
         original_contents = None
         full_marc = (full_marc_by_cn or {}).get(cn)
         for index, fact in enumerate(source_facts):
+            if fact.scope == "place_role" and (
+                place := proved_place_of_writing(
+                    full_marc or raw, fact.source_value, entity, live_entities, cn,
+                )
+            ):
+                # Rule W-414: the exact place of writing is a normal P1071 fact.
+                fact = replace(fact, property_id="P1071", value=place, evidence_only=False)
             candidates = [
                 normalize_source_proposal(row)
                 for row in statements

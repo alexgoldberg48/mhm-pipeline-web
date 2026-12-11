@@ -7,6 +7,7 @@ from copy import deepcopy
 from app.pipeline import marc_occurrences as marc
 from app.pipeline.wikidata_gila_audit import current_holding_label
 from app.pipeline.wikidata_gila_execution import repair_claims, semantic_entity
+from app.pipeline.wikidata_gila_named_roles import plan_named_unknown_roles
 from app.pipeline.wikidata_gila_people_batch import PlannedEdit, _load_items, plan_people_batch, repair_claim_builder
 from app.pipeline.wikidata_gila_repairs import build_gila_repair_proposals, validate_gila_repair_proposal
 from app.pipeline.wikidata_gila_sources import matching_claims, source_colophon
@@ -335,7 +336,15 @@ async def plan_full_corpus(cases, records, *, check, progress, counts, inventory
             [row for row in cases if not row.get("source_repair")],
             records, check=check, inventory=inventory,
         ))
-    return [*people.result(), *sources.result(), *labels.result()]
+    plans = [*people.result(), *sources.result(), *labels.result()]
+    # Rules W-400 and W-413: an attested role without a proved person. A case that
+    # another plan covers never gets a second role claim.
+    planned = {case_id for plan in plans for case_id in plan.case_ids}
+    named = await plan_named_unknown_roles(
+        [row for row in cases if row["case_id"] not in planned], records,
+        check=check, build_claim=repair_claim_builder(), inventory=inventory,
+    )
+    return [*plans, *named]
 
 
 def preserves_claim_evidence(plan):

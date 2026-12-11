@@ -177,7 +177,10 @@ def test_apply_moves_the_counts_of_each_point() -> None:
 
 def test_the_reviewed_decision_file_is_valid() -> None:
     data = load_final_decisions()
-    assert len(data["deletion_requests"]) == 485
+    assert len(data["deletion_requests"]) == 486
+    # The Hannover duplicate (decision of 11 December) binds its record.
+    assert data["deletion_requests"]["Q141754492"] == "manuscript_duplicate"
+    assert data["deletion_controls"] == {"990001680850205171"}
     # Removed from the works request on 10 December: the build links these works.
     assert {"Q141754956", "Q141754966"}.isdisjoint(data["deletion_requests"])
 
@@ -219,3 +222,24 @@ def test_the_history_read_returns_the_users_after_the_revision() -> None:
 ])
 def test_the_history_read_fails_closed(payload) -> None:
     assert asyncio.run(_history_reader(payload).later_revision_users("Q1", 10)) is None
+
+
+def test_a_role_with_a_named_unknown_value_closes_but_a_guessed_person_stays_open() -> None:
+    named = _case(reason="person_authority_needs_evidence", role_value="somevalue")
+    linked = _case(reason="person_authority_needs_evidence")
+    missing = _case(reason="person_role_needs_evidence", role_value="somevalue")
+    assert case_final_state(named, foreign=frozenset(), deletion={}, decisions={}) == (
+        "closed", "role_published_without_public_person_W-413",
+    )
+    assert case_final_state(linked, foreign=frozenset(), deletion={}, decisions={}) is None
+    assert case_final_state(missing, foreign=frozenset(), deletion={}, decisions={}) is None
+
+
+def test_a_record_in_a_deletion_request_is_outside_scope_without_a_resolved_qid() -> None:
+    row = _case(qid=None, control_number="990001680850205171", disposition="not_checked",
+                reason="manuscript_qid_not_resolved")
+    assert case_final_state(row, foreign=frozenset(), deletion={}, decisions={},
+                            deletion_controls=frozenset({"990001680850205171"})) == (
+        "outside_scope", "item_in_deletion_request",
+    )
+    assert case_final_state(row, foreign=frozenset(), deletion={}, decisions={}) is None

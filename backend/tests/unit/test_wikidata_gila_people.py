@@ -106,6 +106,63 @@ def test_named_unknown_former_owner_preserves_role_but_does_not_verify_identity(
     assert case["authority_verified"] is False
     assert case["verified"] is False
     assert case["reason"] == "person_authority_needs_evidence"
+    assert case["role_value"] == "somevalue"
+
+
+def _owner_case(**changes):
+    return {
+        "case_id": "owner", "reason": "person_role_needs_evidence", "person_role": "former owner",
+        "qid": "Q1", "control_number": CONTROL, "occurrence": "700:1", "source_value": "Source Person",
+        "points": [5], **changes,
+    }
+
+
+def _owner_record():
+    field = _field(
+        "700", ("a", "Source Person"), ("9", "lat"), ("e", "former owner"),
+        ("8", "PreferredLanguageHeading"),
+    )
+    return parse_nli_records(_response(_record(field)), {CONTROL})[CONTROL]
+
+
+def test_a_planned_named_unknown_owner_closes_the_audit_case_by_w413():
+    from app.pipeline.wikidata_gila_final_states import case_final_state
+    from app.pipeline.wikidata_gila_named_roles import named_unknown_role_plans
+    from app.pipeline.wikidata_gila_people_batch import repair_claim_builder
+
+    record = _owner_record()
+    manuscript = {"id": "Q1", "lastrevid": 5, "claims": {"P3959": [_claim(CONTROL)]}}
+    history = [{"revid": 5, "claims": manuscript["claims"]}]
+    plan, = named_unknown_role_plans(
+        [_owner_case()], {CONTROL: record}, {"Q1": manuscript}, {"Q1": history}, repair_claim_builder(),
+    )
+    patch, = plan.patches
+    assert patch["mainsnak"]["snaktype"] == "somevalue"
+    assert plan.case_ids == ["owner"] and plan.revisions == {"Q1": 5}
+
+    after = {**manuscript, "claims": {**manuscript["claims"], "P3342": [{**patch, "id": "Q1$owner"}]}}
+    case, = people_role_cases(record, after, {})
+    assert case["role_value"] == "somevalue"
+    closed = case_final_state({**case, "case_id": "owner", "disposition": "manual_review"},
+                              foreign=frozenset(), deletion={}, decisions={})
+    assert closed == ("closed", "role_published_without_public_person_W-413")
+
+
+def test_a_named_owner_is_held_when_a_revision_had_it_or_the_history_is_unreadable():
+    from app.pipeline.wikidata_gila_named_roles import named_unknown_role_plans
+    from app.pipeline.wikidata_gila_people_batch import repair_claim_builder
+
+    record = _owner_record()
+    manuscript = {"id": "Q1", "lastrevid": 5, "claims": {"P3959": [_claim(CONTROL)]}}
+    removed = _claim(None, qualifiers={"P3831": {"id": Q_FORMER_OWNER_ROLE}, "P1932": "Source Person"})
+    removed["mainsnak"] = {"snaktype": "somevalue"}
+    history = [{"revid": 4, "claims": {"P3342": [removed]}}, {"revid": 5, "claims": manuscript["claims"]}]
+    for histories, reason in (({"Q1": history}, "removed_role_W-402"), ({"Q1": None}, "manuscript_history_unavailable")):
+        inventory = {"owner": {}}
+        assert named_unknown_role_plans(
+            [_owner_case()], {CONTROL: record}, {"Q1": manuscript}, histories, repair_claim_builder(), inventory,
+        ) == []
+        assert inventory["owner"]["reason"] == reason
 
 
 def test_selected_people_release_cannot_include_unselected_or_non_people_edits(monkeypatch):

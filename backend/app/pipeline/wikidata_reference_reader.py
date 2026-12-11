@@ -1,5 +1,6 @@
 """Read exact Wikidata item snapshots without an edit session."""
 
+import json
 import re
 from collections.abc import Callable
 
@@ -149,6 +150,39 @@ class ReferenceItemReader:
                 return None
             users.append(uid)
         return users
+
+    async def revision_claims(self, qid: str, *, limit: int = 500) -> list[dict] | None:
+        """Return the claims of each revision of an item, oldest first.
+
+        Return None when a revision cannot be read or the item has more revisions than
+        the limit, so a caller can hold the item (Rule W-402).
+        """
+        if not _QID.fullmatch(qid):
+            raise ValueError("The history read requires an exact QID.")
+        rows: list[dict] = []
+        params = {
+            "action": "query", "titles": qid, "prop": "revisions", "rvdir": "newer",
+            "rvlimit": "50", "rvprop": "ids|content", "rvslots": "main",
+            "format": "json", "formatversion": "2", "maxage": "0", "smaxage": "0",
+        }
+        async with self._client_factory() as client:
+            while True:
+                payload = await self._get(client, _API, params)
+                pages = payload.get("query", {}).get("pages", [])
+                if len(pages) != 1 or pages[0].get("title") != qid or pages[0].get("redirect"):
+                    return None
+                for revision in pages[0].get("revisions", []):
+                    try:
+                        content = json.loads(revision["slots"]["main"]["content"])
+                    except (KeyError, TypeError, ValueError):
+                        return None
+                    claims = content.get("claims") or {}
+                    rows.append({"revid": revision.get("revid"), "claims": claims})
+                if len(rows) > limit:
+                    return None
+                if "continue" not in payload:
+                    return rows
+                params = {**params, **payload["continue"]}
 
     async def current_revision(self, qid: str) -> int:
         if not _QID.fullmatch(qid):

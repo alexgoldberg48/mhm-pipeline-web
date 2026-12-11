@@ -643,3 +643,52 @@ def test_marc_language_repair_requires_text_language_of_the_exact_manuscript():
     assert not _full_marc_item_repair(CN, SourceFact("041", "P407", "Q13955"), record, item())
     field["subfields"].append({"code": "3", "value": "preface"})
     assert not _full_marc_item_repair(CN, claim, record, item())
+
+
+def _subject_record(*subfields):
+    return {"001": CN, "marc_occurrences": [{
+        "tag": "650", "occurrence": 1, "indicators": [" ", "7"],
+        "subfields": [*({"code": code, "value": value} for code, value in subfields), {"code": "2", "value": "nli"}],
+    }]}
+
+
+def _subject_claim(target, value, cn=CN):
+    target["claims"]["P921"] = [{
+        "id": f"{target['id']}$subject", "rank": "normal",
+        "mainsnak": {"property": "P921", "snaktype": "value",
+                     "datavalue": {"value": {"entity-type": "item", "id": value}}},
+        "references": [{"snaks": {
+            "P3959": [{"property": "P3959", "snaktype": "value", "datavalue": {"value": cn}}],
+        }}],
+    }]
+    return target
+
+
+def test_a_generic_subject_heading_is_withheld_by_rule_w138():
+    rows = list(full_source_cases(CN, _subject_record(("a", "Judaism")), {}, item(), {}, {}))
+    assert [row["reason"] for row in rows] == ["generic_subject_withheld"]
+
+
+def test_a_subject_on_the_manuscript_with_its_record_reference_is_verified():
+    target = _subject_claim(item(), "Q123006")
+    entities = {"Q123006": {"id": "Q123006", "lastrevid": 7}}
+    rows = list(full_source_cases(
+        CN, _subject_record(("a", "Cabala"), ("x", "Early works to 1800")), {}, target, entities, {},
+    ))
+    assert len(rows) == 1 and rows[0]["verified"] is True
+    assert rows[0]["verified_target_qid"] == "Q1"
+
+
+def test_a_missing_subject_becomes_a_repair_on_the_manuscript():
+    entities = {"Q123006": {"id": "Q123006", "lastrevid": 7}}
+    rows = list(full_source_cases(CN, _subject_record(("a", "Cabala")), {}, item(), entities, {}))
+    assert rows[0]["source_repair"]["qid"] == "Q1"
+    assert rows[0]["source_repair"]["value"] == "Q123006"
+
+
+def test_a_subject_with_a_copy_limit_stays_a_review_case():
+    record = _subject_record(("a", "Cabala"), ("3", "דף 1-5"))
+    entities = {"Q123006": {"id": "Q123006", "lastrevid": 7}}
+    rows = list(full_source_cases(CN, record, {}, item(), entities, {}))
+    assert rows[0]["reason"] == "subject_scope_or_identity_required"
+    assert "source_repair" not in rows[0] and not rows[0]["verified"]

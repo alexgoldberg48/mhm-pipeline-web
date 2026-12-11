@@ -17,7 +17,12 @@ from app.pipeline.wikidata_source_choices import _claim_values
 from converter.wikidata.catalog_notes import is_catalog_note_placeholder
 from converter.wikidata.catalog_references import catalog_reference_code, catalog_reference_text
 from converter.wikidata.content_projection import _work_title_key
-from converter.wikidata.marc_subject_resolve import _static_genre_qid, _static_subject_qid, genre_projection_supported
+from converter.wikidata.marc_subject_resolve import (
+    _static_genre_qid,
+    _static_subject_qid,
+    genre_projection_supported,
+    is_too_generic_subject,
+)
 
 _SCAN_HOSTS = {
     "gallica.bnf.fr", "digi.vatlib.it", "real-ms.mtak.hu", "digital.bodleian.ox.ac.uk",
@@ -407,17 +412,24 @@ def full_source_cases(cn, raw, project_record, entity, entities, catalog_choices
                 yield source_case(cn, occurrence, source, "access_link_requires_holding_proof",
                                   entity=source_entity, pid=pid, value=source, kind="url")
             elif tag in {"650", "655"}:
+                genre = tag == "655"
+                if not genre and is_too_generic_subject(source):
+                    # Rule W-138: a corpus-wide heading is never a main subject.
+                    yield source_case(cn, occurrence, source, "generic_subject_withheld")
+                    continue
                 qualified = scopes or any(marc.values(row, c) for c in _TOPIC_SUBDIVISIONS)
                 value = None
-                if work and not qualified:
+                if not scopes:
                     if tag == "650" and row["indicators"][0] in {" ", "0", "1", "2"}:
                         value = _static_subject_qid(source)
-                    if tag == "655" and genre_projection_supported(source, record):
+                    if genre and genre_projection_supported(source, record):
                         value = _static_genre_qid(source)
-                genre = tag == "655"
+                # Rule W-412: a single source work takes an unqualified heading. Otherwise the
+                # heading describes the manuscript, and `$a` names its main subject or genre.
+                target = work if work and not qualified else source_entity
                 yield source_case(
                     cn, occurrence, source, "genre_scope_or_identity_required" if genre else "subject_scope_or_identity_required",
-                    entity=work if value in entities else None, pid="P136" if genre else "P921", value=value, kind="item",
+                    entity=target if value in entities else None, pid="P136" if genre else "P921", value=value, kind="item",
                     dependencies=tuple(e for e in (source_entity, entities.get(value)) if e),
                 )
     for ordinal, text in enumerate(sorted((legacy_citations - full_citations).elements()), 1):

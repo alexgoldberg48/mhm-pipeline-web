@@ -382,6 +382,7 @@ def _case_inventory(packet, audit):
         "source_key",
         "occurrence",
         "person_role",
+        "role_value",
         "property",
         "source_value",
         "expected_author",

@@ -4,7 +4,8 @@
  "deletion_requests": {
   "sources": {
    "works": "docs/audits/gila-live-wikidata-2026-12-06/works_deletion_request.json",
-   "persons": "docs/audits/created-items-audit-2026-12-04/deletion_request.json"
+   "persons": "docs/audits/created-items-audit-2026-12-04/deletion_request.json",
+   "manuscript_duplicate": "docs/audits/gila-100-percent-plan-2026-12-10.md (user decision of 11 December 2026)"
   },
   "items": [
    {
@@ -758,6 +759,12 @@
    {
     "qid": "Q141750854",
     "request": "works"
+   },
+   {
+    "qid": "Q141754492",
+    "request": "manuscript_duplicate",
+    "control_number": "990001680850205171",
+    "duplicate_of": "Q134926101"
    },
    {
     "qid": "Q141754512",

@@ -1000,5 +1000,9 @@ def people_role_cases(
                 ) if (verified_link or preserved_uncertainty) and role_present and not exclusion else {}),
                 "verified": verified_link or preserved_uncertainty or exclusion,
                 "authority_verified": verified_link, "role_verified": role_present and (not uncertain or preserved_uncertainty),
+                # Rule W-413: a named unknown value publishes the role without a guessed identity.
+                **({"role_value": "somevalue"}
+                   if role_present and not uncertain and matches[0][0]["value"] == "somevalue"
+                   and _reference_status([matches[0][0]], cn, live=True) == "source_bound" else {}),
             })
     return cases

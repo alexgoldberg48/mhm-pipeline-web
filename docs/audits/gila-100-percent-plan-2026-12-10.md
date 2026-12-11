@@ -173,3 +173,24 @@ Open passages by field and reason: `500` 4,137 without a case; `700` 1,274 with 
 1. Accept the four final states as the meaning of 100%.
 2. Approve phase 1 and phase 2 (no Wikidata edit).
 3. Decide who reviews the samples: the user, Gila, or both.
+
+## Phase 3, first repairs: the Yefet ben Ali works (10 December, 21:51 UTC)
+
+The read-only preview `8a474d89` (audit `5c8f0b21`) found 3 eligible changes on 2 project works. Every other case needs evidence or a review. Before the write, a read of the full histories showed that the project account made each revision of both works, and that no revision had P50 or P921.
+
+The repair cycle `9a69dc41` checked the creators again and made two revision-bound edits:
+
+| Item | Record | Revision | Added |
+| --- | --- | --- | --- |
+| Q141754956 | `990001514710205171` | 2564458469 → 2580707373 | P921 = Q208398 (Karaite Judaism); P50 = Q194803 (Yefet ben Ali) with P1932 `יפת בן עלי` |
+| Q141754966 | `990001291720205171` | 2564458866 → 2580707388 | P50 = Q194803 with P1932 `יפת בן עלי` |
+
+Each claim cites the NLI record. No existing claim changed; the P2093 strings stay (decision of 9 December). The contributions of the project account from 21:37 UTC have these 2 edits and no other. Receipts: [repair_receipts_2026-12-10.json](gila-live-wikidata-2026-12-06/repair_receipts_2026-12-10.json).
+
+Final audit `c5c42241`: 12,228 verified claims (+3), 5,356 manual review (−2), 0 repair required (−1), 125 verified receipts (+2), 7,604 verified passages (+3). Request 8 is now `manual_review`.
+
+## Decisions of 11 December
+
+- **Commit and deploy** W-412 (subjects and genres on the described item), W-413 (named unknown roles are final; the role planner), and W-414 (the place-of-writing proof).
+- **Role batch:** run the read-only preview, write one manuscript, check it, then write batches of at most 50.
+- **Hannover duplicate:** the project item Q141754492 has the NLI record `990001680850205171`, like Q134926101, which another account created on 15 June 2025. The user decided to add Q141754492 to a deletion request. `app/data/gila_final_decisions.json` binds the entry to the record, so its 8 cases become `outside_scope`. The deletion request still needs a post by the user; the pipeline does not post.
