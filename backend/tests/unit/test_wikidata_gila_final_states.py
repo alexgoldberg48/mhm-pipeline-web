@@ -287,7 +287,78 @@ def test_the_reviewed_decision_closes_the_removed_claims_of_q141747170() -> None
                 qid="Q141747170", reason="source_statement_missing")
     state = case_final_state(row, foreign=frozenset(), deletion=data["deletion_requests"],
                              decisions=data["decisions"])
-    assert state == ("closed", "closed_by_decision:claim_removed_in_november_2026_stays_removed_W-402")
+    reason = "closed_by_decision:claim_removed_in_november_2026_stays_removed_W-402"
+    assert state == ("closed", reason)
     changed = {**row, "source_value": "Another heading"}
     assert case_final_state(changed, foreign=frozenset(), deletion=data["deletion_requests"],
                             decisions=data["decisions"]) is None
+
+
+def _ref(cn="cn1"):
+    return [{"snaks": {"P3959": [{"snaktype": "value", "datavalue": {"value": cn}}]}}]
+
+
+def _snak(value):
+    data = {"id": value} if str(value).startswith("Q") else value
+    return {"snaktype": "value", "datavalue": {"value": data}}
+
+
+def _holding(holder, mark=None):
+    subfields = [{"code": "a", "value": holder}]
+    if mark:
+        subfields.append({"code": "z", "value": mark})
+    return {"tag": "942", "occurrence": 2, "subfields": subfields}
+
+
+def _owner_claim(target, mark, *, name=None, cn="cn1"):
+    qualifiers = {"P217": [_snak(mark)]}
+    if name:
+        qualifiers["P1932"] = [_snak(name)]
+    return {"id": "Q1$owner", "mainsnak": _snak(target), "qualifiers": qualifiers,
+            "references": _ref(cn)}
+
+
+def test_a_former_holding_is_proved_by_a_cited_claim_with_its_shelfmark_and_holder() -> None:
+    from app.pipeline.wikidata_gila_final_states import holding_passage_proof
+
+    people = {"Q7": {"labels": {"en": {"value": "Nehemia Allony"}}, "aliases": {}}}
+    entity = {"claims": {"P3342": [_owner_claim("Q7", "Ms. 161")]}}
+    field = _holding("Allony, Nehemia", "Ms. 161")
+    assert holding_passage_proof(field, entity, "cn1", people) == ["Q1$owner"]
+    named = {"claims": {"P3342": [_owner_claim("Q9", "Ms. 161", name="Allony, Nehemia")]}}
+    assert holding_passage_proof(field, named, "cn1", {}) == ["Q1$owner"]
+
+
+def test_a_holding_with_another_shelfmark_holder_or_record_is_not_proved() -> None:
+    from app.pipeline.wikidata_gila_final_states import holding_passage_proof
+
+    people = {"Q7": {"labels": {"en": {"value": "Nehemia Allony"}}, "aliases": {}}}
+    field = _holding("Allony, Nehemia", "Ms. 161")
+    for claim in (
+        _owner_claim("Q7", "Ms. 162"),
+        _owner_claim("Q8", "Ms. 161"),
+        _owner_claim("Q7", "Ms. 161", cn="other"),
+    ):
+        assert holding_passage_proof(field, {"claims": {"P3342": [claim]}}, "cn1", people) is None
+
+
+def test_a_proved_holding_passage_is_never_better_than_its_record_cases() -> None:
+    people = {"Q7": {"labels": {"en": {"value": "Nehemia Allony"}}, "aliases": {}}}
+    entities = {"Q1": {"claims": {"P3342": [_owner_claim("Q7", "Ms. 161")]}}, **people}
+
+    def passages():
+        return [
+            {**_passage("942:1", "942"), "qid": "Q1", "source_occurrence": _holding("Other", "X")},
+            {**_passage("942:2", "942"), "qid": "Q1",
+             "source_occurrence": _holding("Allony, Nehemia", "Ms. 161")},
+        ]
+
+    rows = passages()
+    passage_final_states(rows, [], entities=entities)
+    assert [row["disposition"] for row in rows] == ["not_checked", "verified"]
+    assert rows[1]["proof_statement_ids"] == ["Q1$owner"]
+
+    rows = passages()
+    open_case = _case("label", "manual_review", source_field="100/245/942")
+    passage_final_states(rows, [open_case], entities=entities)
+    assert rows[1]["disposition"] == "not_checked" and rows[1]["reason"] == "source_case_open"

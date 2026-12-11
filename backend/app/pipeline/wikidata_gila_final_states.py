@@ -15,11 +15,14 @@ the cases from the same MARC occurrence, so this module cannot hide an open case
 from __future__ import annotations
 
 import json
+import unicodedata
 from collections import Counter, defaultdict
 from collections.abc import Iterable, Mapping
 from pathlib import Path
 
+from converter.wikidata.holding_institutions import resolve_holder
 from converter.wikidata.marc_field_map import EVIDENCE, MARC_FIELD_TARGETS, OUT_OF_MODEL
+from converter.wikidata.work_identity import reference_control_numbers
 
 FINAL = frozenset({"verified", "closed", "outside_scope"})
 OPEN_SEVERITY = {"manual_review": 1, "repair_required": 2, "not_checked": 3}
@@ -143,6 +146,75 @@ def _field_tags(row: Mapping[str, object]) -> set[str]:
     return {part[:3] for part in text.split("/") if part[:3].isdigit()}
 
 
+def _snak_text(snak: object) -> str:
+    value = (snak.get("datavalue") or {}).get("value") if isinstance(snak, Mapping) else None
+    return str(value.get("id") or "") if isinstance(value, Mapping) else str(value or "")
+
+
+def _name_words(text: object) -> frozenset[str]:
+    clean = unicodedata.normalize("NFC", str(text or "")).casefold()
+    return frozenset("".join(ch if ch.isalnum() else " " for ch in clean).split())
+
+
+def _entity_names(entity: object) -> set[frozenset[str]]:
+    if not isinstance(entity, Mapping):
+        return set()
+    names = [row.get("value") for row in (entity.get("labels") or {}).values()]
+    names += [row.get("value") for rows in (entity.get("aliases") or {}).values() for row in rows]
+    return {_name_words(name) for name in names if name}
+
+
+def holding_passage_proof(occurrence, entity, cn: str, entities) -> list[str] | None:
+    """Return the statements that prove one MARC 942 holding, or None (Rule W-417).
+
+    The field names one holder (`$a`) and at most one shelfmark (`$z`). A claim proves
+    it when the claim cites the record, has the shelfmark, and names the holder: the
+    audited holder table gives its target, or its credited name or a label of its
+    target has the same words as `$a`.
+    """
+    subfields = occurrence.get("subfields") if isinstance(occurrence, Mapping) else None
+    if not isinstance(subfields, list) or not isinstance(entity, Mapping):
+        return None
+    holders = [str(row["value"]).strip() for row in subfields if row.get("code") == "a"]
+    marks = [str(row["value"]).strip() for row in subfields if row.get("code") == "z"]
+    if len(holders) != 1 or len(marks) > 1 or not holders[0]:
+        return None
+    holder, mark = _name_words(holders[0]), (marks[0] if marks else "")
+    holder_qid = resolve_holder(holders[0]).qid
+    claims = entity.get("claims") or {}
+
+    def active(pid):
+        return [
+            claim for claim in claims.get(pid, [])
+            if claim.get("rank") != "deprecated"
+            and any(reference_control_numbers([ref]) == {cn} for ref in claim.get("references", []))
+        ]
+
+    def qualifiers(claim, pid):
+        return [_snak_text(snak) for snak in (claim.get("qualifiers") or {}).get(pid, [])]
+
+    def names_holder(claim):
+        target = _snak_text(claim.get("mainsnak"))
+        return bool(
+            (holder_qid and target == holder_qid)
+            or any(_name_words(name) == holder for name in qualifiers(claim, "P1932"))
+            or holder in _entity_names((entities or {}).get(target))
+        )
+
+    for pid in ("P195", "P3342", "P127", "P276"):
+        for claim in active(pid):
+            if (not mark or mark in qualifiers(claim, "P217")) and names_holder(claim):
+                return [str(claim.get("id"))]
+    if mark and holder_qid:
+        collections = {_snak_text(claim.get("mainsnak")) for claim in active("P195")}
+        for claim in active("P217"):
+            if _snak_text(claim.get("mainsnak")) == mark and holder_qid in (
+                collections | set(qualifiers(claim, "P195"))
+            ):
+                return [str(claim.get("id"))]
+    return None
+
+
 def fixed_field_cases(text: str, record_cases) -> list | None:
     """Return the cases that prove a MARC 008 field, or None when they do not cover it.
 
@@ -173,6 +245,7 @@ def passage_final_states(
     cases: Iterable[Mapping[str, object]],
     *,
     foreign_controls: frozenset[str] = frozenset(),
+    entities: Mapping[str, object] | None = None,
 ) -> None:
     """Derive each unverified passage state from the cases of the same MARC occurrence.
 
@@ -209,6 +282,16 @@ def passage_final_states(
         )
         if not linked and tag == "008":
             linked = fixed_field_cases(str(passage.get("source_text") or ""), by_record[cn]) or []
+        proof = None
+        if not linked and tag == "942" and entities is not None:
+            entity = entities.get(str(passage.get("qid") or ""))
+            proof = holding_passage_proof(passage.get("source_occurrence"), entity, cn, entities)
+            # The passage is never better than the holding cases of its record.
+            linked = by_field.get((cn, tag), []) if proof else []
+            if proof and not linked:
+                passage.update(disposition="verified", status="verified_passage",
+                               reason="holding_claim_verified", proof_statement_ids=proof)
+                continue
         states = {str(row.get("disposition")) for row in linked}
         case_ids = sorted(str(row.get("case_id")) for row in linked)
         if linked and states == {"verified"}:
@@ -268,6 +351,7 @@ def apply_final_states(
     foreign: frozenset[str],
     decisions: Mapping[str, object],
     superseded: set[str] = frozenset(),
+    entities: Mapping[str, object] | None = None,
 ) -> dict[str, int]:
     """Move open cases, passages and receipts to final states, and recount each point."""
     deletion = decisions["deletion_requests"]
@@ -309,7 +393,7 @@ def apply_final_states(
     passages = packet["source_passages"]
     before = Counter(str(row["disposition"]) for row in passages)
     passage_final_states(passages, [*packet["cases"], *additional_cases],
-                         foreign_controls=foreign_controls)
+                         foreign_controls=foreign_controls, entities=entities)
     after = Counter(str(row["disposition"]) for row in passages)
     counts = points[9]["counts"]
     for state in set(before) | set(after):

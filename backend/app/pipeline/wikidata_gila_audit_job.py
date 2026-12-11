@@ -941,7 +941,7 @@ async def _run_audit(job_id: uuid.UUID, entities: PublicAuditSnapshot) -> None:
         )
         final_moves = apply_final_states(
             packet, additional_cases, foreign=item_foreign, decisions=decisions,
-            superseded=superseded,
+            superseded=superseded, entities=entities,
         )
         cases = _case_inventory(packet, audit)
         cases.extend(row for row in additional_cases if row["disposition"] != "verified")

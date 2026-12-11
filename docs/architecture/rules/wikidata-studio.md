@@ -4999,3 +4999,11 @@ Tests: `tests/unit/test_wikidata_own_duplicates.py`.
 The audit `88f5c92b` (2026-12-11) had 881 open MARC 008 passages with no case. The fixed field has two values that the project publishes: the language (positions 35-37) and the date. `fixed_field_cases` in `app/pipeline/wikidata_gila_final_states.py` links the passage to the P407 case with the same language code and to the P571 case with the same year. It does this only for the date type `s` with a year of four digits. The passage then takes its state from these cases by the rule of W-411: verified only when both are verified. Each other date type, a year with unknown digits, and a record without both exact cases stay open.
 
 Tests: `tests/unit/test_wikidata_gila_final_states.py`.
+
+## Rule W-417 — A MARC 942 holding passage verifies through one cited claim with its shelfmark and holder
+
+A record has one MARC 942 for each holder: the current holder first, then former holders. The audit `44665159` (2026-12-11) had 1,254 open 942 passages, because the holding cases name the field and not the occurrence.
+
+`holding_passage_proof` in `app/pipeline/wikidata_gila_final_states.py` proves one occurrence with one holder (`$a`) and at most one shelfmark (`$z`). A claim of the manuscript proves it when the claim cites the record, has the shelfmark (as a P217 qualifier on P195, P3342, P127 or P276, or as the P217 value with the collection), and names the holder: the audited holder table (W-143) gives its target, or its credited name or a label of its target has the same words as `$a`. The passage is still never better than the holding cases of its record (W-411). On the data of 2026-12-11 the proof holds for about 410 passages, mostly current holders; a former holding without such a claim stays open.
+
+Tests: `tests/unit/test_wikidata_gila_final_states.py`.
