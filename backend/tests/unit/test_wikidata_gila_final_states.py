@@ -362,3 +362,24 @@ def test_a_proved_holding_passage_is_never_better_than_its_record_cases() -> Non
     open_case = _case("label", "manual_review", source_field="100/245/942")
     passage_final_states(rows, [open_case], entities=entities)
     assert rows[1]["disposition"] == "not_checked" and rows[1]["reason"] == "source_case_open"
+
+
+def test_a_holder_field_is_proved_only_by_a_claim_for_its_role() -> None:
+    collection = {"id": "Q1$c", "mainsnak": _snak("Q188915"), "references": _ref()}
+    entities = {"Q1": {"claims": {"P195": [collection]}},
+                "Q188915": {"labels": {"en": {"value": "National Library of Israel"}},
+                            "aliases": {}}}
+
+    def field(role):
+        return {**_passage("710:1", "710"), "qid": "Q1", "source_occurrence": {
+            "tag": "710", "occurrence": 1, "subfields": [
+                {"code": "a", "value": "National Library of Israel"}, {"code": "e", "value": role},
+            ]}}
+
+    rows = [field("current owner")]
+    passage_final_states(rows, [], entities=entities)
+    assert rows[0]["disposition"] == "verified" and rows[0]["proof_statement_ids"] == ["Q1$c"]
+    for role in ("former owner", "author"):
+        rows = [field(role)]
+        passage_final_states(rows, [], entities=entities)
+        assert rows[0]["disposition"] == "not_checked"

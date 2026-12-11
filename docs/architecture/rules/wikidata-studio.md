@@ -5007,3 +5007,9 @@ A record has one MARC 942 for each holder: the current holder first, then former
 `holding_passage_proof` in `app/pipeline/wikidata_gila_final_states.py` proves one occurrence with one holder (`$a`) and at most one shelfmark (`$z`). A claim of the manuscript proves it when the claim cites the record, has the shelfmark (as a P217 qualifier on P195, P3342, P127 or P276, or as the P217 value with the collection), and names the holder: the audited holder table (W-143) gives its target, or its credited name or a label of its target has the same words as `$a`. The passage is still never better than the holding cases of its record (W-411). On the data of 2026-12-11 the proof holds for about 410 passages, mostly current holders; a former holding without such a claim stays open.
 
 Tests: `tests/unit/test_wikidata_gila_final_states.py`.
+
+## Rule W-418 — A MARC 710 holder passage verifies through a cited claim for its role
+
+A MARC 710 field names a holder with the role `current owner` or `former owner` in `$e`. The audit `eb5a13ba` (2026-12-11) had 965 open 710 passages without a case. The proof of W-417 applies with a limit on the property: a current owner needs P195, P127 or P276, and a former owner needs P3342 or P127. The claim must cite the record and name the holder (the audited holder table, the credited name, or a label of the target). A 710 with another role stays open. On the data of 2026-12-11 the proof holds for about 620 passages.
+
+Tests: `tests/unit/test_wikidata_gila_final_states.py`.

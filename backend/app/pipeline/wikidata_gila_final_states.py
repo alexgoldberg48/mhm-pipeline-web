@@ -164,7 +164,26 @@ def _entity_names(entity: object) -> set[frozenset[str]]:
     return {_name_words(name) for name in names if name}
 
 
-def holding_passage_proof(occurrence, entity, cn: str, entities) -> list[str] | None:
+_HOLDER_PROPERTIES = ("P195", "P3342", "P127", "P276")
+# MARC 710 `$e`: the properties that state this holder role (Rule W-418).
+_HOLDER_ROLE_PROPERTIES = {
+    "current owner": ("P195", "P127", "P276"),
+    "former owner": ("P3342", "P127"),
+}
+
+
+def holder_role_properties(occurrence) -> tuple[str, ...] | None:
+    """Return the claim properties for a MARC 710 holder field, or None for another role."""
+    subfields = occurrence.get("subfields") if isinstance(occurrence, Mapping) else None
+    if not isinstance(subfields, list):
+        return None
+    roles = [str(row["value"]).strip().casefold() for row in subfields if row.get("code") == "e"]
+    return _HOLDER_ROLE_PROPERTIES.get(roles[0]) if len(roles) == 1 else None
+
+
+def holding_passage_proof(
+    occurrence, entity, cn: str, entities, properties: tuple[str, ...] = _HOLDER_PROPERTIES,
+) -> list[str] | None:
     """Return the statements that prove one MARC 942 holding, or None (Rule W-417).
 
     The field names one holder (`$a`) and at most one shelfmark (`$z`). A claim proves
@@ -201,7 +220,7 @@ def holding_passage_proof(occurrence, entity, cn: str, entities) -> list[str] | 
             or holder in _entity_names((entities or {}).get(target))
         )
 
-    for pid in ("P195", "P3342", "P127", "P276"):
+    for pid in properties:
         for claim in active(pid):
             if (not mark or mark in qualifiers(claim, "P217")) and names_holder(claim):
                 return [str(claim.get("id"))]
@@ -283,9 +302,13 @@ def passage_final_states(
         if not linked and tag == "008":
             linked = fixed_field_cases(str(passage.get("source_text") or ""), by_record[cn]) or []
         proof = None
-        if not linked and tag == "942" and entities is not None:
+        occurrence = passage.get("source_occurrence")
+        properties = _HOLDER_PROPERTIES if tag == "942" else (
+            holder_role_properties(occurrence) if tag == "710" else None
+        )
+        if not linked and properties and entities is not None:
             entity = entities.get(str(passage.get("qid") or ""))
-            proof = holding_passage_proof(passage.get("source_occurrence"), entity, cn, entities)
+            proof = holding_passage_proof(occurrence, entity, cn, entities, properties)
             # The passage is never better than the holding cases of its record.
             linked = by_field.get((cn, tag), []) if proof else []
             if proof and not linked:
