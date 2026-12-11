@@ -251,3 +251,9 @@ Cases: 12,753 verified, 1,979 closed, 174 outside the write scope, 3,138 manual 
 Preview `bcffa1ad`: 121 claims on 73 project manuscripts (116 mentioned people, 5 senders with letter evidence); the W-402 guard held 10 claims. One item first (Q141175745, verified), then batches of 50 and 22: 73 edits on 73 manuscripts, each receipt verified, and no edit outside the batches. Receipts: [mentioned_sender_receipts_2026-12-11.json](gila-live-wikidata-2026-12-06/mentioned_sender_receipts_2026-12-11.json).
 
 Audit `44665159` (15:41 UTC): 12,753 verified, 2,102 closed, 174 outside the write scope, 3,017 manual review, 0 repair required. Passages: 8,970 verified, 1,940 closed, 10,393 without proof. Request 5: 740 for review. Requests 1 to 8 have no status `not_checked` or `repair_required`.
+
+## Audit `eb5a13ba` (11 December, 16:16 UTC, release v950, rule W-417)
+
+Cases: 12,753 verified, 2,102 closed, 174 outside the write scope, 3,017 manual review. Passages: 9,492 verified (+522 MARC 942 holdings), 1,940 closed, 9,880 without proof.
+
+Open after this audit: request 8, 1,215 cases; request 5, 740; request 7, 470; request 3, 265; request 6, 241; request 1, 117; request 2, 1 (Gila's model decision). Open passages: `500` about 4,130; `710` about 965; `942` about 730 (former holdings without a claim); `740` 671; `561` 584; `581` 534; `957` 407; `700` about 500; others.
