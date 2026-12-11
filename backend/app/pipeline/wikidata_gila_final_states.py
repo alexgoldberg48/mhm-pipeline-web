@@ -143,6 +143,31 @@ def _field_tags(row: Mapping[str, object]) -> set[str]:
     return {part[:3] for part in text.split("/") if part[:3].isdigit()}
 
 
+def fixed_field_cases(text: str, record_cases) -> list | None:
+    """Return the cases that prove a MARC 008 field, or None when they do not cover it.
+
+    The field has two values that the project publishes: the language (positions 35-37)
+    and, for the date type `s`, one year (positions 7-10). The language must equal the
+    source value of a P407 case, and the year must equal the year of a P571 case. Each
+    other date type stays open, because one year does not state it (Rule W-416).
+    """
+    if len(text) < 38 or text[6] != "s" or not text[7:11].isdigit():
+        return None
+    language, year = text[35:38], text[7:11]
+    languages = [
+        row for row in record_cases
+        if row.get("property") == "P407" and str(row.get("source_value") or "") == language
+    ]
+    dates = [
+        row for row in record_cases
+        if row.get("property") == "P571"
+        and str(row.get("expected_value") or "").startswith(f"+{year}-")
+    ]
+    if not languages or not dates:
+        return None
+    return [*languages, *dates]
+
+
 def passage_final_states(
     passages: list[dict[str, object]],
     cases: Iterable[Mapping[str, object]],
@@ -157,8 +182,11 @@ def passage_final_states(
     """
     by_occurrence: dict[tuple[str, str], list[Mapping[str, object]]] = defaultdict(list)
     by_field: dict[tuple[str, str], list[Mapping[str, object]]] = defaultdict(list)
+    by_record: dict[str, list[Mapping[str, object]]] = defaultdict(list)
     for row in cases:
         cn = str(row.get("control_number") or "")
+        if row.get("property") in {"P407", "P571"}:
+            by_record[cn].append(row)
         occurrence = str(row.get("occurrence") or "")
         if occurrence:
             parts = occurrence.split(":")
@@ -179,6 +207,8 @@ def passage_final_states(
         linked = by_occurrence.get((cn, key)) or (
             by_field.get((cn, tag), []) if field_counts[(cn, tag)] == 1 else []
         )
+        if not linked and tag == "008":
+            linked = fixed_field_cases(str(passage.get("source_text") or ""), by_record[cn]) or []
         states = {str(row.get("disposition")) for row in linked}
         case_ids = sorted(str(row.get("case_id")) for row in linked)
         if linked and states == {"verified"}:

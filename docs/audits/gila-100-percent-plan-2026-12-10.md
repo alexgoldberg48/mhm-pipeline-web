@@ -194,3 +194,44 @@ Final audit `c5c42241`: 12,228 verified claims (+3), 5,356 manual review (−2),
 - **Commit and deploy** W-412 (subjects and genres on the described item), W-413 (named unknown roles are final; the role planner), and W-414 (the place-of-writing proof).
 - **Role batch:** run the read-only preview, write one manuscript, check it, then write batches of at most 50.
 - **Hannover duplicate:** the project item Q141754492 has the NLI record `990001680850205171`, like Q134926101, which another account created on 15 June 2025. The user decided to add Q141754492 to a deletion request. `app/data/gila_final_decisions.json` binds the entry to the record, so its 8 cases become `outside_scope`. The deletion request still needs a post by the user; the pipeline does not post.
+
+## Status and handoff — 11 December, after audit `b63d96ed`
+
+Deployed: release v947 (`6d6d4a52`). Rules W-411 to W-415 are in the code. Nothing is pushed to GitHub.
+
+| Result | Audit `c5c42241` | Audit `b63d96ed` |
+| --- | ---: | ---: |
+| Verified cases | 12,228 | 12,752 |
+| Closed with evidence | 285 | 1,545 |
+| Outside the write scope | 169 | 174 |
+| Manual review | 5,356 | 3,572 |
+| Repair required | 0 | 3 |
+| Not checked (cases) | 8 | 0 |
+| Passages without proof | 13,556 | 11,809 |
+
+Request 4 is `complete`. The other requests are open.
+
+**Waiting for the user:** a sign-in on the app. The session expired, and a write needs the saved credential of the signed-in administrator.
+
+**Next steps, in order:**
+
+1. Write the former owner role on Q141746831 only: `POST /api/admin/wikidata-gila-repairs/repair-all` with `{"scope": "all_requirements", "only_qids": ["Q141746831"]}`. Check the live item and the contributions of the project account.
+2. Write the other planned roles in batches of 50 items at most (preview `d5992c7c`: 434 roles on 265 manuscripts, 1 subject on Q141747662). The item Q141747170 is now held by the W-402 guard. After each batch, do the contribution check.
+3. Run an audit. About 430 role cases must close by W-413.
+4. Open cases after that, by size: 840 other roles (sender 175, unassigned 150, mentioned 123, author 114, subject 106, others); 534 bibliography entries (MARC 581); 412 inscriptions; 353 places (related places and spellings that differ from the labels); 234 descriptive work titles; 148 role scopes; 200 subjects and genres without a mapping or with a copy limit; 117 holdings; 62 access links; 55 uniform titles.
+5. Open passages: `500` 4,136 without a case; `942` 1,254; `700` 1,054 (follow the role cases); `710` 965; `008` 881; `740` 671; `561` 584; `581` 534; `957` 407. Each field without a case needs an audit rule that names its cases, like W-412 and W-414.
+6. Outside the pipeline: Gila's answer on the model decision (request 2); the user posts the deletion requests (persons, works, and Q141754492).
+
+## Role batch of 11 December: former owners and recipients as named unknown values
+
+After the user signed in, the repair run wrote the planned roles (W-400, W-413), with `only_qids`:
+
+| Run | Items | Result |
+| --- | ---: | --- |
+| One item first, Q141746831 (2575762456 → 2580898372) | 1 | Verified |
+| Batches 1 to 5 | 250 | 250 receipts verified |
+| Batch 6 | 15 | 15 receipts verified |
+
+266 edits on 266 project manuscripts. Each edit adds P3342 with an unknown value, the credited name (P1932), the role (P3831) and the NLI record as reference. No existing claim changed, and no person item was created. After each batch, the contributions of the project account had only the items of the batch. The first run of batch 4 made no edit, because Wikidata requested a pause. Q141747170 stays held by the W-402 guard. Receipts: [role_receipts_2026-12-11.json](gila-live-wikidata-2026-12-06/role_receipts_2026-12-11.json).
+
+Audit `88f5c92b` (11 December, 11:24 UTC): 12,753 verified, 1,979 closed (+434), 174 outside the write scope, 3,138 manual review (−434), 2 repair required, 11,377 passages without proof (−432). Request 5: 917 verified, 661 closed, 861 for review.

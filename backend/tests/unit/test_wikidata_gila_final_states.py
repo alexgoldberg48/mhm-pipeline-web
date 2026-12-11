@@ -243,3 +243,38 @@ def test_a_record_in_a_deletion_request_is_outside_scope_without_a_resolved_qid(
         "outside_scope", "item_in_deletion_request",
     )
     assert case_final_state(row, foreign=frozenset(), deletion={}, decisions={}) is None
+
+
+def _fixed(text):
+    return {**_passage("008:1", "008"), "source_text": text}
+
+
+_008 = "060525s1615    xx      r     000 0 heb d"
+
+
+def test_a_fixed_field_is_verified_by_its_language_and_year_cases() -> None:
+    cases = [
+        _case("lang", "verified", property="P407", source_value="heb"),
+        _case("date", "verified", property="P571", expected_value="+1615-00-00T00:00:00Z"),
+    ]
+    passages = [_fixed(_008)]
+    passage_final_states(passages, cases)
+    assert passages[0]["disposition"] == "verified"
+    assert passages[0]["proof_case_ids"] == ["date", "lang"]
+
+
+def test_a_fixed_field_stays_open_without_both_exact_cases() -> None:
+    lang = _case("lang", "verified", property="P407", source_value="heb")
+    other_year = _case("date", "verified", property="P571", expected_value="+1616-00-00T00:00:00Z")
+    year = "+1615-00-00T00:00:00Z"
+    open_date = _case("date", "manual_review", property="P571", expected_value=year)
+    for cases, text in (
+        ([lang, other_year], _008),
+        ([lang], _008),
+        ([lang, open_date], _008),
+        ([lang, other_year], _008.replace("s1615", "q1615")),
+        ([lang, other_year], _008.replace("s1615", "s16uu")),
+    ):
+        passages = [_fixed(text)]
+        passage_final_states(passages, cases)
+        assert passages[0]["disposition"] == "not_checked"

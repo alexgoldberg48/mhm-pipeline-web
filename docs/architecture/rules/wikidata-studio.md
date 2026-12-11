@@ -4993,3 +4993,9 @@ On 2026-10-17 the project created the manuscript Q141754492 with the NLI ID `990
 A failed search still blocks the CREATE (fail closed).
 
 Tests: `tests/unit/test_wikidata_own_duplicates.py`.
+
+## Rule W-416 — A MARC 008 passage verifies through its language and year cases
+
+The audit `88f5c92b` (2026-12-11) had 881 open MARC 008 passages with no case. The fixed field has two values that the project publishes: the language (positions 35-37) and the date. `fixed_field_cases` in `app/pipeline/wikidata_gila_final_states.py` links the passage to the P407 case with the same language code and to the P571 case with the same year. It does this only for the date type `s` with a year of four digits. The passage then takes its state from these cases by the rule of W-411: verified only when both are verified. Each other date type, a year with unknown digits, and a record without both exact cases stay open.
+
+Tests: `tests/unit/test_wikidata_gila_final_states.py`.
