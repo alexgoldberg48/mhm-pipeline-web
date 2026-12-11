@@ -4961,7 +4961,10 @@ The rule:
 - A role claim that links a person item without proof stays open, because it can name the wrong person. A missing role (`person_role_needs_evidence`) stays open until the role is published.
 - `app/pipeline/wikidata_gila_named_roles.py` publishes a missing former owner or recipient of a project manuscript in this form. It runs after the other repair planners and skips each case that another plan covers, so a case never gets a second role claim. It requires the exact MARC 700 field (`_eligible_role`) and the exact P3959. It holds the case when any earlier revision had a role claim with the same name (W-402) or when the history cannot be read. A sender needs letter evidence (W-391) and stays out.
 
-Tests: `tests/unit/test_wikidata_gila_final_states.py`, `tests/unit/test_wikidata_gila_people.py`.
+- `confirm_corpus_plans` applies the removal guard of W-402 to each new claim of each repair plan. It reads the history of the item and holds the item with `removed_claim_W-402` when an earlier revision had a claim with the same property and value (or, for an unknown value, the same credited names). An unreadable history holds the item with `item_history_unavailable`. The preview of 2026-12-11 planned a subject and a genre on Q141747170 that bulk updates of November had removed; this guard holds them.
+- `POST /repair-all` accepts `only_qids` (50 items at most). The repair job then writes only the plans of these items, so an operator can write one item first and then small batches.
+
+Tests: `tests/unit/test_wikidata_gila_final_states.py`, `tests/unit/test_wikidata_gila_people.py`, `tests/unit/test_wikidata_gila_corpus_repair.py`, `tests/test_admin_gila_repairs.py`.
 
 ## Rule W-414 — A place of writing verifies with one source place and one cited live claim
 

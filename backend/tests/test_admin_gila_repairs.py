@@ -143,13 +143,22 @@ async def test_corpus_preview_queues_without_a_wikidata_credential(
     spawn = Mock()
     monkeypatch.setattr("app.pipeline.run_job_service.spawn_job", spawn)
 
-    response = await sample_run["client"].post("/api/admin/wikidata-gila-repairs/repair-all", json={
-        "scope": "all_requirements", "preview_only": True,
+    endpoint = "/api/admin/wikidata-gila-repairs/repair-all"
+    too_many = [f"Q{number}" for number in range(1, 52)]
+    for only in (["Q1", "bad"], too_many):
+        rejected = await sample_run["client"].post(endpoint, json={
+            "scope": "all_requirements", "preview_only": True, "only_qids": only,
+        })
+        assert rejected.status_code == 422
+
+    response = await sample_run["client"].post(endpoint, json={
+        "scope": "all_requirements", "preview_only": True, "only_qids": ["Q2", "Q1", "Q2"],
     })
 
     assert response.status_code == 200
     job = await db_session.get(RunJob, spawn.call_args.args[0])
     assert job.params["_gila_preview_only"] is True
+    assert job.params["_gila_only_qids"] == ["Q1", "Q2"]
     assert "_publication_credential" not in job.params
     resolve.assert_not_awaited()
 

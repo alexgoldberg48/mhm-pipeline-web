@@ -153,6 +153,7 @@ class RepairCycle:
             "reviewed_work_links": (6,), "all_requirements": tuple(range(1, 10)),
         }.get(job.params.get("_gila_scope"), (5, 8))
         self.people_links = dict(job.params.get("_gila_people_links") or {})
+        self.only_qids = frozenset(job.params.get("_gila_only_qids") or ())
         self.resolver = None if self.preview_only else ExecutionCredentialResolver(
             job.params["_publication_credential"], publication_id=str(self.run_id),
             execution_id=job.params["_cycle"], actor_id=str(self.actor),
@@ -640,6 +641,8 @@ class RepairCycle:
 
                 if not all(preserves_claim_evidence(plan) for plan in plans):
                     raise ValueError("The corpus repair must retain every existing claim and its evidence.")
+            if self.only_qids:
+                plans = [plan for plan in plans if plan.target["id"] in self.only_qids]
             await check_source()
             self.result["corpus_preflight"] = {
                 "records": len(records), "eligible_items": len(plans),

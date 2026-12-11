@@ -445,6 +445,8 @@ def test_reviewed_missing_scan_keeps_prior_links_and_holds_possible_duplicates(m
 async def test_corpus_preflight_blocks_other_creators_and_merges_the_same_source_claim(monkeypatch):
     read = AsyncMock(side_effect=[GILA_CREATOR_UID, 999])
     monkeypatch.setattr(corpus.ReferenceItemReader, "creator_uid", read)
+    history = AsyncMock(return_value=[{"revid": 42, "claims": item()["claims"]}])
+    monkeypatch.setattr(corpus.ReferenceItemReader, "revision_claims", history)
     plans = []
     cases = []
     for qid in ("Q1", "Q2"):
@@ -463,6 +465,19 @@ async def test_corpus_preflight_blocks_other_creators_and_merges_the_same_source
     assert confirmed[0].case_ids == ["Q1", "extra"]
     assert inventory["Q2"]["status"] == "other_creator"
     assert inventory["Q1"]["status"] == "eligible"
+    history.assert_awaited_once_with("Q1")
+
+    # Rule W-402: an earlier revision had the planned claim, or the history is unreadable.
+    for revisions, reason in (
+        ([{"revid": 7, "claims": {"P1684": [{**plans[0].patches[0], "id": "Q1$old"}]}}], "removed_claim_W-402"),
+        (None, "item_history_unavailable"),
+    ):
+        read.side_effect = [GILA_CREATOR_UID, 999]
+        history.return_value = revisions
+        assert await corpus.confirm_corpus_plans(
+            plans, inventory, check=AsyncMock(), progress=AsyncMock(), uncertain=set(),
+        ) == []
+        assert (inventory["Q1"]["status"], inventory["Q1"]["reason"]) == ("needs_review", reason)
 
 
 def test_inscription_variant_with_the_same_scope_does_not_make_another_claim():
@@ -692,3 +707,29 @@ def test_a_subject_with_a_copy_limit_stays_a_review_case():
     rows = list(full_source_cases(CN, record, {}, item(), entities, {}))
     assert rows[0]["reason"] == "subject_scope_or_identity_required"
     assert "source_repair" not in rows[0] and not rows[0]["verified"]
+
+
+def _new_claim(pid, value=None, name=None):
+    snak = {"property": pid, "snaktype": "value", "datavalue": {"value": {"id": value}}} if value else {
+        "property": pid, "snaktype": "somevalue",
+    }
+    qualifiers = {"P1932": [{"datavalue": {"value": name}}]} if name else {}
+    return {"mainsnak": snak, "qualifiers": qualifiers}
+
+
+def test_a_claim_that_an_earlier_revision_had_is_held_by_rule_w402():
+    plan = PlannedEdit(item(), [_new_claim("P921", "Q60797"), _new_claim("P3342", name="Owner")], ["a"], {})
+    earlier = [{"revid": 1, "claims": {"P921": [{**_new_claim("P921", "Q60797"), "id": "Q1$old"}]}}]
+    assert corpus.removed_claim_keys(plan, earlier) == {("P921", "value", "Q60797")}
+    other = [{"revid": 1, "claims": {
+        "P921": [_new_claim("P921", "Q1")], "P3342": [_new_claim("P3342", name="Another owner")],
+    }}]
+    assert corpus.removed_claim_keys(plan, other) == set()
+    named = [{"revid": 1, "claims": {"P3342": [_new_claim("P3342", name="Owner")]}}]
+    assert corpus.removed_claim_keys(plan, named) == {("P3342", "somevalue", "Owner")}
+
+
+def test_a_patch_of_an_existing_claim_is_not_a_removed_claim():
+    plan = PlannedEdit(item(), [{**_new_claim("P921", "Q60797"), "id": "Q1$kept"}], ["a"], {})
+    earlier = [{"revid": 1, "claims": {"P921": [_new_claim("P921", "Q60797")]}}]
+    assert corpus.removed_claim_keys(plan, earlier) == set()

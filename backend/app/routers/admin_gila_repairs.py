@@ -63,6 +63,8 @@ class RepairAllRequest(BaseModel):
     people_links: dict[RepairQid, RepairQid] = Field(default_factory=dict, max_length=50)
     requirement: Literal[5] | None = None
     preview_only: bool = False
+    # Write only these items: one item first, then batches of 50 at most.
+    only_qids: list[RepairQid] = Field(default_factory=list, max_length=50)
     scope: Literal[
         "people_and_sources", "people_evidence_batch", "people_authority", "sources_append_only", "holdings_and_contents",
         "uniform_titles", "contents", "reviewed_work_links", "all_requirements",
@@ -173,6 +175,8 @@ async def repair_all(auth: Admin, db: Database, body: RepairAllRequest | None = 
                 **({"_gila_people_links": body.people_links} if body and body.people_links else {}),
                 **({"_gila_requirement": body.requirement} if body and body.requirement else {}),
                 **({"_gila_scope": body.scope} if body and body.scope else {}),
+                **({"_gila_only_qids": sorted(set(body.only_qids))}
+                   if body and body.only_qids else {}),
             },
         )
     except ActiveJobError as exc:

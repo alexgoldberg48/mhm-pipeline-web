@@ -69,6 +69,9 @@ A passage takes its state from the cases of the same MARC occurrence and is neve
 A requirement is `Complete` when each case is final.
 The audit saves the first-revision user ID of each item and reads only new items in the next audit.
 
+A repair run holds an item when an earlier revision had a planned claim (W-402).
+`POST /api/admin/wikidata-gila-repairs/repair-all` accepts `only_qids` with 50 items at most, to write one item first and then small batches.
+
 Select **Download audit evidence** to export checked manuscript IDs and revisions, open review cases, and verified reference queue receipts.
 The export keeps the audit date and the receipt dates.
 Older audit reports show an empty mapping field until a new audit saves the checked manuscripts.

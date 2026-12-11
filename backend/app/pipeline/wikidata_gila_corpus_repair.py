@@ -428,6 +428,36 @@ def _merge_group(group):
                        en_label=next(iter(labels), None), en_description=next(iter(descriptions), None))
 
 
+def claim_key(claim):
+    """Identify a claim by its property and value; an unknown value by its credited names."""
+    snak = claim.get("mainsnak") or {}
+    if snak.get("snaktype") != "value":
+        names = sorted(
+            str((row.get("datavalue") or {}).get("value"))
+            for row in (claim.get("qualifiers") or {}).get("P1932", [])
+        )
+        return (snak.get("property"), snak.get("snaktype"), *names)
+    value = (snak.get("datavalue") or {}).get("value")
+    if isinstance(value, dict):
+        value = value.get("id") or value.get("text") or value.get("time") or repr(sorted(value.items()))
+    return (snak.get("property"), "value", str(value))
+
+
+def removed_claim_keys(plan, revisions):
+    """Return the new claims of a plan that an earlier revision of the item had (Rule W-402).
+
+    The current revision has no such claim, because the plan adds it. Thus a match
+    means that a revision removed the claim, and a person must review the case.
+    """
+    new = {claim_key(patch) for patch in plan.patches if not patch.get("id")}
+    properties = {key[0] for key in new}
+    seen = {
+        claim_key(claim)
+        for row in revisions for pid in properties for claim in row["claims"].get(pid, [])
+    }
+    return new & seen
+
+
 async def confirm_corpus_plans(plans, inventory, *, check, progress, uncertain):
     groups = defaultdict(list)
     for plan in plans:
@@ -459,8 +489,18 @@ async def confirm_corpus_plans(plans, inventory, *, check, progress, uncertain):
             elif merged is None:
                 status, reason = "needs_review", "conflicting_claim_or_revision"
             else:
-                status, reason = "eligible", "exact_source_and_creator_verified"
-                confirmed.append(merged)
+                try:
+                    revisions = await reader.revision_claims(qid)
+                except (ValueError, RuntimeError):
+                    revisions = None
+                if revisions is None:
+                    status, reason = "needs_review", "item_history_unavailable"
+                elif removed_claim_keys(merged, revisions):
+                    status, reason = "needs_review", "removed_claim_W-402"
+                else:
+                    status, reason = "eligible", "exact_source_and_creator_verified"
+                    confirmed.append(merged)
+                del revisions
             for plan in group:
                 for case_id in plan.case_ids:
                     inventory[case_id].update(qid=qid, status=status, reason=reason)
