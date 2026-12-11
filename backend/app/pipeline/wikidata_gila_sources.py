@@ -266,6 +266,37 @@ def _quoted_inscription(row, source):
     return text, qualifiers
 
 
+def _note_text(text):
+    return " ".join(normalize("NFC", str(text)).replace('""', '"').split())
+
+
+def whole_note_inscription(cn, occurrence, row, source, entity):
+    """Verify a colophon note that one inscription claim has as its whole text (Rule W-421).
+
+    The note has omissions or several quotations, so it is not one pure quotation.
+    One active P1684 claim proves it when its text equals the note, with or without
+    the colophon label, and the claim cites the record.
+    """
+    if not entity:
+        return None
+    texts = {_note_text(source)}
+    if row["tag"] == "957" and (label := _COLOPHON_LABEL_RE.match(source)):
+        texts.add(_note_text(source[label.end():]))
+    claims = [
+        claim for claim in _live_claims(entity, "P1684")
+        if _note_text(claim["value"]) in texts - {""}
+    ]
+    if len(claims) != 1 or not claims[0]["claim_id"] or not _source_reference(claims[0], cn):
+        return None
+    case = source_case(cn, occurrence, source, "verified_source_assertion")
+    case.update(
+        property="P1684", expected_value=claims[0]["value"], verified=True,
+        verified_target_qid=entity["id"], verified_target_revision=entity["lastrevid"],
+        verified_matches=[{"statement_id": claims[0]["claim_id"], "value": claims[0]["value"]}],
+    )
+    return case
+
+
 def _single_source_work(record, entity, entities, cn):
     if not entity or len({c["value"] for c in _live_claims(entity, "P1574")}) != 1:
         return {}
@@ -394,7 +425,11 @@ def full_source_cases(cn, raw, project_record, entity, entities, catalog_choices
                 inscription = _quoted_inscription(row, source)
                 if not inscription:
                     if tag == "957" or _TITLE_PAGE_PREFIX_RE.match(source):
-                        yield source_case(cn, occurrence, source, "inscription_requires_transcription_proof")
+                        yield whole_note_inscription(
+                            cn, occurrence, row, source, source_entity,
+                        ) or source_case(
+                            cn, occurrence, source, "inscription_requires_transcription_proof",
+                        )
                     continue
                 text, qualifiers = inscription
                 overlapping = any(

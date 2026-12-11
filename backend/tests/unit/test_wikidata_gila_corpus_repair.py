@@ -733,3 +733,45 @@ def test_a_patch_of_an_existing_claim_is_not_a_removed_claim():
     plan = PlannedEdit(item(), [{**_new_claim("P921", "Q60797"), "id": "Q1$kept"}], ["a"], {})
     earlier = [{"revid": 1, "claims": {"P921": [_new_claim("P921", "Q60797")]}}]
     assert corpus.removed_claim_keys(plan, earlier) == set()
+
+
+def _colophon_record(text):
+    return {"001": CN, "marc_occurrences": [{
+        "tag": "957", "occurrence": 1, "indicators": [" ", " "],
+        "subfields": [{"code": "a", "value": text}],
+    }]}
+
+
+def _with_inscription(text, *, cn=CN, copies=1):
+    target = item()
+    target["claims"]["P1684"] = [{
+        "id": f"Q1$colophon{index}", "rank": "normal",
+        "mainsnak": {"property": "P1684", "snaktype": "value",
+                     "datavalue": {"value": {"text": text, "language": "he"}}},
+        "references": [{"snaks": {"P3959": [
+            {"property": "P3959", "snaktype": "value", "datavalue": {"value": cn}},
+        ]}}],
+    } for index in range(copies)]
+    return target
+
+
+NOTE = 'קולופון (דף 5א): "נשלם ... ביום שלישי" (=1655).'
+
+
+def test_a_colophon_note_with_omissions_verifies_through_one_cited_whole_inscription():
+    for text in (NOTE, '"נשלם ... ביום שלישי" (=1655).'):
+        case, = full_source_cases(CN, _colophon_record(NOTE), {}, _with_inscription(text), {}, {})
+        assert case["verified"] is True and case["property"] == "P1684"
+        assert case["verified_matches"][0]["statement_id"] == "Q1$colophon0"
+
+
+def test_another_text_another_record_or_a_double_claim_keeps_the_colophon_note_open():
+    for target in (
+        _with_inscription('"נשלם ביום רביעי"'),
+        _with_inscription(NOTE, cn="other"),
+        _with_inscription(NOTE, copies=2),
+        item(),
+    ):
+        case, = full_source_cases(CN, _colophon_record(NOTE), {}, target, {}, {})
+        assert case["verified"] is False
+        assert case["reason"] == "inscription_requires_transcription_proof"

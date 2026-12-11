@@ -5038,3 +5038,11 @@ The user decided these classes of the Gila audit on 2026-12-11 (`docs/audits/gil
 - **Bibliography notes:** a free-text MARC 581 or 510 note without a known publication item closes as catalogue evidence (`bibliography_note_evidence`). A catalogue code stays in P528, and a note with a reviewed publication item stays a repair.
 
 Tests: `tests/unit/test_wikidata_gila_final_states.py`, `tests/unit/test_wikidata_gila_people.py`.
+
+## Rule W-421 — A colophon note verifies through one cited inscription with its whole text
+
+The audit `2dc35c99` (2026-12-11) had 379 cases `inscription_requires_transcription_proof`. They are not descriptions: 334 contain colophon quotations with omissions (`...`), several quotations, or a date in brackets, so they are not one pure quotation and the audit made no claim check. A comparison with Wikidata showed that 177 manuscripts have a P1684 claim with exactly the note text, and 57 more have it without the colophon label.
+
+`whole_note_inscription` in `app/pipeline/wikidata_gila_sources.py` verifies the case when exactly one active P1684 claim has the note as its whole text (NFC, single spaces), with or without the colophon label of MARC 957, and the claim cites the record. Another text, a claim for another record, and two claims with the same text stay open. A note without such a claim stays open; it is never closed as a description.
+
+Tests: `tests/unit/test_wikidata_gila_corpus_repair.py`.
