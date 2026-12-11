@@ -257,3 +257,7 @@ Audit `44665159` (15:41 UTC): 12,753 verified, 2,102 closed, 174 outside the wri
 Cases: 12,753 verified, 2,102 closed, 174 outside the write scope, 3,017 manual review. Passages: 9,492 verified (+522 MARC 942 holdings), 1,940 closed, 9,880 without proof.
 
 Open after this audit: request 8, 1,215 cases; request 5, 740; request 7, 470; request 3, 265; request 6, 241; request 1, 117; request 2, 1 (Gila's model decision). Open passages: `500` about 4,130; `710` about 965; `942` about 730 (former holdings without a claim); `740` 671; `561` 584; `581` 534; `957` 407; `700` about 500; others.
+
+## Audit `2dc35c99` (11 December, 16:34 UTC, release v951, rule W-418)
+
+Cases: 12,753 verified, 2,102 closed, 174 outside the write scope, 3,017 manual review. Passages: 10,104 verified (+612 MARC 710 holders), 1,940 closed, 9,279 without proof.
