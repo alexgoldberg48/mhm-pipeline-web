@@ -55,7 +55,10 @@ def test_a_missing_former_holding_becomes_one_named_claim_with_its_shelfmark():
     (patch,), held = _plan(_record(), _manuscript())
     assert held == [] and "id" not in patch
     assert patch["mainsnak"]["snaktype"] == "somevalue"
-    values = {pid: [s["datavalue"]["value"] for s in rows] for pid, rows in patch["qualifiers"].items()}
+    values = {
+        pid: [snak["datavalue"]["value"] for snak in rows]
+        for pid, rows in patch["qualifiers"].items()
+    }
     assert values["P1932"] == ["Allony, Nehemia"] and values["P217"] == ["Ms. 161"]
     assert values["P3831"][0]["id"] == Q_FORMER_OWNER_ROLE
 

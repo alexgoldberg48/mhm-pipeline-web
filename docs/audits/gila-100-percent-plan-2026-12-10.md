@@ -261,3 +261,7 @@ Open after this audit: request 8, 1,215 cases; request 5, 740; request 7, 470; r
 ## Audit `2dc35c99` (11 December, 16:34 UTC, release v951, rule W-418)
 
 Cases: 12,753 verified, 2,102 closed, 174 outside the write scope, 3,017 manual review. Passages: 10,104 verified (+612 MARC 710 holders), 1,940 closed, 9,279 without proof.
+
+## Review tables (11 December)
+
+[review_tables_2026-12-11.html](gila-live-wikidata-2026-12-06/review_tables_2026-12-11.html) lists the 7,159 open items of audit `2dc35c99` in 20 classes, each with a proposed decision, for the user and Gila. It has the 3,018 cases for review and the 4,141 MARC 500 notes without a case. A class closes only after a person reviews it; the decision then goes into `app/data/gila_final_decisions.json` or into an audit rule.
