@@ -1956,5 +1956,26 @@
    }
   ]
  },
- "decisions": []
+ "decisions": [
+  {
+   "case_id": "source:990000885680205171:evidence:650:1:1",
+   "state": "closed",
+   "reason": "claim_removed_in_november_2026_stays_removed_W-402",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-11",
+   "control_number": "990000885680205171",
+   "source_value": "Jewish sermons, Hebrew",
+   "qid": "Q141747170"
+  },
+  {
+   "case_id": "source:990000885680205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "claim_removed_in_november_2026_stays_removed_W-402",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-11",
+   "control_number": "990000885680205171",
+   "source_value": "Personal correspondence",
+   "qid": "Q141747170"
+  }
+ ]
 }

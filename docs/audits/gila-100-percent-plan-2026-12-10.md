@@ -235,3 +235,13 @@ After the user signed in, the repair run wrote the planned roles (W-400, W-413),
 266 edits on 266 project manuscripts. Each edit adds P3342 with an unknown value, the credited name (P1932), the role (P3831) and the NLI record as reference. No existing claim changed, and no person item was created. After each batch, the contributions of the project account had only the items of the batch. The first run of batch 4 made no edit, because Wikidata requested a pause. Q141747170 stays held by the W-402 guard. Receipts: [role_receipts_2026-12-11.json](gila-live-wikidata-2026-12-06/role_receipts_2026-12-11.json).
 
 Audit `88f5c92b` (11 December, 11:24 UTC): 12,753 verified, 1,979 closed (+434), 174 outside the write scope, 3,138 manual review (−434), 2 repair required, 11,377 passages without proof (−432). Request 5: 917 verified, 661 closed, 861 for review.
+
+## Audit `c0df740c` (11 December, 11:55 UTC, release v948, rule W-416)
+
+Cases: 12,753 verified, 1,979 closed, 174 outside the write scope, 3,138 manual review, 2 repair required (both on Q141747170, held by W-402). Passages: 8,970 verified (+875 MARC 008 fields), 1,817 closed, 10,516 without proof.
+
+## Decisions of 11 December (second set)
+
+- **Q141747170:** the subject `Jewish sermons, Hebrew` and the genre `Personal correspondence` stay removed. Two reviewed decisions in `app/data/gila_final_decisions.json` close the cases; each binds the record and the source value.
+- **Other roles:** publish a mentioned person and a sender as a named unknown value. A sender needs letter evidence (W-391). Only 5 of the 175 sender cases have it; the other 170 stay open, because `ממנו` without a letter does not state a sender.
+- **Bibliography and inscriptions:** wait; passage rules first.

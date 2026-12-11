@@ -1369,3 +1369,46 @@ def test_documented_joint_710_owner_requires_each_distinct_owner(monkeypatch, di
     assert row["authority_verified"] is (difference is None)
     if difference is None:
         assert {entry["value"] for entry in row["verified_matches"]} == set(qids.values())
+
+
+def _role_record(role, *, correspondence=False):
+    fields = _field(
+        "700", ("a", "Source Person"), ("9", "lat"), ("e", role), ("8", "PreferredLanguageHeading"),
+    )
+    if correspondence:
+        fields += _field("655", ("a", "Personal correspondence."), ("2", "nli"))
+    return parse_nli_records(_response(_record(fields)), {CONTROL})[CONTROL]
+
+
+def _plan_role(role, record):
+    from app.pipeline.wikidata_gila_named_roles import named_unknown_role_plans
+    from app.pipeline.wikidata_gila_people_batch import repair_claim_builder
+
+    manuscript = {"id": "Q1", "lastrevid": 5, "claims": {"P3959": [_claim(CONTROL)]}}
+    inventory = {"owner": {}}
+    plans = named_unknown_role_plans(
+        [_owner_case(person_role=role)], {CONTROL: record}, {"Q1": manuscript}, {"Q1": set()},
+        repair_claim_builder(), inventory,
+    )
+    return plans, inventory["owner"], manuscript
+
+
+def test_a_mentioned_person_is_published_without_a_role_qualifier_and_closes():
+    from app.pipeline.wikidata_gila_final_states import case_final_state
+
+    record = _role_record("mentioned")
+    (plan,), _, manuscript = _plan_role("mentioned", record)
+    patch, = plan.patches
+    assert patch["mainsnak"]["snaktype"] == "somevalue" and set(patch["qualifiers"]) == {"P1932"}
+    after = {**manuscript, "claims": {**manuscript["claims"], "P3342": [{**patch, "id": "Q1$m"}]}}
+    case, = people_role_cases(record, after, {})
+    assert case["person_role"] == "mentioned" and case["role_value"] == "somevalue"
+    assert case_final_state({**case, "case_id": "c", "disposition": "manual_review"},
+                            foreign=frozenset(), deletion={}, decisions={}) is not None
+
+
+def test_a_sender_needs_a_correspondence_record():
+    plans, held, _ = _plan_role("sender", _role_record("ממנו"))
+    assert plans == [] and held["reason"] == "named_role_scope_unproven"
+    (plan,), _, _ = _plan_role("sender", _role_record("ממנו", correspondence=True))
+    assert set(plan.patches[0]["qualifiers"]) == {"P1932", "P3831"}

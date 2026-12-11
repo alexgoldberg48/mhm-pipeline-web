@@ -278,3 +278,16 @@ def test_a_fixed_field_stays_open_without_both_exact_cases() -> None:
         passages = [_fixed(text)]
         passage_final_states(passages, cases)
         assert passages[0]["disposition"] == "not_checked"
+
+
+def test_the_reviewed_decision_closes_the_removed_claims_of_q141747170() -> None:
+    data = load_final_decisions()
+    row = _case("source:990000885680205171:evidence:650:1:1", "repair_required",
+                control_number="990000885680205171", source_value="Jewish sermons, Hebrew",
+                qid="Q141747170", reason="source_statement_missing")
+    state = case_final_state(row, foreign=frozenset(), deletion=data["deletion_requests"],
+                             decisions=data["decisions"])
+    assert state == ("closed", "closed_by_decision:claim_removed_in_november_2026_stays_removed_W-402")
+    changed = {**row, "source_value": "Another heading"}
+    assert case_final_state(changed, foreign=frozenset(), deletion=data["deletion_requests"],
+                            decisions=data["decisions"]) is None

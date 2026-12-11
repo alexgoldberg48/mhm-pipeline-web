@@ -11,9 +11,15 @@ from __future__ import annotations
 from collections import defaultdict
 from collections.abc import Mapping
 
+from app.pipeline import marc_occurrences as marc
 from app.pipeline.wikidata_gila_facts import _live_claims
 from app.pipeline.wikidata_gila_linked_people import ROLE_PROPERTIES, _eligible_role
-from app.pipeline.wikidata_gila_people import _ROLE_QUALIFIERS, _heading, _qualifier_values
+from app.pipeline.wikidata_gila_people import (
+    _ROLE_QUALIFIERS,
+    _heading,
+    _qualifier_values,
+    _row_roles,
+)
 from app.pipeline.wikidata_gila_people_batch import (
     PlannedEdit,
     _load_items,
@@ -25,7 +31,34 @@ from app.pipeline.wikidata_source_choices import _claim_values
 from converter.wikidata.item_models import WikidataStatement
 from converter.wikidata.property_mapping import nli_reference
 
-NAMED_UNKNOWN_ROLES = frozenset({"former owner", "recipient"})
+NAMED_UNKNOWN_ROLES = frozenset({"former owner", "recipient", "sender", "mentioned"})
+_QUALIFYING_SUBFIELDS = ("0", "1", "3", "5", "j", "n", "p", "t", "u", "x", "y", "z")
+
+
+def _role_ids(role: str) -> tuple[str, str | None]:
+    """Return the property and the role qualifier; a mentioned person has no role qualifier."""
+    return ROLE_PROPERTIES.get(role, "P3342"), _ROLE_QUALIFIERS.get(role)
+
+
+def _has_letter_evidence(record) -> bool:
+    """Rule W-391: `ממנו` is a sender only in a record that the catalogue calls correspondence."""
+    return any(
+        value.strip().rstrip(".").casefold() == "personal correspondence"
+        for row in marc.occurrences(record) if row["tag"] == "655"
+        for value in marc.values(row, "a")
+    )
+
+
+def _eligible_named_role(record, field, variants, role) -> bool:
+    if role != "sender":
+        return _eligible_role(field, variants, role)
+    return (
+        field["tag"] == "700" and field["indicators"][1] != "2"
+        and role in _row_roles(field, variants)
+        and not any(marc.values(v, code) for v in variants for code in _QUALIFYING_SUBFIELDS)
+        and not any("?" in name or "？" in name for v in variants for name in marc.values(v, "a"))
+        and _has_letter_evidence(record)
+    )
 
 
 def _candidates(cases):
@@ -36,11 +69,11 @@ def _candidates(cases):
     ]
 
 
-def _role_names(claims: Mapping[str, object], pid: str, role_qid: str) -> set[str]:
+def _role_names(claims: Mapping[str, object], pid: str, role_qid: str | None) -> set[str]:
     entity = {"claims": claims}
     return {
         _heading(name) for claim in _live_claims(entity, pid)
-        if _qualifier_values(claim, "P3831") == [role_qid]
+        if _qualifier_values(claim, "P3831") == ([role_qid] if role_qid else [])
         for name in _qualifier_values(claim, "P1932")
     }
 
@@ -54,9 +87,9 @@ def history_role_names(revisions) -> set[tuple[str, str, str]] | None:
     if revisions is None:
         return None
     return {
-        (ROLE_PROPERTIES[role], _ROLE_QUALIFIERS[role], name)
+        (*_role_ids(role), name)
         for row in revisions for role in NAMED_UNKNOWN_ROLES
-        for name in _role_names(row["claims"], ROLE_PROPERTIES[role], _ROLE_QUALIFIERS[role])
+        for name in _role_names(row["claims"], *_role_ids(role))
     }
 
 
@@ -65,14 +98,14 @@ def named_unknown_role_plans(cases, records, entities, histories, build_claim, i
     groups: dict[str, dict] = defaultdict(dict)
     selected = _candidates(cases)
     bound = set()
-    for case, cn, role, display, _, field, variants, _ in _source_fields(selected, records):
+    for case, cn, role, display, record, field, variants, _ in _source_fields(selected, records):
         bound.add(case["case_id"])
         manuscript = entities.get(case["qid"]) or {}
-        pid, role_qid = ROLE_PROPERTIES[role], _ROLE_QUALIFIERS[role]
+        pid, role_qid = _role_ids(role)
         name = _heading(display)
         history = histories.get(case["qid"])
         exact = set(_claim_values(manuscript, "P3959")) == {cn}
-        if not _eligible_role(field, variants, role) or not exact:
+        if not _eligible_named_role(record, field, variants, role) or not exact:
             _preflight_reason(inventory, case["case_id"], "named_role_scope_unproven", review=True)
             continue
         if any(
@@ -98,7 +131,7 @@ def named_unknown_role_plans(cases, records, entities, histories, build_claim, i
             pid, None, "somevalue",
             qualifiers=[
                 {"property": "P1932", "value": display, "type": "string"},
-                {"property": "P3831", "value": role_qid, "type": "item"},
+                *([{"property": "P3831", "value": role_qid, "type": "item"}] if role_qid else []),
             ],
             references=nli_reference(cn),
         )
