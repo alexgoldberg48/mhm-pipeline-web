@@ -50,6 +50,22 @@ def _shelfmark_snak(mark: str) -> dict:
             "datavalue": {"value": mark, "type": "string"}}
 
 
+def _published_shelfmarks(manuscript) -> set[str]:
+    """Return each shelfmark that an active claim of the manuscript has."""
+    claims = manuscript.get("claims") or {}
+    marks = {
+        _snak_text(claim.get("mainsnak")) for claim in claims.get("P217", [])
+        if claim.get("rank") != "deprecated"
+    }
+    for pid in ("P3342", "P195", "P127", "P276"):
+        for claim in claims.get(pid, []):
+            if claim.get("rank") != "deprecated":
+                marks.update(
+                    _snak_text(snak) for snak in (claim.get("qualifiers") or {}).get("P217", [])
+                )
+    return marks - {""}
+
+
 def former_holding_patches(record, manuscript, cn, entities, build_claim):
     """Return (patches, held reasons) for the former holdings of one record."""
     patches, held = [], []
@@ -65,6 +81,10 @@ def former_holding_patches(record, manuscript, cn, entities, build_claim):
             continue
         name, mark = names[0], (marks[0] if marks else "")
         if holding_passage_proof(row, manuscript, cn, entities, ("P3342", "P127")):
+            continue
+        if mark and mark in _published_shelfmarks(manuscript):
+            # The shelfmark identifies the holding. A claim with it exists, also when its
+            # holder has another spelling (Q141175885: "Kapah, Joseph" and Yosef Qafih).
             continue
         holder_qid = resolve_holder(name).qid
         owners = [

@@ -5023,6 +5023,7 @@ About 730 MARC 942 passages name a former holder and its old shelfmark that Wiki
 - A 942 holder is a former holder only when a MARC 710 or 700 field with the same name has the role `former owner` and no field gives that name the role `current owner` (the rule of `_extract_942_holdings`).
 - A holding that a claim already proves (W-417) makes no patch.
 - When one former-owner claim for the same holder exists without a shelfmark, the plan adds the shelfmark (P217) to that claim. It never makes a second claim for the same owner. A claim with a different shelfmark, or two such claims, hold the holding for review.
+- A shelfmark that an active claim of the manuscript already has (the P217 value, or P217 on P3342, P195, P127 or P276) makes no patch: the shelfmark identifies the holding. This guard was added on 2026-12-11 after one duplicate: Q141175885 had the holding of Yosef Qafih (Q2911194) with `Ms. 98`, the catalogue writes `Kapah, Joseph`, the names did not match, and the first version of the planner added a second claim.
 - Otherwise the plan adds P3342 with the role `former owner` (P3831), the credited name (P1932), the shelfmark (P217) and the record reference. The value is the item of the audited holder table (W-143), or an unknown value. No item is created.
 - `confirm_corpus_plans` checks the creator of each manuscript (W-324) and the removal history of each new claim (W-402).
 

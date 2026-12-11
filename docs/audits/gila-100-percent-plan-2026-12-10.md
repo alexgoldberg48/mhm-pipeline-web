@@ -284,3 +284,9 @@ Cases: 12,885 verified, 2,892 closed, 171 outside the write scope, 2,098 manual 
 | 8 | 1,923 | 1,571 | 76 | 551 |
 
 Rule W-421 verified 133 colophon notes (the estimate was about 230; the others have two equal claims or a claim without the record reference). Request 5 has one verified case less than in `2dc35c99` (916, was 917); the cause is not yet checked.
+
+## Defect in the former-holdings batch (found 11 December)
+
+Audit `a9c174e8` had one verified case less on request 5. Cause: on Q141175885 the planner added a former-owner claim for `Kapah, Joseph` with the shelfmark `Ms. 98` (claim `Q141175885$64AAF79F-9B29-4339-B1ED-2FA0806B36E2`, revision 2581119693), but the item already had this holding as a claim for Yosef Qafih (Q2911194) with the same shelfmark. The names have different spellings, so the name comparison found no match.
+
+A check of all 51 manuscripts of the step (the parent revision of each edit against the new claims) found this one duplicate only. The planner now makes no patch when a claim already has the shelfmark. The duplicate claim on Q141175885 must be removed; a removal needs the user's approval.

@@ -74,3 +74,10 @@ def test_a_published_holding_or_a_different_shelfmark_makes_no_patch():
     assert _plan(_record(), _manuscript(_owner("Allony, Nehemia", "Ms. 161"))) == ([], [])
     patches, held = _plan(_record(), _manuscript(_owner("Allony, Nehemia", "Ms. 9")))
     assert patches == [] and held == [("942:2", "former_owner_claim_needs_review")]
+
+
+def test_a_shelfmark_on_a_claim_with_another_spelling_of_the_holder_makes_no_patch():
+    other_spelling = {"id": "Q1$qafih", "mainsnak": _snak("Q2911194"), "qualifiers": {
+        "P3831": [_snak(Q_FORMER_OWNER_ROLE)], "P217": [_snak("Ms. 161")],
+    }}
+    assert _plan(_record(), _manuscript(other_spelling)) == ([], [])
