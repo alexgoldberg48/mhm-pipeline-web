@@ -5047,3 +5047,11 @@ The audit `2dc35c99` (2026-12-11) had 379 cases `inscription_requires_transcript
 `whole_note_inscription` in `app/pipeline/wikidata_gila_sources.py` verifies the case when exactly one active P1684 claim has the note as its whole text (NFC, single spaces), with or without the colophon label of MARC 957, and the claim cites the record. Another text, a claim for another record, and two claims with the same text stay open. A note without such a claim stays open; it is never closed as a description.
 
 Tests: `tests/unit/test_wikidata_gila_corpus_repair.py`.
+
+## Rule W-422 — Approved MARC 500 note types close as catalogue notes
+
+The audit `a9c174e8` (2026-12-11) had 4,141 free-text MARC 500 notes without a case. A sample of 200 notes by opening words is in `docs/audits/gila-live-wikidata-2026-12-06/marc500_note_types_2026-12-11.md`. The user approved five note types that state no claim: an extra subject term of the cataloguer (`נושא נוסף`), the title as the manuscript writes it (`בכה"י`), features (`עם …`), completeness, and the relation to a print or another copy (2,504 notes).
+
+`catalogue_note_type` in `app/pipeline/wikidata_gila_final_states.py` gives the type. A MARC 500 passage of such a type closes with `catalogue_note_<type>` only when no case links to it; a linked case decides the state (W-411). Each other note stays open: a note about a place in the manuscript, contents, language or script, an autograph statement, an English note, and a note without a pattern.
+
+Tests: `tests/unit/test_wikidata_gila_final_states.py`.

@@ -390,10 +390,29 @@ def test_the_decisions_of_11_december_close_roles_without_a_claim_and_bibliograp
         return case_final_state(_case(**changes), foreign=frozenset(), deletion={}, decisions={})
 
     assert state(person_role="unassigned") == ("closed", "no_role_in_source_decision_2026-12-11")
-    assert state(person_role="subject")[1] == "subject_person_without_proved_item_decision_2026-12-11"
+    subject = state(person_role="subject")
+    assert subject == ("closed", "subject_person_without_proved_item_decision_2026-12-11")
     assert state(person_role="sender") is None
     assert state(person_role="unassigned", reason="person_authority_needs_evidence") is None
     note = state(reason="bibliographic_source_identity_unresolved")
     assert note == ("closed", "closed_by_source_bibliography_note_evidence")
     assert state(reason="bibliographic_source_identity_unresolved",
                  disposition="repair_required") is None
+
+
+def test_an_approved_note_type_closes_a_marc_500_note_without_a_case() -> None:
+    def note(text, key="500:1"):
+        return {**_passage(key, "500"), "source_text": text}
+
+    rows = [note("נושא נוסף: קבלה", "500:1"), note('בכה"י "ספר הזהר"', "500:2"),
+            note("עם ניקוד.", "500:3"), note("בסוף כה\"י שיר", "500:4"),
+            note("כולל תפלות", "500:5")]
+    passage_final_states(rows, [])
+    assert [row["disposition"] for row in rows] == [
+        "closed", "closed", "closed", "not_checked", "not_checked",
+    ]
+    assert rows[0]["reason"] == "catalogue_note_additional_subject"
+
+    linked = [note("עם ניקוד.", "500:1")]
+    passage_final_states(linked, [_case("open", "manual_review", occurrence="500:1:1")])
+    assert linked[0]["disposition"] == "not_checked"

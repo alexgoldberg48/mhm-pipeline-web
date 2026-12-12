@@ -1,0 +1,18 @@
+[
+ {
+  "qid": "Q141175885",
+  "kind": "duplicate_former_holding",
+  "lastrevid": 2581119693,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141175885$64AAF79F-9B29-4339-B1ED-2FA0806B36E2",
+    "value": "None",
+    "kind": "duplicate_former_holding"
+   }
+  ],
+  "summary": "Remove a duplicate former owner claim that the MHM Pipeline added on 2026-12-11; the claim for Q2911194 has the same shelfmark",
+  "summary_marker": "Remove a duplicate former owner claim"
+ }
+]

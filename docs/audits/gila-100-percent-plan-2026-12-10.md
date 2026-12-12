@@ -290,3 +290,9 @@ Rule W-421 verified 133 colophon notes (the estimate was about 230; the others h
 Audit `a9c174e8` had one verified case less on request 5. Cause: on Q141175885 the planner added a former-owner claim for `Kapah, Joseph` with the shelfmark `Ms. 98` (claim `Q141175885$64AAF79F-9B29-4339-B1ED-2FA0806B36E2`, revision 2581119693), but the item already had this holding as a claim for Yosef Qafih (Q2911194) with the same shelfmark. The names have different spellings, so the name comparison found no match.
 
 A check of all 51 manuscripts of the step (the parent revision of each edit against the new claims) found this one duplicate only. The planner now makes no patch when a claim already has the shelfmark. The duplicate claim on Q141175885 must be removed; a removal needs the user's approval.
+
+## Removal of the duplicate holding on Q141175885 (12 December)
+
+The user approved the removal. Plan: [holding_removal_plan_2026-12-12.json](gila-live-wikidata-2026-12-06/holding_removal_plan_2026-12-12.json). `scripts.remove_wrong_authority_ids` removed the one claim `Q141175885$64AAF79F-9B29-4339-B1ED-2FA0806B36E2` (2581119693 → 2581326703, verified). The claim for Yosef Qafih (Q2911194) with `Ms. 98` did not change. Receipt: [holding_removal_receipt_2026-12-12.json](gila-live-wikidata-2026-12-06/holding_removal_receipt_2026-12-12.json).
+
+The user also approved the five MARC 500 note types of rule W-422.

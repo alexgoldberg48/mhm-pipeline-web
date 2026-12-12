@@ -15,6 +15,7 @@ the cases from the same MARC occurrence, so this module cannot hide an open case
 from __future__ import annotations
 
 import json
+import re
 import unicodedata
 from collections import Counter, defaultdict
 from collections.abc import Iterable, Mapping
@@ -257,6 +258,24 @@ def holding_passage_proof(
     return None
 
 
+# Rule W-422 (decision of 2026-12-11): MARC 500 note types that state no claim. The
+# user approved them after a sample review (marc500_note_types_2026-12-11.md).
+_CATALOGUE_NOTE_TYPES = (
+    ("additional_subject", re.compile(r"^נושא נוסף")),
+    ("title_in_manuscript", re.compile(r'^בכה"י')),
+    ("completeness", re.compile(
+        r"^(בלתי שלם|לא שלם|ההתחלה|הסוף חסר|חסר|דפים אחדים|קטע|קטעים|שלם)")),
+    ("features", re.compile(r"^עם ")),
+    ("copy_relation", re.compile(r"^(העתק|המשך|הועתק|נעתק|מועתק|חלק מ)")),
+)
+
+
+def catalogue_note_type(text: object) -> str | None:
+    """Return the approved note type of a MARC 500 note, or None for any other note."""
+    clean = str(text or "").strip()
+    return next((name for name, pattern in _CATALOGUE_NOTE_TYPES if pattern.search(clean)), None)
+
+
 def fixed_field_cases(text: str, record_cases) -> list | None:
     """Return the cases that prove a MARC 008 field, or None when they do not cover it.
 
@@ -349,6 +368,11 @@ def passage_final_states(
         elif cn in foreign_controls:
             update = {"disposition": "outside_scope", "status": "outside_scope_passage",
                       "reason": "item_has_other_creator"}
+        elif not linked and tag == "500" and (
+            note := catalogue_note_type(passage.get("source_text"))
+        ):
+            update = {"disposition": "closed", "status": "closed_passage",
+                      "reason": f"catalogue_note_{note}"}
         elif not linked and (fate := _field_fate(tag)):
             update = {"disposition": "closed", "status": "closed_passage",
                       "reason": f"field_fate_{fate}"}
