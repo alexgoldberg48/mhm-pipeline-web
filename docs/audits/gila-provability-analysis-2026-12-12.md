@@ -46,3 +46,17 @@ A decision is void when the source value changes. A person item with a proved id
 ## 4. What stays open, and why it can be proved
 
 About 1,260 cases stay open because evidence exists or a review can supply it: the places of the reviewed table, the subject and genre mappings, the inscriptions, the access links, the holdings, the uniform titles, the 99 person names with one or two authority records, and the model decision.
+
+## 5. Measured result: audit `369823e4` (12 December, 13:44 UTC, release v958)
+
+| Result | Audit `5ae12151` | Audit `369823e4` |
+| --- | ---: | ---: |
+| Verified cases | 12,889 | 12,887 |
+| Closed with evidence | 2,993 | 3,725 |
+| Outside the write scope | 169 | 170 |
+| For review | 1,995 | 1,264 |
+| Passages without proof | 5,590 | 5,281 |
+
+Open cases by request: 1 — 117; 2 — 1; 3 — 31; 5 — 127; 6 — 93; 7 — 376; 8 — 551. Request 4 is complete.
+
+Request 5 has two verified cases less than in `5ae12151` (915, was 917). The cause is not yet checked.
