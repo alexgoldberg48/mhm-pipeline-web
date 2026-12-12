@@ -83,3 +83,14 @@ Request 5 has two verified cases less than in `5ae12151` (915, was 917). The cau
 | MARC 740, 730 added titles | 784 | each title needs a work case | linking rule; a title without a work closes as descriptive (W-424) |
 | MARC 751 places | 240 | follow the place write | the approved place batches |
 | Open cases | 665 | follow their case | the case work |
+
+## 8. Measured result: audit `c3a300ea` (12 December, 20:51 UTC, release v963)
+
+| Result | Audit `939ecfd9` | Audit `d3fe35f2` | Audit `c3a300ea` |
+| --- | ---: | ---: | ---: |
+| Cases for review or repair | 1,034 | 928 | 928 |
+| Passages without proof | 5,117 | 5,011 | 3,400 |
+| Verified passages | 10,569 | 10,675 | 10,741 |
+| Closed passages | 5,637 | 5,637 | 7,184 |
+
+Rules W-429 to W-431 moved 1,611 passages to a final state (66 verified, 1,545 closed with evidence). W-432 and the volume sets are planned writes; they take effect after the write run.
