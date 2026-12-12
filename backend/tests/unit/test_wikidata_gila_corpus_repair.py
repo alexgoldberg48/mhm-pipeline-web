@@ -775,3 +775,33 @@ def test_another_text_another_record_or_a_double_claim_keeps_the_colophon_note_o
         case, = full_source_cases(CN, _colophon_record(NOTE), {}, target, {}, {})
         assert case["verified"] is False
         assert case["reason"] == "inscription_requires_transcription_proof"
+
+
+def _link_record(url):
+    return {"001": CN, "marc_occurrences": [{
+        "tag": "856", "occurrence": 1, "indicators": ["4", "1"],
+        "subfields": [{"code": "u", "value": url}],
+    }]}
+
+
+def _with_url(pid, url, *, cn=CN):
+    target = item()
+    target["claims"][pid] = [{
+        "id": "Q1$link", "rank": "normal",
+        "mainsnak": {"property": pid, "snaktype": "value", "datavalue": {"value": url}},
+        "references": [{"snaks": {"P3959": [
+            {"property": "P3959", "snaktype": "value", "datavalue": {"value": cn}},
+        ]}}],
+    }]
+    return target
+
+
+def test_an_access_link_verifies_when_the_item_states_the_same_url_with_the_record_reference():
+    url = "https://www.bl.uk/manuscripts/Viewer.aspx?ref=or_1234"
+    case, = full_source_cases(CN, _link_record(url), {}, _with_url("P973", url), {}, {})
+    assert case["verified"] is True and case["property"] == "P973"
+    for target in (_with_url("P973", url + "x"), _with_url("P973", url, cn="other"), item()):
+        case, = full_source_cases(CN, _link_record(url), {}, target, {}, {})
+        assert case["verified"] is False
+        assert case["reason"] == "access_link_requires_holding_proof"
+        assert "source_repair" not in case

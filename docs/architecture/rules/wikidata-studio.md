@@ -5076,3 +5076,9 @@ An analysis of audit `5ae12151` (2026-12-12, `docs/audits/gila-provability-analy
 - A closure never edits Wikidata, and it is void when the source value changes.
 
 Tests: `tests/unit/test_wikidata_gila_final_states.py`.
+
+## Rule W-425 — A MARC 856 access link verifies when the item states the same URL with the record reference
+
+Audit `369823e4` (2026-12-12) had 62 open access-link cases. On 42 of them the item already had the exact URL of the record, on a host outside the scan allowlist. `cited_url_property` in `app/pipeline/wikidata_gila_sources.py` verifies the case when exactly one claim of P953, P973, P6108 or P4765 has the exact URL and cites the record. The rule adds no link and no reference; a URL that the item does not have, or has without the record reference, stays open.
+
+Tests: `tests/unit/test_wikidata_gila_corpus_repair.py`.

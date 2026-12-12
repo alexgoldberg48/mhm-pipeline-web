@@ -328,6 +328,24 @@ def _scan_property(row, url, entity):
     return None
 
 
+_URL_PROPERTIES = ("P953", "P973", "P6108", "P4765")
+
+
+def cited_url_property(entity, url, cn):
+    """Return the property of the one claim that has this exact URL and cites the record.
+
+    Rule W-425: a MARC 856 link is proved when the item states the same URL with a
+    reference to the record. The audit adds no link and no reference from this rule.
+    """
+    if not entity:
+        return None
+    found = [
+        pid for pid in _URL_PROPERTIES for claim in _live_claims(entity, pid)
+        if claim["value"] == url and _source_reference(claim, cn)
+    ]
+    return found[0] if len(found) == 1 else None
+
+
 def source_colophon(record):
     if not record:
         return ""
@@ -443,7 +461,9 @@ def full_source_cases(cn, raw, project_record, entity, entities, catalog_choices
                                   entity=None if overlapping else source_entity, pid="P1684", value=text, qualifiers=qualifiers,
                                   kind="monolingualtext", language="he")
             elif tag == "856":
-                pid = _scan_property(row, source, source_entity)
+                pid = _scan_property(row, source, source_entity) or cited_url_property(
+                    source_entity, source, cn,
+                )
                 yield source_case(cn, occurrence, source, "access_link_requires_holding_proof",
                                   entity=source_entity, pid=pid, value=source, kind="url")
             elif tag in {"650", "655"}:
