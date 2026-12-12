@@ -5101,3 +5101,11 @@ Decisions of the user on 2026-12-12 (`docs/audits/gila-live-wikidata-2026-12-06/
 - A record where the item names a holder that MARC lists as a former owner is a question for Gila, with no edit.
 
 Tests: `tests/unit/test_wikidata_gila_holding_sets.py`.
+
+## Rule W-428 — A colophon note verifies as one part of a merged inscription claim
+
+Audit `939ecfd9` (2026-12-12) had 161 open inscription cases. The uploader joins the lines of one transcription value with ` | ` (`converter/wikidata/uploader.py`), and Rule W-286 merged the fragments of a manuscript into one P1684 claim. So 84 notes were an exact part of a merged claim, and W-421 compared only whole claims. 13 more differed only in the outer quote marks or a terminal period.
+
+`whole_note_inscription` in `app/pipeline/wikidata_gila_sources.py` now verifies a note when one active, cited P1684 claim has the note as its whole text or as exactly one of its ` | ` parts. The comparison may drop the colophon label, the outer quote marks and a terminal period, in either order (`"…".`). A note that two claims state, or that two parts of one claim state, stays open. The rule adds and removes nothing on Wikidata.
+
+Tests: `tests/unit/test_wikidata_gila_corpus_repair.py`.

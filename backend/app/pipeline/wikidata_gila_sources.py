@@ -271,21 +271,44 @@ def _note_text(text):
     return " ".join(normalize("NFC", str(text)).replace('""', '"').split())
 
 
+# The uploader joins the lines of one transcription value with " | " (W-286).
+_TRANSCRIPTION_PART_SEPARATOR = " | "
+
+
+def _note_forms(text):
+    """The note, and the note without its outer quote marks and its terminal period."""
+    forms = {_note_text(text)}
+    # Twice, for a quotation that ends with a quote mark and then a period: `"…".`
+    for _ in range(2):
+        forms |= {form.strip('"').strip() for form in forms}
+        forms |= {form[:-1].rstrip() for form in forms if form.endswith(".")}
+    return forms - {""}
+
+
+def _states_note(claim_text, texts):
+    """The whole claim, or exactly one of its parts, is the note (Rules W-421, W-428)."""
+    if _note_forms(claim_text) & texts:
+        return True
+    parts = str(claim_text).split(_TRANSCRIPTION_PART_SEPARATOR)
+    return len(parts) > 1 and sum(bool(_note_forms(part) & texts) for part in parts) == 1
+
+
 def whole_note_inscription(cn, occurrence, row, source, entity):
-    """Verify a colophon note that one inscription claim has as its whole text (Rule W-421).
+    """Verify a colophon note that one inscription claim states (Rules W-421, W-428).
 
     The note has omissions or several quotations, so it is not one pure quotation.
-    One active P1684 claim proves it when its text equals the note, with or without
-    the colophon label, and the claim cites the record.
+    One active P1684 claim proves it when its text, or exactly one part of a merged
+    transcription claim, equals the note. The colophon label, the outer quote marks and
+    a terminal period may differ. The claim must cite the record.
     """
     if not entity:
         return None
-    texts = {_note_text(source)}
+    texts = _note_forms(source)
     if row["tag"] == "957" and (label := _COLOPHON_LABEL_RE.match(source)):
-        texts.add(_note_text(source[label.end():]))
+        texts |= _note_forms(source[label.end():])
     claims = [
         claim for claim in _live_claims(entity, "P1684")
-        if _note_text(claim["value"]) in texts - {""}
+        if _states_note(claim["value"], texts)
     ]
     if len(claims) != 1 or not claims[0]["claim_id"] or not _source_reference(claims[0], cn):
         return None

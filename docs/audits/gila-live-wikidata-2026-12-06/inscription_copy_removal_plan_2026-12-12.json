@@ -1,0 +1,1473 @@
+[
+ {
+  "qid": "Q141175772",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581049635,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141175772$BE8526C1-FA3C-4E45-A0B0-7C45682A44E6",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141175772$EE22A2C8-E193-4456-9F55-86A9713A0A05",
+    "removed_text": "\"\"התקון עזרא הלז ... נכתב על ידי לי צעיר המלמדים שלמה נחום בכמ\"\"ר שבתי זצ\"\"ל לבקשת מר שושביני ... כמהר\"\"ר משה קזאני נר\"\"ו בן הגאון אביר הרפאים מר רב שמואל זצ\"\"ל לבהכ\"\"נ של מעכ\"\"ת הוא בהכ\"\"נ העליון של קזאני ונשלם ביום שמיני לחדש אלול שנת השצ\"\"ו ליצירה פה קנדיאה העירה\"\".",
+    "kept_text": "התקון עזרא הלז ... נכתב על ידי לי צעיר המלמדים שלמה נחום בכמ\"ר שבתי זצ\"ל לבקשת מר שושביני ... כמהר\"ר משה קזאני נר\"ו בן הגאון אביר הרפאים מר רב שמואל זצ\"ל לבהכ\"נ של מעכ\"ת הוא בהכ\"נ העליון של קזאני ונשלם ביום שמיני לחדש אלול שנת השצ\"ו ליצירה פה קנדיאה העירה"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141175804",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581402985,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141175804$ABF33BAB-593B-47A3-A190-F2A1F875D16D",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141175804$D9EC1658-A064-4D54-B580-DC0B7982282C",
+    "removed_text": "\"\"נכתב בשנת שס\"\"ב\"\".",
+    "kept_text": "נכתב בשנת שס\"ב"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141362079",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580907996,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141362079$290EC264-54E7-4771-A16F-0EC11AE260AE",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141362079$08FB0EEA-BC15-402B-9418-515F7FEAE7C5",
+    "removed_text": "\"\"היום יום ז' לחדש כסלו שנת קול ששון וקול שמחה קול ח'ת'ן' וקול כלה ... הצעיר מל\"\"י\"\".",
+    "kept_text": "היום יום ז' לחדש כסלו שנת קול ששון וקול שמחה קול ח'ת'ן' וקול כלה ... הצעיר מל\"י"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746861",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2571951851,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746861$88E73298-E1C4-4EB6-98A7-DBEF45630541",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746861$B185B0D1-AE43-422C-A7C7-6A670AC63F1D",
+    "removed_text": "\"\"ונשלם לכתבו ... יום א' י\"\"ב לחדש אדר שנת התל\"\"ח ליצירה פה דמאר\"\".",
+    "kept_text": "ונשלם לכתבו ... יום א' י\"ב לחדש אדר שנת התל\"ח ליצירה פה דמאר"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746862",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580908150,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746862$5851AA27-673A-442C-AD78-D623FCE5A599",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746862$3E41A40F-20E6-448C-A72C-3E7F3C13A66C",
+    "removed_text": "\"\"נשלם זה הספר ... ביום ד' לחדש אלול שנת ב'א' יבא [=1690] ... ונכתב ע\"\"ש החבר ... אדוני מו' משה בן [מחוק. אולי סלימאן?] ... הכותב הצעיר חיים בן סעדיא יצ\"\"ו\"\".",
+    "kept_text": "נשלם זה הספר ... ביום ד' לחדש אלול שנת ב'א' יבא [=1690] ... ונכתב ע\"ש החבר ... אדוני מו' משה בן [מחוק. אולי סלימאן?] ... הכותב הצעיר חיים בן סעדיא יצ\"ו"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746865",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2573979605,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746865$6CDB6F79-EF75-4689-AF53-12A3EEFA8965",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746865$18A1DE2E-ED32-44EB-B52A-FDA54111F190",
+    "removed_text": "\"\"נשלם זה הסידור בחד בשבא דהוא תלתה יומין לחדש תשרי של שנת אלפא ותשע מאה ושבעין חד לשטרות [=1660] במאתא רדאע ... והכותב ... זכריה בן יוסף בן סעדיה בן שלמה\"\".",
+    "kept_text": "נשלם זה הסידור בחד בשבא דהוא תלתה יומין לחדש תשרי של שנת אלפא ותשע מאה ושבעין חד לשטרות [=1660] במאתא רדאע ... והכותב ... זכריה בן יוסף בן סעדיה בן שלמה"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746866",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581049729,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746866$7640CDBF-1A42-4CA5-95C5-7F10AA05248F",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746866$CA128C9B-D333-425C-BF4A-9414A3D1412B",
+    "removed_text": "\"\"ונשלם במעלי שבא דהוא תמניא יומין לחדש מרחשון של שנת א'תתקצ\"\"ח שנין לשטרות. במאתא רדאע ... ונכתב על שם החבר הטוב ... דוד בן זכריא הלוי ... והכותב קל הקלים ... זכריה בן יוסף בן שלמה בן סעדיא\"\".",
+    "kept_text": "ונשלם במעלי שבא דהוא תמניא יומין לחדש מרחשון של שנת א'תתקצ\"ח שנין לשטרות. במאתא רדאע ... ונכתב על שם החבר הטוב ... דוד בן זכריא הלוי ... והכותב קל הקלים ... זכריה בן יוסף בן שלמה בן סעדיא"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746872",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580908212,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746872$6F04D64A-5D16-4EF5-A1D7-729B83A2CDC6",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746872$E6CD4055-CA19-4EC0-8769-4073C25DF5C4",
+    "removed_text": "\"\"נשלם ... יום אלאחד דהוא חמש עסר יומין לירח טבת שנת אתתקצ\"\"ה [=1684] שנין לשטרי במאתא דלאג' ... ספרא חלשא ... [סע]דיא (אולי זכריא) בן דוד בן סעדיא [ה]ידוע רמצ'אן\"\".",
+    "kept_text": "נשלם ... יום אלאחד דהוא חמש עסר יומין לירח טבת שנת אתתקצ\"ה [=1684] שנין לשטרי במאתא דלאג' ... ספרא חלשא ... [סע]דיא (אולי זכריא) בן דוד בן סעדיא [ה]ידוע רמצ'אן"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746873",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2573989820,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746873$4076EBF8-7D83-4126-8EE1-A47215C7EDDB",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746873$F17018D7-FABE-4664-8BA2-507328050ADA",
+    "removed_text": "\"\"ונשלם סוף חדש אב י\"\"ל שנת אתתקס\"\"א שנין לשטרי במאתא אלשרפה ... הכותב יוסף בן שלמה הלוי כתבו לעצמו\"\".",
+    "kept_text": "ונשלם סוף חדש אב י\"ל שנת אתתקס\"א שנין לשטרי במאתא אלשרפה ... הכותב יוסף בן שלמה הלוי כתבו לעצמו"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746889",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580908276,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746889$38738BA1-3A76-42BE-A46D-124255F866D3",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746889$BC59A51B-AEBC-4455-ABBD-E9258DCEC88A",
+    "removed_text": "\"\"ספרא ... שלמה בירב אבא ישראל זלה\"\"ה ... ונכתבה ל... דוד בן [מכאן נמחק ונרשם מעל מחיקה] סעיד מעוצ'ה אלגבלי ... שנת אתתקפא [=1670]\"\".",
+    "kept_text": "ספרא ... שלמה בירב אבא ישראל זלה\"ה ... ונכתבה ל... דוד בן [מכאן נמחק ונרשם מעל מחיקה] סעיד מעוצ'ה אלגבלי ... שנת אתתקפא [=1670]"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746890",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580908287,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746890$7EDAD741-AFCB-4E11-8A04-51C2721B0BC7",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746890$8370852E-0320-497A-AEB9-5D60B3007852",
+    "removed_text": "\"\"ותהי השלמתה בחדש אב שנת אתתקפ\"\"ט שנין לשטרי במדינה דמאר ונכתבה ל... יוסף בן ... שלום הכהן ... אני הצעיר ... פינחס בן גד הכהן יצ\"\"ו\"\".",
+    "kept_text": "ותהי השלמתה בחדש אב שנת אתתקפ\"ט שנין לשטרי במדינה דמאר ונכתבה ל... יוסף בן ... שלום הכהן ... אני הצעיר ... פינחס בן גד הכהן יצ\"ו"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746894",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578602041,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746894$8BB05DDE-3805-4642-B4CD-1A177F13E23C",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746894$E58ABF48-9666-45F6-828B-9940C98B4A1F",
+    "removed_text": "\"\"נשלם ... יום שלישי דהוא כ\"\"ו יומין לחדש טבת שנת אתתקס\"\"ו לשטרות דהוא שנת התט\"\"ו ליצירה\"\".",
+    "kept_text": "נשלם ... יום שלישי דהוא כ\"ו יומין לחדש טבת שנת אתתקס\"ו לשטרות דהוא שנת התט\"ו ליצירה"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746899",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580908315,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746899$E0E89EAA-49A4-4D6C-A90D-81540A4CCD96",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746899$0DBA1F56-D089-4D69-BB44-17D6F6D3E34E",
+    "removed_text": "\"\"תם ונשלם...ויזכני לראות בפני אדוננו שבתי צבי נשלם זה יום ג שבוע דברים שנת התכ\"\"ז ליצירה\"\".",
+    "kept_text": "תם ונשלם...ויזכני לראות בפני אדוננו שבתי צבי נשלם זה יום ג שבוע דברים שנת התכ\"ז ליצירה"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746906",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578175219,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746906$0084FC6D-1455-479C-BE78-AA714001CAEC",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746906$7D67B434-A5DE-4497-9E0B-7E8BF515CD07",
+    "removed_text": "\"\"נשלם...משנת חמשת אלפים וארבעה מאות ושלשה עשר...על ידי...אליהו דאלפוגייט\"\".",
+    "kept_text": "נשלם...משנת חמשת אלפים וארבעה מאות ושלשה עשר...על ידי...אליהו דאלפוגייט"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746907",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2574449920,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746907$FBB36CA1-8F08-4483-A0F3-6241997DDFE7",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746907$D66BF65E-1A28-4BD8-B2D6-8E942B18A003",
+    "removed_text": "\"\"אני משה הקטן והצעיר תלמיד של ר' יהודה זצ\"\"ל ונ\"\"ע כתבתי זה הספר בשנת השע\"\"ח ליצירה\"\".",
+    "kept_text": "אני משה הקטן והצעיר תלמיד של ר' יהודה זצ\"ל ונ\"ע כתבתי זה הספר בשנת השע\"ח ליצירה"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746928",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581119988,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746928$7F989370-85D5-466E-8F2E-615801AF8167",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746928$6F7C5260-877A-4531-8943-3E96F73017D7",
+    "removed_text": "\"\"תושלב\"\"ע היום ערב חג השבועות שנת הת\"\"ן ונכתב כולו בין פסח לעצרת\"\".",
+    "kept_text": "תושלב\"ע היום ערב חג השבועות שנת הת\"ן ונכתב כולו בין פסח לעצרת"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746937",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2573989835,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746937$AE340056-1CDF-4E36-B954-777A9E4C0EFF",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746937$FC753B4D-4E72-4C46-A264-1641E3BD8A0A",
+    "removed_text": "\"\"אסתימא דא דהיא אגדתא דפסחא ב\"\"ה עסרא יומין לחדש אדר שנת בג שני אלפים וג' שנים [=1692] ספרא...סעדיה בן שלום בן שלמה בן רב בניה הלוי\"\".",
+    "kept_text": "אסתימא דא דהיא אגדתא דפסחא ב\"ה עסרא יומין לחדש אדר שנת בג שני אלפים וג' שנים [=1692] ספרא...סעדיה בן שלום בן שלמה בן רב בניה הלוי"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746947",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578175249,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746947$760414FB-45AE-468A-99EA-D330B8E46FE2",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746947$1376E079-CAEA-4DF1-9866-878E7B64FDBE",
+    "removed_text": "\"\"שלים בחמשה בשבא דהוא חד עסר יומין לירח אייר שנת אתתקנח שנין לשטרי במגדלא חקל ... ספרא קלא חיים בא\"\"מ שלום בן דוד בן יצחק בן שלמה בן יעקב הידוע אלחגאגי\"\".",
+    "kept_text": "שלים בחמשה בשבא דהוא חד עסר יומין לירח אייר שנת אתתקנח שנין לשטרי במגדלא חקל ... ספרא קלא חיים בא\"מ שלום בן דוד בן יצחק בן שלמה בן יעקב הידוע אלחגאגי"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746948",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578602225,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746948$DAF52615-5B86-4EFD-9E1D-62324307A38D",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746948$9C4A3C91-7CC7-40C8-B2C9-2CE9A1BFDEBB",
+    "removed_text": "\"\"נעתק על ידי ... אני אליהו דאלפוגייט ... שנת חשמת אלפים וארבע מאות ושלשים וששה לבריאת עולם\"\".",
+    "kept_text": "נעתק על ידי ... אני אליהו דאלפוגייט ... שנת חשמת אלפים וארבע מאות ושלשים וששה לבריאת עולם"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746955",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580920401,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746955$4C69853A-9566-4833-A936-74BD7535F0CC",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746955$37AA0246-1DCC-47F8-827E-FB6174A6CEEC",
+    "removed_text": "\"\"נשלמה ... ביום שלישי ט\"\"ו יום בחדש תמוז שנת אתתקס\"\"ב לשטרי [=1651] ... וכתב ידי אני הסופר חיים בירב אמ' שלום בן דוד בן יצחק ... הידוע אלחגאגי וכתבית יתיה לי לנפשי\"\".",
+    "kept_text": "נשלמה ... ביום שלישי ט\"ו יום בחדש תמוז שנת אתתקס\"ב לשטרי [=1651] ... וכתב ידי אני הסופר חיים בירב אמ' שלום בן דוד בן יצחק ... הידוע אלחגאגי וכתבית יתיה לי לנפשי"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746959",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580920441,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746959$AD71A6CB-21F3-4285-B747-7B2F885D8901",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746959$F27A23A3-DFEB-4A4F-B24E-CB9DAB787669",
+    "removed_text": "\"\"ותהי השלמת הספר הזה שנת ושמחתים ב'ב'י'ת' תפלתי לפ\"\"ק ... הכותב יעקב דיין\"\".",
+    "kept_text": "ותהי השלמת הספר הזה שנת ושמחתים ב'ב'י'ת' תפלתי לפ\"ק ... הכותב יעקב דיין"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746963",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581403548,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746963$C59D2696-79E5-4B7C-8382-1124111B4FE1",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746963$003B00D3-06FF-4D43-B5EA-00886925FE37",
+    "removed_text": "\"\"נשלם בשנת הש\"\"ס ספר הפרקים חבור לרב משה אבן מימון\"\".",
+    "kept_text": "נשלם בשנת הש\"ס ספר הפרקים חבור לרב משה אבן מימון"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746972",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581403671,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746972$4F4EC46E-CA80-4777-84BB-2E159E739AD5",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746972$7DE41C9B-A87E-4FDE-9659-1B4F963758B9",
+    "removed_text": "\"\"ותשלם מלאכת הקדש...היום יום רביעי ערב ר\"\"ח כסליו שנת חמשת אלפים ושלש מאות ושישים ושלשה לבריאת עולם, ברכיאל כאן ק\"\"ק קורבא\"\".",
+    "kept_text": "ותשלם מלאכת הקדש...היום יום רביעי ערב ר\"ח כסליו שנת חמשת אלפים ושלש מאות ושישים ושלשה לבריאת עולם, ברכיאל כאן ק\"ק קורבא"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746985",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578602524,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746985$6E16DEEF-E613-444B-810A-07FE507BD30E",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746985$EBCD6259-D793-4E59-927B-71AF057CBDB4",
+    "removed_text": "\"\"ותהי השלמת פירוש הזוהר ... י\"\"א אלול השפ\"\"ט ליצירה, והיא היתה מהדורא בתרא\"\".",
+    "kept_text": "ותהי השלמת פירוש הזוהר ... י\"א אלול השפ\"ט ליצירה, והיא היתה מהדורא בתרא"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746986",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578602528,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746986$2E7CCFFE-ADE8-4E7A-ADBC-7DDA728F7F2B",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746986$B3AE4399-4355-45D0-8C8D-7B5AF73689A7",
+    "removed_text": "\"\"ותהי השלמתו...י\"\"ב אייר שנת השצ\"\"ב\"\". | \"\"כ\"\"ד המחבר והסופר הק' אליא בן לאמ\"\"א מוהר\"\"ר משה...לואנץ\"\".",
+    "kept_text": "ותהי השלמתו...י\"ב אייר שנת השצ\"ב | כ\"ד המחבר והסופר הק' אליא בן לאמ\"א מוהר\"ר משה...לואנץ"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746989",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578602535,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746989$E023E3C2-2042-405C-816C-3BC27FA5AA8F",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746989$343B831F-E660-4019-8A36-A17F5712E4BA",
+    "removed_text": "\"\"היום יום ב' ערב ר\"\"ח כסליו תמ\"\"ה פה הערמוט זקסין במדינת העסין, זוסלן כהן פפגייא מגורשי פולדא\"\". | קולופונים מן השנים תמ\"\"א-תמ\"\"ד בסוף כל חלק (30א, 81ב, 143ב, 200ב).",
+    "kept_text": "היום יום ב' ערב ר\"ח כסליו תמ\"ה פה הערמוט זקסין במדינת העסין, זוסלן כהן פפגייא מגורשי פולדא | קולופונים מן השנים תמ\"א-תמ\"ד בסוף כל חלק (30א, 81ב, 143ב, 200ב)."
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746990",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578602671,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746990$160D9DEF-D805-472F-A469-BB491D8937CA",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746990$3F624E98-F76A-46A7-8B38-D1AF45B1E50E",
+    "removed_text": "\"\"ותהי השלמת...ספר מזכה הרבים...היום יום ב' יום חנוכת המזבח שנת שפ\"\"ג, פה מנטובה\"\".",
+    "kept_text": "ותהי השלמת...ספר מזכה הרבים...היום יום ב' יום חנוכת המזבח שנת שפ\"ג, פה מנטובה"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746994",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578602682,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746994$80995391-27DC-4503-8C8E-DFD55D18D908",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141746994$7047A3A8-537E-4A5C-8BB5-90EACBDB7DFF",
+    "removed_text": "\"\"כה דברי הצעיר וזעיר ... יעקב במהר\"\"ר יונה מזרחי זלה\"\"ה ... והיה היום הזה יום חמישי כ\"\"ה לחדש סיון שנת הת\"\"ן לבריאת עולם\"\".",
+    "kept_text": "כה דברי הצעיר וזעיר ... יעקב במהר\"ר יונה מזרחי זלה\"ה ... והיה היום הזה יום חמישי כ\"ה לחדש סיון שנת הת\"ן לבריאת עולם"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747013",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581049906,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747013$526371A4-E6B5-4D46-9C27-3C95521B13AF",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747013$56D21A81-C7E0-4E8C-9ECD-F69CF22D84A5",
+    "removed_text": "\"\"על יד עמנואל בר גד דמילייאב ... שנת חמשת אלפים תמ\"\"ח\"\".",
+    "kept_text": "על יד עמנואל בר גד דמילייאב ... שנת חמשת אלפים תמ\"ח"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747014",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581403767,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747014$5EE59521-1655-48A9-A720-36313BD28A8D",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747014$A57F8E85-1C2D-40FD-82C8-985FB4EB12F9",
+    "removed_text": "\"\"פה מנטווה ע\"\"י זעירא דמן חבריא יל\"\"י ותהי השלמתו היום יום ג' פ' ושמרתם את משמרת ה' ולא תמותו [=פרשת צו] השע\"\"ח\"\".",
+    "kept_text": "פה מנטווה ע\"י זעירא דמן חבריא יל\"י ותהי השלמתו היום יום ג' פ' ושמרתם את משמרת ה' ולא תמותו [=פרשת צו] השע\"ח"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747062",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580920754,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747062$F7248395-12E6-4029-8985-E5127389B4B9",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747062$AA21F56F-D206-4C16-BCE7-1663C02A72DF",
+    "removed_text": "\"\"נשלם יום יז בתמוז שנת ק'ד'ש' [=ת\"\"ד] יש' לה' לפק פה תונס יע\"\"ה ... שלום בר נחמיה אזאוי ס\"\"ט\"\".",
+    "kept_text": "נשלם יום יז בתמוז שנת ק'ד'ש' [=ת\"ד] יש' לה' לפק פה תונס יע\"ה ... שלום בר נחמיה אזאוי ס\"ט"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747063",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578602773,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747063$A1620750-E17E-410A-A1ED-02F6F67AF422",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747063$FA60DD98-25FD-468A-AAE7-50CB8716C226",
+    "removed_text": "מדף פג נראה שהכתיבה משתנה. | \"\"אתחסיל ... בתרין בשבא דהוא חד סר יומין לירח אדר שנת אתתקלג שנין לשטרי ... ספרא ... חיים בכר' אמו\"\"ר אברהם זלה\"\"ה בכג\"\"ק מור' סעדיה נע\"\"ג הידוע אלבשירי במתא אלרחב[ה?]\"\".",
+    "kept_text": "מדף פג נראה שהכתיבה משתנה. | אתחסיל ... בתרין בשבא דהוא חד סר יומין לירח אדר שנת אתתקלג שנין לשטרי ... ספרא ... חיים בכר' אמו\"ר אברהם זלה\"ה בכג\"ק מור' סעדיה נע\"ג הידוע אלבשירי במתא אלרחב[ה?]"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747064",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2573677883,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747064$684931EB-B4E8-4CBA-B1AC-7286245A4602",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747064$282B7534-7645-4A2F-9B2D-89987ED86CE0",
+    "removed_text": "\"\"נאם הצעיר מחדש זה ספר נזיר אחיו הכותב החותם ביום חמישי ששה עשר יום לחדש אדר הנהדר משנת לששון ו'ל'ש'מ'ח'ה' [=שפ\"\"ט] ליצירה פה אלקצר יע\"\"ה הצעיר יוסף צרפתי\"\".",
+    "kept_text": "נאם הצעיר מחדש זה ספר נזיר אחיו הכותב החותם ביום חמישי ששה עשר יום לחדש אדר הנהדר משנת לששון ו'ל'ש'מ'ח'ה' [=שפ\"ט] ליצירה פה אלקצר יע\"ה הצעיר יוסף צרפתי"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747077",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578602787,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747077$9893A2CB-D0C0-471C-ABD1-76C965972473",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747077$742F83AD-85E1-4F12-8CE5-D8CE760B5737",
+    "removed_text": "\"\"זה ספר הגורלות כתבתי אני לעצמי לזכרון בראותי את יופי הבקשה אשר בתוכה ולא להשתמש בה חלילה לי מעשות הדבר רק להתנהג כפי הכתוב בה ... כה דברי הכותב שמואל אשנבי באומ' כמ' אברה' ז\"\"ל נכתב ביו' ב' ח' לשבט שנת תל\"\"א לפ\"\"ק\"\"",
+    "kept_text": "זה ספר הגורלות כתבתי אני לעצמי לזכרון בראותי את יופי הבקשה אשר בתוכה ולא להשתמש בה חלילה לי מעשות הדבר רק להתנהג כפי הכתוב בה ... כה דברי הכותב שמואל אשנבי באומ' כמ' אברה' ז\"ל נכתב ביו' ב' ח' לשבט שנת תל\"א לפ\"ק"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747084",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2574450116,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747084$5A07B371-AD88-4D4D-AA49-421596198793",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747084$076C4620-9B4A-47BE-81EA-1A2480A9DC3D",
+    "removed_text": "\"\"והשלמתי יום ב' יום ראשון של חנוכה תל\"\"ז\"\".",
+    "kept_text": "והשלמתי יום ב' יום ראשון של חנוכה תל\"ז"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747087",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2574405250,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747087$1DF5D224-1AA4-4B50-83AB-8F01B4FC5AD6",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747087$A038C94C-41DC-42D5-A8AE-F1E2AA6E8BCB",
+    "removed_text": "\"\"נכתב פה עיר ברזל הקרובה לעיר וינה שבמדינת הגריאה יום ד' טו למנחם צ'ה'ל'י' ו'ר'נ'י' ה' ושבת ציון לפ\"\"ק זה שמי לעולם כלכל אלקנאה בכמוהר\"\"ר פנחס ז\"\"ל\"\".",
+    "kept_text": "נכתב פה עיר ברזל הקרובה לעיר וינה שבמדינת הגריאה יום ד' טו למנחם צ'ה'ל'י' ו'ר'נ'י' ה' ושבת ציון לפ\"ק זה שמי לעולם כלכל אלקנאה בכמוהר\"ר פנחס ז\"ל"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747096",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2571962017,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747096$35285064-2FAE-429B-B8FB-0285B8BA73F3",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747096$B3095FAE-6322-43DB-8507-78696C1626E2",
+    "removed_text": "\"\"יום השלמת אלו המסעות יום ראשון לשבוע ד' לחדש אדר שני בשנת ד'ת' נתנה לפ\"\"ק נאם צדיק בלא\"\"א כמר יוסף הזקן יצ\"\"ו\"\".",
+    "kept_text": "יום השלמת אלו המסעות יום ראשון לשבוע ד' לחדש אדר שני בשנת ד'ת' נתנה לפ\"ק נאם צדיק בלא\"א כמר יוסף הזקן יצ\"ו"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747099",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578602809,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747099$1ED2F8BB-C0A2-4728-B9C1-EEF0A21C0A46",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747099$3A80CBE3-74FF-4E6A-931E-E483007F0295",
+    "removed_text": "\"\"יום שהשלמתי אלו החרוזים של א' רבינו כלב אב\"\"א נ\"\"ע ביום ג' לשבוע יא לחודש ניסן שנת ד\"\"ת לפק הצעיר בצעירים צדוק בלא\"\"א כמר יוסף הזקן יצ\"\"ו\"\".",
+    "kept_text": "יום שהשלמתי אלו החרוזים של א' רבינו כלב אב\"א נ\"ע ביום ג' לשבוע יא לחודש ניסן שנת ד\"ת לפק הצעיר בצעירים צדוק בלא\"א כמר יוסף הזקן יצ\"ו"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747144",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580920835,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747144$F0433101-4567-43C8-B5D4-1DEA11F836EF",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747144$D29886BA-284A-4734-80C4-193312985531",
+    "removed_text": "\"\"משה לוי הצעיר באאכ\"\"ר אליהו הלוי נב\"\"ע ... וכתבתיהו לשם היקר ... כר' אליהו המשכיל יצ\"\"ו בכר דוד ... ונחתם ביום חמישי י\"\"ט לטבת שנת התי\"\"ד\"\".",
+    "kept_text": "משה לוי הצעיר באאכ\"ר אליהו הלוי נב\"ע ... וכתבתיהו לשם היקר ... כר' אליהו המשכיל יצ\"ו בכר דוד ... ונחתם ביום חמישי י\"ט לטבת שנת התי\"ד"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747148",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580920857,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747148$C58B473A-1E1F-4426-ADBF-A3C7CCE3E5D4",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747148$EAB9D9B3-F221-4354-A68D-8A2C89A9940E",
+    "removed_text": "\"\"ותהי השלמתו יום ב' פ' יתרו שהוא יט לחדש שבט שנת תנ\"\"ג לפ\"\"ק, נעשה על ידי הצעיר שבצעירים יעקב בכמ\"\"ר מנחם אוטולינגו תושב פה אקווי\"\".",
+    "kept_text": "ותהי השלמתו יום ב' פ' יתרו שהוא יט לחדש שבט שנת תנ\"ג לפ\"ק, נעשה על ידי הצעיר שבצעירים יעקב בכמ\"ר מנחם אוטולינגו תושב פה אקווי"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747156",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578602856,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747156$4DC8911C-B611-4BFB-AEA6-FD84914F1E20",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747156$95AEAA61-157B-41B7-B98F-B973281F935F",
+    "removed_text": "\"\"נשלם בשליש אמצעי מחדש כסלו שנת התנ\"\"ט ליצירה פה רשיד יע\"\"א\"\".",
+    "kept_text": "נשלם בשליש אמצעי מחדש כסלו שנת התנ\"ט ליצירה פה רשיד יע\"א"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747188",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2575451431,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747188$3DB60829-1476-4C4F-AA03-70AA5603CEDF",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747188$5C216723-BF73-47A7-AFD6-3FBE31B3CBF3",
+    "removed_text": "\"\"אני הסופר ... יהודא המכונה ליב בר יעקב נתן שליט מק\"\"ק הילדסום [אולי הוא גם המחבר] היום שלמתי ... אלול א'מ'ת' לפ\"\"ק\"\".",
+    "kept_text": "אני הסופר ... יהודא המכונה ליב בר יעקב נתן שליט מק\"ק הילדסום [אולי הוא גם המחבר] היום שלמתי ... אלול א'מ'ת' לפ\"ק"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747190",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580929820,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747190$77F20D30-CBBD-4894-B551-338F679B9904",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747190$9FD10D58-D5CA-4184-8BFB-D4D0700EA40C",
+    "removed_text": "\"\"נשלם ... דארבעה בשבא יג בסיון שנת אתתקמ\"\"ג לשטרי' [=1632] בקריה ג'הים מן ואדי מלח יהא סימן טוב על מריה דוד בן משה בן גד הידוע אלפתיחי ויזכה [הוא] וזרעו וזרע זרעו להגות בו ... \"\".",
+    "kept_text": "נשלם ... דארבעה בשבא יג בסיון שנת אתתקמ\"ג לשטרי' [=1632] בקריה ג'הים מן ואדי מלח יהא סימן טוב על מריה דוד בן משה בן גד הידוע אלפתיחי ויזכה [הוא] וזרעו וזרע זרעו להגות בו ..."
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747191",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2573979702,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747191$0FCF0393-348B-4714-9A39-D496BEFD93BB",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747191$60606249-1B8A-45A8-B54D-70412D385F06",
+    "removed_text": "\"\"שלים בסייעתא דשמיא יום שלישי דהוא תשעת עסר יומין בירח אדר שנת אתתקי\"\"ג שנין לשטרי במאתא אלמצ'מאר מן גבול חראשד על עינא דמיא אלברוין מותבה ... ספרא חלשא מימון בן משה בן סעדיה בן מעודד אלמוסאיי\"\".",
+    "kept_text": "שלים בסייעתא דשמיא יום שלישי דהוא תשעת עסר יומין בירח אדר שנת אתתקי\"ג שנין לשטרי במאתא אלמצ'מאר מן גבול חראשד על עינא דמיא אלברוין מותבה ... ספרא חלשא מימון בן משה בן סעדיה בן מעודד אלמוסאיי"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747207",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581050171,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747207$27ABA22F-83BD-4798-87F7-04A252152D17",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747207$2AD6B231-E849-48E8-9476-F7E571D3C1BC",
+    "removed_text": "\"\"ותשלם המלאכה יום ב' כט אדר שני שס\"\"א לפ\"\"ק פה ק\"\"ק ורנקבורט המהוללה בבית זלמן קויצכן אני הסופר ... פנחס נקרא זעליגמן בן ... גרשן ש\"\"ן בנעימים\"\".",
+    "kept_text": "ותשלם המלאכה יום ב' כט אדר שני שס\"א לפ\"ק פה ק\"ק ורנקבורט המהוללה בבית זלמן קויצכן אני הסופר ... פנחס נקרא זעליגמן בן ... גרשן ש\"ן בנעימים"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747210",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2574379742,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747210$AE0AB0EA-38FA-41E9-8D2F-01B259FF528E",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747210$728F18A1-5920-4CF3-9066-6ADC2F83EDA6",
+    "removed_text": "\"\"העתקתי אותו מספר ישן נושן אני אברהם בכ\"\"ר יוסף בכ\"\"ר משה די יוסף ן' היני ... פה ויניציאה ... אדר ראשון משנת השפ\"\"ה ליצירה\"\".",
+    "kept_text": "העתקתי אותו מספר ישן נושן אני אברהם בכ\"ר יוסף בכ\"ר משה די יוסף ן' היני ... פה ויניציאה ... אדר ראשון משנת השפ\"ה ליצירה"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747211",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578603011,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747211$D71C40AD-7619-4BD0-8151-69BF62F8701D",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747211$937302BD-69A1-4E08-8647-AB67EF587CF7",
+    "removed_text": "\"\"סליקו תשובות המינים ... בשנת ת'ם' עונך בת ציון\"\".",
+    "kept_text": "סליקו תשובות המינים ... בשנת ת'ם' עונך בת ציון"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747218",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2574405501,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747218$A0D68F75-FB1E-455E-86C3-D551256CDC8F",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747218$72E72C1D-8AE2-4507-B240-96C5F35C9E6A",
+    "removed_text": "\"\"וסיימתי ... א' אגוסתו שנת אלף שש מאות וששים ושלשה לביאת משיחנו אני יוחנן המטביל\"\".",
+    "kept_text": "וסיימתי ... א' אגוסתו שנת אלף שש מאות וששים ושלשה לביאת משיחנו אני יוחנן המטביל"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747219",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581403901,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747219$4FEE6C69-1CBA-4C73-A860-1E3BAF018BE7",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747219$DF2CC0DE-C0C1-427F-8CE2-574108968292",
+    "removed_text": "\"\"ויזרע יוסף בארץ הלזו זרע אברהם בבית ... מנחם מסטרי יצ\"\"ו ... היום יו' ו' י\"\"ט טבת שנת וב'ש'נ'ה' הרביעית\"\".",
+    "kept_text": "ויזרע יוסף בארץ הלזו זרע אברהם בבית ... מנחם מסטרי יצ\"ו ... היום יו' ו' י\"ט טבת שנת וב'ש'נ'ה' הרביעית"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747225",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580929914,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747225$129AB3EB-F300-4AEF-B7F1-14F372301627",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747225$57B7A075-88D4-482A-B387-ACB59C45486C",
+    "removed_text": "\"\"נשלם זה הסדור ... ביום ששי דהוא תלת עסק בירח מרחשון שנת אתתקנו שנין לשטרי במאתא ועלאן דעל בירא דמיא אלענברודה(?) מותבה והכותב אהרן בן שלמה בן חלפון בן אביגד אלטוילי\"\".",
+    "kept_text": "נשלם זה הסדור ... ביום ששי דהוא תלת עסק בירח מרחשון שנת אתתקנו שנין לשטרי במאתא ועלאן דעל בירא דמיא אלענברודה(?) מותבה והכותב אהרן בן שלמה בן חלפון בן אביגד אלטוילי"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747228",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581403926,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747228$853AE071-F512-45FC-8EDD-FACE6B827FC5",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747228$0AC09AC7-BF74-4A9B-955F-DD455FAE322B",
+    "removed_text": "\"\"אני הכותב משה הצעיר לבית פונטרימולי\"\". | שם המעתיק במקומות נוספים ובאקרוסטיכון (דף 72א, 89א). | \"\"שנת ת'קבל תחינ'תנו אד'ון השלו'\"\" (=תנ\"\"ד).",
+    "kept_text": "אני הכותב משה הצעיר לבית פונטרימולי | שם המעתיק במקומות נוספים ובאקרוסטיכון (דף 72א, 89א). | \"שנת ת'קבל תחינ'תנו אד'ון השלו'\" (=תנ\"ד)."
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747237",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580929987,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747237$A241577E-0057-4A88-8D29-93D203E87553",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747237$52DA80BE-74DB-4E94-9107-6E185E60AFC0",
+    "removed_text": "\"\"נכתב פה שלוניקי על ידי צעיר התלמידים שאלתיאל בכ\"\"מ שלמה ן' נחמיש שנת ה' שס\"\"ב לפ\"\"ק\"\". | בראש כה\"\"י: \"\"ש' תקום הצעיר ש\"\"ך ס\"\"ט\"\".",
+    "kept_text": "נכתב פה שלוניקי על ידי צעיר התלמידים שאלתיאל בכ\"מ שלמה ן' נחמיש שנת ה' שס\"ב לפ\"ק | בראש כה\"י: \"ש' תקום הצעיר ש\"ך ס\"ט\"."
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747238",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578603076,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747238$DEE7B551-2800-49F0-8AC0-C8A9BDE40ED8",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747238$A9F37CFC-E745-4729-8963-1244FA950B17",
+    "removed_text": "\"\"ותהי השלמתו יום ב לו לעומר בסימן ז'ה' דו'ד'י ... בחודש אייר שנת ... מ'ק'ד'ש'ו'\"\".",
+    "kept_text": "ותהי השלמתו יום ב לו לעומר בסימן ז'ה' דו'ד'י ... בחודש אייר שנת ... מ'ק'ד'ש'ו'"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747241",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581403969,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747241$C0E2D486-D636-42B8-9AAF-7A835C4C3FF1",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747241$AD99FA27-9389-4C7E-976E-D763413EE79C",
+    "removed_text": "\"\"נשלם פירוש רש\"\"י על התורה ... טוב בן אברהם יצ\"\"ו בחמשה בשבא דהוא עסרין ותרין יומין לירח שבט שנת אתתקנד שנין לשטרי במאתא דנואר\"\".",
+    "kept_text": "נשלם פירוש רש\"י על התורה ... טוב בן אברהם יצ\"ו בחמשה בשבא דהוא עסרין ותרין יומין לירח שבט שנת אתתקנד שנין לשטרי במאתא דנואר"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747242",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2571965662,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747242$91F8F99B-6FEB-43DC-AA7F-8A39400FCD6B",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747242$A219C44F-A6A8-4D88-9850-B1EA3B780CDC",
+    "removed_text": "\"\"ותהי השלמת מלאכת הקדש ביום שני בחדש אייר שנת א'תתקנ\"\"ח [לשטרות]\"\".",
+    "kept_text": "ותהי השלמת מלאכת הקדש ביום שני בחדש אייר שנת א'תתקנ\"ח [לשטרות]"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747243",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580930025,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747243$697545EF-E383-4DFA-B010-83044C5AF337",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747243$37606ADD-2A6E-4671-947D-87D74F1F7915",
+    "removed_text": "\"\"חסיל ... ביום ראשון ראש חדש אלול ... שנת אתתקנו שנין לשטרות ... בלאד סנחאן ... אברהם בן סעדיא תנצבה בן עמרם בן דוד נע\"\"ג\"\".",
+    "kept_text": "חסיל ... ביום ראשון ראש חדש אלול ... שנת אתתקנו שנין לשטרות ... בלאד סנחאן ... אברהם בן סעדיא תנצבה בן עמרם בן דוד נע\"ג"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747246",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580930037,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747246$D803CAED-BBC2-4888-8D5B-59DCDF8A4F48",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747246$E5EEC375-5EE1-4D79-AB0F-ABFFC46105B3",
+    "removed_text": "\"\"הכותב זכריה בן אביגד ... אלטוילי על שם זכריה בן שמריא הידוע אלמכנא ... אתתקס\"\"ט ... לשטרי במאתא ענבר סעד מן בלאד אלאחוית\"\". | \"\"וכתבתי ... על שם ... עודד בן אברהם ... הידוע אלנגאר הלוי ... יג ... סיון במאתא עזאן\"\" ובו רשימה על חשובי הקץ במאה הט\"\"ז וחשוב הקץ לשנת תע\"\"א.",
+    "kept_text": "הכותב זכריה בן אביגד ... אלטוילי על שם זכריה בן שמריא הידוע אלמכנא ... אתתקס\"ט ... לשטרי במאתא ענבר סעד מן בלאד אלאחוית | \"וכתבתי ... על שם ... עודד בן אברהם ... הידוע אלנגאר הלוי ... יג ... סיון במאתא עזאן\" ובו רשימה על חשובי הקץ במאה הט\"ז וחשוב הקץ לשנת תע\"א."
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747248",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580930053,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747248$D5AF49BB-EDD5-48E3-9880-8408D9F879B4",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747248$8BF3E8A7-F4D7-4518-ADD3-1AA688CC639C",
+    "removed_text": "\"\"נשלם ... בתלתה בשבא דהוא תמניא יומין לירח אדר שני שנת אתתקעב שנין לשטרי במאתה מעבר ... והכותב סעדיא בן מעודד ... ונכתב על שם החבר ... אלמעאלם סלימאן בן מוסא בן סעיד אלמכונה שלמא\"\".",
+    "kept_text": "נשלם ... בתלתה בשבא דהוא תמניא יומין לירח אדר שני שנת אתתקעב שנין לשטרי במאתה מעבר ... והכותב סעדיא בן מעודד ... ונכתב על שם החבר ... אלמעאלם סלימאן בן מוסא בן סעיד אלמכונה שלמא"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747265",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580930131,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747265$3D8C050D-8E98-4FD8-B930-E38797B17360",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747265$38181766-A8FB-454A-969F-5217633A4129",
+    "removed_text": "\"\"נשלם ... היום יום ששי כז ימים לירח תמוז שנת ה'תנ\"\"ה ליצירה ... ב\"\"ו ... לשטרות ... ונכתב על שם ... סיידי סלימאן הלאל יצ\"\"ו ... והכותב הצעיר זכריא בא\"\"מ סעדיא יצ\"\"ו במאתא מעבר\"\".",
+    "kept_text": "נשלם ... היום יום ששי כז ימים לירח תמוז שנת ה'תנ\"ה ליצירה ... ב\"ו ... לשטרות ... ונכתב על שם ... סיידי סלימאן הלאל יצ\"ו ... והכותב הצעיר זכריא בא\"מ סעדיא יצ\"ו במאתא מעבר"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747360",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581050339,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747360$64AA8BFB-B63F-46D2-802A-C220752F8032",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747360$9880DA14-13F6-4624-B091-E6C6B8D8D203",
+    "removed_text": "\"\"בחצי חדש סיון שנת א'תתקס\"\"א [לשטרות] במאתא אלשדפה ... כתב ... יוסף בן שלמה הלוי בן יוסף הלוי כתבו לעצמו\"\".",
+    "kept_text": "בחצי חדש סיון שנת א'תתקס\"א [לשטרות] במאתא אלשדפה ... כתב ... יוסף בן שלמה הלוי בן יוסף הלוי כתבו לעצמו"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747471",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581120844,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747471$C76231C7-C6F3-4736-A532-82D7C07A5AF2",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747471$E30E3D01-C9BF-4977-9F38-E7D6A1A8C566",
+    "removed_text": "\"\"נשלם זה הסידור ... בתלתה בשבא דהיא עסרין ושתה יומין לירח אב י\"\"ל שנת א'תתקנ\"\"ט [=1648] במאתא עמראן ... ספרא חלשא ... אני יעקב בן יצחק בן עודד בן זכריא ... הידוע אלעדוי\"\".",
+    "kept_text": "נשלם זה הסידור ... בתלתה בשבא דהיא עסרין ושתה יומין לירח אב י\"ל שנת א'תתקנ\"ט [=1648] במאתא עמראן ... ספרא חלשא ... אני יעקב בן יצחק בן עודד בן זכריא ... הידוע אלעדוי"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747481",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2574405918,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747481$DCF7DAFD-1BCB-4B94-B0CD-8DB5B26C5C0C",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747481$0EC90C5C-302F-4BCB-9382-5CDEB5121417",
+    "removed_text": "בראשו ובסופו של החיבור הובאי תוספות מהמחבר שחלקן לא נכללו במהדורת הדפוס של החיבור, מנטובה תק\"\"ב-תק\"\"ד. ועתה נדפסו כלן על-פי כתב-יד זה על-ידי צ' בצר, הנוספות למנחת שי, ירושלים תשנ\"\"ז, ושם עמ' 16-17 תיאור כתב-יד זה.",
+    "kept_text": "בראשו ובסופו של החיבור הובאי תוספות מהמחבר שחלקן לא נכללו במהדורת הדפוס של החיבור, מנטובה תק\"ב-תק\"ד. ועתה נדפסו כלן על-פי כתב-יד זה על-ידי צ' בצר, הנוספות למנחת שי, ירושלים תשנ\"ז, ושם עמ' 16-17 תיאור כתב-יד זה."
+   },
+   {
+    "claim_id": "Q141747481$159820B7-B470-44B1-AF12-F825E076FC01",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747481$0EC90C5C-302F-4BCB-9382-5CDEB5121417",
+    "removed_text": "בראשו ובסופו של החיבור הובאי תוספות מהמחבר שחלקן לא נכללו במהדורת הדפוס של החיבור, מנטובה תק\"\"ב-תק\"\"ד. ועתה נדפסו כלן על-פי כתב-יד זה על-ידי צ' בצר, הנוספות למנחת שי, ירושלים תשנ\"\"ז, ושם עמ' 16-17 תיאור כתב-יד זה.",
+    "kept_text": "בראשו ובסופו של החיבור הובאי תוספות מהמחבר שחלקן לא נכללו במהדורת הדפוס של החיבור, מנטובה תק\"ב-תק\"ד. ועתה נדפסו כלן על-פי כתב-יד זה על-ידי צ' בצר, הנוספות למנחת שי, ירושלים תשנ\"ז, ושם עמ' 16-17 תיאור כתב-יד זה."
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747489",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580954939,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747489$4699FBFD-049F-4D06-B932-6952CCCCD6A6",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747489$0CAB4D35-3CD1-47CD-8B9E-BB6E0EE4DF0C",
+    "removed_text": "\"\"נחתם זה הפירוש על שם היקר הנכבד כה\"\"ר אברהם ן' [דנ]אן י\"\"צ ... ונשלם ... בחדש תשרי שנת אך קרוב ליריאיו ישע\"\"ו [=שפ\"\"ו] לפ\"\"ק ליצירה פה מצרים\"\". \"\"העתקתי אותו מהתורף העקירי תיבה בתיבה מבלי תוספת ומגרעת כלל ... הצעיר יעקב [...]\"\".",
+    "kept_text": "נחתם זה הפירוש על שם היקר הנכבד כה\"ר אברהם ן' [דנ]אן י\"צ ... ונשלם ... בחדש תשרי שנת אך קרוב ליריאיו ישע\"ו [=שפ\"ו] לפ\"ק ליצירה פה מצרים\". \"העתקתי אותו מהתורף העקירי תיבה בתיבה מבלי תוספת ומגרעת כלל ... הצעיר יעקב [...]"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747544",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2572008480,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747544$5093AE26-451F-4444-BC42-12E733039661",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747544$CBC6F585-585F-4C75-B5D1-10AE55306BD9",
+    "removed_text": "\"\"ותהי השלמתו יום ר\"\"ח אדר שנת תס\"\"ו ליצירה\"\".",
+    "kept_text": "ותהי השלמתו יום ר\"ח אדר שנת תס\"ו ליצירה"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747589",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2574422106,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747589$89A0A3E2-28AA-430B-97B6-A360B407F4A8",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747589$84761E59-F220-4986-80F2-DE84AAFD806D",
+    "removed_text": "\"\"אף ידי עשתה זאת, הצעיר שמואל דוד בכמ\"\"ר יחיאל אוטולינגו י\"\"ץ, התמ\"\"ג ליצירה\"\".",
+    "kept_text": "אף ידי עשתה זאת, הצעיר שמואל דוד בכמ\"ר יחיאל אוטולינגו י\"ץ, התמ\"ג ליצירה"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747624",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580955373,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747624$E7294F09-0F26-45CD-B324-66D96F6E8865",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747624$743291C3-7020-42C8-BA06-89125B05882A",
+    "removed_text": "\"\"תם ונשלם זאת המגילה יום ד' ב' תמוז שצ\"\"א לפ\"\"ק פה בורפשלר נאום אברהם בר מרדכי הכהן ז\"\"ל מכפר גרושן ענגלש\"\".",
+    "kept_text": "תם ונשלם זאת המגילה יום ד' ב' תמוז שצ\"א לפ\"ק פה בורפשלר נאום אברהם בר מרדכי הכהן ז\"ל מכפר גרושן ענגלש"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747625",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578603717,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747625$70B7D3BB-7021-4342-9AE6-D38C5EF00F61",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747625$0F84ECB5-39FE-491C-8F70-BFF474006D7A",
+    "removed_text": "\"\"תם ונשלם זה הספר היום יום ששי י' לחודש אדר שנת כ'מ'ע'ש'ה' אפוד תעשנו בסדר כמעשה אפוד תעשנו. אני הסופר יצחק בכמוהר\"\"ר החכם ר' משה רפאל די קורדובה זצ\"\"ל פה באמבורגו\"\".",
+    "kept_text": "תם ונשלם זה הספר היום יום ששי י' לחודש אדר שנת כ'מ'ע'ש'ה' אפוד תעשנו בסדר כמעשה אפוד תעשנו. אני הסופר יצחק בכמוהר\"ר החכם ר' משה רפאל די קורדובה זצ\"ל פה באמבורגו"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747705",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2572011895,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747705$0C2918F1-440B-4FDD-9DA6-81ECCF044D97",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747705$D9C2E825-86E7-4EEF-83D6-AC21881B2367",
+    "removed_text": "\"\"נשלם ... ר\"\"ח אייר שנת ת'נ'ו' עז לאלקים לפ\"\"ק\"\".",
+    "kept_text": "נשלם ... ר\"ח אייר שנת ת'נ'ו' עז לאלקים לפ\"ק"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747813",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580963946,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747813$6039C2FD-21C3-49F0-9F2E-F5835AEA730B",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141747813$C8379745-B03B-422B-8837-67D5E411E998",
+    "removed_text": "\"\"תם ונשלם היום עש\"\"ק כט לחדש טבת שנת תנ\"\"ב לפ\"\"ק\"\".",
+    "kept_text": "תם ונשלם היום עש\"ק כט לחדש טבת שנת תנ\"ב לפ\"ק"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141748075",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581420334,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748075$D3ECD2C6-9B3E-4277-89F9-564320DAF3DA",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141748075$CA4F46B0-AE60-4590-8959-C2789EB5D436",
+    "removed_text": "\"\"נשלמה העתקת הספר הזה על ידי נאם ניסן הצעיר שבתלמידי אדוני מורי ורבי דשהר זרובבל זצ\"\"ל בלא\"\"א כמ\"\"ר יוסף\"\".",
+    "kept_text": "נשלמה העתקת הספר הזה על ידי נאם ניסן הצעיר שבתלמידי אדוני מורי ורבי דשהר זרובבל זצ\"ל בלא\"א כמ\"ר יוסף"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141748085",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578604252,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748085$2C542FEC-1ECB-4C48-AA1C-9B1F0333415A",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141748085$73E708AD-89F9-4BD2-A378-48490FEC55B6",
+    "removed_text": "בשער: \"\"נכתב פה ק\"\"ק דובנא גדולה ... ותהי ראשית כתיבתו יום ב' ד ימים בחודש אדר מ'ש'י'ח' בן דוד י'בא במהרה לפ\"\"ק\"\". | \"\"נאים[!] הסופר ... משה בלא\"\"א ... יוסף כץ\"\".",
+    "kept_text": "בשער: \"נכתב פה ק\"ק דובנא גדולה ... ותהי ראשית כתיבתו יום ב' ד ימים בחודש אדר מ'ש'י'ח' בן דוד י'בא במהרה לפ\"ק\". | נאים[!] הסופר ... משה בלא\"א ... יוסף כץ"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141748087",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2572016287,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748087$A40E1187-3F9A-4E55-B362-9E43A15F4A47",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141748087$B2D4028A-1B79-440D-B9BC-491AFC293530",
+    "removed_text": "\"\"הועתק ע\"\"י יצחק יחיאל טריוי ביום ג' י\"\"ג ימים לחדש ניסן התמ\"\"ח ליצירה פה אנקונא\"\".",
+    "kept_text": "הועתק ע\"י יצחק יחיאל טריוי ביום ג' י\"ג ימים לחדש ניסן התמ\"ח ליצירה פה אנקונא"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141748112",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581420439,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748112$D1986CB1-D188-46B8-95C7-C5AC2A580968",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141748112$270EBDB3-B25E-4D57-A44D-C81B0C87A422",
+    "removed_text": "בשער: \"\"נכתב על ידי הקטן אליהו חיים בכה\"\"ר יצחק ערוך נר\"\"ו\"\". | \"\"תושלב\"\"ע שנת התטל ליצירה\"\".",
+    "kept_text": "בשער: \"נכתב על ידי הקטן אליהו חיים בכה\"ר יצחק ערוך נר\"ו\". | תושלב\"ע שנת התטל ליצירה"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141748276",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2574380317,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748276$5769D8C3-66AF-49FC-8528-4C1C6EA0429A",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141748276$0636A8B2-DE0D-4EF7-BD8A-D12E2E594F83",
+    "removed_text": "\"\"וזכיתי אני ישראל בכמר' טוביה [אוטו]לינגי לגמור העתקתו היום יום ג' י\"\"א תשרי שנת ה'תיו' לפ\"\"ק פה רייו\"\".",
+    "kept_text": "וזכיתי אני ישראל בכמר' טוביה [אוטו]לינגי לגמור העתקתו היום יום ג' י\"א תשרי שנת ה'תיו' לפ\"ק פה רייו"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141748331",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578604725,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748331$BF30852A-E46A-4F3F-A589-A92C566ABB9F",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141748331$3DB5C1DD-D16B-4623-9995-FFBFBF59DA07",
+    "removed_text": "\"\"הדרן עלך סדר טהרות ... ותהי השלמת הספר הזה היום יום ששי טו\"\"ב לירח טבת שנת ה'ש'ב'ע'\"\".",
+    "kept_text": "הדרן עלך סדר טהרות ... ותהי השלמת הספר הזה היום יום ששי טו\"ב לירח טבת שנת ה'ש'ב'ע'"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141748411",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2573966832,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748411$D85C2E8F-477D-42A2-8846-E66617E30A28",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141748411$35945BB6-B1B2-463C-BF86-56D46ECDCF4B",
+    "removed_text": "\"\"ואני הכותב ... חטר בן דוד דמאתא אלשועיב ... ותהיה השלמת הספר הזה יום ו' כט לירח תמוז שנת אתתקס לשטרות [=1649]\"\".",
+    "kept_text": "ואני הכותב ... חטר בן דוד דמאתא אלשועיב ... ותהיה השלמת הספר הזה יום ו' כט לירח תמוז שנת אתתקס לשטרות [=1649]"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141754509",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580972379,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141754509$B487B088-8D6B-4BCE-ABBA-863835528819",
+    "value": "None",
+    "kind": "inscription_copy",
+    "kept_claim_id": "Q141754509$6B013D0F-9E09-4D29-8B67-3716667937E1",
+    "removed_text": "\"\"ותשלם כל המלאכה בלילה ולא ביום על ידי הצעיר יעקב צורף בכמ\"\"ר שלמה צורף מיקאסטיל נובו זצ\"\"ל בפרשת לעשות את כל מלאכת עבדת הקדש שנת עד כ'י' י'ב'א' ש'י'ל'ה' ליצירה [=שפ\"\"ג]\"\".",
+    "kept_text": "ותשלם כל המלאכה בלילה ולא ביום על ידי הצעיר יעקב צורף בכמ\"ר שלמה צורף מיקאסטיל נובו זצ\"ל בפרשת לעשות את כל מלאכת עבדת הקדש שנת עד כ'י' י'ב'א' ש'י'ל'ה' ליצירה [=שפ\"ג]"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim; the kept claim has the same text without extra quote marks, its role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ }
+]

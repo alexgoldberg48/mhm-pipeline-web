@@ -777,6 +777,16 @@ def test_another_text_another_record_or_a_double_claim_keeps_the_colophon_note_o
         assert case["reason"] == "inscription_requires_transcription_proof"
 
 
+def test_a_colophon_note_verifies_as_one_part_of_a_merged_inscription_or_without_its_quote_marks():
+    merged = "בשער חותמת | " + NOTE + " | בסוף כה\"י שיר"
+    for text in (merged, NOTE.strip('"'), NOTE + "."):
+        case, = full_source_cases(CN, _colophon_record(NOTE), {}, _with_inscription(text), {}, {})
+        assert case["verified"] is True, text
+    for text in (NOTE + " | " + NOTE, "בשער | " + NOTE + " (המשך)", NOTE + " ונוסף"):
+        case, = full_source_cases(CN, _colophon_record(NOTE), {}, _with_inscription(text), {}, {})
+        assert case["verified"] is False, text
+
+
 def _link_record(url):
     return {"001": CN, "marc_occurrences": [{
         "tag": "856", "occurrence": 1, "indicators": ["4", "1"],
