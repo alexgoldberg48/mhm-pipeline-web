@@ -296,3 +296,7 @@ A check of all 51 manuscripts of the step (the parent revision of each edit agai
 The user approved the removal. Plan: [holding_removal_plan_2026-12-12.json](gila-live-wikidata-2026-12-06/holding_removal_plan_2026-12-12.json). `scripts.remove_wrong_authority_ids` removed the one claim `Q141175885$64AAF79F-9B29-4339-B1ED-2FA0806B36E2` (2581119693 → 2581326703, verified). The claim for Yosef Qafih (Q2911194) with `Ms. 98` did not change. Receipt: [holding_removal_receipt_2026-12-12.json](gila-live-wikidata-2026-12-06/holding_removal_receipt_2026-12-12.json).
 
 The user also approved the five MARC 500 note types of rule W-422.
+
+## Audit `f8acf159` (12 December, 02:01 UTC, release v956, rule W-422)
+
+Cases: 12,886 verified, 2,892 closed, 171 outside the write scope, 2,097 manual review. Request 5 has 917 verified cases again, after the removal of the duplicate on Q141175885. Passages: 10,355 verified, 5,231 closed (+2,504 approved MARC 500 note types), 5,737 without proof.
