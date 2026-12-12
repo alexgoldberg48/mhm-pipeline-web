@@ -433,3 +433,25 @@ def test_cases_that_the_sources_cannot_prove_close_with_their_reason() -> None:
             "not_provable_place_role_not_stated"} <= reasons
     assert all(row.get("source_value") and row.get("control_number")
                for row in data["decisions"].values())
+
+
+def test_an_unknown_holder_passage_takes_the_state_of_the_record_holding_cases() -> None:
+    def holding(name, mark=None):
+        subfields = [{"code": "a", "value": name}, *([{"code": "z", "value": mark}] if mark else [])]
+        return {**_passage("942:1", "942"), "source_occurrence": {"tag": "942", "subfields": subfields}}
+
+    verified = _case("source:cn1:0", "verified", points=[1],
+                     reason="holding_associations_require_original_occurrences")
+    open_case = {**verified, "disposition": "manual_review"}
+    for name in ("Unknown Library", "Private Collection"):
+        passage = holding(name)
+        passage_final_states([passage], [verified])
+        assert passage["disposition"] == "verified", name
+        assert passage["proof_case_ids"] == ["source:cn1:0"]
+    for passage, cases in (
+        (holding("Unknown Library"), [open_case]),
+        (holding("Unknown Library", "Ms. 3"), [verified]),
+        (holding("The British Library"), [verified]),
+    ):
+        passage_final_states([passage], cases)
+        assert passage["disposition"] == "not_checked"

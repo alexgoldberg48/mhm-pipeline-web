@@ -1,0 +1,619 @@
+[
+ {
+  "qid": "Q141175772",
+  "claims": [
+   "Q141175772$BE8526C1-FA3C-4E45-A0B0-7C45682A44E6"
+  ],
+  "status": "verified",
+  "revision": 2581699818
+ },
+ {
+  "qid": "Q141175804",
+  "claims": [
+   "Q141175804$ABF33BAB-593B-47A3-A190-F2A1F875D16D"
+  ],
+  "status": "verified",
+  "revision": 2581700010
+ },
+ {
+  "qid": "Q141362079",
+  "claims": [
+   "Q141362079$290EC264-54E7-4771-A16F-0EC11AE260AE"
+  ],
+  "status": "verified",
+  "revision": 2581700020
+ },
+ {
+  "qid": "Q141746861",
+  "claims": [
+   "Q141746861$88E73298-E1C4-4EB6-98A7-DBEF45630541"
+  ],
+  "status": "verified",
+  "revision": 2581700045
+ },
+ {
+  "qid": "Q141746862",
+  "claims": [
+   "Q141746862$5851AA27-673A-442C-AD78-D623FCE5A599"
+  ],
+  "status": "verified",
+  "revision": 2581700110
+ },
+ {
+  "qid": "Q141746865",
+  "claims": [
+   "Q141746865$6CDB6F79-EF75-4689-AF53-12A3EEFA8965"
+  ],
+  "status": "verified",
+  "revision": 2581700170
+ },
+ {
+  "qid": "Q141746866",
+  "claims": [
+   "Q141746866$7640CDBF-1A42-4CA5-95C5-7F10AA05248F"
+  ],
+  "status": "verified",
+  "revision": 2581700177
+ },
+ {
+  "qid": "Q141746872",
+  "claims": [
+   "Q141746872$6F04D64A-5D16-4EF5-A1D7-729B83A2CDC6"
+  ],
+  "status": "verified",
+  "revision": 2581700260
+ },
+ {
+  "qid": "Q141746873",
+  "claims": [
+   "Q141746873$4076EBF8-7D83-4126-8EE1-A47215C7EDDB"
+  ],
+  "status": "verified",
+  "revision": 2581700334
+ },
+ {
+  "qid": "Q141746889",
+  "claims": [
+   "Q141746889$38738BA1-3A76-42BE-A46D-124255F866D3"
+  ],
+  "status": "verified",
+  "revision": 2581700348
+ },
+ {
+  "qid": "Q141746890",
+  "claims": [
+   "Q141746890$7EDAD741-AFCB-4E11-8A04-51C2721B0BC7"
+  ],
+  "status": "verified",
+  "revision": 2581700435
+ },
+ {
+  "qid": "Q141746894",
+  "claims": [
+   "Q141746894$8BB05DDE-3805-4642-B4CD-1A177F13E23C"
+  ],
+  "status": "verified",
+  "revision": 2581700445
+ },
+ {
+  "qid": "Q141746899",
+  "claims": [
+   "Q141746899$E0E89EAA-49A4-4D6C-A90D-81540A4CCD96"
+  ],
+  "status": "verified",
+  "revision": 2581700463
+ },
+ {
+  "qid": "Q141746906",
+  "claims": [
+   "Q141746906$0084FC6D-1455-479C-BE78-AA714001CAEC"
+  ],
+  "status": "verified",
+  "revision": 2581700475
+ },
+ {
+  "qid": "Q141746907",
+  "claims": [
+   "Q141746907$FBB36CA1-8F08-4483-A0F3-6241997DDFE7"
+  ],
+  "status": "verified",
+  "revision": 2581700483
+ },
+ {
+  "qid": "Q141746928",
+  "claims": [
+   "Q141746928$7F989370-85D5-466E-8F2E-615801AF8167"
+  ],
+  "status": "verified",
+  "revision": 2581700512
+ },
+ {
+  "qid": "Q141746937",
+  "claims": [
+   "Q141746937$AE340056-1CDF-4E36-B954-777A9E4C0EFF"
+  ],
+  "status": "verified",
+  "revision": 2581700525
+ },
+ {
+  "qid": "Q141746947",
+  "claims": [
+   "Q141746947$760414FB-45AE-468A-99EA-D330B8E46FE2"
+  ],
+  "status": "verified",
+  "revision": 2581700547
+ },
+ {
+  "qid": "Q141746948",
+  "claims": [
+   "Q141746948$DAF52615-5B86-4EFD-9E1D-62324307A38D"
+  ],
+  "status": "verified",
+  "revision": 2581700556
+ },
+ {
+  "qid": "Q141746955",
+  "claims": [
+   "Q141746955$4C69853A-9566-4833-A936-74BD7535F0CC"
+  ],
+  "status": "verified",
+  "revision": 2581700615
+ },
+ {
+  "qid": "Q141746959",
+  "claims": [
+   "Q141746959$AD71A6CB-21F3-4285-B747-7B2F885D8901"
+  ],
+  "status": "verified",
+  "revision": 2581700631
+ },
+ {
+  "qid": "Q141746963",
+  "claims": [
+   "Q141746963$C59D2696-79E5-4B7C-8382-1124111B4FE1"
+  ],
+  "status": "verified",
+  "revision": 2581700646
+ },
+ {
+  "qid": "Q141746972",
+  "claims": [
+   "Q141746972$4F4EC46E-CA80-4777-84BB-2E159E739AD5"
+  ],
+  "status": "verified",
+  "revision": 2581700665
+ },
+ {
+  "qid": "Q141746985",
+  "claims": [
+   "Q141746985$6E16DEEF-E613-444B-810A-07FE507BD30E"
+  ],
+  "status": "verified",
+  "revision": 2581700756
+ },
+ {
+  "qid": "Q141746986",
+  "claims": [
+   "Q141746986$2E7CCFFE-ADE8-4E7A-ADBC-7DDA728F7F2B"
+  ],
+  "status": "verified",
+  "revision": 2581700841
+ },
+ {
+  "qid": "Q141746989",
+  "claims": [
+   "Q141746989$E023E3C2-2042-405C-816C-3BC27FA5AA8F"
+  ],
+  "status": "verified",
+  "revision": 2581700859
+ },
+ {
+  "qid": "Q141746990",
+  "claims": [
+   "Q141746990$160D9DEF-D805-472F-A469-BB491D8937CA"
+  ],
+  "status": "verified",
+  "revision": 2581700911
+ },
+ {
+  "qid": "Q141746994",
+  "claims": [
+   "Q141746994$80995391-27DC-4503-8C8E-DFD55D18D908"
+  ],
+  "status": "verified",
+  "revision": 2581701010
+ },
+ {
+  "qid": "Q141747013",
+  "claims": [
+   "Q141747013$526371A4-E6B5-4D46-9C27-3C95521B13AF"
+  ],
+  "status": "verified",
+  "revision": 2581701062
+ },
+ {
+  "qid": "Q141747014",
+  "claims": [
+   "Q141747014$5EE59521-1655-48A9-A720-36313BD28A8D"
+  ],
+  "status": "verified",
+  "revision": 2581701079
+ },
+ {
+  "qid": "Q141747062",
+  "claims": [
+   "Q141747062$F7248395-12E6-4029-8985-E5127389B4B9"
+  ],
+  "status": "verified",
+  "revision": 2581701166
+ },
+ {
+  "qid": "Q141747063",
+  "claims": [
+   "Q141747063$A1620750-E17E-410A-A1ED-02F6F67AF422"
+  ],
+  "status": "verified",
+  "revision": 2581701271
+ },
+ {
+  "qid": "Q141747064",
+  "claims": [
+   "Q141747064$684931EB-B4E8-4CBA-B1AC-7286245A4602"
+  ],
+  "status": "verified",
+  "revision": 2581701293
+ },
+ {
+  "qid": "Q141747077",
+  "claims": [
+   "Q141747077$9893A2CB-D0C0-471C-ABD1-76C965972473"
+  ],
+  "status": "verified",
+  "revision": 2581701367
+ },
+ {
+  "qid": "Q141747084",
+  "claims": [
+   "Q141747084$5A07B371-AD88-4D4D-AA49-421596198793"
+  ],
+  "status": "verified",
+  "revision": 2581701382
+ },
+ {
+  "qid": "Q141747087",
+  "claims": [
+   "Q141747087$1DF5D224-1AA4-4B50-83AB-8F01B4FC5AD6"
+  ],
+  "status": "verified",
+  "revision": 2581701395
+ },
+ {
+  "qid": "Q141747096",
+  "claims": [
+   "Q141747096$35285064-2FAE-429B-B8FB-0285B8BA73F3"
+  ],
+  "status": "verified",
+  "revision": 2581701521
+ },
+ {
+  "qid": "Q141747099",
+  "claims": [
+   "Q141747099$1ED2F8BB-C0A2-4728-B9C1-EEF0A21C0A46"
+  ],
+  "status": "verified",
+  "revision": 2581701638
+ },
+ {
+  "qid": "Q141747144",
+  "claims": [
+   "Q141747144$F0433101-4567-43C8-B5D4-1DEA11F836EF"
+  ],
+  "status": "verified",
+  "revision": 2581701694
+ },
+ {
+  "qid": "Q141747148",
+  "claims": [
+   "Q141747148$C58B473A-1E1F-4426-ADBF-A3C7CCE3E5D4"
+  ],
+  "status": "verified",
+  "revision": 2581701720
+ },
+ {
+  "qid": "Q141747156",
+  "claims": [
+   "Q141747156$4DC8911C-B611-4BFB-AEA6-FD84914F1E20"
+  ],
+  "status": "verified",
+  "revision": 2581701729
+ },
+ {
+  "qid": "Q141747188",
+  "claims": [
+   "Q141747188$3DB60829-1476-4C4F-AA03-70AA5603CEDF"
+  ],
+  "status": "verified",
+  "revision": 2581701737
+ },
+ {
+  "qid": "Q141747190",
+  "claims": [
+   "Q141747190$77F20D30-CBBD-4894-B551-338F679B9904"
+  ],
+  "status": "verified",
+  "revision": 2581701841
+ },
+ {
+  "qid": "Q141747191",
+  "claims": [
+   "Q141747191$0FCF0393-348B-4714-9A39-D496BEFD93BB"
+  ],
+  "status": "verified",
+  "revision": 2581701922
+ },
+ {
+  "qid": "Q141747207",
+  "claims": [
+   "Q141747207$27ABA22F-83BD-4798-87F7-04A252152D17"
+  ],
+  "status": "verified",
+  "revision": 2581701932
+ },
+ {
+  "qid": "Q141747210",
+  "claims": [
+   "Q141747210$AE0AB0EA-38FA-41E9-8D2F-01B259FF528E"
+  ],
+  "status": "verified",
+  "revision": 2581702033
+ },
+ {
+  "qid": "Q141747211",
+  "claims": [
+   "Q141747211$D71C40AD-7619-4BD0-8151-69BF62F8701D"
+  ],
+  "status": "verified",
+  "revision": 2581702123
+ },
+ {
+  "qid": "Q141747218",
+  "claims": [
+   "Q141747218$A0D68F75-FB1E-455E-86C3-D551256CDC8F"
+  ],
+  "status": "verified",
+  "revision": 2581702141
+ },
+ {
+  "qid": "Q141747219",
+  "claims": [
+   "Q141747219$4FEE6C69-1CBA-4C73-A860-1E3BAF018BE7"
+  ],
+  "status": "verified",
+  "revision": 2581702196
+ },
+ {
+  "qid": "Q141747225",
+  "claims": [
+   "Q141747225$129AB3EB-F300-4AEF-B7F1-14F372301627"
+  ],
+  "status": "verified",
+  "revision": 2581702212
+ },
+ {
+  "qid": "Q141747228",
+  "claims": [
+   "Q141747228$853AE071-F512-45FC-8EDD-FACE6B827FC5"
+  ],
+  "status": "verified",
+  "revision": 2581702246
+ },
+ {
+  "qid": "Q141747237",
+  "claims": [
+   "Q141747237$A241577E-0057-4A88-8D29-93D203E87553"
+  ],
+  "status": "verified",
+  "revision": 2581702400
+ },
+ {
+  "qid": "Q141747238",
+  "claims": [
+   "Q141747238$DEE7B551-2800-49F0-8AC0-C8A9BDE40ED8"
+  ],
+  "status": "verified",
+  "revision": 2581702424
+ },
+ {
+  "qid": "Q141747241",
+  "claims": [
+   "Q141747241$C0E2D486-D636-42B8-9AAF-7A835C4C3FF1"
+  ],
+  "status": "verified",
+  "revision": 2581702437
+ },
+ {
+  "qid": "Q141747242",
+  "claims": [
+   "Q141747242$91F8F99B-6FEB-43DC-AA7F-8A39400FCD6B"
+  ],
+  "status": "verified",
+  "revision": 2581702457
+ },
+ {
+  "qid": "Q141747243",
+  "claims": [
+   "Q141747243$697545EF-E383-4DFA-B010-83044C5AF337"
+  ],
+  "status": "verified",
+  "revision": 2581702471
+ },
+ {
+  "qid": "Q141747246",
+  "claims": [
+   "Q141747246$D803CAED-BBC2-4888-8D5B-59DCDF8A4F48"
+  ],
+  "status": "verified",
+  "revision": 2581702515
+ },
+ {
+  "qid": "Q141747248",
+  "claims": [
+   "Q141747248$D5AF49BB-EDD5-48E3-9880-8408D9F879B4"
+  ],
+  "status": "verified",
+  "revision": 2581702527
+ },
+ {
+  "qid": "Q141747265",
+  "claims": [
+   "Q141747265$3D8C050D-8E98-4FD8-B930-E38797B17360"
+  ],
+  "status": "verified",
+  "revision": 2581702558
+ },
+ {
+  "qid": "Q141747360",
+  "claims": [
+   "Q141747360$64AA8BFB-B63F-46D2-802A-C220752F8032"
+  ],
+  "status": "verified",
+  "revision": 2581702595
+ },
+ {
+  "qid": "Q141747471",
+  "claims": [
+   "Q141747471$C76231C7-C6F3-4736-A532-82D7C07A5AF2"
+  ],
+  "status": "verified",
+  "revision": 2581702644
+ },
+ {
+  "qid": "Q141747481",
+  "claims": [
+   "Q141747481$159820B7-B470-44B1-AF12-F825E076FC01",
+   "Q141747481$DCF7DAFD-1BCB-4B94-B0CD-8DB5B26C5C0C"
+  ],
+  "status": "verified",
+  "revision": 2581702659
+ },
+ {
+  "qid": "Q141747489",
+  "claims": [
+   "Q141747489$4699FBFD-049F-4D06-B932-6952CCCCD6A6"
+  ],
+  "status": "verified",
+  "revision": 2581702670
+ },
+ {
+  "qid": "Q141747544",
+  "claims": [
+   "Q141747544$5093AE26-451F-4444-BC42-12E733039661"
+  ],
+  "status": "verified",
+  "revision": 2581702688
+ },
+ {
+  "qid": "Q141747589",
+  "claims": [
+   "Q141747589$89A0A3E2-28AA-430B-97B6-A360B407F4A8"
+  ],
+  "status": "verified",
+  "revision": 2581702694
+ },
+ {
+  "qid": "Q141747624",
+  "claims": [
+   "Q141747624$E7294F09-0F26-45CD-B324-66D96F6E8865"
+  ],
+  "status": "verified",
+  "revision": 2581702730
+ },
+ {
+  "qid": "Q141747625",
+  "claims": [
+   "Q141747625$70B7D3BB-7021-4342-9AE6-D38C5EF00F61"
+  ],
+  "status": "verified",
+  "revision": 2581702838
+ },
+ {
+  "qid": "Q141747705",
+  "claims": [
+   "Q141747705$0C2918F1-440B-4FDD-9DA6-81ECCF044D97"
+  ],
+  "status": "verified",
+  "revision": 2581702912
+ },
+ {
+  "qid": "Q141747813",
+  "claims": [
+   "Q141747813$6039C2FD-21C3-49F0-9F2E-F5835AEA730B"
+  ],
+  "status": "verified",
+  "revision": 2581702929
+ },
+ {
+  "qid": "Q141748075",
+  "claims": [
+   "Q141748075$D3ECD2C6-9B3E-4277-89F9-564320DAF3DA"
+  ],
+  "status": "verified",
+  "revision": 2581702938
+ },
+ {
+  "qid": "Q141748085",
+  "claims": [
+   "Q141748085$2C542FEC-1ECB-4C48-AA1C-9B1F0333415A"
+  ],
+  "status": "verified",
+  "revision": 2581703000
+ },
+ {
+  "qid": "Q141748087",
+  "claims": [
+   "Q141748087$A40E1187-3F9A-4E55-B362-9E43A15F4A47"
+  ],
+  "status": "verified",
+  "revision": 2581703019
+ },
+ {
+  "qid": "Q141748112",
+  "claims": [
+   "Q141748112$D1986CB1-D188-46B8-95C7-C5AC2A580968"
+  ],
+  "status": "verified",
+  "revision": 2581703031
+ },
+ {
+  "qid": "Q141748276",
+  "claims": [
+   "Q141748276$5769D8C3-66AF-49FC-8528-4C1C6EA0429A"
+  ],
+  "status": "verified",
+  "revision": 2581703042
+ },
+ {
+  "qid": "Q141748331",
+  "claims": [
+   "Q141748331$BF30852A-E46A-4F3F-A589-A92C566ABB9F"
+  ],
+  "status": "verified",
+  "revision": 2581703072
+ },
+ {
+  "qid": "Q141748411",
+  "claims": [
+   "Q141748411$D85C2E8F-477D-42A2-8846-E66617E30A28"
+  ],
+  "status": "verified",
+  "revision": 2581703088
+ },
+ {
+  "qid": "Q141754509",
+  "claims": [
+   "Q141754509$B487B088-8D6B-4BCE-ABBA-863835528819"
+  ],
+  "status": "verified",
+  "revision": 2581703100
+ }
+]

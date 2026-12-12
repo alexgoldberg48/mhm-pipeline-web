@@ -21,7 +21,7 @@ from collections import Counter, defaultdict
 from collections.abc import Iterable, Mapping
 from pathlib import Path
 
-from converter.wikidata.holding_institutions import resolve_holder
+from converter.wikidata.holding_institutions import STATUS_PLACEHOLDER, resolve_holder
 from converter.wikidata.marc_field_map import EVIDENCE, MARC_FIELD_TARGETS, OUT_OF_MODEL
 from converter.wikidata.work_identity import reference_control_numbers
 
@@ -312,6 +312,26 @@ def fixed_field_cases(text: str, record_cases) -> list | None:
     return [*languages, *dates]
 
 
+_HOLDING_CASE_REASONS = frozenset({
+    "holding_associations_require_original_occurrences", "current_holding_requires_review",
+})
+_UNNAMED_HOLDERS = frozenset({_name_words("Private Collection")})
+
+
+def _unknown_holder(occurrence) -> bool:
+    """A MARC 942 or 710 field that names no holder: `Unknown Library` or a private holder."""
+    subfields = occurrence.get("subfields") if isinstance(occurrence, Mapping) else None
+    if not isinstance(subfields, list):
+        return False
+    names = [str(row["value"]).strip() for row in subfields if row.get("code") == "a"]
+    marks = [row for row in subfields if row.get("code") == "z"]
+    return (
+        len(names) == 1 and not marks
+        and (resolve_holder(names[0]).status == STATUS_PLACEHOLDER
+             or _name_words(names[0]) in _UNNAMED_HOLDERS)
+    )
+
+
 def passage_final_states(
     passages: list[dict[str, object]],
     cases: Iterable[Mapping[str, object]],
@@ -328,10 +348,13 @@ def passage_final_states(
     by_occurrence: dict[tuple[str, str], list[Mapping[str, object]]] = defaultdict(list)
     by_field: dict[tuple[str, str], list[Mapping[str, object]]] = defaultdict(list)
     by_record: dict[str, list[Mapping[str, object]]] = defaultdict(list)
+    holding_cases: dict[str, list[Mapping[str, object]]] = defaultdict(list)
     for row in cases:
         cn = str(row.get("control_number") or "")
         if row.get("property") in {"P407", "P571"}:
             by_record[cn].append(row)
+        if row.get("reason") in _HOLDING_CASE_REASONS:
+            holding_cases[cn].append(row)
         occurrence = str(row.get("occurrence") or "")
         if occurrence:
             parts = occurrence.split(":")
@@ -354,6 +377,9 @@ def passage_final_states(
         )
         if not linked and tag == "008":
             linked = fixed_field_cases(str(passage.get("source_text") or ""), by_record[cn]) or []
+        if not linked and tag in {"942", "710"} and _unknown_holder(passage.get("source_occurrence")):
+            # Rule W-429: the record's holding cases state the unknown holder (W-427).
+            linked = holding_cases.get(cn, [])
         proof = None
         occurrence = passage.get("source_occurrence")
         properties = _HOLDER_PROPERTIES if tag == "942" else (

@@ -66,3 +66,20 @@ Request 5 has two verified cases less than in `5ae12151` (915, was 917). The cau
 - **Duplicate inscriptions (approved).** The "91 equal claims" were 113 pairs on 113 project manuscripts. One copy had the clean text, the role qualifier P3831 and the record reference. The other copy had doubled quote marks (`""`) from an older export, or no qualifier, and the same reference. 113 copies were removed (one item first, then batches of 50, 50 and 12). All 113 receipts are verified, and the contributions of the project account show only these 113 removals. Plan and receipt: `gila-live-wikidata-2026-12-06/inscription_duplicate_removal_*_2026-12-12.json`.
 - **Subject and genre mapping (approved, with `Miscellaneous prayers` → Q1777205).** 15 headings in `app/data/gila_reviewed_headings.json` (Rule W-426). The claims are written later with the batch procedure.
 - **Place claims removed in November (approved to add again).** `readd_after_removal` in `app/data/gila_final_decisions.json` names P1071 and P7153 (Rule W-426).
+
+## 7. Inscriptions and passages (12 December, evening)
+
+**Inscriptions (Rule W-428).** 84 open colophon notes were one exact part of a merged P1684 claim (the uploader joins lines with ` | `), and 13 differed only in the outer quote marks or a terminal period. The audit now verifies them. The search also found 78 more duplicate copies in the old export form (`""…""`, no qualifier) on 77 project manuscripts. The user approved the removal; all 77 receipts are verified, and the contributions show only these edits. Plan and receipt: `gila-live-wikidata-2026-12-06/inscription_copy_removal_*_2026-12-12.json`.
+
+**Passages (requirement 9), audit `939ecfd9`: 5,117 open.**
+
+| Group | Passages | Finding | What closes it |
+| --- | ---: | --- | --- |
+| Unknown holder (`Unknown Library`, `Private Collection`) | 66 | the record already verifies by W-427 | Rule W-429 (done) |
+| Holders without an audited Wikidata item | 321 | 78 holders; 30 are private collectors, which the table abstains for by policy | reviewed holder table, then P195 or P127 writes |
+| Second numbers of the current holder (`Ms. EMC 852`, `ALM 312`, `Tamani 67`) | 245 | the item has another number of the same holder | decision: publish as more P217 claims, or close as catalogue evidence |
+| Catalogue numbers in MARC 942 | 279 | 268 are already a cited P528 claim, without P972 | no catalogue has a Wikidata item; decision: close as evidence, or create 32 catalogue items |
+| MARC 561, 340, 500 notes | 2,403 | 1,272 fit proposed types; 927 `500` notes are free descriptions | type decision (`note_types_review_2026-12-12.md`) |
+| MARC 740, 730 added titles | 784 | each title needs a work case | linking rule; a title without a work closes as descriptive (W-424) |
+| MARC 751 places | 240 | follow the place write | the approved place batches |
+| Open cases | 665 | follow their case | the case work |

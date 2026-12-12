@@ -5109,3 +5109,9 @@ Audit `939ecfd9` (2026-12-12) had 161 open inscription cases. The uploader joins
 `whole_note_inscription` in `app/pipeline/wikidata_gila_sources.py` now verifies a note when one active, cited P1684 claim has the note as its whole text or as exactly one of its ` | ` parts. The comparison may drop the colophon label, the outer quote marks and a terminal period, in either order (`"…".`). A note that two claims state, or that two parts of one claim state, stays open. The rule adds and removes nothing on Wikidata.
 
 Tests: `tests/unit/test_wikidata_gila_corpus_repair.py`.
+
+## Rule W-429 — An unknown-holder passage takes the state of the record holding cases
+
+A MARC 942 or 710 field that names `Unknown Library` (a placeholder in the audited holder table) or `Private Collection`, with no shelfmark, states only that the current holder is unknown. Rule W-427 verifies this statement on the record's holding cases. `passage_final_states` in `app/pipeline/wikidata_gila_final_states.py` links such a passage to the holding cases of its record (`holding_associations_require_original_occurrences`, `current_holding_requires_review`), so the passage is verified only when every one of them is verified. A named holder or a field with a shelfmark never uses this link. Audit `939ecfd9`: 66 passages.
+
+Tests: `tests/unit/test_wikidata_gila_final_states.py`.
