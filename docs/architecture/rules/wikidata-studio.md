@@ -5055,3 +5055,13 @@ The audit `a9c174e8` (2026-12-11) had 4,141 free-text MARC 500 notes without a c
 `catalogue_note_type` in `app/pipeline/wikidata_gila_final_states.py` gives the type. A MARC 500 passage of such a type closes with `catalogue_note_<type>` only when no case links to it; a linked case decides the state (W-411). Each other note stays open: a note about a place in the manuscript, contents, language or script, an autograph statement, an English note, and a note without a pattern.
 
 Tests: `tests/unit/test_wikidata_gila_final_states.py`.
+
+## Rule W-423 — A MARC 751 place is published and verified through the reviewed place table
+
+The audit `240a1a81` (2026-12-12) had 433 open place cases with 187 distinct MARC 751 headings. None of the 284 related places was on Wikidata, and 69 places of writing had no place item. A label search gave a candidate for each heading (`docs/audits/gila-live-wikidata-2026-12-06/place_table_candidates_2026-12-12.md`). The user approved the 124 rows with an exact name and the country in the description; they are `app/data/gila_reviewed_places.json`.
+
+- `app/pipeline/wikidata_gila_places.py` plans a claim on a project manuscript only for an exact heading of the table whose one MARC 751 field has one role. A place of writing becomes P1071, only when the manuscript has no P1071 and the record has one place of writing. A related place becomes P7153 with the role `place of attestation` in P3831 (W-294). Each claim cites the record. No item is created.
+- The audit verifies a place of writing when the one cited P1071 claim has the item of the table (in addition to the label proof of W-414), and a related place when one cited P7153 claim has the item of the table and the role (`proved_related_place`).
+- A heading outside the table, a heading with no role or with two roles, and a manuscript with another P1071 stay open for review.
+
+Tests: `tests/unit/test_wikidata_gila_place_proof.py`.

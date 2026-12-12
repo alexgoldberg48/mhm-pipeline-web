@@ -15,6 +15,7 @@ from wikibaseintegrator.wbi_config import config as wikibase_config
 from app.pipeline import marc_occurrences as marc
 from app.pipeline.marc_ingest import prepare_record_for_pipeline
 from app.pipeline.marc_verify_context import canonical_control_number
+from app.pipeline.wikidata_gila_reviewed_places import reviewed_places
 from converter.wikidata.catalog_notes import is_catalog_note_placeholder
 from converter.wikidata.catalog_references import catalog_reference_code, catalog_reference_text
 from converter.wikidata.item_builder import WikidataItemBuilder
@@ -30,6 +31,7 @@ from converter.wikidata.property_mapping import (
     SCRIPT_MODE_TO_QID,
     SCRIPT_TYPE_TO_QID,
     date_to_wikidata,
+    Q_PLACE_OF_ATTESTATION,
 )
 from converter.wikidata.work_identity import reference_control_numbers
 
@@ -402,11 +404,43 @@ def proved_place_of_writing(record, place, entity, entities, cn) -> str | None:
     if len(claims) != 1 or len(_live_claims(entity, "P1071")) != 1:
         return None
     target_qid = str(claims[0]["value"] or "")
+    if reviewed_places().get(str(place).strip()) == target_qid:
+        # Rule W-423: the reviewed place table names the item for this heading.
+        return target_qid
     target = entities.get(target_qid)
     name = " ".join(normalize("NFC", _PLACE_QUALIFIER.sub("", str(place))).casefold().split())
     if not isinstance(target, Mapping) or not name or name not in _place_names(target):
         return None
     return target_qid
+
+
+def proved_related_place(record, place, entity, cn) -> str | None:
+    """Return the P7153 target for a related place of the reviewed place table (Rule W-423).
+
+    The record has one MARC 751 field with this `$a` and the one role "related place".
+    The manuscript has one P7153 claim for the item of the table, with the role
+    "place of attestation", and the claim cites the record.
+    """
+    qid = reviewed_places().get(str(place).strip())
+    if not record or not entity or not qid:
+        return None
+    source = dict(record)
+    marc.attach(source)
+    rows = [
+        row for row in marc.occurrences(source)
+        if row["tag"] == "751" and [v.strip() for v in marc.values(row, "a")] == [str(place).strip()]
+    ]
+    roles = [v.strip().casefold() for row in rows for v in marc.values(row, "e")]
+    if len(rows) != 1 or roles != ["related place"]:
+        return None
+    claims = [
+        claim for claim in _live_claims(entity, "P7153")
+        if claim["value"] == qid
+        and [q["value"] for q in claim["qualifiers"] if q["property"] == "P3831"]
+        == [Q_PLACE_OF_ATTESTATION]
+        and any(reference_control_numbers([ref]) == {cn} for ref in claim["references"])
+    ]
+    return qid if len(claims) == 1 else None
 
 
 def _snak_value(snak: object) -> str:
@@ -854,6 +888,13 @@ def compare_gila_source_facts(
             ):
                 # Rule W-414: the exact place of writing is a normal P1071 fact.
                 fact = replace(fact, property_id="P1071", value=place, evidence_only=False)
+            elif fact.scope == "place_role" and (
+                place := proved_related_place(full_marc or raw, fact.source_value, entity, cn)
+            ):
+                fact = replace(
+                    fact, property_id="P7153", value=place, evidence_only=False,
+                    qualifiers={"P3831": Q_PLACE_OF_ATTESTATION},
+                )
             candidates = [
                 normalize_source_proposal(row)
                 for row in statements

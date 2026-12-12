@@ -9,6 +9,7 @@ from app.pipeline.wikidata_gila_audit import current_holding_label
 from app.pipeline.wikidata_gila_execution import repair_claims, semantic_entity
 from app.pipeline.wikidata_gila_former_holdings import plan_former_holdings
 from app.pipeline.wikidata_gila_named_roles import plan_named_unknown_roles
+from app.pipeline.wikidata_gila_places import plan_places
 from app.pipeline.wikidata_gila_people_batch import PlannedEdit, _load_items, plan_people_batch, repair_claim_builder
 from app.pipeline.wikidata_gila_repairs import build_gila_repair_proposals, validate_gila_repair_proposal
 from app.pipeline.wikidata_gila_sources import matching_claims, source_colophon
@@ -349,7 +350,11 @@ async def plan_full_corpus(cases, records, *, check, progress, counts, inventory
     holdings = await plan_former_holdings(
         cases, records, check=check, build_claim=repair_claim_builder(),
     )
-    return [*plans, *named, *holdings]
+    # Rule W-423: a MARC 751 place of the reviewed place table.
+    places = await plan_places(
+        cases, records, check=check, build_claim=repair_claim_builder(), inventory=inventory,
+    )
+    return [*plans, *named, *holdings, *places]
 
 
 def preserves_claim_evidence(plan):

@@ -47,3 +47,50 @@ def test_a_related_place_or_two_places_of_writing_are_not_proved():
     assert proved_place_of_writing(related, "Venice (Italy)", _manuscript("Q641"), PLACES, CN) is None
     two = _record(("Venice (Italy)", "place of writing"), ("Mikulov", "place of writing"))
     assert proved_place_of_writing(two, "Venice (Italy)", _manuscript("Q641"), PLACES, CN) is None
+
+
+def _plan(record, manuscript, heading):
+    from app.pipeline.wikidata_gila_people_batch import repair_claim_builder
+    from app.pipeline.wikidata_gila_places import place_patch
+
+    return place_patch(record, manuscript, CN, heading, repair_claim_builder())
+
+
+def _identified(**claims):
+    snak = {"snaktype": "value", "datavalue": {"value": CN}}
+    return {"id": "Q1", "lastrevid": 3, "claims": {"P3959": [{"mainsnak": snak}], **claims}}
+
+
+def test_a_place_of_writing_of_the_reviewed_table_becomes_one_p1071_claim():
+    record = _record(("Safed (Israel)", "place of writing"))
+    patch, held = _plan(record, _identified(), "Safed (Israel)")
+    assert held is None and patch["mainsnak"]["property"] == "P1071"
+    assert patch["mainsnak"]["datavalue"]["value"]["id"] == "Q188336"
+    live = {**_manuscript("Q188336"), "id": "Q1"}
+    assert proved_place_of_writing(record, "Safed (Israel)", live, {}, CN) == "Q188336"
+
+
+def test_a_related_place_becomes_p7153_with_the_role_and_then_verifies():
+    from app.pipeline.wikidata_gila_facts import proved_related_place
+    from converter.wikidata.property_mapping import Q_PLACE_OF_ATTESTATION
+
+    record = _record(("Safed (Israel)", "related place"))
+    patch, held = _plan(record, _identified(), "Safed (Israel)")
+    assert held is None and patch["mainsnak"]["property"] == "P7153"
+    assert patch["qualifiers"]["P3831"][0]["datavalue"]["value"]["id"] == Q_PLACE_OF_ATTESTATION
+    assert proved_related_place(record, "Safed (Israel)", _identified(), CN) is None
+    after = _identified(P7153=[{**patch, "id": "Q1$place"}])
+    assert proved_related_place(record, "Safed (Israel)", after, CN) == "Q188336"
+    assert _plan(record, after, "Safed (Israel)") == (None, "related_place_claim_exists")
+
+
+def test_a_place_outside_the_table_or_without_one_role_makes_no_claim():
+    assert _plan(_record(("Nowhere (Utopia)", "place of writing")), _identified(), "Nowhere (Utopia)") == (
+        None, None,
+    )
+    two = _record(("Safed (Israel)", "place of writing"), ("Safed (Israel)", "related place"))
+    assert _plan(two, _identified(), "Safed (Israel)") == (None, "place_role_not_stated")
+    existing = {**_manuscript("Q641"), "id": "Q1"}
+    existing["claims"]["P3959"] = _identified()["claims"]["P3959"]
+    record = _record(("Safed (Israel)", "place of writing"))
+    assert _plan(record, existing, "Safed (Israel)") == (None, "production_place_claim_exists")

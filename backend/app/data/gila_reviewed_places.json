@@ -1,0 +1,750 @@
+{
+ "version": 1,
+ "description": "Reviewed place table for Gila's audit (Rule W-423): MARC 751 heading -> Wikidata place item. Approved by the user on 2026-12-12 from place_table_candidates_2026-12-12.md (rows 'exact name and country').",
+ "places": [
+  {
+   "heading": "Aden (Yemen)",
+   "qid": "Q131694",
+   "label": "Aden",
+   "description": "port city and temporary capital of Yemen"
+  },
+  {
+   "heading": "Aleppo (Syria)",
+   "qid": "Q41183",
+   "label": "Aleppo",
+   "description": "city in Aleppo Governorate, Syria"
+  },
+  {
+   "heading": "Alexandria (Egypt)",
+   "qid": "Q87",
+   "label": "Alexandria",
+   "description": "port city on the Mediterranean coast of Egypt"
+  },
+  {
+   "heading": "Altdorf (Nürnberger Land, Germany)",
+   "qid": "Q572427",
+   "label": "Weingarten",
+   "description": "town and urban municipality in the valley of the Schussen River, in the district of Ravensburg, Baden-Württemberg, Germany"
+  },
+  {
+   "heading": "Amsterdam (Netherlands)",
+   "qid": "Q727",
+   "label": "Amsterdam",
+   "description": "capital and most populous city of the Netherlands"
+  },
+  {
+   "heading": "Asnāf (Yemen)",
+   "qid": "Q141513087",
+   "label": "Asnaf",
+   "description": "village in Yemen"
+  },
+  {
+   "heading": "Avignon (France)",
+   "qid": "Q6397",
+   "label": "Avignon",
+   "description": "city and commune in Vaucluse, France"
+  },
+  {
+   "heading": "Baghdad (Iraq)",
+   "qid": "Q1530",
+   "label": "Baghdad",
+   "description": "capital city of Iraq"
+  },
+  {
+   "heading": "Barcelona (Spain)",
+   "qid": "Q1492",
+   "label": "Barcelona",
+   "description": "city in Catalonia, Spain"
+  },
+  {
+   "heading": "Basel (Switzerland)",
+   "qid": "Q78",
+   "label": "Basel",
+   "description": "city on the Rhine in Switzerland"
+  },
+  {
+   "heading": "Belgrade (Serbia)",
+   "qid": "Q3711",
+   "label": "Belgrade",
+   "description": "capital and largest city of Serbia"
+  },
+  {
+   "heading": "Berlin (Germany)",
+   "qid": "Q64",
+   "label": "Berlin",
+   "description": "federated state, capital and largest city of Germany"
+  },
+  {
+   "heading": "Bingen (Germany)",
+   "qid": "Q83107",
+   "label": "Bingen",
+   "description": "municipality in the district of Sigmaringen, Baden-Württemberg, Germany"
+  },
+  {
+   "heading": "Bologna (Italy)",
+   "qid": "Q1891",
+   "label": "Bologna",
+   "description": "city and commune in Emilia-Romagna, Italy"
+  },
+  {
+   "heading": "Boskovice (Czech Republic)",
+   "qid": "Q894440",
+   "label": "Boskovice",
+   "description": "town in the Czech Republic"
+  },
+  {
+   "heading": "Brody (Lʹvivsʹka oblastʹ, Ukraine)",
+   "qid": "Q465104",
+   "label": "Brody",
+   "description": "city in the Lviv Oblast, Ukraine"
+  },
+  {
+   "heading": "Buchach (Ukraine)",
+   "qid": "Q849109",
+   "label": "Buchach",
+   "description": "city of Ukraine"
+  },
+  {
+   "heading": "Buda (Hungary)",
+   "qid": "Q193478",
+   "label": "Buda",
+   "description": "western part of Budapest, Hungary, former independent city"
+  },
+  {
+   "heading": "Busseto (Italy)",
+   "qid": "Q18443675",
+   "label": "Busseto",
+   "description": "human settlement in Italy"
+  },
+  {
+   "heading": "Cairo (Egypt)",
+   "qid": "Q85",
+   "label": "Cairo",
+   "description": "capital city of Egypt"
+  },
+  {
+   "heading": "Carpentras (France)",
+   "qid": "Q202560",
+   "label": "Carpentras",
+   "description": "commune in Vaucluse, France"
+  },
+  {
+   "heading": "Casale Monferrato (Italy)",
+   "qid": "Q16333",
+   "label": "Casale Monferrato",
+   "description": "town in the Piedmont region in Italy"
+  },
+  {
+   "heading": "Cassine (Italy)",
+   "qid": "Q17321",
+   "label": "Cassine",
+   "description": "municipality in Alessandria, Piemont, Italy"
+  },
+  {
+   "heading": "Cavaillon (Cavaillon, France)",
+   "qid": "Q208798",
+   "label": "Cavaillon",
+   "description": "commune in Vaucluse, France"
+  },
+  {
+   "heading": "Chełm (Lublin, Poland)",
+   "qid": "Q234184",
+   "label": "Chełm",
+   "description": "city with powiat rights in the Lublin Voivodeship in south-eastern Poland"
+  },
+  {
+   "heading": "Civitanova Alta (Italy)",
+   "qid": "Q18497192",
+   "label": "Civitanova Alta",
+   "description": "settlement in Civitanova Marche, Italy"
+  },
+  {
+   "heading": "Constantine (Algeria)",
+   "qid": "Q187346",
+   "label": "Constantine",
+   "description": "city in Algeria"
+  },
+  {
+   "heading": "Copenhagen (Denmark)",
+   "qid": "Q1748",
+   "label": "Copenhagen",
+   "description": "capital and largest city of Denmark"
+  },
+  {
+   "heading": "Courthézon (France)",
+   "qid": "Q377943",
+   "label": "Courthézon",
+   "description": "commune in Vaucluse, France"
+  },
+  {
+   "heading": "Cuneo (Italy)",
+   "qid": "Q5968",
+   "label": "Cuneo",
+   "description": "city and comune in Piedmont, Northern Italy"
+  },
+  {
+   "heading": "Damascus (Syria)",
+   "qid": "Q3766",
+   "label": "Damascus",
+   "description": "capital and largest city of Syria"
+  },
+  {
+   "heading": "Dhamār (Yemen)",
+   "qid": "Q955523",
+   "label": "Dhamar",
+   "description": "capital of the Dhamar Governorate in Yemen"
+  },
+  {
+   "heading": "Dubno (Ukraine)",
+   "qid": "Q932184",
+   "label": "Dubno",
+   "description": "town and administrative center of Dubenskyi District of Rivne Oblast in western Ukraine"
+  },
+  {
+   "heading": "Eisenstadt (Austria)",
+   "qid": "Q126321",
+   "label": "Eisenstadt",
+   "description": "state capital of Burgenland, Austria"
+  },
+  {
+   "heading": "Feodosii︠a︡ (Ukraine)",
+   "qid": "Q158491",
+   "label": "Feodosiia",
+   "description": "port and resort in Crimea, Ukraine"
+  },
+  {
+   "heading": "Frankfurt am Main (Germany)",
+   "qid": "Q881481",
+   "label": "Frankfurt Main Cemetery",
+   "description": "cemetery in Frankfurt am Main, Hesse, Germany"
+  },
+  {
+   "heading": "Fritzlar (Germany)",
+   "qid": "Q492503",
+   "label": "Fritzlar",
+   "description": "town in Schwalm-Eder-Kreis in Hesse, Germany"
+  },
+  {
+   "heading": "Fulda (Germany)",
+   "qid": "Q3963",
+   "label": "Fulda",
+   "description": "seat of Landkreis Fulda and city in Hesse, Germany"
+  },
+  {
+   "heading": "Fürth (Bavaria, Germany)",
+   "qid": "Q3075",
+   "label": "Fürth",
+   "description": "town in Bavaria, Germany"
+  },
+  {
+   "heading": "Gallipoli (Turkey)",
+   "qid": "Q192860",
+   "label": "Gallipoli",
+   "description": "peninsula in northwestern Turkey"
+  },
+  {
+   "heading": "Giarole (Italy)",
+   "qid": "Q17369",
+   "label": "Giarole",
+   "description": "municipality in Italy"
+  },
+  {
+   "heading": "Groningen (Netherlands)",
+   "qid": "Q749",
+   "label": "Groningen",
+   "description": "capital city of the province of Groningen, the Netherlands"
+  },
+  {
+   "heading": "Grossenenglis (Hessen, Germany)",
+   "qid": "Q1548557",
+   "label": "Großenenglis",
+   "description": "human settlement in Germany"
+  },
+  {
+   "heading": "Głogów (Województwo Dolnośląskie, Poland)",
+   "qid": "Q66013",
+   "label": "Głogów",
+   "description": "city and urban gmina in the Lower Silesian Voivodeship, Poland"
+  },
+  {
+   "heading": "Hague (Netherlands)",
+   "qid": "Q36600",
+   "label": "The Hague",
+   "description": "city and municipality in South Holland, Netherlands, seat of the Dutch government"
+  },
+  {
+   "heading": "Haguenau (France)",
+   "qid": "Q22730",
+   "label": "Haguenau",
+   "description": "commune in Bas-Rhin, France"
+  },
+  {
+   "heading": "Halych (Ukraine)",
+   "qid": "Q146450",
+   "label": "Halych",
+   "description": "city in the Ivano-Frankisk Oblast of Ukraine"
+  },
+  {
+   "heading": "Hamadān (Iran)",
+   "qid": "Q28587",
+   "label": "Hamadan",
+   "description": "city in Hamadan Province, Iran"
+  },
+  {
+   "heading": "Hamburg (Germany)",
+   "qid": "Q1055",
+   "label": "Hamburg",
+   "description": "city and state in the North of Germany"
+  },
+  {
+   "heading": "Hebron (West Bank)",
+   "qid": "Q168225",
+   "label": "Hebron",
+   "description": "Palestian city in the occupied West Bank"
+  },
+  {
+   "heading": "Heidelberg (Germany)",
+   "qid": "Q2966",
+   "label": "Heidelberg",
+   "description": "large city in Karlsruhe Government Region, Baden-Württemberg, Germany"
+  },
+  {
+   "heading": "Hildesheim (Germany)",
+   "qid": "Q3185",
+   "label": "Hildesheim",
+   "description": "city in Lower Saxony, Germany"
+  },
+  {
+   "heading": "Holešov (Czech Republic)",
+   "qid": "Q961325",
+   "label": "Holešov",
+   "description": "town in the Czech Republic"
+  },
+  {
+   "heading": "Hégenheim (France)",
+   "qid": "Q333540",
+   "label": "Hégenheim",
+   "description": "commune in Haut-Rhin, France"
+  },
+  {
+   "heading": "Istanbul (Turkey)",
+   "qid": "Q406",
+   "label": "Istanbul",
+   "description": "largest city in Turkey"
+  },
+  {
+   "heading": "Kerkyra (Greece)",
+   "qid": "Q3693378",
+   "label": "Corcyra",
+   "description": "ancient city in Greece"
+  },
+  {
+   "heading": "Kleve (Germany)",
+   "qid": "Q6842",
+   "label": "Kleve",
+   "description": "town in Kleve District, in North Rhine-Westphalia, Germany"
+  },
+  {
+   "heading": "Kolín (Czech Republic)",
+   "qid": "Q470369",
+   "label": "Kolín",
+   "description": "town in the Czech Republic"
+  },
+  {
+   "heading": "Krakow (Poland)",
+   "qid": "Q31487",
+   "label": "Kraków",
+   "description": "capital city of Lesser Poland Voivodeship in southern Poland"
+  },
+  {
+   "heading": "Kāshān (Iran)",
+   "qid": "Q240475",
+   "label": "Kashan",
+   "description": "city in Isfahan Province, Iran"
+  },
+  {
+   "heading": "L'Isle-sur-la-Sorgue (France)",
+   "qid": "Q504204",
+   "label": "L'Isle-sur-la-Sorgue",
+   "description": "commune in Vaucluse, France"
+  },
+  {
+   "heading": "La Rochelle (France)",
+   "qid": "Q901852",
+   "label": "La Rochelle",
+   "description": "commune in Haute-Saône, France"
+  },
+  {
+   "heading": "Leeuwarden (Netherlands)",
+   "qid": "Q25390",
+   "label": "Leeuwarden",
+   "description": "capital city of Friesland, the Netherlands"
+  },
+  {
+   "heading": "Leszno (Poland)",
+   "qid": "Q52892",
+   "label": "Leszno",
+   "description": "city with powiat rights of Poland"
+  },
+  {
+   "heading": "Lipník nad Bečvou (Czech Republic)",
+   "qid": "Q1021080",
+   "label": "Lipník nad Bečvou",
+   "description": "town in the Czech Republic"
+  },
+  {
+   "heading": "Livorno (Italy)",
+   "qid": "Q6761",
+   "label": "Livorno",
+   "description": "city in Tuscany, Central Italy"
+  },
+  {
+   "heading": "London (England)",
+   "qid": "Q84",
+   "label": "London",
+   "description": "capital and largest city of England and the United Kingdom"
+  },
+  {
+   "heading": "Mainz (Germany)",
+   "qid": "Q1720",
+   "label": "Mainz",
+   "description": "capital of the federal state Rhineland-Palatinate, Germany"
+  },
+  {
+   "heading": "Marckolsheim (France)",
+   "qid": "Q21480",
+   "label": "Marckolsheim",
+   "description": "commune in Bas-Rhin, France"
+  },
+  {
+   "heading": "Mayen (Germany)",
+   "qid": "Q516611",
+   "label": "Mayen",
+   "description": "municipality of Germany"
+  },
+  {
+   "heading": "Meknès (Morocco)",
+   "qid": "Q178663",
+   "label": "Meknes",
+   "description": "city in Morocco"
+  },
+  {
+   "heading": "Metz (France)",
+   "qid": "Q22690",
+   "label": "Metz",
+   "description": "city in Grand Est, France"
+  },
+  {
+   "heading": "Mikulov (Jihomoravský kraj, Czech Republic)",
+   "qid": "Q682544",
+   "label": "Mikulov",
+   "description": "town in the Czech Republic"
+  },
+  {
+   "heading": "Millau (France)",
+   "qid": "Q203278",
+   "label": "Millau",
+   "description": "commune in Aveyron, France"
+  },
+  {
+   "heading": "Mykulynt︠s︡i (Ukraine)",
+   "qid": "Q1956628",
+   "label": "Mykulyntsi",
+   "description": "urban-type settlement in Ternopil Oblast, Ukraine"
+  },
+  {
+   "heading": "Nieuwendam (Netherlands)",
+   "qid": "Q2234321",
+   "label": "Nieuwendam",
+   "description": "neighbourhood of Amsterdam in North Holland, Netherlands"
+  },
+  {
+   "heading": "Náchod (Královéhradecký kraj, Czech Republic)",
+   "qid": "Q591823",
+   "label": "Náchod",
+   "description": "town in the Czech Republic"
+  },
+  {
+   "heading": "Padua (Italy)",
+   "qid": "Q617",
+   "label": "Padua",
+   "description": "commune and capital city of the Province of Padua, Veneto, Italy"
+  },
+  {
+   "heading": "Palatinate (Germany)",
+   "qid": "Q326359",
+   "label": "Palatinate",
+   "description": "historical region in the south-west of Germany"
+  },
+  {
+   "heading": "Panevezys (Lithuania)",
+   "qid": "Q1719466",
+   "label": "Panevėžys",
+   "description": "city in Lithuania"
+  },
+  {
+   "heading": "Pezinok (Slovakia)",
+   "qid": "Q659424",
+   "label": "Pezinok",
+   "description": "town in Slovakia"
+  },
+  {
+   "heading": "Pidhaitsi (Ukraine)",
+   "qid": "Q149170",
+   "label": "Pidhaitsi",
+   "description": "city of Ukraine"
+  },
+  {
+   "heading": "Pińczów (Województwo Świętokrzyskie, Poland)",
+   "qid": "Q275592",
+   "label": "Pińczów",
+   "description": "town in Poland"
+  },
+  {
+   "heading": "Pisa (Italy)",
+   "qid": "Q13375",
+   "label": "Pisa",
+   "description": "city in Tuscany, Central Italy"
+  },
+  {
+   "heading": "Poznań (Poland)",
+   "qid": "Q268",
+   "label": "Poznań",
+   "description": "capital of the Greater Poland Voivodeship in west-central Poland"
+  },
+  {
+   "heading": "Prague (Czech Republic)",
+   "qid": "Q1085",
+   "label": "Prague",
+   "description": "capital city of the Czech Republic"
+  },
+  {
+   "heading": "Przemyśl (Poland)",
+   "qid": "Q208473",
+   "label": "Przemyśl",
+   "description": "city in southeastern Poland"
+  },
+  {
+   "heading": "Radomsko (Poland)",
+   "qid": "Q158796",
+   "label": "Radomsko",
+   "description": "city and urban gmina of Poland"
+  },
+  {
+   "heading": "Rheinbach (Germany)",
+   "qid": "Q12547",
+   "label": "Rheinbach",
+   "description": "town in Rhein-Sieg-Kreis, North Rhine-Westphalia, Germany"
+  },
+  {
+   "heading": "Rhodes (Greece)",
+   "qid": "Q43048",
+   "label": "Rhodes",
+   "description": "island in Aegean sea, Greece"
+  },
+  {
+   "heading": "Rivalta (Italy)",
+   "qid": "Q18443106",
+   "label": "Rivalta",
+   "description": "human settlement in Lesignano de' Bagni, Province of Parma, Emilia-Romagna, Italy"
+  },
+  {
+   "heading": "Rivarolo Mantovano (Italy)",
+   "qid": "Q52802263",
+   "label": "Rivarolo Mantovano",
+   "description": "primary school in Rivarolo Mantovano, Mantua, Lombardy, Italy"
+  },
+  {
+   "heading": "Rome (Italy)",
+   "qid": "Q220",
+   "label": "Rome",
+   "description": "capital and largest city of Italy"
+  },
+  {
+   "heading": "Rotterdam (Netherlands)",
+   "qid": "Q34370",
+   "label": "Rotterdam",
+   "description": "city in South Holland, the Netherlands"
+  },
+  {
+   "heading": "Safed (Israel)",
+   "qid": "Q188336",
+   "label": "Safed",
+   "description": "city in northern Israel"
+  },
+  {
+   "heading": "San'a (Yemen)",
+   "qid": "Q2471",
+   "label": "Sanaa",
+   "description": "capital city of Yemen"
+  },
+  {
+   "heading": "Sant'Angelo in Vado (Italy)",
+   "qid": "Q493800",
+   "label": "Sant'Angelo in Vado",
+   "description": "comune of Italy"
+  },
+  {
+   "heading": "Shkloŭ (Belarus)",
+   "qid": "Q730175",
+   "label": "Shklov",
+   "description": "city in Belarus"
+  },
+  {
+   "heading": "Siena (Italy)",
+   "qid": "Q2751",
+   "label": "Siena",
+   "description": "city in Tuscany, Italy and capital of the province of Siena"
+  },
+  {
+   "heading": "Sofia (Bulgaria)",
+   "qid": "Q472",
+   "label": "Sofia",
+   "description": "capital city of Bulgaria"
+  },
+  {
+   "heading": "Staryĭ Krym (Crimea, Ukraine)",
+   "qid": "Q576937",
+   "label": "Staryi Krym",
+   "description": "city in Crimea, Ukraine"
+  },
+  {
+   "heading": "Sudum (Yemen)",
+   "qid": "Q16900816",
+   "label": "Sudum",
+   "description": "human settlement in Yemen"
+  },
+  {
+   "heading": "Sulzbach-Rosenberg (Germany)",
+   "qid": "Q503633",
+   "label": "Sulzbach-Rosenberg",
+   "description": "town in Amberg Sulzbach District, Upper Palatinate, Bavaria, Germany"
+  },
+  {
+   "heading": "Szydłów (Województwo Świętokrzyskie, Poland)",
+   "qid": "Q787968",
+   "label": "Szydłów",
+   "description": "town of Poland"
+  },
+  {
+   "heading": "Taroudant (Morocco)",
+   "qid": "Q762727",
+   "label": "Taroudant",
+   "description": "City in Souss-Massa, Morocco"
+  },
+  {
+   "heading": "Ticineto (Italy)",
+   "qid": "Q17685",
+   "label": "Ticineto",
+   "description": "municipality in Italy"
+  },
+  {
+   "heading": "Toledo (Spain)",
+   "qid": "Q5836",
+   "label": "Toledo",
+   "description": "municipality in central Spain"
+  },
+  {
+   "heading": "Trakai (Lithuania)",
+   "qid": "Q191015",
+   "label": "Trakai",
+   "description": "city in Lithuania"
+  },
+  {
+   "heading": "Tripoli (Libya)",
+   "qid": "Q3579",
+   "label": "Tripoli",
+   "description": "capital city of Libya"
+  },
+  {
+   "heading": "Turin (Italy)",
+   "qid": "Q495",
+   "label": "Turin",
+   "description": "city and commune in Italy"
+  },
+  {
+   "heading": "Tysmenyt︠s︡i︠a︡ (Ukraine)",
+   "qid": "Q156588",
+   "label": "Tysmenytsia",
+   "description": "city of Ukraine"
+  },
+  {
+   "heading": "Valmacca (Italy)",
+   "qid": "Q17690",
+   "label": "Valmacca",
+   "description": "municipality in Italy"
+  },
+  {
+   "heading": "Venice (Italy)",
+   "qid": "Q641",
+   "label": "Venice",
+   "description": "capital city of Veneto, Italy"
+  },
+  {
+   "heading": "Verona (Italy)",
+   "qid": "Q2028",
+   "label": "Verona",
+   "description": "city in Veneto, northern Italy"
+  },
+  {
+   "heading": "Vienna (Austria)",
+   "qid": "Q1741",
+   "label": "Vienna",
+   "description": "capital of and state in Austria"
+  },
+  {
+   "heading": "Villanova Monferrato (Italy)",
+   "qid": "Q17698",
+   "label": "Villanova Monferrato",
+   "description": "municipality in Italy"
+  },
+  {
+   "heading": "Worms (Germany)",
+   "qid": "Q3852",
+   "label": "Worms",
+   "description": "town in Rhineland-Palatinate, Germany"
+  },
+  {
+   "heading": "Zakhu (Iraq)",
+   "qid": "Q167800",
+   "label": "Zakho",
+   "description": "city and centre of the Zakho District in Iraqi Kurdistan"
+  },
+  {
+   "heading": "Zurich (Switzerland)",
+   "qid": "Q72",
+   "label": "Zurich",
+   "description": "most populous city in Switzerland and capital of the canton of Zurich"
+  },
+  {
+   "heading": "Česká Lípa (Czech Republic)",
+   "qid": "Q740863",
+   "label": "Česká Lípa",
+   "description": "town in the Czech Republic"
+  },
+  {
+   "heading": "České Budějovice (Czech Republic)",
+   "qid": "Q16506",
+   "label": "České Budějovice",
+   "description": "city in the Czech Republic"
+  },
+  {
+   "heading": "Łosice (Poland)",
+   "qid": "Q1913327",
+   "label": "Łosice",
+   "description": "city of Poland"
+  },
+  {
+   "heading": "Łódź (Poland)",
+   "qid": "Q580",
+   "label": "Łódź",
+   "description": "city in Łódź Voivodeship in central Poland"
+  },
+  {
+   "heading": "Žemaičių Naumiestis (Lithuania)",
+   "qid": "Q393828",
+   "label": "Žemaičių Naumiestis",
+   "description": "town in Klaipėda county, Lithuania"
+  }
+ ]
+}
