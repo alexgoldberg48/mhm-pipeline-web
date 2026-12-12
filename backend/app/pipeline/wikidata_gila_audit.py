@@ -203,6 +203,13 @@ def build_gila_audit_report(
         if expected_holding_label:
             public_label = public_item.get("labels", {}).get("en", {}).get("value") or ""
             holding_verified = normalize("NFC", public_label) == expected_holding_label
+        if full_source_coverage and not holding_verified and public_item and full_people_source:
+            from app.pipeline.wikidata_gila_holding_sets import unknown_holder_proof, volume_set_proof
+
+            # Rule W-427: a set of volumes, or an unknown current holder.
+            holding_verified = volume_set_proof(cn, full_people_source, public_item) or unknown_holder_proof(
+                cn, full_people_source, public_item, live_entities or {},
+            )
         holding_evidence = {}
         if full_source_coverage and not holding_verified:
             from app.pipeline.wikidata_gila_holdings_contents import reviewed_case, reviewed_corrections

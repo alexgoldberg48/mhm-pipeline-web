@@ -9,6 +9,7 @@ from app.pipeline.wikidata_gila_audit import current_holding_label
 from app.pipeline.wikidata_gila_execution import repair_claims, semantic_entity
 from app.pipeline.wikidata_gila_final_states import load_final_decisions
 from app.pipeline.wikidata_gila_former_holdings import plan_former_holdings
+from app.pipeline.wikidata_gila_holding_sets import plan_volume_sets
 from app.pipeline.wikidata_gila_named_roles import plan_named_unknown_roles
 from app.pipeline.wikidata_gila_places import plan_places
 from app.pipeline.wikidata_gila_people_batch import PlannedEdit, _load_items, plan_people_batch, repair_claim_builder
@@ -355,7 +356,11 @@ async def plan_full_corpus(cases, records, *, check, progress, counts, inventory
     places = await plan_places(
         cases, records, check=check, build_claim=repair_claim_builder(), inventory=inventory,
     )
-    return [*plans, *named, *holdings, *places]
+    # Rule W-427: the other shelfmarks of a set of volumes at one holder.
+    volume_sets = await plan_volume_sets(
+        cases, records, check=check, build_claim=repair_claim_builder(),
+    )
+    return [*plans, *named, *holdings, *places, *volume_sets]
 
 
 def preserves_claim_evidence(plan):
