@@ -300,3 +300,10 @@ The user also approved the five MARC 500 note types of rule W-422.
 ## Audit `f8acf159` (12 December, 02:01 UTC, release v956, rule W-422)
 
 Cases: 12,886 verified, 2,892 closed, 171 outside the write scope, 2,097 manual review. Request 5 has 917 verified cases again, after the removal of the duplicate on Q141175885. Passages: 10,355 verified, 5,231 closed (+2,504 approved MARC 500 note types), 5,737 without proof.
+
+## Former holdings and extra roles finished (12 December)
+
+- **Former holdings (W-419):** one item, then batches of 50 and 24 (11 of 35 held by the guards): 75 edits on 75 manuscripts, each receipt verified. Each new claim of the last batch was compared with the revision before the edit. Receipts: [former_holding_receipts_2026-12-12.json](gila-live-wikidata-2026-12-06/former_holding_receipts_2026-12-12.json).
+- **Extra roles (W-420):** preview `6cc4cdc5` planned 95 claims on 66 manuscripts (50 with a role item, 36 signatories, 9 annotators). One item (Q141175739, compiler), then batches of 50 and 15: 66 edits, each receipt verified, no edit outside the batches. Receipts: [extra_role_receipts_2026-12-12.json](gila-live-wikidata-2026-12-06/extra_role_receipts_2026-12-12.json).
+
+Audit `240a1a81` (05:01 UTC): 12,886 verified, 2,993 closed, 171 outside the write scope, 1,996 manual review. Passages: 10,403 verified, 5,330 closed, 5,590 without proof. Request 5: 383 for review (170 `ממנו` markers, 114 authors, 18 approvers, 25 attributed authors, scribes and others).
