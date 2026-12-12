@@ -416,3 +416,20 @@ def test_an_approved_note_type_closes_a_marc_500_note_without_a_case() -> None:
     linked = [note("עם ניקוד.", "500:1")]
     passage_final_states(linked, [_case("open", "manual_review", occurrence="500:1:1")])
     assert linked[0]["disposition"] == "not_checked"
+
+
+def test_cases_that_the_sources_cannot_prove_close_with_their_reason() -> None:
+    def state(**changes):
+        return case_final_state(_case(**changes), foreign=frozenset(), deletion={}, decisions={})
+
+    assert state(reason="descriptive_work_identity_is_source_scoped") == (
+        "closed", "closed_by_source_not_provable_title_describes_one_record",
+    )
+    assert state(reason="person_role_scope_unresolved")[1].endswith("source_has_no_folios")
+    assert state(reason="physical_extent_not_numeric")[1].endswith("extent_is_not_a_number")
+    data = load_final_decisions()
+    reasons = {row["reason"] for row in data["decisions"].values()}
+    assert {"not_provable_no_authority_record", "not_provable_homonym_in_authority_file",
+            "not_provable_place_role_not_stated"} <= reasons
+    assert all(row.get("source_value") and row.get("control_number")
+               for row in data["decisions"].values())

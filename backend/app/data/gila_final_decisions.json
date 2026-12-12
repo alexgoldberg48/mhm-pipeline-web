@@ -1976,6 +1976,4296 @@
    "control_number": "990000885680205171",
    "source_value": "Personal correspondence",
    "qid": "Q141747170"
+  },
+  {
+   "case_id": "source:990000409060205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000409060205171",
+   "source_value": "שועיב, שמואל בן יואל אבן",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000413580205171:person:700:4:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000413580205171",
+   "source_value": "אלדאהרי, זכריה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000413680205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000413680205171",
+   "source_value": "כשאן, יהודה בן אלעזר",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000417500205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000417500205171",
+   "source_value": "לוריא, יצחק",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 14
+   }
+  },
+  {
+   "case_id": "source:990000417500205171:person:700:3:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000417500205171",
+   "source_value": "מנחם עזריה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 9
+   }
+  },
+  {
+   "case_id": "source:990000463570205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000463570205171",
+   "source_value": "אליעזר בן נתנאל",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000464670205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000464670205171",
+   "source_value": "דון דון, יצחק",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000554010205171:person:700:4:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000554010205171",
+   "source_value": "ג'יקטיליה, יוסף בן אברהם",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 8
+   }
+  },
+  {
+   "case_id": "source:990000561860205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000561860205171",
+   "source_value": "נתן",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 14
+   }
+  },
+  {
+   "case_id": "source:990000576790205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000576790205171",
+   "source_value": "צרפתי, יוסף בן אהרן",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000580410205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000580410205171",
+   "source_value": "ויטל, חיים בן יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 21
+   }
+  },
+  {
+   "case_id": "source:990000582840205171:person:700:4:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000582840205171",
+   "source_value": "לוין, צבי הירש בן אריה ליב",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 3
+   }
+  },
+  {
+   "case_id": "source:990000591080205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000591080205171",
+   "source_value": "מנחם עזריה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 9
+   }
+  },
+  {
+   "case_id": "source:990000592310205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000592310205171",
+   "source_value": "ויטל, חיים בן יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 21
+   }
+  },
+  {
+   "case_id": "source:990000592310205171:person:700:6:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000592310205171",
+   "source_value": "לוריא, יצחק",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 14
+   }
+  },
+  {
+   "case_id": "source:990000594240205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000594240205171",
+   "source_value": "מנחם עזריה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 9
+   }
+  },
+  {
+   "case_id": "source:990000610690205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000610690205171",
+   "source_value": "בהלול, דניאל בן יהודה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000610690205171:person:700:4:db1fc014c4b94f4c",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000610690205171",
+   "source_value": "טולדנו, (הדוס?)",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000610690205171:person:700:6:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000610690205171",
+   "source_value": "סמחון, אברהם",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000633510205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000633510205171",
+   "source_value": "בושל, משה בן שלמה די",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000633940205171:person:700:6:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000633940205171",
+   "source_value": "לוריא, יצחק",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 14
+   }
+  },
+  {
+   "case_id": "source:990000633940205171:person:700:13:559d7e3a8b6d9b4f",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000633940205171",
+   "source_value": "גלנטי, אברהם בן משה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000633940205171:person:700:14:559d7e3a8b6d9b4f",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000633940205171",
+   "source_value": "גויוזו, שמעון",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000633940205171:person:700:15:559d7e3a8b6d9b4f",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000633940205171",
+   "source_value": "אלאג'ים, אוריאל",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000638760205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000638760205171",
+   "source_value": "יהודה בן יחיאל מיכל",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000638760205171:person:700:4:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000638760205171",
+   "source_value": "חלומניץ, יהודה ליב",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000645310205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000645310205171",
+   "source_value": "משה בן נחמן",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 34
+   }
+  },
+  {
+   "case_id": "source:990000649970205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000649970205171",
+   "source_value": "אלקבץ, שלמה בן משה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 3
+   }
+  },
+  {
+   "case_id": "source:990000649970205171:person:700:4:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000649970205171",
+   "source_value": "סעדיה בן יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 19
+   }
+  },
+  {
+   "case_id": "source:990000649970205171:person:700:5:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000649970205171",
+   "source_value": "יהודה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 63
+   }
+  },
+  {
+   "case_id": "source:990000649970205171:person:700:6:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000649970205171",
+   "source_value": "אבן עזרא, אברהם בן מאיר",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 28
+   }
+  },
+  {
+   "case_id": "source:990000649970205171:person:700:7:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000649970205171",
+   "source_value": "משה בן יפת",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000649970205171:person:700:9:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000649970205171",
+   "source_value": "אבן גבירול, שלמה בן יהודה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 20
+   }
+  },
+  {
+   "case_id": "source:990000649970205171:person:700:10:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000649970205171",
+   "source_value": "אלראבעה, שלמה בן שלם",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000651580205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000651580205171",
+   "source_value": "בסה, משה בן שמואל אבן",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000654100205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000654100205171",
+   "source_value": "ויטל, חיים בן יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 21
+   }
+  },
+  {
+   "case_id": "source:990000656400205171:person:700:4:cc1598f7ce17065a",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000656400205171",
+   "source_value": "צמח, יעקב בן חיים",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 3
+   }
+  },
+  {
+   "case_id": "source:990000665220205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000665220205171",
+   "source_value": "איסרלש, משה בן ישראל (רמ\"א)",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 11
+   }
+  },
+  {
+   "case_id": "source:990000665780205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000665780205171",
+   "source_value": "לוריא, יצחק",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 14
+   }
+  },
+  {
+   "case_id": "source:990000669660205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000669660205171",
+   "source_value": "לוריא, יצחק",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 14
+   }
+  },
+  {
+   "case_id": "source:990000671420205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000671420205171",
+   "source_value": "מזרחי, יעקב בן יונה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000677150205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000677150205171",
+   "source_value": "לוריא, יצחק",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 14
+   }
+  },
+  {
+   "case_id": "source:990000683720205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000683720205171",
+   "source_value": "אזוביב, אהרן",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000683720205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000683720205171",
+   "source_value": "קסטיאל, אברהם",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000683720205171:person:700:3:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000683720205171",
+   "source_value": "טויל, רפאל",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000694400205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000694400205171",
+   "source_value": "יהודה בן שלמה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 4
+   }
+  },
+  {
+   "case_id": "source:990000698660205171:person:700:3:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000698660205171",
+   "source_value": "לוריא, יצחק",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 14
+   }
+  },
+  {
+   "case_id": "source:990000750090205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000750090205171",
+   "source_value": "אזולאי, אברהם בן מרדכי",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 4
+   }
+  },
+  {
+   "case_id": "source:990000759620205171:person:700:1:51c55fa57392df2f",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000759620205171",
+   "source_value": "יוסף הכהן",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000763560205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000763560205171",
+   "source_value": "ג'מיל, משה בן יוסף אבן",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000763560205171:person:700:3:559d7e3a8b6d9b4f",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000763560205171",
+   "source_value": "זכות, משה בן מרדכי",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 8
+   }
+  },
+  {
+   "case_id": "source:990000774810205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000774810205171",
+   "source_value": "צרפתי, יוסף בן אהרן",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000788440205171:person:100:1:cc1598f7ce17065a",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000788440205171",
+   "source_value": "אלפוזרי",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000788440205171:person:700:3:cc1598f7ce17065a",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000788440205171",
+   "source_value": "סעדיה בן יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 19
+   }
+  },
+  {
+   "case_id": "source:990000789300205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000789300205171",
+   "source_value": "כהן, יעקב בן אהרן",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000790230205171:person:700:4:cc1598f7ce17065a",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000790230205171",
+   "source_value": "רז, אמתי בן ידעיה אבן",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000792030205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000792030205171",
+   "source_value": "ייטלש, יששכר בר",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000801730205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000801730205171",
+   "source_value": "משה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 84
+   }
+  },
+  {
+   "case_id": "source:990000802880205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000802880205171",
+   "source_value": "בגי, יוסף בן משה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000810710205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000810710205171",
+   "source_value": "אבן גבירול, שלמה בן יהודה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 20
+   }
+  },
+  {
+   "case_id": "source:990000810710205171:person:700:3:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000810710205171",
+   "source_value": "אברהם בן יצחק",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 13
+   }
+  },
+  {
+   "case_id": "source:990000810710205171:person:700:5:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000810710205171",
+   "source_value": "לוי בן גרשם",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 12
+   }
+  },
+  {
+   "case_id": "source:990000810710205171:person:700:7:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000810710205171",
+   "source_value": "קמחי, יצחק בן מרדכי",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000810710205171:person:700:8:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000810710205171",
+   "source_value": "שנירי, יצחק בן יהודה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000819050205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000819050205171",
+   "source_value": "אלטרס, דוד בן שמואל",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000827290205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000827290205171",
+   "source_value": "ריאיטי, חזקיה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000827290205171:person:700:3:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000827290205171",
+   "source_value": "אלאשקר, משה בן יצחק",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 3
+   }
+  },
+  {
+   "case_id": "source:990000827290205171:person:700:5:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000827290205171",
+   "source_value": "מונדיני, ידידיה בן אברהם",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000827290205171:person:700:8:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000827290205171",
+   "source_value": "קולוניה, לאון סיני",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000831830205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000831830205171",
+   "source_value": "גליקו, ברוך",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000831830205171:person:700:3:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000831830205171",
+   "source_value": "ווגירה, יוסף בן רפאל",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000831830205171:person:700:6:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000831830205171",
+   "source_value": "פורלי, אליהו בן יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000831830205171:person:700:7:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000831830205171",
+   "source_value": "פינצי, חנניה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000842390205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000842390205171",
+   "source_value": "יהודה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 63
+   }
+  },
+  {
+   "case_id": "source:990000842390205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000842390205171",
+   "source_value": "חיא בן משה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000844540205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000844540205171",
+   "source_value": "אבן עזרא, אברהם בן מאיר",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 28
+   }
+  },
+  {
+   "case_id": "source:990000844540205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000844540205171",
+   "source_value": "לוריא, יצחק",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 14
+   }
+  },
+  {
+   "case_id": "source:990000844540205171:person:700:3:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000844540205171",
+   "source_value": "סעדיה בן יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 19
+   }
+  },
+  {
+   "case_id": "source:990000844540205171:person:700:4:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000844540205171",
+   "source_value": "יהודה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 63
+   }
+  },
+  {
+   "case_id": "source:990000844540205171:person:700:5:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000844540205171",
+   "source_value": "אבן עזרא, משה בן יעקב",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 6
+   }
+  },
+  {
+   "case_id": "source:990000844540205171:person:700:7:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000844540205171",
+   "source_value": "לוי, משה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 30
+   }
+  },
+  {
+   "case_id": "source:990000844540205171:person:700:8:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000844540205171",
+   "source_value": "סעדיה בן עואץ",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000844540205171:person:700:9:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000844540205171",
+   "source_value": "סעיד בן מרדכי",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000844540205171:person:700:10:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000844540205171",
+   "source_value": "אלוף, אהרן",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000844540205171:person:700:11:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000844540205171",
+   "source_value": "סעדיה בן מסעוד",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000844540205171:person:700:12:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000844540205171",
+   "source_value": "שלמה בן משה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 3
+   }
+  },
+  {
+   "case_id": "source:990000844540205171:person:700:13:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000844540205171",
+   "source_value": "אביגד בן חלפון",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000844540205171:person:700:14:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000844540205171",
+   "source_value": "כהן, שמריה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000844540205171:person:700:16:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000844540205171",
+   "source_value": "סעיד בן מעודד",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000856010205171:person:700:5:51c55fa57392df2f",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000856010205171",
+   "source_value": "קזני, מלכיאל",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000856010205171:person:700:7:51c55fa57392df2f",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000856010205171",
+   "source_value": "קזני, מלכיאל בן משה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000856010205171:person:700:13:51c55fa57392df2f",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000856010205171",
+   "source_value": "בלבו, שלמה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000864590205171:person:700:5:51c55fa57392df2f",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000864590205171",
+   "source_value": "שמחה בן יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000885660205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000885660205171",
+   "source_value": "קופסרליש, אברהם בן יוסף משה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000892070205171:person:700:1:cc1598f7ce17065a",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000892070205171",
+   "source_value": "אדרת, שלמה בן אברהם אבן (רשב\"א)",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 6
+   }
+  },
+  {
+   "case_id": "source:990000896030205171:person:100:1:b3cbb37938703e75",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000896030205171",
+   "source_value": "אשכנזי, אליעזר בן אליהו",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 5
+   }
+  },
+  {
+   "case_id": "source:990000913260205171:person:700:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000913260205171",
+   "source_value": "יהודה ליב בן יעקב נתן",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000920390205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000920390205171",
+   "source_value": "עוזרש, מאיר בן יהודה ליב אנשל",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000932940205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000932940205171",
+   "source_value": "אלכסנדר בן יצחק",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000943210205171:person:700:3:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000943210205171",
+   "source_value": "מנחם עזריה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 9
+   }
+  },
+  {
+   "case_id": "source:990000943910205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000943910205171",
+   "source_value": "יצחק בירטראמוס",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000946070205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000946070205171",
+   "source_value": "בלין, יעקב בן אליעזר",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000950220205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000950220205171",
+   "source_value": "מרקו רפאל מונציה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000950810205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000950810205171",
+   "source_value": "מתתיה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 3
+   }
+  },
+  {
+   "case_id": "source:990000950820205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000950820205171",
+   "source_value": "בישא, חנן",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000951910205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000951910205171",
+   "source_value": "לוריא, יצחק",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 14
+   }
+  },
+  {
+   "case_id": "source:990000952970205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000952970205171",
+   "source_value": "לוריא, יצחק בן משה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000953610205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000953610205171",
+   "source_value": "סרוק, יצחק בן חיים",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990000953620205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000953620205171",
+   "source_value": "סרוק, יצחק בן חיים",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001005060205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001005060205171",
+   "source_value": "ישראל בן יהונתן",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001015950205171:person:100:1:b3cbb37938703e75",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001015950205171",
+   "source_value": "נחמיאש, שאלתיאל בן שלמה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001022850205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001022850205171",
+   "source_value": "יעקב בן אשר",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 12
+   }
+  },
+  {
+   "case_id": "source:990001027310205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001027310205171",
+   "source_value": "מריני, אברהם בן יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001028160205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001028160205171",
+   "source_value": "אלישע בן שמואל",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 3
+   }
+  },
+  {
+   "case_id": "source:990001028930205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001028930205171",
+   "source_value": "יואל",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 7
+   }
+  },
+  {
+   "case_id": "source:990001030090205171:person:700:5:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001030090205171",
+   "source_value": "אברהם",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 70
+   }
+  },
+  {
+   "case_id": "source:990001042210205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001042210205171",
+   "source_value": "ששון, אברהם",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 3
+   }
+  },
+  {
+   "case_id": "source:990001042210205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001042210205171",
+   "source_value": "קורדוברו, משה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 10
+   }
+  },
+  {
+   "case_id": "source:990001044950205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001044950205171",
+   "source_value": "טריביש, הירש",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001053220205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001053220205171",
+   "source_value": "גונצהויזן, יצחק",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001062450205171:person:700:4:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001062450205171",
+   "source_value": "שבזי, שלום בן יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 7
+   }
+  },
+  {
+   "case_id": "source:990001065680205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001065680205171",
+   "source_value": "סעדיה בן יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 19
+   }
+  },
+  {
+   "case_id": "source:990001077400205171:person:700:2:cc1598f7ce17065a",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001077400205171",
+   "source_value": "משה בן נחמן",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 34
+   }
+  },
+  {
+   "case_id": "source:990001084720205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001084720205171",
+   "source_value": "זרקא, יהודה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001088900205171:person:700:3:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001088900205171",
+   "source_value": "דוד בן יהודה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 6
+   }
+  },
+  {
+   "case_id": "source:990001089360205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001089360205171",
+   "source_value": "זכות, משה בן מרדכי",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 8
+   }
+  },
+  {
+   "case_id": "source:990001094480205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001094480205171",
+   "source_value": "ישעיה בן אליקים מאנקונה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001096270205171:person:100:1:b3cbb37938703e75",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001096270205171",
+   "source_value": "חביב, חיים בן משה בן שם טוב",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001100790205171:person:700:1:8f4eab30994c2208",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001100790205171",
+   "source_value": "יצחק בן מנחם",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001118020205171:person:700:1:6d43b73121f076f0",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001118020205171",
+   "source_value": "הלפרין, יעקב",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 3
+   }
+  },
+  {
+   "case_id": "source:990001123280205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001123280205171",
+   "source_value": "רימיני, פינחס",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001123390205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001123390205171",
+   "source_value": "אברהם",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 70
+   }
+  },
+  {
+   "case_id": "source:990001127540205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001127540205171",
+   "source_value": "יצחק בן משה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 6
+   }
+  },
+  {
+   "case_id": "source:990001135120205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001135120205171",
+   "source_value": "ברוך, חנוך בן יהושע בעז",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001139820205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001139820205171",
+   "source_value": "נחום בן אליהו",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001141100205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001141100205171",
+   "source_value": "אשתרוק, מרדכי בן יעקב",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001192130205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001192130205171",
+   "source_value": "סעדיה בן יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 19
+   }
+  },
+  {
+   "case_id": "source:990001210620205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001210620205171",
+   "source_value": "אשכנזי, בצלאל בן אברהם",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 3
+   }
+  },
+  {
+   "case_id": "source:990001216170205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001216170205171",
+   "source_value": "נג'רה, ישראל בן משה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 8
+   }
+  },
+  {
+   "case_id": "source:990001216740205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001216740205171",
+   "source_value": "משה בן שמעיה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001218770205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001218770205171",
+   "source_value": "מונדולפו, מתתיהו בן יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001236420205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001236420205171",
+   "source_value": "אבן עזרא, משה בן יעקב",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 6
+   }
+  },
+  {
+   "case_id": "source:990001236420205171:person:700:3:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001236420205171",
+   "source_value": "יהודה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 63
+   }
+  },
+  {
+   "case_id": "source:990001236420205171:person:700:5:b3cbb37938703e75",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001236420205171",
+   "source_value": "אבן עזרא, אברהם בן מאיר",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 28
+   }
+  },
+  {
+   "case_id": "source:990001240470205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001240470205171",
+   "source_value": "משה בן מימון",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 172
+   }
+  },
+  {
+   "case_id": "source:990001244050205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001244050205171",
+   "source_value": "שלמה חיים בן משה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001244050205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001244050205171",
+   "source_value": "אליהו מזל טוב",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001248200205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001248200205171",
+   "source_value": "פרובנצלו, מנוח חי בן ישראל",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001252810205171:person:700:3:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001252810205171",
+   "source_value": "פורטה, יהודה דה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001257200205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001257200205171",
+   "source_value": "טריביש, ישראל חזקיה בן מיכאל",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001267610205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001267610205171",
+   "source_value": "ויטל, חיים בן יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 21
+   }
+  },
+  {
+   "case_id": "source:990001267610205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001267610205171",
+   "source_value": "וידש, אליהו בן משה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 4
+   }
+  },
+  {
+   "case_id": "source:990001286970205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001286970205171",
+   "source_value": "דמרמרי, סעדיה בן שלמה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001294770205171:person:100:1:b3cbb37938703e75",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001294770205171",
+   "source_value": "ישעיה בן עזיה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001319630205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001319630205171",
+   "source_value": "רומן, יעקב בן יצחק אבן בקודה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001326670205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001326670205171",
+   "source_value": "אלטרינו, יצחק בן אברהם בן מתתיה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001326670205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001326670205171",
+   "source_value": "מנחם עזריה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 9
+   }
+  },
+  {
+   "case_id": "source:990001326670205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001326670205171",
+   "source_value": "סגרי, יעקב",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001327810205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001327810205171",
+   "source_value": "קמחי, דוד בן יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 7
+   }
+  },
+  {
+   "case_id": "source:990001345390205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001345390205171",
+   "source_value": "ישועה בן יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 3
+   }
+  },
+  {
+   "case_id": "source:990001345390205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001345390205171",
+   "source_value": "אלחדב, יצחק",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001356690205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001356690205171",
+   "source_value": "אבן גבירול, שלמה בן יהודה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 20
+   }
+  },
+  {
+   "case_id": "source:990001359170205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001359170205171",
+   "source_value": "קרטורי, ברוך מרדכי",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001371830205171:person:700:3:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001371830205171",
+   "source_value": "ולבריגוה, שלמה ברוך",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001379460205171:person:700:5:cc1598f7ce17065a",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001379460205171",
+   "source_value": "מולכו, שלמה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 4
+   }
+  },
+  {
+   "case_id": "source:990001398050205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001398050205171",
+   "source_value": "אברהם בן חיא",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 4
+   }
+  },
+  {
+   "case_id": "source:990001400870205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001400870205171",
+   "source_value": "Isaac ben Kalonimus ben Judah Nathan ben Solomon",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 3
+   }
+  },
+  {
+   "case_id": "source:990001466250205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001466250205171",
+   "source_value": "קמחי, יצחק בן מרדכי",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001468680205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001468680205171",
+   "source_value": "זוראפה, סעדיה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001490230205171:person:700:1:16ccea1648106f30",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001490230205171",
+   "source_value": "אברהם בן מתתיה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001492200205171:person:700:5:dbfcadd056306f55",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001492200205171",
+   "source_value": "Chumaceiro Az., A. M.",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001510630205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001510630205171",
+   "source_value": "מודנה, אהרן ברכיה בן משה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 4
+   }
+  },
+  {
+   "case_id": "source:990001515400205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001515400205171",
+   "source_value": "בג, ישראל",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001626410205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001626410205171",
+   "source_value": "בנימין וולף בן יצחק ליטמריץ",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001659100205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001659100205171",
+   "source_value": "מרדכי בו אברהם זיסלש",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001675160205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001675160205171",
+   "source_value": "שלום",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 6
+   }
+  },
+  {
+   "case_id": "source:990001675160205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001675160205171",
+   "source_value": "כהן, יעקב",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 36
+   }
+  },
+  {
+   "case_id": "source:990001677300205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001677300205171",
+   "source_value": "יהודה בן בנדיט סגל",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001679300205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001679300205171",
+   "source_value": "לוריא, יצחק",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 14
+   }
+  },
+  {
+   "case_id": "source:990001679300205171:person:700:3:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001679300205171",
+   "source_value": "ויטל, חיים בן יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 21
+   }
+  },
+  {
+   "case_id": "source:990001689560205171:person:700:1:6733cde34c75a01c",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001689560205171",
+   "source_value": "מונטלטו, רפאל",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001689730205171:person:700:7:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001689730205171",
+   "source_value": "צאהרי, זכריה בן סעדיה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 3
+   }
+  },
+  {
+   "case_id": "source:990001704440205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001704440205171",
+   "source_value": "אברהם",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 70
+   }
+  },
+  {
+   "case_id": "source:990001709250205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001709250205171",
+   "source_value": "אזולאי, אברהם בן מרדכי",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 4
+   }
+  },
+  {
+   "case_id": "source:990001714870205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001714870205171",
+   "source_value": "שמשון בן שלמה אליקים גוטשלק",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001721960205171:person:700:2:975b2869d243b2de",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001721960205171",
+   "source_value": "דרגישט, זלמן בן מרדכי",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001730720205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001730720205171",
+   "source_value": "דריפוס, אליהו בן צדוק",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001731860205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001731860205171",
+   "source_value": "ויטל, חיים בן יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 21
+   }
+  },
+  {
+   "case_id": "source:990001748970205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001748970205171",
+   "source_value": "סגרי, נתנאל",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001753310205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001753310205171",
+   "source_value": "ישעיה בן עזיה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001758470205171:person:700:2:cc1598f7ce17065a",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001758470205171",
+   "source_value": "לוריא, שלמה בן יחיאל",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 6
+   }
+  },
+  {
+   "case_id": "source:990001758470205171:person:700:4:cc1598f7ce17065a",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001758470205171",
+   "source_value": "אלעזר בן יהודה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 10
+   }
+  },
+  {
+   "case_id": "source:990001761710205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001761710205171",
+   "source_value": "בואתיוס, אניקיוס מנליוס סורינוס",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 20
+   }
+  },
+  {
+   "case_id": "source:990001761790205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001761790205171",
+   "source_value": "אברהם בן יהודה ליב",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 3
+   }
+  },
+  {
+   "case_id": "source:990001767770205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001767770205171",
+   "source_value": "שמעון חזן",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001771680205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001771680205171",
+   "source_value": "אזולאי, אברהם בן מרדכי",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 4
+   }
+  },
+  {
+   "case_id": "source:990001778280205171:person:700:1:cc1598f7ce17065a",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001778280205171",
+   "source_value": "לוריא, יצחק",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 14
+   }
+  },
+  {
+   "case_id": "source:990001785780205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001785780205171",
+   "source_value": "קורדוברו, משה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 10
+   }
+  },
+  {
+   "case_id": "source:990001785780205171:person:700:3:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001785780205171",
+   "source_value": "מנחם עזריה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 9
+   }
+  },
+  {
+   "case_id": "source:990001792890205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001792890205171",
+   "source_value": "כרמי, אליהו בן משה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001794810205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001794810205171",
+   "source_value": "רומן, חזקיה בן יצחק אבן בקודה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001794810205171:person:700:4:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001794810205171",
+   "source_value": "יעיש, יום טוב אבן",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001800810205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001800810205171",
+   "source_value": "קזיס, מנחם בן אלחנן",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001800810205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001800810205171",
+   "source_value": "בורגי, יצחק ידידיה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001800810205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001800810205171",
+   "source_value": "לוריא, דוד חיים בן שמעון",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001800810205171:person:700:3:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001800810205171",
+   "source_value": "מונציליסי, פלטיה בן חנניה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001820030205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001820030205171",
+   "source_value": "וול, יצחק",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001824840205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001824840205171",
+   "source_value": "בשן, ברוך בנדיט בן ישראל יעקב",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001827870205171:person:700:7:76abe37d05472671",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001827870205171",
+   "source_value": "אלשיך, יהודה בן סעיד",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001827870205171:person:700:8:76abe37d05472671",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001827870205171",
+   "source_value": "עראקי, יחיא בן סאלם",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001831110205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001831110205171",
+   "source_value": "כרמי, אליהו בן משה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001831860205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001831860205171",
+   "source_value": "צבי הירש בן ישעיה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001843990205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001843990205171",
+   "source_value": "ויטלי, אפרים אברהם בן יחיאל רפאל",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001850280205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001850280205171",
+   "source_value": "ויטל, חיים בן יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 21
+   }
+  },
+  {
+   "case_id": "source:990001857260205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001857260205171",
+   "source_value": "חזן, שלמה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 7
+   }
+  },
+  {
+   "case_id": "source:990001857260205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001857260205171",
+   "source_value": "פנו, יעקב בן יואב אליהו",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001858540205171:person:700:1:559d7e3a8b6d9b4f",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001858540205171",
+   "source_value": "בשן, מרדכי בן יעקב",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001858540205171:person:700:3:559d7e3a8b6d9b4f",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001858540205171",
+   "source_value": "סרול, יהודה ליב",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001858540205171:person:700:5:559d7e3a8b6d9b4f",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001858540205171",
+   "source_value": "פורט, משה כהן",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001858540205171:person:700:6:559d7e3a8b6d9b4f",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001858540205171",
+   "source_value": "פורט, ישראל בן יצחק כהן",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001859230205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001859230205171",
+   "source_value": "ג'יקטיליה, יוסף בן אברהם",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 8
+   }
+  },
+  {
+   "case_id": "source:990001861820205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001861820205171",
+   "source_value": "אברהם",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 70
+   }
+  },
+  {
+   "case_id": "source:990001861820205171:person:700:3:cc1598f7ce17065a",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001861820205171",
+   "source_value": "אלעזר בן יהודה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 10
+   }
+  },
+  {
+   "case_id": "source:990001882940205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001882940205171",
+   "source_value": "אלעזר בן יהודה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 10
+   }
+  },
+  {
+   "case_id": "source:990001882940205171:person:700:2:cc1598f7ce17065a",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001882940205171",
+   "source_value": "אלעזר בן יהודה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 10
+   }
+  },
+  {
+   "case_id": "source:990001892910205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001892910205171",
+   "source_value": "פירוז, עבד אללטיף בן סולימאן",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001913460205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001913460205171",
+   "source_value": "ויטל, חיים בן יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 21
+   }
+  },
+  {
+   "case_id": "source:990001913460205171:person:700:3:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001913460205171",
+   "source_value": "קורדוברו, משה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 10
+   }
+  },
+  {
+   "case_id": "source:990001913460205171:person:700:5:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001913460205171",
+   "source_value": "אבן טבול, יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 3
+   }
+  },
+  {
+   "case_id": "source:990001916980205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001916980205171",
+   "source_value": "קמיורי, ברוך מרדכי",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001921390205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001921390205171",
+   "source_value": "יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 49
+   }
+  },
+  {
+   "case_id": "source:990001921540205171:person:700:4:cc1598f7ce17065a",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001921540205171",
+   "source_value": "האי בן שרירא",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 7
+   }
+  },
+  {
+   "case_id": "source:990001922610205171:person:700:1:db1fc014c4b94f4c",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001922610205171",
+   "source_value": "סעדיה בן יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 19
+   }
+  },
+  {
+   "case_id": "source:990001926380205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001926380205171",
+   "source_value": "כץ, ראובן בן השקי",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001929740205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001929740205171",
+   "source_value": "קמחי, דוד בן יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 7
+   }
+  },
+  {
+   "case_id": "source:990001929740205171:person:700:4:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001929740205171",
+   "source_value": "זכריה בן סעדיה בן יעקב",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001946190205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001946190205171",
+   "source_value": "עובדיה בן אברהם",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 10
+   }
+  },
+  {
+   "case_id": "source:990001948980205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001948980205171",
+   "source_value": "עבד אללה בן סוכר",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990001949060205171:person:100:1:7bcff99e8336deb3",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001949060205171",
+   "source_value": "מזרחי, משה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 4
+   }
+  },
+  {
+   "case_id": "source:990001949060205171:person:700:3:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001949060205171",
+   "source_value": "ויטל, חיים בן יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 21
+   }
+  },
+  {
+   "case_id": "source:990001950490205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001950490205171",
+   "source_value": "יחיאל בן דוד בן פורת",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990025903200205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990025903200205171",
+   "source_value": "אבן עזרא, אברהם בן מאיר",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 28
+   }
+  },
+  {
+   "case_id": "source:990025916320205171:person:700:1:6733cde34c75a01c",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990025916320205171",
+   "source_value": "צורף, יעקב בן שלמה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990026035260205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990026035260205171",
+   "source_value": "יצחק בן שלמה בן צדיק אלאחדב",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 3
+   }
+  },
+  {
+   "case_id": "source:990026898070205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990026898070205171",
+   "source_value": "אללדאני, מעוצ'ה בן שלמה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990026929000205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990026929000205171",
+   "source_value": "מנחם עזריה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 9
+   }
+  },
+  {
+   "case_id": "source:990027840460205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990027840460205171",
+   "source_value": "אבן טבול, יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 3
+   }
+  },
+  {
+   "case_id": "source:990032561810205171:person:710:2:db1fc014c4b94f4c",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990032561810205171",
+   "source_value": "Carmi, Yosef",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990033790980205171:person:700:2:a0a7f94f50fde930",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990033790980205171",
+   "source_value": "Italia, Salom",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990034232700205171:person:700:8:559d7e3a8b6d9b4f",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990034232700205171",
+   "source_value": "גלנטי, אברהם בן משה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990034232700205171:person:700:9:559d7e3a8b6d9b4f",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990034232700205171",
+   "source_value": "גויוזו, שמעון",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990034232700205171:person:700:10:559d7e3a8b6d9b4f",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990034232700205171",
+   "source_value": "אלאג'ים, אוריאל",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990034372240205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990034372240205171",
+   "source_value": "Luzzatto?",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990034376070205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990034376070205171",
+   "source_value": "Levi, Benedetto Vita",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990035044030205171:person:700:2:cc1598f7ce17065a",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990035044030205171",
+   "source_value": "פונציבונצי, שלמה בן אליהו",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "source:990035802410205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_homonym_in_authority_file",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990035802410205171",
+   "source_value": "אבן גבירול, שלמה בן יהודה",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 20
+   }
+  },
+  {
+   "case_id": "source:990038692590205171:person:700:1:51c55fa57392df2f",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990038692590205171",
+   "source_value": "סלימאן בן יוסף",
+   "evidence": {
+    "marc_identifier": null,
+    "mazal_person_records": 0
+   }
+  },
+  {
+   "case_id": "fact:490c749681037fbacbc234d492c7bd9eac20f2f98e2e8709a566eadd2854e29a",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000403370205171",
+   "source_value": "Mikulov (Jihomoravský kraj, Czech Republic)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:c03cf959643dadfcec9163c7834493591c1aa382426ed9cc206a82557221ac25",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000413680205171",
+   "source_value": "Hamadān (Iran)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:8a2f03482c537b8e6e9c5b9ed884738f2ed2a41b8b67e7d20053890ccd5e6eff",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000543850205171",
+   "source_value": "Dhamār (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:e8f9339ba78aface80a5ae83515a90e6aeac39a069f9d5e1a733c5d730e0c0b5",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000550960205171",
+   "source_value": "Ridāʻ (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:0e173d16e5ea51b2d0cb7c13f07d4f8fcf7ce71554436d206a2ca497c817fd16",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000551170205171",
+   "source_value": "Ridāʻ (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:48d51e72bb4c2ae8f330b197a775507137da4ad2e0e4ef1a4026e840ef654d52",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000554010205171",
+   "source_value": "Ridāʻ (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:314b0288e6f9189c297eb69180cf422ec2ac70063f6e213a9830189f8b2e957f",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000563810205171",
+   "source_value": "Ridāʻ (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:d43d9af1d470040d488f8571ac938a115c4aaecf633a904f6f4da13117fc7376",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000564000205171",
+   "source_value": "Dhamār (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:667d0ba3bd49648e28fcc71d00141163c295b3960e134d7f5e3479ecebe05af9",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000576790205171",
+   "source_value": "Tétouan (Morocco)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:56a03e4a13fd33cb4f3bec66f1a0384051e45dfe4604e2507bf562208a8066aa",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000591080205171",
+   "source_value": "Krakow (Poland)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:a1e5300f9dcd9ce43c77d7672b1246d074907b81807bc7f1fae7e88815214216",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000610690205171",
+   "source_value": "Fès (Morocco)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:072084954bd8d84860968b5bafb19b48afb9be7492f0abcc4669d22c4d810035",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000633940205171",
+   "source_value": "Łódź (Poland)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:c6565399bfc5d94e917e7a53bc4fbb2d0f41902a3aee9ee6010c20f877bfafbd",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000638760205171",
+   "source_value": "Kolín (Czech Republic)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:32a9e5b1a9288a1e408f74702e8ffcc7bd31a57440c49c8901ee40115629d167",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000638760205171",
+   "source_value": "Głogów (Województwo Dolnośląskie, Poland)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:706b18b3becc41f23a726e4a0b7dbe30a83cabac61efb0b9e4ca17acc8f49029",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000638760205171",
+   "source_value": "České Budějovice (Czech Republic)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:0c60803daf83c5f2a70695f7f544937303c0c447a0f0df19dcec7367744270da",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000638760205171",
+   "source_value": "Česká Lípa (Czech Republic)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:121285c79d00181fea4a5636a8fc2f8e3036b4755af958bf73cf607e388a3473",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000666560205171",
+   "source_value": "Shkloŭ (Belarus)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:ecf6ceeef707ab8eeffc685d5d2134a6fdde8456b3e91ef78973e2cc7e27aea6",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000677150205171",
+   "source_value": "Náchod (Královéhradecký kraj, Czech Republic)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:d2a2f78159eb1d42eaed6486fdc27ed84367e3143859e7557be9441c339c8f9a",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000694400205171",
+   "source_value": "Poznań (Poland)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:9fd72f15c89700388d49ace2be1a07b11aeda7d39d80d88c40cd2df9af4597d5",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000774810205171",
+   "source_value": "Qaṣr al-Kabīr (Larache, Morocco)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:3af6a51d04430985d8740db6ba8b866df2592835bf0e1ba7b1965c1a77bf5d79",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000789300205171",
+   "source_value": "Düsseldorf (Germany)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:77ef33b90f95a22a256997f559c73fab7abc6ef1255d02b83835676db47abef0",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000802880205171",
+   "source_value": "Panevezys (Lithuania)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:76aa0910fded96abb7db96747d9aa955778a35e037c635267f0562d59745c3b5",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000825080205171",
+   "source_value": "Žemaičių Naumiestis (Lithuania)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:91ac8f4a80f0d53eaaea8c482bd11052a901bf7a731af258f61ec718ecaa4d2c",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000848100205171",
+   "source_value": "Ciriè (Italy)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:689a04b7e408227e2609c34b161390c7d3931655691a51b5b1a7f7e008d84656",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000885660205171",
+   "source_value": "Kleve (Germany)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:8e200787e3c47f09be452ba8bbe749d7db094286fbcd4b71fd6402b4b2a654b2",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000896030205171",
+   "source_value": "Mikulov (Jihomoravský kraj, Czech Republic)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:5fed493cb14fbd715e7cf378496eecf4434502b4031f3d006b59962453bf266c",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000896070205171",
+   "source_value": "Prostějov (Czech Republic)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:69bef041ff66b18ac77eb064cf7828f5fa9d7d6531beb504618e2cf5768b3156",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000896080205171",
+   "source_value": "Lipník nad Bečvou (Czech Republic)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:33988176ccce2079c53b30144d7ce005fd5273afb8c2e29c0d11cd1553714179",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000896090205171",
+   "source_value": "Lipník nad Bečvou (Czech Republic)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:dccea3423406e9ac9a5c35b33186081645d10c7e10f972a0ddb317be7fcc4363",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000896100205171",
+   "source_value": "Lipník nad Bečvou (Czech Republic)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:0728809492478a5239cfc8013911ecd3cb769e5eeabadd054b69758f5527dc26",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000896120205171",
+   "source_value": "Lipník nad Bečvou (Czech Republic)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:1be251ac9a287dc31144c4c3dcc98208e0ebe2ab21053cd85bd75267fdebd2ab",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990000990260205171",
+   "source_value": "Hamadān (Iran)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:d6f5e50e019af53b6af529f6542ce45d6f1ba150b78cd1571313a66d29568205",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001015950205171",
+   "source_value": "Thessalonikē (Greece)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:cf92c988922891bcf3b7675bddc32c9bd1b727b30f046bd44326d19870255c2f",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001028160205171",
+   "source_value": "Ridāʻ (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:a52ec5b90573bf1ddc6e1fe7b5a8d50e43dbf1303362d3285647752aea17382a",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001042210205171",
+   "source_value": "Kāshān (Iran)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:dde40e81bc8273b197c74801376ddf42726d13c389ac04ec1b20e60ef72599b4",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001042260205171",
+   "source_value": "Meknès (Morocco)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:7bd250628a13129964137ca962f69b57d59f84e28b68a9a21cd28409be52f3e7",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001064960205171",
+   "source_value": "Fès (Morocco)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:7e5e380ede250768d75e5c487f8d9ae49e869bf337ae6739284129fe4f3dfb27",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001091240205171",
+   "source_value": "Fès (Morocco)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:65c0a62dfde857e408843ac0f1de47ac94d2acda82ec6b5af85f26d6df4cb117",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001121850205171",
+   "source_value": "Ridāʻ (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:9b5bc5686fd360611ac2fdc7cfa49697c72c182216aace203d22e3700de2cb29",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001124870205171",
+   "source_value": "Thessalonikē (Greece)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:f723a128a80c963afdc35e9afacba91625ed536c16f9e35575d5ab8db6ab2ff2",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001137910205171",
+   "source_value": "Ridāʻ (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:b817dc98ee24725cefb2b9e9cc9c600d822cb0e0c93f20c942853c3aadb188fe",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001139820205171",
+   "source_value": "Zakhu (Iraq)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:6a240dc6440b2a4f2ed9011973becc78473485a1e2cd3ccbbdd253fad91ca00c",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001154460205171",
+   "source_value": "Asnāf (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:479681496adbee1d0f4e29aceb0caa7cecb18a2bee220cb5b86a5846489c0eb7",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001192190205171",
+   "source_value": "ʻAmrān (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:253fa397b9384d0c97dc127d13cf1be2c4121b328a9813f78ed9d82f92190110",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001285010205171",
+   "source_value": "Mikulov (Jihomoravský kraj, Czech Republic)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:b73fd06b1c453736a475c5888889315d0df5b102a70f926aeb95dbd3941cca12",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001324660205171",
+   "source_value": "Ridāʻ (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:4421f37c51b0fe6981e6d712014eecde23991434c9231f67c20a277738d8ca5c",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001338380205171",
+   "source_value": "Ridāʻ (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:f923c403df52d0fbc04722c7392bbef46031defc890db4f62ebf983bb8512d47",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001338390205171",
+   "source_value": "Dhamār (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:8209acd28574b8e4983c4a81b16d584488fca1dfc855dbd44688bd768feb20ef",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001348400205171",
+   "source_value": "Ridāʻ (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:8bd003419526e17e19849449a920fd9e00cef60e39e1251e46e053bb79673bfb",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001349760205171",
+   "source_value": "Dhamār (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:c9b1bb668102a4e54dc38aee83261e131efc3ab5b8e8b154555285b859cda8e9",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001349770205171",
+   "source_value": "Dhamār (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:42b7eb3f1fd201c86236b710ecd861ec73aae32808c2bb774b6a8f3e6f2323de",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001391780205171",
+   "source_value": "Ridāʻ (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:00bc017ac43ccc70622319abc25f3875c0056d92ecbc4f0d91065e50994bd1e3",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001642380205171",
+   "source_value": "Tétouan (Morocco)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:d8300ad99647ac299c0ad0e52bc5346ad3f5f7d92d00d8a22676befa151e585c",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001659100205171",
+   "source_value": "Krakow (Poland)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:e8b30aeda03928bca2cdda2029a962afafd3e9e5d46f82a64d32b537b711d8dc",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001704440205171",
+   "source_value": "Altdorf (Nürnberger Land, Germany)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:a88081bf4da37855348b886fb1c65fa94d3276dce58a1fb1c7ed3923cb43430f",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001730720205171",
+   "source_value": "Hégenheim (France)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:94c622c29ec658e1f38f2425cf39abfdab9a82ec71d09de71b3e2ee4a3540aee",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001761790205171",
+   "source_value": "Przemyśl (Poland)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:05e664e0bd123a03e9c29702e53ec1bd49da428208e5b7e7ed2cd67f6de53435",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001772940205171",
+   "source_value": "San'a (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:a912b0e8abcf12e078fa91a74765467dfa80afb33bfc674ea2ab527f0c23b63a",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001804060205171",
+   "source_value": "Pidhaitsi (Ukraine)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:ca1a7e278f7c864c9aeab59f9bd3cde9a85fb814c3bf7af20f0b69aea7653209",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001804060205171",
+   "source_value": "Holešov (Czech Republic)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:60eb391f791fad4d2bab7fcc80b1dd28cd6bd084f0150f0f73eb16a569afc5a9",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001816070205171",
+   "source_value": "Poznań (Poland)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:0f3da08d12bb6f768fc6e9996c1d78de6d614805247d271c024537242001d30b",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001827870205171",
+   "source_value": "ʻAmrān (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:e96e550a6f70b5d479bd8515a1fdd764fcc05b3e82720e48b638747a1d7c5ed1",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001827880205171",
+   "source_value": "ʻAmrān (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:e9e5f0f50959eaea5fb3360a2b4cc109ca8486045f0ff117acf87bdf93b0fa17",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001844730205171",
+   "source_value": "Krakow (Poland)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:860be154263ae42acb2afdee3ae4da25eeb8e99c4fa29c38065b8cfcc6b79d42",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001856940205171",
+   "source_value": "Dhamār (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:0fcb5680919040383fa4b5b0297bb6ffef72f4c1ff51bdab0a8ddb9dd1c81061",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001878530205171",
+   "source_value": "San'a (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:e847945d236d8b0e09ee264b904c210ec6df095567cc998288bdb9522326a029",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001901770205171",
+   "source_value": "ʻAmrān (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:df7f061675bcca5b8bcfa437b37718dbd924628803d9e78648a79dc9153e326f",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001902100205171",
+   "source_value": "Dhamār (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:7f074e60b73654fc5ab96c4b9d5446fc841cb51bba8e32a6fddd13a5a223acd4",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001921540205171",
+   "source_value": "Dhamār (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:b117908e850669a9456dc6d8e33395c76679d936d020a32115981c3c3d641595",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001950770205171",
+   "source_value": "San'a (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:b68c88eb9d6c0400fd1873d607297a084f10ecc4428a7d73266ce894e0f03d48",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990001983850205171",
+   "source_value": "Courthézon (France)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:8cea2cd1d4eeead06471b618b50e4cf50b7b95a7d8d96a337804f415870962b2",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990026016230205171",
+   "source_value": "San'a (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
+  },
+  {
+   "case_id": "fact:638aef2a2f7c25d3cd190f44f46a0ee8ae541c06f05746a0ae7cc01dd9194e8e",
+   "state": "closed",
+   "reason": "not_provable_place_role_not_stated",
+   "reviewer": "Alexander Goldberg (instruction of 2026-12-12: close what the sources cannot prove)",
+   "date": "2026-12-12",
+   "control_number": "990034538980205171",
+   "source_value": "Thilā (Yemen)",
+   "evidence": {
+    "marc_751_fields": 0,
+    "roles": []
+   }
   }
  ]
 }

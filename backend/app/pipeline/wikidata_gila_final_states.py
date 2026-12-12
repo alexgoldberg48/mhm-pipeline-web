@@ -47,6 +47,13 @@ SOURCE_CLOSURES = {
     # Decision of 2026-12-11: a free-text bibliography note (MARC 581, 510) without a
     # known publication item is catalogue evidence. A catalogue code stays in P528.
     "bibliographic_source_identity_unresolved": "bibliography_note_evidence",
+    # Instruction of 2026-12-12: close what MARC and the authority files cannot prove.
+    # The title describes one record and names no work, so no work identity exists.
+    "descriptive_work_identity_is_source_scoped": "not_provable_title_describes_one_record",
+    # The source gives no folios for the role, so its part of the manuscript is unknown.
+    "person_role_scope_unresolved": "not_provable_source_has_no_folios",
+    # The extent text has no number of leaves.
+    "physical_extent_not_numeric": "not_provable_extent_is_not_a_number",
     "no_physical_extent_in_source": "source_gap",
     "no_current_942_shelfmark_in_source": "source_gap",
     "image_name_does_not_prove_form": "source_gap",

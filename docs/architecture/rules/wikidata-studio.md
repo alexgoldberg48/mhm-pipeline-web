@@ -5065,3 +5065,14 @@ The audit `240a1a81` (2026-12-12) had 433 open place cases with 187 distinct MAR
 - A heading outside the table, a heading with no role or with two roles, and a manuscript with another P1071 stay open for review.
 
 Tests: `tests/unit/test_wikidata_gila_place_proof.py`.
+
+## Rule W-424 — A case that the sources cannot prove closes with a `not_provable` reason and its evidence
+
+An analysis of audit `5ae12151` (2026-12-12, `docs/audits/gila-provability-analysis-2026-12-12.md`) showed why many open cases cannot be verified: the MARC person fields have no identifier, the Mazal index has no record or several records for a name, KIMA has no persons, and some source fields state no scope. The user instructed to close these cases.
+
+- By rule: a descriptive title of one record, a role without folios, and an extent that is not a number close with `closed_by_source_not_provable_…`.
+- By reviewed decision in `app/data/gila_final_decisions.json`: a person name with no Mazal record, a name with three or more Mazal records, and a MARC 751 place without one stated role. Each decision binds the record and the source value and keeps its evidence (the count of authority records, the roles).
+- A name with one or two authority records, a place of the reviewed table, an unmapped heading, an inscription, an access link, and a holding stay open, because evidence or a review can prove them.
+- A closure never edits Wikidata, and it is void when the source value changes.
+
+Tests: `tests/unit/test_wikidata_gila_final_states.py`.
