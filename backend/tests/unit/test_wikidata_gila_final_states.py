@@ -406,11 +406,13 @@ def test_an_approved_note_type_closes_a_marc_500_note_without_a_case() -> None:
 
     rows = [note("נושא נוסף: קבלה", "500:1"), note('בכה"י "ספר הזהר"', "500:2"),
             note("עם ניקוד.", "500:3"), note("בסוף כה\"י שיר", "500:4"),
-            note("כולל תפלות", "500:5")]
+            note("כולל תפלות", "500:5"), note("בניקוד עליון.", "500:6")]
     passage_final_states(rows, [])
+    # Rule W-430 (2026-12-12) adds located notes and contents lists; a free note stays open.
     assert [row["disposition"] for row in rows] == [
-        "closed", "closed", "closed", "not_checked", "not_checked",
+        "closed", "closed", "closed", "closed", "closed", "not_checked",
     ]
+    assert rows[3]["reason"] == "catalogue_note_located_note"
     assert rows[0]["reason"] == "catalogue_note_additional_subject"
 
     linked = [note("עם ניקוד.", "500:1")]
@@ -455,3 +457,38 @@ def test_an_unknown_holder_passage_takes_the_state_of_the_record_holding_cases()
     ):
         passage_final_states([passage], cases)
         assert passage["disposition"] == "not_checked"
+
+
+def test_approved_561_and_340_note_types_close_and_a_free_note_stays_open() -> None:
+    rows = [
+        {**_passage("561:1", "561"), "source_text": "לפנים בספריית ששון, מס' 12."},
+        {**_passage("561:2", "561"), "source_text": "ציון בעלים (דף 1א): משה"},
+        {**_passage("340:1", "340"), "source_text": "אוטוגרף."},
+        {**_passage("340:2", "340"), "source_text": "הכתיבה יפה מאד"},
+    ]
+    passage_final_states(rows, [])
+    assert [row["disposition"] for row in rows] == ["closed", "closed", "closed", "not_checked"]
+    assert rows[0]["reason"] == "catalogue_note_former_owner_note"
+
+
+def test_a_catalogue_number_closes_only_with_one_cited_p528_claim() -> None:
+    def passage(number="1829"):
+        return {**_passage("942:2", "942"), "qid": "Q1", "source_occurrence": {"tag": "942", "subfields": [
+            {"code": "a", "value": "Catalogue Neubauer"}, {"code": "z", "value": number}]}}
+
+    ref = [{"snaks": {"P3959": [{"property": "P3959", "snaktype": "value", "datavalue": {"value": "cn1"}}]}}]
+
+    def entity(*claims):
+        return {"Q1": {"id": "Q1", "claims": {"P528": [
+            {"id": f"Q1${i}", "rank": "normal", "references": refs,
+             "mainsnak": {"property": "P528", "snaktype": "value", "datavalue": {"value": value}}}
+            for i, (value, refs) in enumerate(claims)]}}}
+
+    row = passage()
+    passage_final_states([row], [], entities=entity(("1829", ref)))
+    assert row["disposition"] == "closed"
+    assert row["reason"] == "catalogue_number_published_catalogue_has_no_item"
+    for entities in (entity(("1830", ref)), entity(("1829", [])), entity(("1829", ref), ("1829", ref))):
+        row = passage()
+        passage_final_states([row], [], entities=entities)
+        assert row["disposition"] == "not_checked"

@@ -5096,7 +5096,7 @@ Tests: `tests/unit/test_wikidata_gila_corpus_repair.py`.
 
 Decisions of the user on 2026-12-12 (`docs/audits/gila-live-wikidata-2026-12-06/holdings_review_2026-12-12.md`). The general holding rule needs exactly one current MARC 942 shelfmark, so 59 records stayed open. `app/pipeline/wikidata_gila_holding_sets.py` handles two forms:
 
-- **A set of volumes.** One current holder in MARC 710 has two or more MARC 942 shelfmarks, none marked `(old no.)` or `(alternative)`. Each shelfmark is a P217 claim that cites the record, and the English label uses the first shelfmark with its city and country. The planner adds only the missing P217 claims. An item with another shelfmark form (for example a reviewed `Fond 182, no. 26`, or a film number) is held for review.
+- **A set of volumes.** One current holder in MARC 710 has two or more MARC 942 shelfmarks with the first indicator `1`, none marked `(old no.)` or `(alternative)`. (Corrected on 2026-12-12: the first version ignored the indicator and counted indicator-`4` and `6` numbers as volumes; no write had used it.) Each shelfmark is a P217 claim that cites the record, and the English label uses the first shelfmark with its city and country. The planner adds only the missing P217 claims. An item with another shelfmark form (for example a reviewed `Fond 182, no. 26`, or a film number) is held for review.
 - **An unknown current holder.** MARC 710 names `Unknown Library` or `Private Collection` as the current owner, and that holder has no shelfmark. The case verifies when the item has no P195, its English label names no MARC holder, and each former holder of MARC 710 is a cited P3342 claim with the role former owner. The claim names the holder, or it has the old shelfmark of that holder (as in W-419: `Kapah, Joseph` and Yosef Qafih). No Wikidata edit.
 - A record where the item names a holder that MARC lists as a former owner is a question for Gila, with no edit.
 
@@ -5115,3 +5115,17 @@ Tests: `tests/unit/test_wikidata_gila_corpus_repair.py`.
 A MARC 942 or 710 field that names `Unknown Library` (a placeholder in the audited holder table) or `Private Collection`, with no shelfmark, states only that the current holder is unknown. Rule W-427 verifies this statement on the record's holding cases. `passage_final_states` in `app/pipeline/wikidata_gila_final_states.py` links such a passage to the holding cases of its record (`holding_associations_require_original_occurrences`, `current_holding_requires_review`), so the passage is verified only when every one of them is verified. A named holder or a field with a shelfmark never uses this link. Audit `939ecfd9`: 66 passages.
 
 Tests: `tests/unit/test_wikidata_gila_final_states.py`.
+
+## Rule W-430 — More note types of MARC 561, 340 and 500 close as catalogue evidence
+
+Decision of the user on 2026-12-12 after a sample review (`docs/audits/gila-live-wikidata-2026-12-06/note_types_review_2026-12-12.md`). `catalogue_note_type(text, tag)` in `app/pipeline/wikidata_gila_final_states.py` adds: for MARC 500, contents lists (`כולל`) and located notes (`בדף`, `בסוף`, `בראש` …); for MARC 561, former-owner notes (`לפנים`, `Formerly`, `מעזבון` …), owner marks (`ציון בעלים` …) and located marks; for MARC 340, autograph, leaves and foliation, hands and script, and material. A passage of these types without a case closes as `catalogue_note_<type>`. A free note of no type stays open (927 MARC 500 notes in audit `939ecfd9`).
+
+## Rule W-431 — A MARC 942 catalogue number closes with one cited P528 claim
+
+MARC 942 with the first indicator `3` names a catalogue and its number (`Catalogue Neubauer`, `1829`). None of the 32 catalogues has a Wikidata item (search by the NLI `$0` identifier and by title, 2026-12-12), so P528 cannot carry P972. Decision of the user on 2026-12-12: the passage closes as `catalogue_number_published_catalogue_has_no_item` when exactly one active P528 claim that cites the record has the exact number. A number that the item does not state stays open.
+
+## Rule W-432 — Another number at the current holder is one more P217 claim
+
+The MARC 942 first indicator separates the numbers: `1` the current shelfmark, `3` a catalogue number, `4` another number at the current holder (an accession number, `Acc. 1769`, `Ms. EMC 852`), `5` the number at a former holder (W-419), `6` another shelfmark at the current holder whose meaning is not certain, `2` a holder of a copy. Decision of the user on 2026-12-12: each indicator-`4` number of an audited current holder becomes one more P217 claim with the P195 holder qualifier and the record reference, and the one main shelfmark gets preferred rank. An `(alternative)` suffix is removed; an `(old no.)` number is not published. A record whose item has another form of the main shelfmark, or two main shelfmarks, is held. Indicator `6` is held for review. The holding proof (W-417) removes the same suffix before it compares.
+
+Tests: `tests/unit/test_wikidata_gila_final_states.py`, `tests/unit/test_wikidata_gila_second_numbers.py`, `tests/unit/test_wikidata_gila_holding_sets.py`.

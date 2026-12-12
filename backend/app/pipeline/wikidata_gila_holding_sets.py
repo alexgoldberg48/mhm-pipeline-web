@@ -14,6 +14,7 @@ The user approved both forms on 2026-12-12.
 
 from __future__ import annotations
 
+from copy import deepcopy
 import re
 import unicodedata
 
@@ -37,6 +38,9 @@ _CURRENT = ("current owner", "בעלים נוכחיים")
 _FORMER = ("former owner", "בעלים קודמים")
 _SECONDARY = re.compile(r"\((old no\.|alternative)\)\s*$", re.IGNORECASE)
 _UNNAMED = frozenset({_name_words("Private Collection")})
+# MARC 942 first indicator: `1` the current shelfmark, `4` another number at the current
+# holder (an accession number). `6` is held for review: its meaning is not certain.
+_SHELFMARK, _OTHER_NUMBER = "1", "4"
 
 
 def _holders(record, roles) -> list[str]:
@@ -59,7 +63,8 @@ def volume_set(record):
     holder = _name_words(current[0])
     marks = []
     for row in marc.occurrences(record):
-        if row["tag"] != "942":
+        # Only the first indicator `1` marks a current shelfmark; `4` and `6` are other numbers.
+        if row["tag"] != "942" or row["indicators"][0] != _SHELFMARK:
             continue
         names, values = marc.values(row, "a"), [value.strip() for value in marc.values(row, "z")]
         if len(names) != 1 or _name_words(names[0]) != holder or not values:
@@ -179,4 +184,88 @@ async def plan_volume_sets(cases, records, *, check, build_claim, reader=None):
         patches, label = volume_set_patches(records[cn], manuscript, cn, build_claim)
         if patches or label:
             plans.append(PlannedEdit(manuscript, patches, [], {qid: manuscript["lastrevid"]}, en_label=label))
+    return plans
+
+
+_ALTERNATIVE = re.compile(r"\s*\(alternative\)\s*$", re.IGNORECASE)
+_OLD_NUMBER = re.compile(r"\(old no\.\)\s*$", re.IGNORECASE)
+
+
+def current_number(mark: str) -> str | None:
+    """The value of a current number: without `(alternative)`; None for an old number."""
+    mark = mark.strip()
+    if not mark or _OLD_NUMBER.search(mark):
+        return None
+    return _ALTERNATIVE.sub("", mark).strip() or None
+
+
+def second_numbers(record):
+    """Return (holder QID, numbers) for the current numbers of one audited current holder."""
+    current = _holders(record, _CURRENT)
+    if len(current) != 1 or volume_set(record):
+        return None
+    holder = resolve_holder(current[0])
+    if not holder.qid:
+        return None
+    by_indicator: dict[str, list[str]] = {_SHELFMARK: [], _OTHER_NUMBER: []}
+    for row in marc.occurrences(record):
+        names, marks = marc.values(row, "a"), marc.values(row, "z")
+        if (row["tag"] == "942" and row["indicators"][0] in by_indicator
+                and len(names) == 1 and len(marks) == 1
+                and _name_words(names[0]) == _name_words(current[0])
+                and (number := current_number(marks[0]))):
+            by_indicator[row["indicators"][0]].append(number)
+    main, others = by_indicator[_SHELFMARK], by_indicator[_OTHER_NUMBER]
+    if len(main) != 1 or not others:
+        return None
+    return holder.qid, [main[0], *dict.fromkeys(number for number in others if number != main[0])]
+
+
+def second_number_patches(record, manuscript, cn, build_claim):
+    """Return the patches that add the other current numbers of the holder (Rule W-432).
+
+    Each number becomes a P217 claim with the P195 holder qualifier and the record
+    reference. The one existing shelfmark gets preferred rank, so it stays the main one.
+    """
+    found = second_numbers(record)
+    if not found or set(_claim_values(manuscript, "P3959")) != {cn}:
+        return []
+    holder_qid, numbers = found
+    active = [
+        claim for claim in (manuscript.get("claims") or {}).get("P217", [])
+        if claim.get("rank") != "deprecated"
+    ]
+    published = {_snak_text(claim.get("mainsnak")) for claim in active}
+    if len(active) != 1 or not published <= set(numbers):
+        # No single main shelfmark, or another form of it: a review decides.
+        return []
+    patches = [
+        build_claim(WikidataStatement(
+            "P217", number, "string",
+            qualifiers=[{"property": "P195", "value": holder_qid, "type": "item"}],
+            references=nli_reference(cn),
+        ))
+        for number in numbers if number not in published
+    ]
+    if patches and active[0].get("rank") == "normal":
+        main = deepcopy(active[0])
+        main["rank"] = "preferred"
+        patches.append(main)
+    return patches
+
+
+async def plan_second_numbers(cases, records, *, check, build_claim, reader=None):
+    reader = reader or ReferenceItemReader()
+    manuscripts = {
+        case["control_number"]: case["qid"] for case in cases
+        if case.get("qid") and case.get("control_number") in records
+        and second_numbers(records[case["control_number"]])
+    }
+    entities: dict[str, dict] = {}
+    await _load_items(reader, set(manuscripts.values()), entities, check)
+    plans = []
+    for cn, qid in sorted(manuscripts.items()):
+        manuscript = entities.get(qid)
+        if manuscript and (patches := second_number_patches(records[cn], manuscript, cn, build_claim)):
+            plans.append(PlannedEdit(manuscript, patches, [], {qid: manuscript["lastrevid"]}))
     return plans

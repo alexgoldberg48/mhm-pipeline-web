@@ -245,6 +245,8 @@ def holding_passage_proof(
     if len(holders) != 1 or len(marks) > 1 or not holders[0]:
         return None
     holder, mark = _name_words(holders[0]), (marks[0] if marks else "")
+    # Rule W-432: an alternative number is published without its `(alternative)` suffix.
+    mark = re.sub(r"\s*\(alternative\)\s*$", "", mark, flags=re.IGNORECASE).strip()
     holder_qid = resolve_holder(holders[0]).qid
     def active(pid):
         return cited_claims(entity, pid, cn)
@@ -281,10 +283,56 @@ _CATALOGUE_NOTE_TYPES = (
 )
 
 
-def catalogue_note_type(text: object) -> str | None:
-    """Return the approved note type of a MARC 500 note, or None for any other note."""
+# Rule W-430 (decision of 2026-12-12, note_types_review_2026-12-12.md): more note types
+# of MARC 561, 340 and 500 that close as catalogue evidence. A free note stays open.
+_LOCATED = r"^(דף|בדף|בדפים|דפים|בסוף|בסופו|בראש|בראשו|בשער|על|במקומות|בתחילת|בשוליים|בגליונות|בגליון)"
+_FIELD_NOTE_TYPES = {
+    "500": (
+        *_CATALOGUE_NOTE_TYPES,
+        ("contents_list", re.compile(r"^כולל")),
+        ("located_note", re.compile(_LOCATED)),
+    ),
+    "561": (
+        ("former_owner_note", re.compile(
+            r"^(לפנים|Formerly|לשעבר|היה שייך|מעזבון|מאוסף|אוסף|נקנה|נרכש|מספריית|מתנת)")),
+        ("owner_mark", re.compile(r"^(ציון|ציוני|חתימ|חותמ|רישום|רישומי|הערת בעלים|בעלים)")),
+        ("located_mark", re.compile(
+            r"^(בראש|בסוף|בסופו|בדף|בשער|על|בכריכה|בדפי|בדפים|כה\"י|בגב|בתחילת)")),
+    ),
+    "340": (
+        ("autograph", re.compile(r"^אוטוגרף")),
+        ("leaves_and_foliation", re.compile(r"^(דפים|הדפים|ספרור|דף|חלק|במקומות)")),
+        ("hands_and_script", re.compile(r"^(בכתיבות|בשתי|כתיבה|כתב|בכתב|בשני)")),
+        ("material", re.compile(r"^(קלף|נייר|Paper|Parchment|כריכ)")),
+    ),
+}
+
+
+def catalogue_note_type(text: object, tag: str = "500") -> str | None:
+    """Return the approved note type of a MARC 500, 561 or 340 note, or None."""
     clean = str(text or "").strip()
-    return next((name for name, pattern in _CATALOGUE_NOTE_TYPES if pattern.search(clean)), None)
+    types = _FIELD_NOTE_TYPES.get(tag, ())
+    return next((name for name, pattern in types if pattern.search(clean)), None)
+
+
+def catalogue_number_proof(occurrence, entity, cn: str) -> list[str] | None:
+    """A MARC 942 catalogue number that one cited P528 claim states (Rule W-431).
+
+    No catalogue publication has a Wikidata item, so the claim has no P972. The user
+    decided on 2026-12-12 that the passage closes with this evidence.
+    """
+    subfields = occurrence.get("subfields") if isinstance(occurrence, Mapping) else None
+    if not isinstance(subfields, list) or not isinstance(entity, Mapping):
+        return None
+    names = [str(row["value"]).strip() for row in subfields if row.get("code") == "a"]
+    numbers = [str(row["value"]).strip() for row in subfields if row.get("code") == "z"]
+    if len(names) != 1 or not names[0].casefold().startswith("catalogue") or len(numbers) != 1:
+        return None
+    claims = [
+        claim for claim in cited_claims(entity, "P528", cn)
+        if _snak_text(claim.get("mainsnak")) == numbers[0]
+    ]
+    return [str(claims[0].get("id"))] if len(claims) == 1 else None
 
 
 def fixed_field_cases(text: str, record_cases) -> list | None:
@@ -405,8 +453,16 @@ def passage_final_states(
         elif cn in foreign_controls:
             update = {"disposition": "outside_scope", "status": "outside_scope_passage",
                       "reason": "item_has_other_creator"}
-        elif not linked and tag == "500" and (
-            note := catalogue_note_type(passage.get("source_text"))
+        elif not linked and tag == "942" and entities is not None and (
+            catalogue := catalogue_number_proof(
+                occurrence, entities.get(str(passage.get("qid") or "")), cn,
+            )
+        ):
+            update = {"disposition": "closed", "status": "closed_passage",
+                      "reason": "catalogue_number_published_catalogue_has_no_item",
+                      "proof_statement_ids": catalogue}
+        elif not linked and tag in _FIELD_NOTE_TYPES and (
+            note := catalogue_note_type(passage.get("source_text"), tag)
         ):
             update = {"disposition": "closed", "status": "closed_passage",
                       "reason": f"catalogue_note_{note}"}
