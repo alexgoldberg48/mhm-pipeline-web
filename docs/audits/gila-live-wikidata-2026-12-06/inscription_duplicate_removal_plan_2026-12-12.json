@@ -1,0 +1,1923 @@
+[
+ {
+  "qid": "Q141175738",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581109121,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141175738$40ECEB49-D306-48DA-9300-29151B7FA115",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141175738$482DD2AF-3DD4-4F0C-AB04-B458C1609FB8"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141175739",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581382593,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141175739$BE7C40D5-0ADB-46E4-B585-A359D4F6BD9E",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141175739$441783A8-62B8-48D5-A5F2-B14F7ECA5A7C"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141175740",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581402724,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141175740$2E8C59B5-5BF5-4FF0-9BDD-1D0DD033EC0B",
+    "value": "None",
+    "kind": "plain_copy",
+    "kept_claim_id": "Q141175740$6EAEFC66-753F-48C5-BCD7-263FFAB51A3F"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141175773",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2574420925,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141175773$162A9EDC-E93C-4246-B74B-D4587F5785C3",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141175773$25882FA8-FA9F-4D8C-8CDD-799A570D367F"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141175776",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581049649,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141175776$828858DE-5387-40B9-9FE5-1AFFCCC566E3",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141175776$25F9E159-9BD8-4A56-BFA5-297D6E28A4CC"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141175777",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580907833,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141175777$E575178D-C333-4780-816C-0374EA60B4D1",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141175777$BEC01E3B-3E20-471B-93DD-FED7B337D955"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141175789",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2575747973,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141175789$7F10828D-9E63-46FB-92D6-616DF4697E51",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141175789$34A32AFF-A232-47AE-B243-59D34F0E87F8"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141175808",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580907901,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141175808$8B042942-C344-4DA7-B6D9-3EC5BF44C2D6",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141175808$E901126B-16F3-4472-B8AA-1B72F3B9F20B"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746854",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578175197,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746854$13532D05-3AAF-4F0A-A3C3-775C1309C598",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746854$C2245DFB-7B18-4A48-BCFB-894BDC3C87C0"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746855",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580908077,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746855$1BF6E2DC-4C1A-4ABF-B8D2-FD0B39D0811E",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746855$44C63076-9E0F-434D-A105-58F04AAF864D"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746856",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580908089,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746856$AE6E4DC1-D9D4-46A7-985D-6AA32DFD6E72",
+    "value": "None",
+    "kind": "plain_copy",
+    "kept_claim_id": "Q141746856$440FEDEA-5C62-4715-9F01-DE4A53D52594"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746857",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580908111,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746857$2CBD8901-818E-480E-8D44-625392883965",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746857$A9CD8254-DE44-4C3E-B1D7-BE56F7742405"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746858",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581049703,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746858$42CEE98B-29B3-4BC4-BCA3-46C190AFD532",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746858$13845011-EA73-4520-AE68-1BE694A7B5BC"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746859",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581403152,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746859$73B4C05C-F85E-4834-B99B-81E98B5E7F75",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746859$6C7D5DAF-30A6-4A90-9E65-DCCF3F789ABD"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746863",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2571951946,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746863$93DB06BA-E25E-4E73-B53B-60EC1FE2A367",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746863$24D9957C-D087-4103-83DB-8C2E385A466E"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746882",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581403256,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746882$3014334E-C842-4F2F-BE1F-A36EA9E68315",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746882$165D7B0D-A4A0-4C50-94CF-8FD5E3A0CD13"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746884",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580908232,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746884$BC936160-5F5D-4BD3-856C-510298978953",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746884$FB6C8EC7-62AC-416C-89CB-18501D2F8206"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746901",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578602048,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746901$9CA4D5D6-D926-49BE-AFE4-06D6D614D338",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746901$4DAD0747-CB3D-49AD-9BA1-B52C96B644E2"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746909",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581049746,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746909$AA25E750-5A56-4DAB-BFE3-195E42B66288",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746909$F22D1324-C479-46DB-AD08-4F55F6526D2F"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746932",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2575843911,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746932$FD9299C6-AEC0-4B81-89A2-2B1435840AC7",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746932$6F3BA55B-0E71-4362-BEDA-63F5EBD1844C"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746933",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2574449956,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746933$6B81C865-7BB0-4FEB-B6F2-EDA619323160",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746933$074D70DB-6E16-4F69-9D06-D4080A2565CA"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746934",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581120105,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746934$CE0BC4DE-8DBC-448B-B5F6-857DC6B7428D",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746934$6AEE48A8-C0A1-4976-8D4D-5B0B054C60A6"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746935",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2574379200,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746935$85B6C752-3C85-4095-B28A-C202CDDCD0C9",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746935$7602A5E9-5837-4C26-80AD-14D8611717B5"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746943",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578602183,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746943$8F5F8B8F-3C2D-4785-84A5-0CD8BA0BCCE3",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746943$61C0A10C-A506-4896-9E79-5910FA0FA070"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746944",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581049775,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746944$2EFE6632-C2BF-454C-B676-84FAC2605B96",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746944$1106A736-2E9D-4FA1-A7CB-DBC424CC1468"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746950",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580908450,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746950$A64B9137-CA3A-4697-9654-7645C2F1D73D",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746950$FA47682D-57F0-4CF1-BA25-17CA2AB96897"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746953",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580908469,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746953$D1044AE2-FF05-440B-9A0A-9C05F0B62B8B",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746953$322F48FF-97ED-451A-8F1E-E5BEA52E2922"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746967",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581120353,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746967$11590CDB-EB54-44DA-9CD1-2366FD059C1C",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746967$F4624F9B-98A5-4BDE-8318-73DD36BB99D3"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746968",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581049832,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746968$8F719F90-19D8-4C44-8446-A05BA030E2A6",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746968$D1537D84-A830-4FDF-A230-C7AFBB6889A1"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746969",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581049846,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746969$32C6F519-37D4-4050-82D3-5FEE00D39A9D",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746969$3135986D-2597-40DD-86CC-696E79172032"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746971",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2573669571,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746971$7598D463-4525-475A-9B4E-7613E56F87FC",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746971$2F3C8084-31A5-446E-AE61-7B7E9CC9DB00"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746975",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580920578,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746975$E09ADCEA-E9CF-4845-8694-0E73DDD0E265",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746975$5DCC0A04-0F3E-4E38-9ED1-1DF2D8E4D608"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746979",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2574379273,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746979$E8C9EE73-16C2-4D29-BFEA-33105BE5BBEE",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746979$D0FB88B5-6DB7-4A9A-99AB-068E96C69A7E"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746980",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581403731,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746980$A519B076-9ED8-4610-BA4A-794E43E53696",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746980$69069BB5-11EE-40E0-A805-6B8287980321"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746981",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581403757,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746981$0611DD4B-53D5-4A92-851F-F0B3918AD419",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746981$5F482F44-915F-4B6C-B453-87A5769D7396"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746984",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2571958024,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746984$D78BF70B-A866-4383-B61C-3F9DED2FE6E6",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746984$67C60932-F927-4861-8B05-1D79224CC096"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746992",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581120403,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746992$F39B4931-528C-4651-A419-20E8DF002F68",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746992$0D893295-8932-4125-BC0A-646C02E02002"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746993",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581120503,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746993$D585B048-A8A5-4AA1-8D08-D05612F21AF1",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746993$D6AB158E-F46A-4EF6-A6D2-188B7B130D64"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746996",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2574421727,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746996$8509DF4C-45F8-4444-AE08-DA83BD385921",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746996$6C3A15BD-B1F9-4625-8D2F-0342657F63DB"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746997",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578602692,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746997$AFC2E223-932C-4268-B563-02EDD06DA341",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746997$894939D1-A42B-46A7-953B-9B736A83ED8A"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141746998",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580920654,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141746998$E3B398C4-7714-4A35-AD0A-7EC66E5E9D5A",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141746998$7254ADA8-B927-4989-B00F-518B1EA68835"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747003",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581049885,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747003$0AB7D2E7-DA75-4A7C-AD0D-466BA5B4D154",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747003$D2FEF822-5008-493D-A64D-F5A5E31F3CEE"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747005",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580920682,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747005$FB4CE577-F55D-4B9F-BAA0-D8F1C34DE3DC",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747005$5E252D05-EDEB-4199-9683-0FA713A0ECAA"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747009",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581120511,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747009$D64B56BA-DB0C-4B4A-9766-BA7EC3767CFD",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747009$7B889F03-E26D-4F02-9B88-5BE765740F93"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747015",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580920698,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747015$27459D24-5F46-414A-B728-AC128C1A188E",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747015$B04198FF-6456-4F81-A04F-B65001ACADB6"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747017",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581403781,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747017$ADB24928-8129-47D6-AD79-90E66D0ED38B",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747017$949CDEB9-047D-4B85-A4E2-A63246B1D8C5"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747018",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580920713,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747018$AA51E6AC-3B30-42EF-B5E7-E4253FE4F1B2",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747018$817BE1C0-BF7B-4465-902E-7971860212C4"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747057",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581049928,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747057$36C677B8-394D-4D9E-BCDF-DAD5F8C83E3A",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747057$04F61987-1E45-4854-B7F6-5C555FC311B0"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747058",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2573677778,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747058$15D4A111-0C17-4FC3-8288-93CBE704DB06",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747058$CA61A1E1-063B-4BA3-B944-53FC2BDBD180"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747059",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2573677799,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747059$3D32AA03-8651-4AF8-ABB9-D4B5058FC754",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747059$F58745AD-FD8B-4C49-B1D7-2E4AAF814665"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747073",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578602781,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747073$9B4B1D0C-0107-48AC-BFD0-6CED704E9F7F",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747073$E4FB3EAC-93A5-4F57-A92C-CD875BD581BD"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747074",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581049945,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747074$6562311D-EE3A-435E-BF25-224BC88C476B",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747074$1179822A-3641-468B-86D3-995175BE380F"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747085",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581120530,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747085$0C5D8FB1-7B63-49BD-99D7-C7B2933B0077",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747085$410E0F4B-F39F-4491-B0A6-C7C63795CAC5"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747100",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581403819,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747100$10DBBE49-8065-4A5A-B9FA-9EB0D5C6A148",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747100$F051A122-6146-41E1-B08D-0D65FA5FD976"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747141",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580920826,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747141$02D6B19A-24F3-42F3-B393-EBB344D25D63",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747141$E160B7EF-8C86-4259-89AA-961B785B2691"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747143",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578602816,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747143$600BEC6E-A5ED-4179-A325-8A3AB4A0BA6C",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747143$22B55E74-15AB-456F-AC1F-95B51BDEEE0E"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747150",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580920880,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747150$B92C138A-CBC0-4598-8450-0809C2CF9749",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747150$0A0EB4BD-14AB-49BA-8CB8-07C6F3B32B66"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747154",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581403858,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747154$544A2278-832A-497D-81FE-448C3D4F1334",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747154$1A48FF84-C7E5-4065-8F8F-C0E8F1C6A75A"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747155",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580920891,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747155$C1595D8F-26A3-45D4-B686-6E1AF9A2D4A4",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747155$F9BEEBA3-EC95-44EB-8CF2-DA7B843834B0"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747157",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581403871,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747157$D81FEB17-019A-42C8-9C18-278C611CC6C2",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747157$A5704861-E663-4D5C-8471-8C1925AD3034"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747159",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580920928,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747159$7DDECFF5-2939-42E6-B447-82AA311443E7",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747159$0D21D35C-9577-4B7D-9A4B-81E076A0029A"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747160",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581050067,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747160$9A3408B6-0A28-4BDB-84B6-EE0DAFFB3FAC",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747160$362F60AF-A84A-449B-A64B-915CCFCA4FF9"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747163",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580920945,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747163$9A30EFE4-14F6-481D-9388-23F8A9BB636B",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747163$7CE08095-3639-4AA5-B9CE-934037C9E65A"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747164",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580920958,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747164$DF7F3E7F-B9E0-43E1-AB98-D113DEECFCD9",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747164$B5499942-9B74-46D0-93CC-D862C9E02C3F"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747172",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578602918,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747172$B5E17A87-A57D-427C-9CEA-5FD96F84C01A",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747172$0CBFAA66-889B-4055-950C-CEA5CB04F632"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747178",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580921026,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747178$9D9B7201-96A5-44F7-A524-B5F97D4E109B",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747178$B5561554-0FBC-4CE8-A14A-69867B74456C"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747181",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580921071,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747181$2AC529A4-CF5A-4C0B-8D75-E59197BDB9CF",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747181$9F1B48F7-CFA9-4DAE-8D0A-B88292534D69"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747182",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580929771,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747182$6580BF53-3799-407C-9C7C-6E5FF24E01F8",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747182$E22468BA-77DB-4EFA-9A9F-E17158172E57"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747183",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580929792,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747183$FB8E8C5B-9B12-4E31-B717-98CCABAF1B21",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747183$2D8E66BC-25ED-425B-9EB0-134DB1C1272D"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747192",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581050153,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747192$A860BE00-4521-4909-9CB1-C9883B87B015",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747192$81B90836-0647-4E24-8CA1-06C1DF17AA41"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747193",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2574421814,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747193$1186837F-C4E0-4D8F-A05D-49DD449DF066",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747193$FB68232F-5E3B-445A-98BA-03AC084FC07F"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747194",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2574405347,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747194$C13BA33E-4439-4CF0-96F9-638A119CC220",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747194$D01A3CB7-9D7C-4B0D-AAF4-F2709C4416C3"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747199",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580929841,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747199$EE234D68-221C-4BA2-BF10-EBBF5C704F24",
+    "value": "None",
+    "kind": "plain_copy",
+    "kept_claim_id": "Q141747199$3C51085D-4EDF-431E-80C6-F59AE071296C"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747208",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581050186,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747208$C20BD176-0B8C-4551-9E3A-B8C1EA3B06CD",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747208$15389E98-36DA-4D91-9AEA-828FBA98B662"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747221",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2574379793,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747221$B5F0A7F4-3FEE-431E-AFCB-AFB73C8F9E19",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747221$5512BFD3-B892-4FE0-A2F3-7B34B51A5A55"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747223",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580929904,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747223$E335C8B2-7716-4900-BA1F-1F172C4FED51",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747223$DD04BEAF-D441-43EB-A32D-176B55B33D5B"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747229",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581050225,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747229$7CEDEA22-AB32-4BAF-B760-E669FC7833CC",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747229$E67904A3-BCF8-4F08-902F-FC905125E264"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747230",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580929963,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747230$FD566531-030C-44F7-A1CB-4FA5795B5721",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747230$2DD07673-AD82-453F-BE2B-87F9001F4284"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747234",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581403956,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747234$EE28014D-F479-46C4-A75D-293216AAEF2F",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747234$AFFF2F3B-5D14-46E7-9580-CED9EB71C8B7"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747240",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580930006,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747240$68563860-89EF-4F18-BEF6-FC68F659C2D0",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747240$6C34C1DB-8A28-438B-976B-F0417C9C34F0"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747262",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2574450281,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747262$0489E967-3CBC-47B1-A893-8675E4AFAF2A",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747262$C8021816-FBB5-4237-A1B2-D141D0431670"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747264",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2571966796,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747264$186576A3-ACA2-4166-ABF9-FC470A2B38E4",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747264$A042EFA8-4443-4476-873D-72A5224955E7"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747266",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578603192,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747266$70942319-5541-4E94-8FA2-3CE27F4C1B45",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747266$C0021F96-F116-4E92-9A5D-29A4FF4D8D8C"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747275",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581404024,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747275$E8F2C960-EF86-4440-B8EB-BE3291C42F46",
+    "value": "None",
+    "kind": "plain_copy",
+    "kept_claim_id": "Q141747275$EA69C156-2E99-4A05-8562-A7AF8188C33A"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747353",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581404052,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747353$E05CA7DD-95CF-4BDE-8134-4CF5D9381E48",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747353$88C3019E-1BC6-4AD2-BEFE-C8339D6485FC"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747458",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581120632,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747458$1F436A49-4964-4055-B92C-F7D4E248453F",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747458$391E89E6-5D39-48C2-9839-D027CF7BDA09"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747609",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2573709060,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747609$BD474790-49F8-4CB4-AB6D-84353AA1E86F",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747609$B5A670BE-600A-4D3E-9C02-3B479694183D"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747638",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578603724,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747638$98A7D9F7-64D9-4935-B024-A40C8E5802FD",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747638$314069E0-531A-4097-BF71-CBC6243FEEC3"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747639",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580955460,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747639$5C440DA7-8E5F-480B-A509-122C6B4CA4EB",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747639$FFA316DF-8850-498B-A305-7489B9EE44B4"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747668",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2575789360,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747668$48965BF8-E8C0-40D9-8F8E-2EC6EC7CEF37",
+    "value": "None",
+    "kind": "plain_copy",
+    "kept_claim_id": "Q141747668$0183CB01-CFC0-46E4-87F9-B65110961822"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747681",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581348333,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747681$3F7E2FB4-965B-4C17-BBC7-C65EE642F6E8",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747681$E3018CD9-04B6-4262-8C4F-1E85A51C8D8D"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747689",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2574030671,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747689$938064FB-06D7-43BC-B1D6-B703DAB2309E",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747689$BEB7FD40-B697-46B9-8E46-73EF39E59C17"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747695",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578603810,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747695$E18B3AAB-6AF9-4AB3-8B56-08D13045F95E",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747695$74340A8D-52B3-4978-8BE5-386E7E00F75E"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747696",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581420220,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747696$823B7E23-4647-4A0C-85BA-89BE0183D817",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747696$A9DA5BD5-4026-406F-9C15-C46BDD2F7601"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747699",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2573678484,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747699$C6A80C75-C7D1-45C1-977C-F168A50B959A",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747699$9896D2B5-E282-4504-9DC6-08AAF6FE062C"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141747805",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581420301,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141747805$75A8DDB9-0E20-48D8-AD2A-26E401054BA1",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141747805$30DB37AB-C651-4D1F-BFA6-DDE57FA1398B"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141748058",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581060283,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748058$C4E41B3C-6A58-4E3E-BFBB-4EF6AA176A65",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141748058$F0F0D0B6-E6E5-493E-8ECC-E324FEAC7D91"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141748061",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2574422721,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748061$04948E48-4D0E-487A-B252-DC857703F3F6",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141748061$2C9707C7-27DF-4D94-A2A7-8E2862E3267A"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141748062",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580964060,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748062$56EB5AAF-5E2F-49D6-B85E-8F245031D473",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141748062$A2AA7C2A-1A45-465A-A686-7C4207E5D760"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141748071",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2574801078,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748071$34BEA4DD-1E89-4B1F-973D-232251637B96",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141748071$EF4202C8-ED90-40CA-8317-3CE29A94DCF3"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141748083",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2574119768,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748083$361D6750-7A81-489C-8B78-FF07CF9DDB13",
+    "value": "None",
+    "kind": "plain_copy",
+    "kept_claim_id": "Q141748083$E18B89BB-E76E-4324-97FF-5CD9D2A4076C"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141748086",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578604265,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748086$9CF81B46-5603-4002-BA55-D5ED1576314E",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141748086$40F3011D-8DFD-43A6-B7A1-557FEF7CA10C"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141748100",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2578175598,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748100$D17486DC-BA36-4BD2-9689-82D2897D2CAE",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141748100$5C67EFAC-A61B-43D8-A7B1-036A9B45151E"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141748101",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2575763343,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748101$72AB3CD7-074B-49A9-B227-49563AAB6BCB",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141748101$9CDAE6F6-FCEC-4197-A794-A4C5FEB65586"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141748119",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581420456,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748119$BA512F54-D8FA-4B81-BE6F-FC5B47A91943",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141748119$9C58383A-CC1B-4C58-A33F-053A6DEED723"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141748141",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2573670939,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748141$7A31FB9D-05FA-4125-9A83-16358BCC9B75",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141748141$581AD47A-C4E8-4112-99CE-31E64FAD76F9"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141748161",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580964377,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748161$7CCAE16D-4EFE-4344-BC4F-CDA41F72B133",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141748161$9F1FA2F2-A3D8-4D29-ADCB-36078B060DEC"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141748163",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2575763628,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748163$5CB46DC5-48AC-48A3-A5F2-DA8689AF9364",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141748163$73C1E668-A011-4931-8CF8-E5E86415FB2A"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141748194",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581348818,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748194$1C1919E7-03CA-4905-89CD-DC9C41CB06F9",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141748194$25EC968D-783E-4104-9C21-A786EFEDCEE4"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141748336",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2580972114,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748336$11CAC858-EF7D-4D7E-9203-21212B8C1265",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141748336$91069BD8-9932-4164-B971-832A40A4B5E1"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141748422",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2581420557,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748422$810DBCE1-AF3A-403C-8239-5E75CDAFB93B",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141748422$2FC5487E-3C2F-416C-A9D8-7C68D6E6A1C1"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141748445",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2574423756,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748445$A0B22735-89A0-4E5F-8495-B890CD00EBE6",
+    "value": "None",
+    "kind": "doubled_quote_copy",
+    "kept_claim_id": "Q141748445$22BFE04C-0FE5-4C9A-9E7D-FC2131F0E491"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ },
+ {
+  "qid": "Q141748461",
+  "kind": "duplicate_inscription",
+  "lastrevid": 2572029418,
+  "status": "ready",
+  "reasons": [],
+  "removals": [
+   {
+    "claim_id": "Q141748461$24EB2728-FF12-4FAF-B65C-A4623B119C78",
+    "value": "None",
+    "kind": "plain_copy",
+    "kept_claim_id": "Q141748461$E901623C-90F6-4129-B981-1E0ACE6F9130"
+   }
+  ],
+  "summary": "Remove a duplicate inscription claim (doubled quote marks or no qualifier); the kept claim has the clean text, the role qualifier and the same source reference (MHM Pipeline audit 2026-12-12)",
+  "summary_marker": "Remove a duplicate inscription claim"
+ }
+]

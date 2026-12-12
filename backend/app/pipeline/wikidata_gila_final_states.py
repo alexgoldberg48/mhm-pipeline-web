@@ -96,7 +96,11 @@ def load_final_decisions(path: Path = _DATA) -> dict[str, object]:
                 "Each decision needs a case ID, a state, a reason, a reviewer and a date."
             )
         decisions[case_id] = dict(row)
+    readd = data.get("readd_after_removal") or {}
+    if readd and not (readd.get("reviewer") and readd.get("date") and readd.get("properties")):
+        raise ValueError("A re-add approval needs properties, a reviewer and a date.")
     return {
+        "readd_properties": frozenset(readd.get("properties") or ()),
         "deletion_requests": deletion,
         "deletion_controls": frozenset(deletion_controls),
         "decisions": decisions,

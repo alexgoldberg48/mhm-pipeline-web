@@ -15,6 +15,7 @@ from app.pipeline.wikidata_gila_people import _heading, _work_target
 from app.pipeline.wikidata_gila_reviewed_sources import reviewed_source_items, reviewed_source_proof
 from app.pipeline.wikidata_source_choices import _claim_values
 from converter.wikidata.catalog_notes import is_catalog_note_placeholder
+from app.pipeline.wikidata_gila_reviewed_places import reviewed_headings
 from converter.wikidata.catalog_references import catalog_reference_code, catalog_reference_text
 from converter.wikidata.content_projection import _work_title_key
 from converter.wikidata.marc_subject_resolve import (
@@ -363,7 +364,7 @@ def source_topic_ids(records):
         if row["tag"] in {"650", "655"}
         for term in marc.values(row, "a")
         if (qid := (_static_genre_qid if row["tag"] == "655" else _static_subject_qid)(term))
-    } | reviewed_source_items()
+    } | reviewed_source_items() | set(reviewed_headings().values())
 
 
 def _citation_text(text):
@@ -479,6 +480,8 @@ def full_source_cases(cn, raw, project_record, entity, entities, catalog_choices
                         value = _static_subject_qid(source)
                     if genre and genre_projection_supported(source, record):
                         value = _static_genre_qid(source)
+                    # Rule W-426: a reviewed heading has its item when the crosswalk has none.
+                    value = value or reviewed_headings().get((tag, source))
                 # Rule W-412: a single source work takes an unqualified heading. Otherwise the
                 # heading describes the manuscript, and `$a` names its main subject or genre.
                 target = work if work and not qualified else source_entity

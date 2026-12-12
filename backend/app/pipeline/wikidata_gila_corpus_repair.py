@@ -7,6 +7,7 @@ from copy import deepcopy
 from app.pipeline import marc_occurrences as marc
 from app.pipeline.wikidata_gila_audit import current_holding_label
 from app.pipeline.wikidata_gila_execution import repair_claims, semantic_entity
+from app.pipeline.wikidata_gila_final_states import load_final_decisions
 from app.pipeline.wikidata_gila_former_holdings import plan_former_holdings
 from app.pipeline.wikidata_gila_named_roles import plan_named_unknown_roles
 from app.pipeline.wikidata_gila_places import plan_places
@@ -453,13 +454,17 @@ def claim_key(claim):
     return (snak.get("property"), "value", str(value))
 
 
-def removed_claim_keys(plan, revisions):
+def removed_claim_keys(plan, revisions, readd_properties=frozenset()):
     """Return the new claims of a plan that an earlier revision of the item had (Rule W-402).
 
     The current revision has no such claim, because the plan adds it. Thus a match
     means that a revision removed the claim, and a person must review the case.
     """
-    new = {claim_key(patch) for patch in plan.patches if not patch.get("id")}
+    # A reviewed decision can approve a property for a new claim after a removal.
+    new = {
+        key for patch in plan.patches if not patch.get("id")
+        and (key := claim_key(patch))[0] not in readd_properties
+    }
     properties = {key[0] for key in new}
     seen = {
         claim_key(claim)
@@ -481,6 +486,7 @@ async def confirm_corpus_plans(plans, inventory, *, check, progress, uncertain):
             return None
 
     confirmed = []
+    readd_properties = load_final_decisions()["readd_properties"]
     qids = sorted(groups)
     for offset in range(0, len(qids), 8):
         await check()
@@ -505,7 +511,7 @@ async def confirm_corpus_plans(plans, inventory, *, check, progress, uncertain):
                     revisions = None
                 if revisions is None:
                     status, reason = "needs_review", "item_history_unavailable"
-                elif removed_claim_keys(merged, revisions):
+                elif removed_claim_keys(merged, revisions, readd_properties):
                     status, reason = "needs_review", "removed_claim_W-402"
                 else:
                     status, reason = "eligible", "exact_source_and_creator_verified"

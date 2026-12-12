@@ -805,3 +805,30 @@ def test_an_access_link_verifies_when_the_item_states_the_same_url_with_the_reco
         assert case["verified"] is False
         assert case["reason"] == "access_link_requires_holding_proof"
         assert "source_repair" not in case
+
+
+def test_a_reviewed_heading_gets_its_item_and_becomes_a_repair_on_the_manuscript():
+    record = {"001": CN, "marc_occurrences": [{
+        "tag": "655", "occurrence": 1, "indicators": [" ", "7"],
+        "subfields": [{"code": "a", "value": "Piyutim"}, {"code": "2", "value": "nli"}],
+    }]}
+    entities = {"Q781402": {"id": "Q781402", "lastrevid": 7}}
+    case, = full_source_cases(CN, record, {}, item(), entities, {})
+    assert case["source_repair"]["property"] == "P136"
+    assert case["source_repair"]["value"] == "Q781402"
+    unreviewed = {**record, "marc_occurrences": [{**record["marc_occurrences"][0], "subfields": [
+        {"code": "a", "value": "Unknown genre heading"}, {"code": "2", "value": "nli"},
+    ]}]}
+    case, = full_source_cases(CN, unreviewed, {}, item(), entities, {})
+    assert "source_repair" not in case
+
+
+def test_a_reviewed_re_add_approval_passes_only_its_properties():
+    plan = PlannedEdit(item(), [_new_claim("P7153", "Q188336"), _new_claim("P921", "Q60797")], ["a"], {})
+    earlier = [{"revid": 1, "claims": {
+        "P7153": [_new_claim("P7153", "Q188336")], "P921": [_new_claim("P921", "Q60797")],
+    }}]
+    assert corpus.removed_claim_keys(plan, earlier, frozenset({"P1071", "P7153"})) == {
+        ("P921", "value", "Q60797"),
+    }
+    assert corpus.load_final_decisions()["readd_properties"] == {"P1071", "P7153"}

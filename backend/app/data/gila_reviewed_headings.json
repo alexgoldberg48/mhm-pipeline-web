@@ -1,0 +1,96 @@
+{
+ "version": 1,
+ "description": "Reviewed MARC 650 and 655 headings for Gila's audit (Rule W-426). Each item was checked on Wikidata by label and description on 2026-12-12, and the user approved the list.",
+ "headings": [
+  {
+   "tag": "650",
+   "heading": "Jewish astronomy",
+   "qid": "Q5695906",
+   "label": "Hebrew astronomy"
+  },
+  {
+   "tag": "650",
+   "heading": "Synagogues",
+   "qid": "Q34627",
+   "label": "synagogue"
+  },
+  {
+   "tag": "650",
+   "heading": "Messianic era (Judaism)",
+   "qid": "Q2072928",
+   "label": "Messianic Age"
+  },
+  {
+   "tag": "650",
+   "heading": "Melamed (Male teacher)",
+   "qid": "Q646002",
+   "label": "melamed"
+  },
+  {
+   "tag": "650",
+   "heading": "Synagogue music",
+   "qid": "Q117187170",
+   "label": "synagogue music"
+  },
+  {
+   "tag": "650",
+   "heading": "Inquisition",
+   "qid": "Q43173",
+   "label": "Inquisition"
+  },
+  {
+   "tag": "650",
+   "heading": "End of the world",
+   "qid": "Q170337",
+   "label": "eschatology"
+  },
+  {
+   "tag": "650",
+   "heading": "Rhyme",
+   "qid": "Q178715",
+   "label": "rhyme"
+  },
+  {
+   "tag": "650",
+   "heading": "Liturgics",
+   "qid": "Q1244108",
+   "label": "liturgics"
+  },
+  {
+   "tag": "650",
+   "heading": "Christianity and other religions",
+   "qid": "Q5110487",
+   "label": "Christianity and other religions"
+  },
+  {
+   "tag": "650",
+   "heading": "Printing, Hebrew",
+   "qid": "Q12411999",
+   "label": "Hebrew printing and publishing"
+  },
+  {
+   "tag": "650",
+   "heading": "Rabbis",
+   "qid": "Q133485",
+   "label": "rabbi"
+  },
+  {
+   "tag": "650",
+   "heading": "Diseases",
+   "qid": "Q12136",
+   "label": "disease"
+  },
+  {
+   "tag": "650",
+   "heading": "Miscellaneous prayers (Jewish liturgy)",
+   "qid": "Q1777205",
+   "label": "Jewish prayer"
+  },
+  {
+   "tag": "655",
+   "heading": "Piyutim",
+   "qid": "Q781402",
+   "label": "piyyut"
+  }
+ ]
+}

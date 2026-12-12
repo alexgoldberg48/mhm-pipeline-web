@@ -6267,5 +6267,14 @@
     "roles": []
    }
   }
- ]
+ ],
+ "readd_after_removal": {
+  "properties": [
+   "P1071",
+   "P7153"
+  ],
+  "reviewer": "Alexander Goldberg",
+  "date": "2026-12-12",
+  "reason": "The source and the reviewed place table support the place claims that bulk updates of November 2026 removed."
+ }
 }

@@ -60,3 +60,9 @@ About 1,260 cases stay open because evidence exists or a review can supply it: t
 Open cases by request: 1 — 117; 2 — 1; 3 — 31; 5 — 127; 6 — 93; 7 — 376; 8 — 551. Request 4 is complete.
 
 Request 5 has two verified cases less than in `5ae12151` (915, was 917). The cause is not yet checked.
+
+## 6. Decisions of 12 December and their result
+
+- **Duplicate inscriptions (approved).** The "91 equal claims" were 113 pairs on 113 project manuscripts. One copy had the clean text, the role qualifier P3831 and the record reference. The other copy had doubled quote marks (`""`) from an older export, or no qualifier, and the same reference. 113 copies were removed (one item first, then batches of 50, 50 and 12). All 113 receipts are verified, and the contributions of the project account show only these 113 removals. Plan and receipt: `gila-live-wikidata-2026-12-06/inscription_duplicate_removal_*_2026-12-12.json`.
+- **Subject and genre mapping (approved, with `Miscellaneous prayers` → Q1777205).** 15 headings in `app/data/gila_reviewed_headings.json` (Rule W-426). The claims are written later with the batch procedure.
+- **Place claims removed in November (approved to add again).** `readd_after_removal` in `app/data/gila_final_decisions.json` names P1071 and P7153 (Rule W-426).

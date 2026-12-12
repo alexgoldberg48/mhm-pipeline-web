@@ -5082,3 +5082,12 @@ Tests: `tests/unit/test_wikidata_gila_final_states.py`.
 Audit `369823e4` (2026-12-12) had 62 open access-link cases. On 42 of them the item already had the exact URL of the record, on a host outside the scan allowlist. `cited_url_property` in `app/pipeline/wikidata_gila_sources.py` verifies the case when exactly one claim of P953, P973, P6108 or P4765 has the exact URL and cites the record. The rule adds no link and no reference; a URL that the item does not have, or has without the record reference, stays open.
 
 Tests: `tests/unit/test_wikidata_gila_corpus_repair.py`.
+
+## Rule W-426 — Reviewed headings, and a reviewed approval to add a claim again after a removal
+
+Decisions of the user on 2026-12-12 (audit `369823e4`):
+
+- **Reviewed headings.** 200 subject and genre cases had a MARC 650 or 655 heading without an item in the crosswalk. An automatic label search is not safe (it proposed a pop single for `End of the world`). `app/data/gila_reviewed_headings.json` has 15 headings that were checked by label and description and approved (for example `Piyutim` → Q781402). The audit uses the table only when the crosswalk has no item; the builder crosswalk does not change.
+- **Add again after a removal.** Rule W-402 holds a new claim that an earlier revision had. `readd_after_removal` in `app/data/gila_final_decisions.json` names the properties that a reviewer approved for a new claim after a removal, with the reviewer and the date. The approval of 2026-12-12 covers P1071 and P7153, for the place claims that bulk updates of November 2026 removed. Each other property stays held.
+
+Tests: `tests/unit/test_wikidata_gila_corpus_repair.py`.
