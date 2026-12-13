@@ -11304,6 +11304,126 @@
     "mazal_records": [],
     "wikidata_items_with_p8189": []
    }
+  },
+  {
+   "case_id": "source:990000763560205171:person:700:2:559d7e3a8b6d9b4f",
+   "state": "closed",
+   "reason": "role_without_model_property_closed_with_evidence",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13; D3 closes a row that cannot link)",
+   "date": "2026-12-13",
+   "control_number": "990000763560205171",
+   "source_value": "אליקום בן משה",
+   "qid": "Q141747059",
+   "evidence": {
+    "role": "מסכים",
+    "person_qid": "Q141175695",
+    "mazal_id": "987007307984705171"
+   }
+  },
+  {
+   "case_id": "source:990000959100205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_person_item_has_two_nli_ids",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13; D3 closes a row that cannot link)",
+   "date": "2026-12-13",
+   "control_number": "990000959100205171",
+   "source_value": "יונה, ג'ובני בטיסטה",
+   "qid": "Q141747218",
+   "evidence": {
+    "role": "author",
+    "person_qid": "Q5563872",
+    "mazal_id": "987007310194705171"
+   }
+  },
+  {
+   "case_id": "source:990001350000205171:person:700:2:cc1598f7ce17065a",
+   "state": "closed",
+   "reason": "not_provable_uncertain_role",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13; D3 closes a row that cannot link)",
+   "date": "2026-12-13",
+   "control_number": "990001350000205171",
+   "source_value": "דיאנה, עזריאל בן שלמה",
+   "qid": "Q141747643",
+   "evidence": {
+    "role": "מיוחס לו",
+    "person_qid": "Q18484924",
+    "mazal_id": "987007310207605171"
+   }
+  },
+  {
+   "case_id": "source:990001492200205171:person:700:2:65db8c764322e4f5",
+   "state": "closed",
+   "reason": "role_without_model_property_closed_with_evidence",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13; D3 closes a row that cannot link)",
+   "date": "2026-12-13",
+   "control_number": "990001492200205171",
+   "source_value": "Godines, Binyamin Senior",
+   "qid": "Q141747774",
+   "evidence": {
+    "role": "illustrator",
+    "person_qid": "Q79118397",
+    "mazal_id": "987009879790105171"
+   }
+  },
+  {
+   "case_id": "source:990001794810205171:person:700:1:559d7e3a8b6d9b4f",
+   "state": "closed",
+   "reason": "role_without_model_property_closed_with_evidence",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13; D3 closes a row that cannot link)",
+   "date": "2026-12-13",
+   "control_number": "990001794810205171",
+   "source_value": "בסן, יחיאל בן חיים",
+   "qid": "Q141748102",
+   "evidence": {
+    "role": "מסכים",
+    "person_qid": "Q124988995",
+    "mazal_id": "987007296663905171"
+   }
+  },
+  {
+   "case_id": "source:990001794810205171:person:700:3:559d7e3a8b6d9b4f",
+   "state": "closed",
+   "reason": "role_without_model_property_closed_with_evidence",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13; D3 closes a row that cannot link)",
+   "date": "2026-12-13",
+   "control_number": "990001794810205171",
+   "source_value": "מונסון, אברהם",
+   "qid": "Q141748102",
+   "evidence": {
+    "role": "מסכים",
+    "person_qid": "Q114038729",
+    "mazal_id": "987007588450405171"
+   }
+  },
+  {
+   "case_id": "source:990001858540205171:person:700:4:559d7e3a8b6d9b4f",
+   "state": "closed",
+   "reason": "role_without_model_property_closed_with_evidence",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13; D3 closes a row that cannot link)",
+   "date": "2026-12-13",
+   "control_number": "990001858540205171",
+   "source_value": "סמיגה, יוסף בן בנימין",
+   "qid": "Q141748156",
+   "evidence": {
+    "role": "מסכים",
+    "person_qid": "Q25490301",
+    "mazal_id": "987007463120905171"
+   }
+  },
+  {
+   "case_id": "source:990026973440205171:person:700:1:787e44c355b7440b",
+   "state": "closed",
+   "reason": "not_provable_uncertain_role",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13; D3 closes a row that cannot link)",
+   "date": "2026-12-13",
+   "control_number": "990026973440205171",
+   "source_value": "ויטל, שמואל בן חיים",
+   "qid": "Q141748423",
+   "evidence": {
+    "role": "מעתיק?",
+    "person_qid": "Q2897186",
+    "mazal_id": "987007277533505171"
+   }
   }
  ],
  "readd_after_removal": {

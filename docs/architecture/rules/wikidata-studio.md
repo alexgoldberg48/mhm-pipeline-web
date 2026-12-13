@@ -5167,3 +5167,13 @@ The audit opens a `production_place_not_resolved` case (field `751/260`) when th
 The place and heading tables gained the rows of the 2026-12-13 review whose Wikidata item carries the Library of Congress ID of the heading (P244): 38 places and 23 subject or genre headings. The other reviewed rows close by decision D3 (`not_provable_place_without_lc_matched_item`, `not_provable_heading_without_lcsh_matched_item`).
 
 Tests: `tests/unit/test_wikidata_gila_final_states.py`.
+
+## Rule W-438 — A reviewed person with one Mazal record and one exact item links its role
+
+The user approved on 2026-12-13 the person rows with exactly one Mazal record whose NLI ID is the P8189 value of exactly one human Wikidata item. 21 sender rows and 8 author rows join `app/pipeline/wikidata_reviewed_role_sources.json` (`ReviewedPersonRole` with the field digest, the credited name, the Mazal URL and `authority_id`).
+
+- `person_role_patches` (in `wikidata_gila_reviewed_links.py`) puts the person into the named unknown P3342 or P11603 claim (W-400) with the same credited name and role, and adds the reviewed reference block. Without such a claim it adds one. `preserves_claim_evidence` now accepts the somevalue-to-person change for P3342 as well as P11603.
+- A reviewed author (P50) goes on the work that `_author_target` selects, never on the manuscript: `apply_reviewed_person_roles` skips P50 rows. Two records of one work and one author make one claim with two reference blocks.
+- The other approved rows close: a role without a model property (approbator, illustrator), an uncertain role (`מיוחס לו`, `מעתיק?`), and an item with two NLI IDs.
+
+Tests: `tests/unit/test_wikidata_gila_reviewed_links.py`.

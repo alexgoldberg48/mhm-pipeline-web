@@ -207,7 +207,8 @@ def apply_reviewed_person_roles(
 ) -> None:
     """Attach sourced roles to the manuscript projection for the exact record."""
     for item, control, proof in _item_reviews(items, records):
-        if not proof.excluded_qid:
+        # A reviewed author (P50) belongs on the work item (W-98, W-438), never on the manuscript.
+        if not proof.excluded_qid and proof.property_id != "P50":
             _apply_role(item, control, proof)
 
 

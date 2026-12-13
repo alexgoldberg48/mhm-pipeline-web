@@ -844,5 +844,459 @@
       "authority_property_id": "P973",
       "folio": "30r"
     }
+  ],
+  "990001192130205171": [
+    {
+      "field": "700:2",
+      "name": "בשירי, יחיא",
+      "field_digest": "fe4ad489d71696566597c8cb7dd9c520cf4de257b15695f85034109cb5eaf821",
+      "note_field": "700:2",
+      "note_digest": "fe4ad489d71696566597c8cb7dd9c520cf4de257b15695f85034109cb5eaf821",
+      "property_id": "P3342",
+      "person_qid": "Q22935567",
+      "role_qid": "Q10359183",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007297333705171"
+      ],
+      "authority_id": "987007297333705171"
+    }
+  ],
+  "990001192250205171": [
+    {
+      "field": "700:1",
+      "name": "בשירי, יחיא",
+      "field_digest": "fe4ad489d71696566597c8cb7dd9c520cf4de257b15695f85034109cb5eaf821",
+      "note_field": "700:1",
+      "note_digest": "fe4ad489d71696566597c8cb7dd9c520cf4de257b15695f85034109cb5eaf821",
+      "property_id": "P3342",
+      "person_qid": "Q22935567",
+      "role_qid": "Q10359183",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007297333705171"
+      ],
+      "authority_id": "987007297333705171"
+    }
+  ],
+  "990026898070205171": [
+    {
+      "field": "700:1",
+      "name": "בשירי, יחיא",
+      "field_digest": "fe4ad489d71696566597c8cb7dd9c520cf4de257b15695f85034109cb5eaf821",
+      "note_field": "700:1",
+      "note_digest": "fe4ad489d71696566597c8cb7dd9c520cf4de257b15695f85034109cb5eaf821",
+      "property_id": "P3342",
+      "person_qid": "Q22935567",
+      "role_qid": "Q10359183",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007297333705171"
+      ],
+      "authority_id": "987007297333705171"
+    }
+  ],
+  "990034538980205171": [
+    {
+      "field": "700:3",
+      "name": "בשירי, יחיא",
+      "field_digest": "fe4ad489d71696566597c8cb7dd9c520cf4de257b15695f85034109cb5eaf821",
+      "note_field": "700:3",
+      "note_digest": "fe4ad489d71696566597c8cb7dd9c520cf4de257b15695f85034109cb5eaf821",
+      "property_id": "P3342",
+      "person_qid": "Q22935567",
+      "role_qid": "Q10359183",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007297333705171"
+      ],
+      "authority_id": "987007297333705171"
+    }
+  ],
+  "990000621640205171": [
+    {
+      "field": "700:2",
+      "name": "מלינובסקי, יוסף בן מרדכי",
+      "field_digest": "7f91f7c180faebfa5d8337958188395d16e91f3aa54d80b62ed35671f850846a",
+      "note_field": "700:2",
+      "note_digest": "7f91f7c180faebfa5d8337958188395d16e91f3aa54d80b62ed35671f850846a",
+      "property_id": "P3342",
+      "person_qid": "Q141175598",
+      "role_qid": "Q10359183",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007310299505171"
+      ],
+      "authority_id": "987007310299505171"
+    }
+  ],
+  "990001379460205171": [
+    {
+      "field": "700:1",
+      "name": "מלינובסקי, יוסף בן מרדכי",
+      "field_digest": "7f91f7c180faebfa5d8337958188395d16e91f3aa54d80b62ed35671f850846a",
+      "note_field": "700:1",
+      "note_digest": "7f91f7c180faebfa5d8337958188395d16e91f3aa54d80b62ed35671f850846a",
+      "property_id": "P3342",
+      "person_qid": "Q141175598",
+      "role_qid": "Q10359183",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007310299505171"
+      ],
+      "authority_id": "987007310299505171"
+    }
+  ],
+  "990001041130205171": [
+    {
+      "field": "700:2",
+      "name": "משתא, יוסף בן ישראל",
+      "field_digest": "5c0a45050e1e6eb02db2de178398b690c65dd0bc8d5a25c3fb5a8fe2191d0dba",
+      "note_field": "700:2",
+      "note_digest": "5c0a45050e1e6eb02db2de178398b690c65dd0bc8d5a25c3fb5a8fe2191d0dba",
+      "property_id": "P3342",
+      "person_qid": "Q30526553",
+      "role_qid": "Q10359183",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007574429005171"
+      ],
+      "authority_id": "987007574429005171"
+    }
+  ],
+  "990001062450205171": [
+    {
+      "field": "700:3",
+      "name": "משתא, יוסף בן ישראל",
+      "field_digest": "5c0a45050e1e6eb02db2de178398b690c65dd0bc8d5a25c3fb5a8fe2191d0dba",
+      "note_field": "700:3",
+      "note_digest": "5c0a45050e1e6eb02db2de178398b690c65dd0bc8d5a25c3fb5a8fe2191d0dba",
+      "property_id": "P3342",
+      "person_qid": "Q30526553",
+      "role_qid": "Q10359183",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007574429005171"
+      ],
+      "authority_id": "987007574429005171"
+    }
+  ],
+  "990001273580205171": [
+    {
+      "field": "700:2",
+      "name": "סוסאן, יששכר בן מרדכי",
+      "field_digest": "4ba552d1b06725b63a2950029a4faa14404f6147bc49fc901e96049f2575b6e1",
+      "note_field": "700:2",
+      "note_digest": "4ba552d1b06725b63a2950029a4faa14404f6147bc49fc901e96049f2575b6e1",
+      "property_id": "P3342",
+      "person_qid": "Q6088021",
+      "role_qid": "Q10359183",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007506316105171"
+      ],
+      "authority_id": "987007506316105171"
+    }
+  ],
+  "990001921540205171": [
+    {
+      "field": "700:3",
+      "name": "סוסאן, יששכר בן מרדכי",
+      "field_digest": "4ba552d1b06725b63a2950029a4faa14404f6147bc49fc901e96049f2575b6e1",
+      "note_field": "700:3",
+      "note_digest": "4ba552d1b06725b63a2950029a4faa14404f6147bc49fc901e96049f2575b6e1",
+      "property_id": "P3342",
+      "person_qid": "Q6088021",
+      "role_qid": "Q10359183",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007506316105171"
+      ],
+      "authority_id": "987007506316105171"
+    }
+  ],
+  "990001785780205171": [
+    {
+      "field": "700:6",
+      "name": "סרוק, ישראל",
+      "field_digest": "58d91431c470ab23178e6bb971de7c58107cb2d373496af025747ef286805bd4",
+      "note_field": "700:6",
+      "note_digest": "58d91431c470ab23178e6bb971de7c58107cb2d373496af025747ef286805bd4",
+      "property_id": "P3342",
+      "person_qid": "Q464001",
+      "role_qid": "Q10359183",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007306973805171"
+      ],
+      "authority_id": "987007306973805171"
+    }
+  ],
+  "990026929000205171": [
+    {
+      "field": "700:1",
+      "name": "סרוק, ישראל",
+      "field_digest": "58d91431c470ab23178e6bb971de7c58107cb2d373496af025747ef286805bd4",
+      "note_field": "700:1",
+      "note_digest": "58d91431c470ab23178e6bb971de7c58107cb2d373496af025747ef286805bd4",
+      "property_id": "P3342",
+      "person_qid": "Q464001",
+      "role_qid": "Q10359183",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007306973805171"
+      ],
+      "authority_id": "987007306973805171"
+    }
+  ],
+  "990001922600205171": [
+    {
+      "field": "700:1",
+      "name": "אפרים בן יצחק",
+      "field_digest": "04acf0734bf75a691e8b0bac9e68c138ddcf3506accdc09d4fdf280fe68a2e8b",
+      "note_field": "700:1",
+      "note_digest": "04acf0734bf75a691e8b0bac9e68c138ddcf3506accdc09d4fdf280fe68a2e8b",
+      "property_id": "P3342",
+      "person_qid": "Q1296489",
+      "role_qid": "Q10359183",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007260734705171"
+      ],
+      "authority_id": "987007260734705171"
+    }
+  ],
+  "990001929740205171": [
+    {
+      "field": "700:5",
+      "name": "אפרים בן יצחק",
+      "field_digest": "04acf0734bf75a691e8b0bac9e68c138ddcf3506accdc09d4fdf280fe68a2e8b",
+      "note_field": "700:5",
+      "note_digest": "04acf0734bf75a691e8b0bac9e68c138ddcf3506accdc09d4fdf280fe68a2e8b",
+      "property_id": "P3342",
+      "person_qid": "Q1296489",
+      "role_qid": "Q10359183",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007260734705171"
+      ],
+      "authority_id": "987007260734705171"
+    },
+    {
+      "field": "700:3",
+      "name": "חלימי, אברהם בן בנימין",
+      "field_digest": "096b7f76ccbe067a11621aab5ce21ae58b9a97f1c6fc2611e202b70294c16bd1",
+      "note_field": "700:3",
+      "note_digest": "096b7f76ccbe067a11621aab5ce21ae58b9a97f1c6fc2611e202b70294c16bd1",
+      "property_id": "P3342",
+      "person_qid": "Q118915271",
+      "role_qid": "Q10359183",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007262241605171"
+      ],
+      "authority_id": "987007262241605171"
+    }
+  ],
+  "990000788440205171": [
+    {
+      "field": "700:4",
+      "name": "אלדבי, מאיר בן יצחק",
+      "field_digest": "de4e3a79fb9169f628249c3e314c253c13093373ae78620e5b134cafec1bf3e5",
+      "note_field": "700:4",
+      "note_digest": "de4e3a79fb9169f628249c3e314c253c13093373ae78620e5b134cafec1bf3e5",
+      "property_id": "P3342",
+      "person_qid": "Q6810276",
+      "role_qid": "Q10359183",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007296661905171"
+      ],
+      "authority_id": "987007296661905171"
+    }
+  ],
+  "990000827290205171": [
+    {
+      "field": "700:7",
+      "name": "פרובנצלו, אברהם בן דוד",
+      "field_digest": "92488679ea1a2b22ef5ae19fc1555f38f1803a4aaaac30fa7c58c2d6a4fa616d",
+      "note_field": "700:7",
+      "note_digest": "92488679ea1a2b22ef5ae19fc1555f38f1803a4aaaac30fa7c58c2d6a4fa616d",
+      "property_id": "P3342",
+      "person_qid": "Q141175656",
+      "role_qid": "Q10359183",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007462560805171"
+      ],
+      "authority_id": "987007462560805171"
+    }
+  ],
+  "990000844540205171": [
+    {
+      "field": "700:15",
+      "name": "שמואל בן חנניה",
+      "field_digest": "b2eaef2957142f94e86f38a78317f261c7acedc2d41b72f67a9676b03f95e183",
+      "note_field": "700:15",
+      "note_digest": "b2eaef2957142f94e86f38a78317f261c7acedc2d41b72f67a9676b03f95e183",
+      "property_id": "P3342",
+      "person_qid": "Q26235795",
+      "role_qid": "Q10359183",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007267676005171"
+      ],
+      "authority_id": "987007267676005171"
+    }
+  ],
+  "990000988150205171": [
+    {
+      "field": "700:1",
+      "name": "תמרלש, יעקב בן אליעזר ליפמן",
+      "field_digest": "0bd2712be5f86745a3a9b3da532b303a984176dd34e0455fa5dca1be8e494c9b",
+      "note_field": "700:1",
+      "note_digest": "0bd2712be5f86745a3a9b3da532b303a984176dd34e0455fa5dca1be8e494c9b",
+      "property_id": "P3342",
+      "person_qid": "Q124476308",
+      "role_qid": "Q10359183",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007308431505171"
+      ],
+      "authority_id": "987007308431505171"
+    }
+  ],
+  "990001800810205171": [
+    {
+      "field": "700:4",
+      "name": "רקנטי, מנחם",
+      "field_digest": "d6fe857985650a684afed157a9a5550371956b0517ae5b9bb84d0935f46030c3",
+      "note_field": "700:4",
+      "note_digest": "d6fe857985650a684afed157a9a5550371956b0517ae5b9bb84d0935f46030c3",
+      "property_id": "P3342",
+      "person_qid": "Q186452",
+      "role_qid": "Q10359183",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007298647905171"
+      ],
+      "authority_id": "987007298647905171"
+    }
+  ],
+  "990001950770205171": [
+    {
+      "field": "700:1",
+      "name": "גלנטי, אברהם בן מרדכי",
+      "field_digest": "c0415163ade46bcc800129b9d060a453a4f423712abe17cefcf33b6b60038c5d",
+      "note_field": "700:1",
+      "note_digest": "c0415163ade46bcc800129b9d060a453a4f423712abe17cefcf33b6b60038c5d",
+      "property_id": "P3342",
+      "person_qid": "Q4669262",
+      "role_qid": "Q10359183",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007307495005171"
+      ],
+      "authority_id": "987007307495005171"
+    }
+  ],
+  "990000759620205171": [
+    {
+      "field": "100:1",
+      "name": "קארו, יוסף בן אפרים",
+      "field_digest": "e6164b465a76e5eb7cbd48546e19ef71dce2a45b6900d3269ead60319d878690",
+      "note_field": "100:1",
+      "note_digest": "e6164b465a76e5eb7cbd48546e19ef71dce2a45b6900d3269ead60319d878690",
+      "property_id": "P50",
+      "person_qid": "Q467148",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007259568405171"
+      ],
+      "authority_id": "987007259568405171"
+    }
+  ],
+  "990001902100205171": [
+    {
+      "field": "100:1",
+      "name": "קארו, יוסף בן אפרים",
+      "field_digest": "e6164b465a76e5eb7cbd48546e19ef71dce2a45b6900d3269ead60319d878690",
+      "note_field": "100:1",
+      "note_digest": "e6164b465a76e5eb7cbd48546e19ef71dce2a45b6900d3269ead60319d878690",
+      "property_id": "P50",
+      "person_qid": "Q467148",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007259568405171"
+      ],
+      "authority_id": "987007259568405171"
+    }
+  ],
+  "990001671470205171": [
+    {
+      "field": "100:1",
+      "name": "וירגא, שלמה בן יהודה",
+      "field_digest": "dbef2c7d40eb6d741db7b4aff437c96c42edee6a54f19477c6b71d7062a53ca8",
+      "note_field": "100:1",
+      "note_digest": "dbef2c7d40eb6d741db7b4aff437c96c42edee6a54f19477c6b71d7062a53ca8",
+      "property_id": "P50",
+      "person_qid": "Q1290831",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007262868705171"
+      ],
+      "authority_id": "987007262868705171"
+    }
+  ],
+  "990001779170205171": [
+    {
+      "field": "100:1",
+      "name": "וירגא, שלמה בן יהודה",
+      "field_digest": "dbef2c7d40eb6d741db7b4aff437c96c42edee6a54f19477c6b71d7062a53ca8",
+      "note_field": "100:1",
+      "note_digest": "dbef2c7d40eb6d741db7b4aff437c96c42edee6a54f19477c6b71d7062a53ca8",
+      "property_id": "P50",
+      "person_qid": "Q1290831",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007262868705171"
+      ],
+      "authority_id": "987007262868705171"
+    }
+  ],
+  "990000821320205171": [
+    {
+      "field": "100:1",
+      "name": "בכרך, שמעון",
+      "field_digest": "e5e45de80996ddd9c1bc8bcc41d3cb98522a91de3a76f6a4677e1c2c67d8cbf4",
+      "note_field": "100:1",
+      "note_digest": "e5e45de80996ddd9c1bc8bcc41d3cb98522a91de3a76f6a4677e1c2c67d8cbf4",
+      "property_id": "P50",
+      "person_qid": "Q788106",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007258034605171"
+      ],
+      "authority_id": "987007258034605171"
+    }
+  ],
+  "990001143740205171": [
+    {
+      "field": "100:1",
+      "name": "אוחנה, סולימן",
+      "field_digest": "d48ee78a0238a939eca41e6cf6049557520587f6c2240928054e51d9055d4058",
+      "note_field": "100:1",
+      "note_digest": "d48ee78a0238a939eca41e6cf6049557520587f6c2240928054e51d9055d4058",
+      "property_id": "P50",
+      "person_qid": "Q55650101",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007306304505171"
+      ],
+      "authority_id": "987007306304505171"
+    }
+  ],
+  "990001865510205171": [
+    {
+      "field": "100:1",
+      "name": "אוליורה, שלמה בן דוד די",
+      "field_digest": "7ab5db4e9f549120f4b31cc7198f57cfc6642638b924974aa5fd05373da180de",
+      "note_field": "100:1",
+      "note_digest": "7ab5db4e9f549120f4b31cc7198f57cfc6642638b924974aa5fd05373da180de",
+      "property_id": "P50",
+      "person_qid": "Q6827064",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007266144205171"
+      ],
+      "authority_id": "987007266144205171"
+    }
+  ],
+  "990032575610205171": [
+    {
+      "field": "100:1",
+      "name": "Aboab, Matatia de Isaac",
+      "field_digest": "2b4857c0135b7e9fe0c1f5fd62cab4aff8bd662fbbc56e380c8071b5995c968d",
+      "note_field": "100:1",
+      "note_digest": "2b4857c0135b7e9fe0c1f5fd62cab4aff8bd662fbbc56e380c8071b5995c968d",
+      "property_id": "P50",
+      "person_qid": "Q142322872",
+      "urls": [
+        "https://www.nli.org.il/he/a-topic/987007574195905171"
+      ],
+      "authority_id": "987007574195905171"
+    }
   ]
 }

@@ -14,6 +14,7 @@ audit only: they never change a manuscript label (W-161).
 from __future__ import annotations
 
 import json
+from copy import deepcopy
 from functools import lru_cache
 from pathlib import Path
 
@@ -21,6 +22,7 @@ from app.pipeline import marc_occurrences as marc
 from app.pipeline.wikidata_gila_final_states import _snak_text, _title_key, cited_claims
 from app.pipeline.wikidata_gila_people_batch import PlannedEdit, _load_items
 from app.pipeline.wikidata_reference_reader import ReferenceItemReader
+from app.pipeline.wikidata_reviewed_person_roles import reviewed_roles
 from app.pipeline.wikidata_source_choices import _claim_values
 from converter.wikidata.item_models import WikidataStatement
 from converter.wikidata.property_mapping import nli_reference
@@ -201,6 +203,45 @@ def holder_patches(record, manuscript, cn, build_claim) -> list:
     ))]
 
 
+def _qualifier_texts(claim, pid: str) -> list[str]:
+    return [_snak_text(snak) for snak in (claim.get("qualifiers") or {}).get(pid, [])]
+
+
+def person_role_patches(record, manuscript, cn, build_claim) -> list:
+    """Rule W-438: the reviewed person of a manuscript role (P3342, P11603).
+
+    A named unknown claim (W-400) with the same credited name and role gets the person
+    and the reviewed reference block. Without such a claim, a new claim is added.
+    """
+    if set(_claim_values(manuscript, "P3959")) != {cn}:
+        return []
+    patches = []
+    for proof in reviewed_roles(cn, record):
+        if not proof.person_qid or proof.excluded_qid or proof.property_id not in {"P3342", "P11603"}:
+            continue
+        claims = [
+            claim for claim in (manuscript.get("claims") or {}).get(proof.property_id, [])
+            if claim.get("rank") != "deprecated"
+        ]
+        if any(_snak_text(claim.get("mainsnak")) == proof.person_qid for claim in claims):
+            continue
+        new = build_claim(proof.statement(cn))
+        role = [proof.role_qid] if proof.role_qid else []
+        unknown = [
+            claim for claim in claims
+            if (claim.get("mainsnak") or {}).get("snaktype") == "somevalue"
+            and _qualifier_texts(claim, "P1932") == [proof.name] and _qualifier_texts(claim, "P3831") == role
+        ]
+        if len(unknown) == 1:
+            patch = deepcopy(unknown[0])
+            patch["mainsnak"] = new["mainsnak"]
+            patch["references"] = [*patch.get("references", []), *new.get("references", [])]
+            patches.append(patch)
+        elif not unknown:
+            patches.append(new)
+    return patches
+
+
 async def plan_reviewed_links(cases, records, *, check, build_claim, reader=None):
     """Plan the approved holder and title claims on the project manuscripts."""
     reader = reader or ReferenceItemReader()
@@ -215,7 +256,52 @@ async def plan_reviewed_links(cases, records, *, check, build_claim, reader=None
         patches = [
             *holder_patches(records[cn], manuscript, cn, build_claim),
             *title_link_patches(records[cn], manuscript, cn, build_claim),
+            *person_role_patches(records[cn], manuscript, cn, build_claim),
         ]
         if patches:
             plans.append(PlannedEdit(manuscript, patches, [], {qid: manuscript["lastrevid"]}))
+    plans.extend(await _plan_reviewed_authors(manuscripts, records, entities, reader, check, build_claim))
     return plans
+
+
+def _record_title(record) -> str | None:
+    if record.get("title"):
+        return str(record["title"])
+    titles = [value for row in marc.occurrences(record) if row["tag"] == "245" for value in marc.values(row, "a")]
+    return titles[0] if titles else None
+
+
+async def _plan_reviewed_authors(manuscripts, records, entities, reader, check, build_claim):
+    """Rule W-438: a reviewed author (P50) goes on the work that the audit checks."""
+    from app.pipeline.wikidata_gila_people import _author_target
+
+    wanted = {
+        cn: proofs for cn in manuscripts
+        if (proofs := [p for p in reviewed_roles(cn, records[cn]) if p.property_id == "P50" and p.person_qid])
+    }
+    works = {
+        _snak_text(claim.get("mainsnak")) for cn in wanted
+        for claim in (entities.get(manuscripts[cn], {}).get("claims") or {}).get("P1574", [])
+    } - {""}
+    await _load_items(reader, works, entities, check)
+    patches: dict[str, dict] = {}
+    for cn, proofs in sorted(wanted.items()):
+        manuscript = entities.get(manuscripts[cn])
+        if not manuscript:
+            continue
+        record = {**records[cn], "title": _record_title(records[cn])}
+        fields = {marc.source_key(row): row for row in marc.occurrences(records[cn])}
+        for proof in proofs:
+            target = _author_target(fields[proof.field], record, manuscript, entities, cn) if proof.field in fields else {}
+            if not target.get("id") or _active(target, "P50", proof.person_qid):
+                continue
+            claim = build_claim(proof.statement(cn))
+            # One claim per work and person; each record adds its own reference block.
+            if same := patches.setdefault(target["id"], {}).get(proof.person_qid):
+                same["references"] = [*same.get("references", []), *claim.get("references", [])]
+            else:
+                patches[target["id"]][proof.person_qid] = claim
+    return [
+        PlannedEdit(entities[qid], list(rows.values()), [], {qid: entities[qid]["lastrevid"]})
+        for qid, rows in sorted(patches.items())
+    ]

@@ -89,3 +89,29 @@ def test_a_reviewed_closure_closes_the_holder_and_the_title_passages():
     assert holder["disposition"] == "closed" and holder["reason"].startswith("holder_closed_by_reviewed_table")
     assert title["disposition"] == "closed" and title["reason"].startswith("title_closed_by_reviewed_table")
     assert psalms["disposition"] == "verified" and psalms["proof_statement_ids"] == ["Q1$5"]
+
+
+def test_a_reviewed_sender_fills_the_named_unknown_claim_or_adds_one(monkeypatch):
+    from app.pipeline import wikidata_gila_reviewed_links as links
+    from app.pipeline.wikidata_gila_corpus_repair import preserves_claim_evidence
+    from app.pipeline.wikidata_gila_people_batch import PlannedEdit, repair_claim_builder
+    from app.pipeline.wikidata_reviewed_person_roles import ReviewedPersonRole
+
+    proof = ReviewedPersonRole(
+        field="700:1", name="בשירי, יחיא", field_digest="x", note_field="700:1", note_digest="x",
+        property_id="P3342", person_qid="Q22935567", role_qid="Q10359183",
+        urls=("https://www.nli.org.il/he/a-topic/987007",), authority_id="987007",
+    )
+    monkeypatch.setattr(links, "reviewed_roles", lambda cn, record: (proof,))
+    unknown = {"id": "Q1$7", "rank": "normal", "references": REF,
+               "mainsnak": {"property": "P3342", "snaktype": "somevalue"},
+               "qualifiers": {"P1932": [_snak("P1932", "בשירי, יחיא")], "P3831": [_snak("P3831", "Q10359183")]}}
+    manuscript = _entity(P3342=[unknown])
+    [patch] = links.person_role_patches({}, manuscript, CN, repair_claim_builder())
+    assert patch["id"] == "Q1$7" and patch["mainsnak"]["datavalue"]["value"]["id"] == "Q22935567"
+    assert len(patch["references"]) == 2
+    assert preserves_claim_evidence(PlannedEdit(manuscript, [patch], [], {"Q1": 7}))
+    [new] = links.person_role_patches({}, _entity(), CN, repair_claim_builder())
+    assert "id" not in new and new["mainsnak"]["datavalue"]["value"]["id"] == "Q22935567"
+    done = _entity(P3342=[{**unknown, "mainsnak": _snak("P3342", "Q22935567")}])
+    assert links.person_role_patches({}, done, CN, repair_claim_builder()) == []

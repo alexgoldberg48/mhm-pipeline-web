@@ -395,8 +395,10 @@ def preserves_claim_evidence(plan):
         ):
             return False
         old_snak, new_snak = original["mainsnak"], patch["mainsnak"]
+        # A named unknown role (W-400) becomes the reviewed person: a scribe, or a
+        # P3342 role such as the sender (W-438).
         if semantic_entity(old_snak) != semantic_entity(new_snak) and not (
-            old_snak["property"] == new_snak["property"] == "P11603"
+            old_snak["property"] == new_snak["property"] and old_snak["property"] in {"P11603", "P3342"}
             and old_snak["snaktype"] == "somevalue" and new_snak["snaktype"] == "value"
         ):
             return False
