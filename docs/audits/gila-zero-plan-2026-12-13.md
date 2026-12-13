@@ -51,3 +51,10 @@ A write or a review proves most cases. Some cases can never be proved: no Wikida
 | Date | Audit | Open cases | Passages without proof |
 | --- | --- | ---: | ---: |
 | 13 Dec | `b550ba00` | 928 | 2,786 |
+| 13 Dec | `72457020` (v966: D1, D2 titles, collectors) | 929 | 1,550 |
+
+## Review tables (step 4), 13 December
+
+- `gila-live-wikidata-2026-12-06/uniform_titles_review_2026-12-13.md` — 55 base works of MARC 730: 40 link, 15 close (about 223 passages and cases).
+- `gila-live-wikidata-2026-12-06/added_titles_review_2026-12-13.md` — 38 added titles with a work candidate.
+- `gila-live-wikidata-2026-12-06/holder_table_review_2026-12-12.md` — the holders, with the collector update of 13 December.
