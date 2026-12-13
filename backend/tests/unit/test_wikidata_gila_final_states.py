@@ -122,9 +122,9 @@ def test_a_subfield_occurrence_links_to_its_field_occurrence() -> None:
 
 def test_a_field_level_case_links_only_to_a_single_occurrence_of_the_field() -> None:
     single = [_passage("300:1", "300")]
-    repeated = [_passage("500:1", "500"), _passage("500:2", "500")]
+    repeated = [_passage("650:1", "650"), _passage("650:2", "650")]
     passage_final_states(single, [_case("a", "verified", source_field="300/655")])
-    passage_final_states(repeated, [_case("b", "verified", source_field="500")])
+    passage_final_states(repeated, [_case("b", "verified", source_field="650")])
     assert single[0]["disposition"] == "verified"
     assert {row["disposition"] for row in repeated} == {"not_checked"}
     assert {row["reason"] for row in repeated} == {"no_case_for_passage"}
@@ -408,12 +408,12 @@ def test_an_approved_note_type_closes_a_marc_500_note_without_a_case() -> None:
             note("עם ניקוד.", "500:3"), note("בסוף כה\"י שיר", "500:4"),
             note("כולל תפלות", "500:5"), note("בניקוד עליון.", "500:6")]
     passage_final_states(rows, [])
-    # Rule W-430 (2026-12-12) adds located notes and contents lists; a free note stays open.
-    assert [row["disposition"] for row in rows] == [
-        "closed", "closed", "closed", "closed", "closed", "not_checked",
-    ]
+    # Rule W-430 (2026-12-12) adds located notes and contents lists. Rule W-435
+    # (decision D1 of 2026-12-13) closes a free note as catalogue evidence.
+    assert {row["disposition"] for row in rows} == {"closed"}
     assert rows[3]["reason"] == "catalogue_note_located_note"
     assert rows[0]["reason"] == "catalogue_note_additional_subject"
+    assert rows[5]["reason"] == "catalogue_note_free_text_has_no_property"
 
     linked = [note("עם ניקוד.", "500:1")]
     passage_final_states(linked, [_case("open", "manual_review", occurrence="500:1:1")])
@@ -459,7 +459,28 @@ def test_an_unknown_holder_passage_takes_the_state_of_the_record_holding_cases()
         assert passage["disposition"] == "not_checked"
 
 
-def test_approved_561_and_340_note_types_close_and_a_free_note_stays_open() -> None:
+def test_a_reviewed_decision_closes_only_a_passage_without_a_case_and_with_its_source() -> None:
+    decisions = {"passage:740:1": {
+        "case_id": "passage:740:1", "state": "closed", "reason": "not_provable_no_work_item",
+        "control_number": "cn1", "source_value": "אגדתא דאסתר",
+    }}
+
+    def title(text):
+        return {**_passage("740:1", "740"), "source_text": text}
+
+    closed = title("אגדתא דאסתר")
+    passage_final_states([closed], [], decisions=decisions)
+    assert closed["disposition"] == "closed"
+    assert closed["reason"] == "closed_by_decision:not_provable_no_work_item"
+    changed = title("אגדתא דאסתר (קטע)")
+    passage_final_states([changed], [], decisions=decisions)
+    assert changed["disposition"] == "not_checked"
+    linked = title("אגדתא דאסתר")
+    passage_final_states([linked], [_case("open", occurrence="740:1:1")], decisions=decisions)
+    assert linked["disposition"] == "not_checked" and linked["reason"] == "source_case_open"
+
+
+def test_approved_561_and_340_note_types_close_and_a_free_note_closes_as_evidence() -> None:
     rows = [
         {**_passage("561:1", "561"), "source_text": "לפנים בספריית ששון, מס' 12."},
         {**_passage("561:2", "561"), "source_text": "ציון בעלים (דף 1א): משה"},
@@ -467,8 +488,9 @@ def test_approved_561_and_340_note_types_close_and_a_free_note_stays_open() -> N
         {**_passage("340:2", "340"), "source_text": "הכתיבה יפה מאד"},
     ]
     passage_final_states(rows, [])
-    assert [row["disposition"] for row in rows] == ["closed", "closed", "closed", "not_checked"]
+    assert {row["disposition"] for row in rows} == {"closed"}
     assert rows[0]["reason"] == "catalogue_note_former_owner_note"
+    assert rows[3]["reason"] == "catalogue_note_free_text_has_no_property"
 
 
 def test_a_catalogue_number_closes_only_with_one_cited_p528_claim() -> None:

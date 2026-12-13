@@ -445,8 +445,12 @@ def passage_final_states(
     foreign_controls: frozenset[str] = frozenset(),
     entities: Mapping[str, object] | None = None,
     deleted: frozenset[str] = frozenset(),
+    decisions: Mapping[str, Mapping[str, object]] | None = None,
 ) -> None:
     """Derive each unverified passage state from the cases of the same MARC occurrence.
+
+    A reviewed decision (Rule W-435) closes only a passage that has no case and no
+    proof, and only while its record and its source value are the reviewed ones.
 
     A case with an ``occurrence`` links to its own occurrence. A case with only a
     field tag links to the passage only when the record has one occurrence of that
@@ -546,11 +550,21 @@ def passage_final_states(
         ):
             update = {"disposition": "closed", "status": "closed_passage",
                       "reason": f"catalogue_note_{note}"}
+        elif not linked and tag in _FIELD_NOTE_TYPES:
+            # Decision D1 of 2026-12-13 (Rule W-435): no Wikidata property holds a free
+            # cataloguer note, so the note is catalogue evidence of its record.
+            update = {"disposition": "closed", "status": "closed_passage",
+                      "reason": "catalogue_note_free_text_has_no_property"}
         elif not linked and (fate := _field_fate(tag)):
             update = {"disposition": "closed", "status": "closed_passage",
                       "reason": f"field_fate_{fate}"}
         elif linked:
             update = {"reason": "source_case_open", "open_case_ids": case_ids}
+        elif (decision := (decisions or {}).get(f"passage:{passage.get('passage_id')}")) and (
+            _decision_matches(decision, {"control_number": cn, "source_value": passage.get("source_text")})
+        ):
+            update = {"disposition": str(decision["state"]), "status": f"{decision['state']}_passage",
+                      "reason": f"closed_by_decision:{decision['reason']}"}
         else:
             update = {"reason": "no_case_for_passage"}
         passage.update(update)
@@ -637,7 +651,7 @@ def apply_final_states(
     before = Counter(str(row["disposition"]) for row in passages)
     passage_final_states(passages, [*packet["cases"], *additional_cases],
                          foreign_controls=foreign_controls, entities=entities,
-                         deleted=frozenset(deletion))
+                         deleted=frozenset(deletion), decisions=reviewed)
     after = Counter(str(row["disposition"]) for row in passages)
     counts = points[9]["counts"]
     for state in set(before) | set(after):

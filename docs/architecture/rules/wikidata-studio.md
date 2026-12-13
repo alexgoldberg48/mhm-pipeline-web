@@ -5141,3 +5141,11 @@ Tests: `tests/unit/test_wikidata_gila_final_states.py`.
 A place fact case (P1071, P7153) names only its field (`751`) and its heading (`Istanbul (Turkey)`), not the occurrence. A field-level case links to a passage only when the record has one field of that tag, so in a record with two or more 751 fields every place passage stayed open (audit `c3a300ea`: 240 passages in records with 2 to 9 place fields). `passage_final_states` now links a field-level 751 case to the one 751 passage of the record whose `$a` equals the case source value. Two passages with the same heading stay open. The passage is verified only when every linked case is verified.
 
 Tests: `tests/unit/test_wikidata_gila_final_states.py`.
+
+## Rule W-435 — A free note closes as evidence; a reviewed decision closes a passage without a case
+
+Decision D1 of 2026-12-13: no Wikidata property holds a free cataloguer note. A MARC 500, 561 or 340 passage that has no case and no approved note type (W-422, W-430) closes as `catalogue_note_free_text_has_no_property` (1,126 passages in audit `b550ba00`).
+
+A reviewed decision in `app/data/gila_final_decisions.json` can now close a passage. The decision key is `passage:<passage_id>`, and it binds the control number and the source text. `passage_final_states` applies it only to a passage that has no case and no proof, so a later proof or a new case always wins. First entries (2026-12-13): 64 added or romanized titles without an existing work item (decision D2, after an exact search on Wikidata, also without a `(…)` suffix), 15 titles marked `(מוזכר)` (W-409), and 32 holder passages of 9 private collectors without a person item (decision of 2026-12-12). MARC 730 uniform titles do not close this way: they go to a reviewed mapping table, because an exact label search misses works such as Pirkei Avot and Targum Onkelos.
+
+Tests: `tests/unit/test_wikidata_gila_final_states.py`.

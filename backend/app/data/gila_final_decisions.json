@@ -6266,6 +6266,1857 @@
     "marc_751_fields": 0,
     "roles": []
    }
+  },
+  {
+   "case_id": "passage:ff7d8f77aa0e3224fedb78e6845d4cd28bf0c2500f4921f0cdde05e7529fb56b",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001492570205171",
+   "source_value": "Dialogos Burlescos",
+   "qid": "Q141747776",
+   "evidence": {
+    "title": "Dialogos Burlescos",
+    "searched_titles": [
+     "Dialogos Burlescos"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:90a9a1af1a31f296dab51aa26cd33e42152c0af62a578476eb9e5cff711254e4",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001973970205171",
+   "source_value": "Index",
+   "qid": "Q141748342",
+   "evidence": {
+    "title": "Index",
+    "searched_titles": [
+     "Index"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:06dfdbe62c233bc9519075eaf9376c9ffea193b3ee159ca6d8cdac40cb706623",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001400870205171",
+   "source_value": "Meir Netiv (translated by: Fuller, Nicholas).",
+   "qid": "Q141175805",
+   "evidence": {
+    "title": "Meir Netiv (translated by: Fuller, Nicholas).",
+    "searched_titles": [
+     "Meir Netiv (translated by: Fuller, Nicholas).",
+     "Meir Netiv"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:4584e218dd4b924cf4fac34dad5e9ed137cd9ed3dee603ddf2fd80e6ce281a60",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000551170205171",
+   "source_value": "אגדתא דאסתר",
+   "qid": "Q141746866",
+   "evidence": {
+    "title": "אגדתא דאסתר",
+    "searched_titles": [
+     "אגדתא דאסתר"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:cff193ebbc03f314bd5e0ac8c2f618f462bc0a0ddea12349e6c104b29ec827c1",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000563810205171",
+   "source_value": "אגדתא דאסתר",
+   "qid": "Q141746887",
+   "evidence": {
+    "title": "אגדתא דאסתר",
+    "searched_titles": [
+     "אגדתא דאסתר"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:3b407de062bc95213496a9292065aa9d6df8caab286f4e2fb93242a3ee5c5cf9",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "אז בבית שביינו צר לא הניח לנו",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "אז בבית שביינו צר לא הניח לנו",
+    "searched_titles": [
+     "אז בבית שביינו צר לא הניח לנו"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:caa425272732e6c867ddcb870ab051c8c35a476acd2f5e79a3391aa95e07e7df",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "אזיל מעין דמעות כמו עין",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "אזיל מעין דמעות כמו עין",
+    "searched_titles": [
+     "אזיל מעין דמעות כמו עין"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:d6e89250485aaac1e51f5fc4ca39432bb16299e04e16993775298c873a26f8d3",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "אזכירה סדר עבודה",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "אזכירה סדר עבודה",
+    "searched_titles": [
+     "אזכירה סדר עבודה"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:b28e77f91cc73d0ff8a01f323e5b734dcb4420574df4e3236a58694513faa404",
+   "state": "closed",
+   "reason": "mentioned_work_not_contained_W-409",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "אחות קטנה (מוזכר)",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "אחות קטנה (מוזכר)",
+    "marker": "(מוזכר)"
+   }
+  },
+  {
+   "case_id": "passage:f9d5241e68eadbc86e71b3229373026bb75a27cca366bb23d88cf317051a3092",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "אל אחד בראני",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "אל אחד בראני",
+    "searched_titles": [
+     "אל אחד בראני"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:e3507f0e75b60c332b63bfd5cb9d88b07cc01819429c1cb3853040ef9321c6d7",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "אל מסתתר בשפריר מעזו",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "אל מסתתר בשפריר מעזו",
+    "searched_titles": [
+     "אל מסתתר בשפריר מעזו"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:cbf6d3e1ad1e9ea19a3bce768c33b0755f03ba0a987f491ae366dd65c853df1a",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "אל נא קרב תשועת מצפיך",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "אל נא קרב תשועת מצפיך",
+    "searched_titles": [
+     "אל נא קרב תשועת מצפיך"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:5914509ce0001fd6ba981fc9f8c4948a700369cd8d8a4f973ed1df41c6f21653",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "אל שוכן רומי הרצה נאמי",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "אל שוכן רומי הרצה נאמי",
+    "searched_titles": [
+     "אל שוכן רומי הרצה נאמי"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:062a6c8fb529cf3bc80f28da0b4363f4aecfecd71465e29fc53af05918db73f7",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "אם תאהב דרך אמת ללמוד לא תחמוד",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "אם תאהב דרך אמת ללמוד לא תחמוד",
+    "searched_titles": [
+     "אם תאהב דרך אמת ללמוד לא תחמוד"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:1a0904814ff1f84317d1fe78e14f69e2a379781a6c8935c97175393ae0f9cb20",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "אמוני לב הבינו",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "אמוני לב הבינו",
+    "searched_titles": [
+     "אמוני לב הבינו"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:006de313fc9e9358f16353d9c0f20b4ba860f9c6ed92fbbaba843401d5640b32",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "אנא בכח גדולת ימינך",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "אנא בכח גדולת ימינך",
+    "searched_titles": [
+     "אנא בכח גדולת ימינך"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:ecc73ed423359a9223905042243abc187f4c9e95e35a1895443676e542311bfc",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "אנא הנשא והעיר פלאות",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "אנא הנשא והעיר פלאות",
+    "searched_titles": [
+     "אנא הנשא והעיר פלאות"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:5328947e97f78730d3525b80412e8b30b0b35c2cad8c7897ed21bc61f226c4c4",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "אנוסה לעזרה בעמדי בצרה",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "אנוסה לעזרה בעמדי בצרה",
+    "searched_titles": [
+     "אנוסה לעזרה בעמדי בצרה"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:b85575361a24d56fa16514b5ae9375fe6441372727c7fd41e5721985c12352e0",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "אראלי מרומים בשיר ושבח קמים",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "אראלי מרומים בשיר ושבח קמים",
+    "searched_titles": [
+     "אראלי מרומים בשיר ושבח קמים"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:c1263f30c11ecfc19474aac7332dec92c87c4bc02d882678fc3d676450fd2992",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "אש תוקד בקרבי בעלותי על לבבי",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "אש תוקד בקרבי בעלותי על לבבי",
+    "searched_titles": [
+     "אש תוקד בקרבי בעלותי על לבבי"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:31a742cd70f0653af4e086b5b296a91018aa3151e90fa3cec93ff4ee40d867fb",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "את גומל מערבות לחייבים טובות",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "את גומל מערבות לחייבים טובות",
+    "searched_titles": [
+     "את גומל מערבות לחייבים טובות"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:bdb4ebe795861826c228a81d75cd20297987fce0ee7fbabf7a682ca0a8af3d75",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "אתה גאלת את אבותינו ממצרים",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "אתה גאלת את אבותינו ממצרים",
+    "searched_titles": [
+     "אתה גאלת את אבותינו ממצרים"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:79b2892602d86d0a4b86e239568efc0f0c57e62557c637bcafae5f1f6bdd9150",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990034232700205171",
+   "source_value": "אתה הוא יסוד היסודות",
+   "qid": "Q141748437",
+   "evidence": {
+    "title": "אתה הוא יסוד היסודות",
+    "searched_titles": [
+     "אתה הוא יסוד היסודות"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:5f295bbd5b79216f2b57cc1c23c50369ee3cc705d9d354d58499c3f94178674b",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "אתי מלבנון כלה",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "אתי מלבנון כלה",
+    "searched_titles": [
+     "אתי מלבנון כלה"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:c22900312c60f84b1dbe052430fc64dd0fa46f5b5bf4fddced7477f4adb943ee",
+   "state": "closed",
+   "reason": "mentioned_work_not_contained_W-409",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000776020205171",
+   "source_value": "בור סיד (מוזכר)",
+   "qid": "Q141175745",
+   "evidence": {
+    "title": "בור סיד (מוזכר)",
+    "marker": "(מוזכר)"
+   }
+  },
+  {
+   "case_id": "passage:a72d30c49a172560823f3a5342fc1d4c29306af680f79cdb5ed0b3849ad54d99",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "ברכה לרבים",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "ברכה לרבים",
+    "searched_titles": [
+     "ברכה לרבים"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:9eedb41c1d8a6695c2a45ccc685cd9db1fd88ab834e759b9a7000ce2695546c0",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000827290205171",
+   "source_value": "ברכי נפשי את ה' (בתרגום לאיטלקית: ריאיטי, חזקיה)",
+   "qid": "Q141175770",
+   "evidence": {
+    "title": "ברכי נפשי את ה' (בתרגום לאיטלקית: ריאיטי, חזקיה)",
+    "searched_titles": [
+     "ברכי נפשי את ה' (בתרגום לאיטלקית: ריאיטי, חזקיה)",
+     "ברכי נפשי את ה'"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:bd6a9d36f87269dcf187093ac9a226eb774214a98aa9f0a36e320ce0dc1f7693",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000857990205171",
+   "source_value": "דבעגלא תתגדל מלכותיה ... פירוש שבמהרה יתגלי מלכותו",
+   "qid": "Q141747164",
+   "evidence": {
+    "title": "דבעגלא תתגדל מלכותיה ... פירוש שבמהרה יתגלי מלכותו",
+    "searched_titles": [
+     "דבעגלא תתגדל מלכותיה ... פירוש שבמהרה יתגלי מלכותו",
+     "דבעגלא תתגדל מלכותיה"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:f038d40a4c5ecfc3fef7d4f7d92847b0fa0a4bedb7d7651dfece89a42c4262e7",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "דרכי שבעה רועים זכור לעם שנדכאו",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "דרכי שבעה רועים זכור לעם שנדכאו",
+    "searched_titles": [
+     "דרכי שבעה רועים זכור לעם שנדכאו"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:c31da98f5843b19ae69921465b23bdd3c0c1f5f792c0a010bc45218c47a0acb2",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "הביננו",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "הביננו",
+    "searched_titles": [
+     "הביננו"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:1897ff00cbdb2f26b28a1f7bfaa20c2b7ab11ae6a48735e1026cae603bb9f2da",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000758110205171",
+   "source_value": "ודוי",
+   "qid": "Q141747058",
+   "evidence": {
+    "title": "ודוי",
+    "searched_titles": [
+     "ודוי"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:145c2e663bf65ae1335b832d6a444e7defb18c755c4610d00306e55ff1d5581b",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001190680205171",
+   "source_value": "זהר (אדרת האזינו) פרשנות: צמח, יעקב בן חיים",
+   "qid": "Q141747463",
+   "evidence": {
+    "title": "זהר (אדרת האזינו) פרשנות: צמח, יעקב בן חיים",
+    "searched_titles": [
+     "זהר (אדרת האזינו) פרשנות: צמח, יעקב בן חיים",
+     "זהר פרשנות: צמח, יעקב בן חיים"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:b199887904c69a717f81271548b43d9934e33c68dba62baedff1ccd960cfcc95",
+   "state": "closed",
+   "reason": "mentioned_work_not_contained_W-409",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001360630205171",
+   "source_value": "זהר (מוזכר)",
+   "qid": "Q141175801",
+   "evidence": {
+    "title": "זהר (מוזכר)",
+    "marker": "(מוזכר)"
+   }
+  },
+  {
+   "case_id": "passage:4385cb8d253b8376da16d2ed86335ad5e6c37eec5291f1fb54a5a61394bc24ee",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "זרח לי ישעך",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "זרח לי ישעך",
+    "searched_titles": [
+     "זרח לי ישעך"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:716d15b020d070f59a38eae656cd2c6bf32d77d29b237f698de5f5faa8817b81",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "יה למתי צפנת חזיון תנחומיך",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "יה למתי צפנת חזיון תנחומיך",
+    "searched_titles": [
+     "יה למתי צפנת חזיון תנחומיך"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:b1edc07fd89162b5e7a7c25d0a5c2364ffafb2993595c604e7f38be237234e7a",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "יהי רצון מלפניך ה' אלהי ואלהי אבותי שתרחם עלי ברחמיך הרבים",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "יהי רצון מלפניך ה' אלהי ואלהי אבותי שתרחם עלי ברחמיך הרבים",
+    "searched_titles": [
+     "יהי רצון מלפניך ה' אלהי ואלהי אבותי שתרחם עלי ברחמיך הרבים"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:a04e1dcf49e05c68e0e7d77e6f012142411567ee94cc9eeff779a5d394084ea2",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "יום אויב בא בגדודו",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "יום אויב בא בגדודו",
+    "searched_titles": [
+     "יום אויב בא בגדודו"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:23ae52e59972013ddd10c676f7418e1e150f321237a38fdde3a5a01f1b94f219",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "יונה מה לך מקוננת תרבי תלונות ואנחות",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "יונה מה לך מקוננת תרבי תלונות ואנחות",
+    "searched_titles": [
+     "יונה מה לך מקוננת תרבי תלונות ואנחות"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:8a13d32eb1291d3e333223b705a255c42ce498b8323ee9d46ed2b776cc724234",
+   "state": "closed",
+   "reason": "mentioned_work_not_contained_W-409",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001015950205171",
+   "source_value": "יראת שמים (מוזכר)",
+   "qid": "Q141747237",
+   "evidence": {
+    "title": "יראת שמים (מוזכר)",
+    "marker": "(מוזכר)"
+   }
+  },
+  {
+   "case_id": "passage:17a8bb854eb803de8a786b8fc0c3efe129483280e3b2e6e9a1b3659a73b3f1c9",
+   "state": "closed",
+   "reason": "mentioned_work_not_contained_W-409",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001869850205171",
+   "source_value": "כנף רננים (מוזכר)",
+   "qid": "Q141362082",
+   "evidence": {
+    "title": "כנף רננים (מוזכר)",
+    "marker": "(מוזכר)"
+   }
+  },
+  {
+   "case_id": "passage:495e81c4f2fe6bc6350b888330c52ca770fafe96ba79dd8ef48037f4a581ae0a",
+   "state": "closed",
+   "reason": "mentioned_work_not_contained_W-409",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001030090205171",
+   "source_value": "כנפי יונה (מוזכר)",
+   "qid": "Q141747257",
+   "evidence": {
+    "title": "כנפי יונה (מוזכר)",
+    "marker": "(מוזכר)"
+   }
+  },
+  {
+   "case_id": "passage:2ffad85c15346b3f44ec33af0fb396a19c5eceb3162cf6b3ee1f3d7d1c33f565",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "מבית מלוני קמתי בצוקי",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "מבית מלוני קמתי בצוקי",
+    "searched_titles": [
+     "מבית מלוני קמתי בצוקי"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:58da95b3469f8101d55de3f66f9c66dbb821de3d35d90d0093de4b68a9a3c6e8",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "מדרך ארץ",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "מדרך ארץ",
+    "searched_titles": [
+     "מדרך ארץ"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:6c2c351118b8ef4a385226a072b8aad9053e3d187f2246ab25b9334aceadbd60",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000987160205171",
+   "source_value": "מדרש איכה",
+   "qid": "Q141747221",
+   "evidence": {
+    "title": "מדרש איכה",
+    "searched_titles": [
+     "מדרש איכה"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:d03581b1c42b61abcef4e432e9d6e1ebb0f994882e75de4da530cc9c9c785559",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001375760205171",
+   "source_value": "מספר כוכבי שבת שחקקו הקדמונים",
+   "qid": "Q141747680",
+   "evidence": {
+    "title": "מספר כוכבי שבת שחקקו הקדמונים",
+    "searched_titles": [
+     "מספר כוכבי שבת שחקקו הקדמונים"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:38c37832e447c9d8f50566fdccc13528f9f92c7efc20c5eb16f3122d47d07192",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000827290205171",
+   "source_value": "מקדש מעט",
+   "qid": "Q141175770",
+   "evidence": {
+    "title": "מקדש מעט",
+    "searched_titles": [
+     "מקדש מעט"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:951b05242db6c083c59f58b1c79ec5d898e6ba4edec0db818f1f24a1384f3245",
+   "state": "closed",
+   "reason": "mentioned_work_not_contained_W-409",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001319630205171",
+   "source_value": "מרקאת (מוזכר)",
+   "qid": "Q141747615",
+   "evidence": {
+    "title": "מרקאת (מוזכר)",
+    "marker": "(מוזכר)"
+   }
+  },
+  {
+   "case_id": "passage:66f29296ded57002b76e709eb36b176e37d273adcd9afb5e8aaa8e4f766af96b",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000649970205171",
+   "source_value": "נוסח הכתובות והגיטין והשטרות",
+   "qid": "Q141746974",
+   "evidence": {
+    "title": "נוסח הכתובות והגיטין והשטרות",
+    "searched_titles": [
+     "נוסח הכתובות והגיטין והשטרות"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:fa6c8adf6d19f5015ce43257847cf29914895b488dc9e0b457cf13eada258f93",
+   "state": "closed",
+   "reason": "mentioned_work_not_contained_W-409",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000638760205171",
+   "source_value": "נזר קדש (מוזכר)",
+   "qid": "Q141746968",
+   "evidence": {
+    "title": "נזר קדש (מוזכר)",
+    "marker": "(מוזכר)"
+   }
+  },
+  {
+   "case_id": "passage:ecc833c3a22506064383b04b266c21a01c6b57fc169d649b2a0130d0e0b8d2be",
+   "state": "closed",
+   "reason": "mentioned_work_not_contained_W-409",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000776020205171",
+   "source_value": "נר לרגלי (מוזכר)",
+   "qid": "Q141175745",
+   "evidence": {
+    "title": "נר לרגלי (מוזכר)",
+    "marker": "(מוזכר)"
+   }
+  },
+  {
+   "case_id": "passage:46c36db2f6bf3eb522f64c5d905fefa18d425a23c74d6ea7515558cd80963f70",
+   "state": "closed",
+   "reason": "mentioned_work_not_contained_W-409",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000776020205171",
+   "source_value": "נר מצוה (מוזכר)",
+   "qid": "Q141175745",
+   "evidence": {
+    "title": "נר מצוה (מוזכר)",
+    "marker": "(מוזכר)"
+   }
+  },
+  {
+   "case_id": "passage:fa78fb2a3baad1fbc725dcb62155497e0bbd39e83e1198eeac8d3daea7437c68",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000779510205171",
+   "source_value": "סוד שם של ארבע אותיות",
+   "qid": "Q141747073",
+   "evidence": {
+    "title": "סוד שם של ארבע אותיות",
+    "searched_titles": [
+     "סוד שם של ארבע אותיות"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:7938fa2340e92441405e375d2455e06c7fb660279a90fa8d823b09082f2c058a",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "ספו חסדים ופסו אמונים",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "ספו חסדים ופסו אמונים",
+    "searched_titles": [
+     "ספו חסדים ופסו אמונים"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:db4722b7b823abea7ea72b211fcc8bc85640a621d86ca5545db5652f3f517beb",
+   "state": "closed",
+   "reason": "mentioned_work_not_contained_W-409",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001130720205171",
+   "source_value": "ספר מריאני (מוזכר)",
+   "qid": "Q141747352",
+   "evidence": {
+    "title": "ספר מריאני (מוזכר)",
+    "marker": "(מוזכר)"
+   }
+  },
+  {
+   "case_id": "passage:98b0dca3924a7615c17d798c76af692f4e49a43f9d641cb727733351ee0a045d",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "עלי חזמק דבר שירים וזמרה",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "עלי חזמק דבר שירים וזמרה",
+    "searched_titles": [
+     "עלי חזמק דבר שירים וזמרה"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:6cf52e644dc1190c79dec74d3fc91ff69d9b89b2ed04cf635a40eb7f84b6998e",
+   "state": "closed",
+   "reason": "mentioned_work_not_contained_W-409",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001789170205171",
+   "source_value": "ערמת חטים (מוזכר)",
+   "qid": "Q141748098",
+   "evidence": {
+    "title": "ערמת חטים (מוזכר)",
+    "marker": "(מוזכר)"
+   }
+  },
+  {
+   "case_id": "passage:bc47bfa78930e97991841f3d12c25cf254a87255c246a3cb773c5874f52c9ce7",
+   "state": "closed",
+   "reason": "mentioned_work_not_contained_W-409",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990035044030205171",
+   "source_value": "ערמת חטים (מוזכר)",
+   "qid": "Q141175900",
+   "evidence": {
+    "title": "ערמת חטים (מוזכר)",
+    "marker": "(מוזכר)"
+   }
+  },
+  {
+   "case_id": "passage:2100a10cfa14b4e378829768da3595d35db437c6ff61cf78114679ed66b6f32a",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000943210205171",
+   "source_value": "פרוש המשנה לרמב\"ם (אבות)",
+   "qid": "Q141747201",
+   "evidence": {
+    "title": "פרוש המשנה לרמב\"ם (אבות)",
+    "searched_titles": [
+     "פרוש המשנה לרמב\"ם (אבות)",
+     "פרוש המשנה לרמב\"ם"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:6a40e0780ee1c1f1c47f8925cba69094c7998aad70092383aa4b43ce4930a62b",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001882940205171",
+   "source_value": "פרוש כתובים (אסתר) מחכמי אשכנז",
+   "qid": "Q141748171",
+   "evidence": {
+    "title": "פרוש כתובים (אסתר) מחכמי אשכנז",
+    "searched_titles": [
+     "פרוש כתובים (אסתר) מחכמי אשכנז",
+     "פרוש כתובים מחכמי אשכנז"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:8f13b8b156afc041da1c787c18e010f866972d8c1810c916d48bf144132c85b7",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001240470205171",
+   "source_value": "פרוש משנה תורה (ספר מדע)",
+   "qid": "Q141747520",
+   "evidence": {
+    "title": "פרוש משנה תורה (ספר מדע)",
+    "searched_titles": [
+     "פרוש משנה תורה (ספר מדע)",
+     "פרוש משנה תורה"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:7568ac4db908331bfc01dcdce94bde6bc5b680d440a9226311fa4ce23f05bc26",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000857990205171",
+   "source_value": "פרוש על תרגום שני לאסתר",
+   "qid": "Q141747164",
+   "evidence": {
+    "title": "פרוש על תרגום שני לאסתר",
+    "searched_titles": [
+     "פרוש על תרגום שני לאסתר"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:cce78ec0699237c31586c0d712ddb1a66f704694b79e87617487fdfdce476021",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "צלוה אלמוות",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "צלוה אלמוות",
+    "searched_titles": [
+     "צלוה אלמוות"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:6963ab75c9bb6195193ea27daa8a2629cb092532d02d6e8614e9966d1692c173",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001950770205171",
+   "source_value": "קינת סתרים",
+   "qid": "Q141748336",
+   "evidence": {
+    "title": "קינת סתרים",
+    "searched_titles": [
+     "קינת סתרים"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:c10fc806ad6dd6c52d7a47703dd5d202889174b5024ec2f7eb6675da566e5a02",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001950770205171",
+   "source_value": "רכב אלהים",
+   "qid": "Q141748336",
+   "evidence": {
+    "title": "רכב אלהים",
+    "searched_titles": [
+     "רכב אלהים"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:1efd094fde68aacce6aa2febc70e1e6c5dc29798feb614b00a6ba43dedb9034a",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "שאו נא עיניכם אל אלהיכם",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "שאו נא עיניכם אל אלהיכם",
+    "searched_titles": [
+     "שאו נא עיניכם אל אלהיכם"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:bb8f9a518146f6e546e3e906de9b4a0dfe1f4ef08517d0b6b3dc5580003a4bae",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "שובי נפשי למנוחיכי ה' גמל עליכי הלא מרוח פיו נפחך",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "שובי נפשי למנוחיכי ה' גמל עליכי הלא מרוח פיו נפחך",
+    "searched_titles": [
+     "שובי נפשי למנוחיכי ה' גמל עליכי הלא מרוח פיו נפחך"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:813dbd30af7894b07a732e2638ebff079074ef5f1e40d52fa096dc69dc5ab3cc",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "שלמה לכון שארא דישראל",
+   "qid": "Q141747158",
+   "evidence": {
+    "title": "שלמה לכון שארא דישראל",
+    "searched_titles": [
+     "שלמה לכון שארא דישראל"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:aed1e75a5e57eae2377cd7499e876421450f794516eece65e4ebfd7ba224ad39",
+   "state": "closed",
+   "reason": "mentioned_work_not_contained_W-409",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990000810710205171",
+   "source_value": "שערי ציון (מוזכר)",
+   "qid": "Q141747100",
+   "evidence": {
+    "title": "שערי ציון (מוזכר)",
+    "marker": "(מוזכר)"
+   }
+  },
+  {
+   "case_id": "passage:13eebd9e5c28342e192bf28277e2a3c5e98dc525c9b474eb3f760c32e592c08c",
+   "state": "closed",
+   "reason": "mentioned_work_not_contained_W-409",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001319630205171",
+   "source_value": "תרגמאן צחאח (מוזכר)",
+   "qid": "Q141747615",
+   "evidence": {
+    "title": "תרגמאן צחאח (מוזכר)",
+    "marker": "(מוזכר)"
+   }
+  },
+  {
+   "case_id": "passage:159eb7ee1fa043fd469f130a5148e7081d232cc1201e1daa97c15a66f86eea25",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001239240205171",
+   "source_value": "Baʽal ha-Ṭurim 245-01/(B",
+   "qid": "Q141747518",
+   "evidence": {
+    "title": "Baʽal ha-Ṭurim",
+    "searched_titles": [
+     "Baʽal ha-Ṭurim"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:23c5ef97dc4e4ee8110f38b97d74a75ea5b1ed805181730df859588d5a1b40f0",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001233890205171",
+   "source_value": "Daftar : tefilot Shomroniyot 245-00/(B",
+   "qid": "Q141747514",
+   "evidence": {
+    "title": "Daftar : tefilot Shomroniyot",
+    "searched_titles": [
+     "Daftar : tefilot Shomroniyot"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:98dc30645cee32432c5c49b9f3e5a69f45758cf1ad1a84b38ad433d658933e44",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001259390205171",
+   "source_value": "245-01/(B Maḥzor minhag Apam le-Yamim Noraʼim",
+   "qid": "Q141747542",
+   "evidence": {
+    "title": "Maḥzor minhag Apam le-Yamim Noraʼim",
+    "searched_titles": [
+     "Maḥzor minhag Apam le-Yamim Noraʼim"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:caa787b248d679f50dbec4bc67aaed938737463cfba6e2a8746aefedcaf96719",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001253400205171",
+   "source_value": "245-01/(B Maḥzor minhag Ashkenaz ha-Maʻaravi (Ṿormaiza) le-khol ha-shanah",
+   "qid": "Q141362081",
+   "evidence": {
+    "title": "Maḥzor minhag Ashkenaz ha-Maʻaravi (Ṿormaiza) le-khol ha-shanah",
+    "searched_titles": [
+     "Maḥzor minhag Ashkenaz ha-Maʻaravi (Ṿormaiza) le-khol ha-shanah",
+     "Maḥzor minhag Ashkenaz ha-Maʻaravi le-khol ha-shanah"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:28755e5ad771261029de5e718f8911844cfbaa9d2e896195952530dbff5a8374",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001243900205171",
+   "source_value": "245-01/(B Memar ashamah : tefilot la-ḥatunah, le-ledah ṿeli-verit milah",
+   "qid": "Q141747523",
+   "evidence": {
+    "title": "Memar ashamah : tefilot la-ḥatunah, le-ledah ṿeli-verit milah",
+    "searched_titles": [
+     "Memar ashamah : tefilot la-ḥatunah, le-ledah ṿeli-verit milah"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:a7e256768745d823d0e6ec9f28543160df621cebf2c5078f5eb5374b63eb23a5",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001239200205171",
+   "source_value": "Midrash ha-gadol (Be-reshit) 245-01/(B",
+   "qid": "Q141747517",
+   "evidence": {
+    "title": "Midrash ha-gadol (Be-reshit)",
+    "searched_titles": [
+     "Midrash ha-gadol (Be-reshit)",
+     "Midrash ha-gadol"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:7d56b71d3d4f1f41438743171749873260bbd06e6b88394cae3879b269b2f569",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001253320205171",
+   "source_value": "245-01/(B Nagid u-metsaṿeh",
+   "qid": "Q141747536",
+   "evidence": {
+    "title": "Nagid u-metsaṿeh",
+    "searched_titles": [
+     "Nagid u-metsaṿeh"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:65239ef7b1afe399fc44b3e20f019470a2df58a0df2e7b5db6da518663822557",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001252740205171",
+   "source_value": "245-01/(B Sefer Turgeman",
+   "qid": "Q141747534",
+   "evidence": {
+    "title": "Sefer Turgeman",
+    "searched_titles": [
+     "Sefer Turgeman"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:bcc6821607aa8c616095c371080c0f2aa400be4abedb0e41b00c0932cec6931f",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001238680205171",
+   "source_value": "Targum ʽArvi la-Targum ha-Arami le-Shir ha-Shirim 245-01/(B",
+   "qid": "Q141747516",
+   "evidence": {
+    "title": "Targum ʽArvi la-Targum ha-Arami le-Shir ha-Shirim",
+    "searched_titles": [
+     "Targum ʽArvi la-Targum ha-Arami le-Shir ha-Shirim"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:5c7f3c748ac80f2461cde37f37c294a7fb904549870681746d9d37b2653a0940",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg (decision D2 of 2026-12-13: a title without an existing work item closes)",
+   "date": "2026-12-13",
+   "control_number": "990001251960205171",
+   "source_value": "245-01/(B Tefilot minhag Shomronim ben Pesaḥ ṿe-Shavuʽot : be-ʻArvit uve-ʻIvrit",
+   "qid": "Q141747531",
+   "evidence": {
+    "title": "Tefilot minhag Shomronim ben Pesaḥ ṿe-Shavuʽot : be-ʻArvit uve-ʻIvrit",
+    "searched_titles": [
+     "Tefilot minhag Shomronim ben Pesaḥ ṿe-Shavuʽot : be-ʻArvit uve-ʻIvrit"
+    ],
+    "search": "Wikidata wbsearchentities, exact label or alias, 2026-12-13",
+    "work_candidates": 0
+   }
+  },
+  {
+   "case_id": "passage:83d63a58fcfc277a9fad5043fc7657aa64a7245ac01f76e4a7c9b4bd3d613718",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990000558280205171",
+   "source_value": "Ha-Levi, Yechiel Jerusalem Israel lat current owner PreferredLanguageHeading",
+   "qid": "Q141746873",
+   "evidence": {
+    "holder": "Ha-Levi, Yechiel",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:0f146a75cf5239a6e8ec3c46a495bf5b8df1116f667a2c85d4ca05f2a7bf4520",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990000633490205171",
+   "source_value": "Library of the Admor of Karlin-Stolin, ha-Rav Shochet Jerusalem Israel lat current owner PreferredLanguageHeading",
+   "qid": "Q141175742",
+   "evidence": {
+    "holder": "Library of the Admor of Karlin-Stolin, ha-Rav Shochet",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:808cd804ce22b8a82f22bfd82dae78a6adb60b73a717c915747526189b1951bd",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990000633510205171",
+   "source_value": "Library of the Admor of Karlin-Stolin, ha-Rav Shochet Jerusalem Israel lat current owner PreferredLanguageHeading",
+   "qid": "Q141746965",
+   "evidence": {
+    "holder": "Library of the Admor of Karlin-Stolin, ha-Rav Shochet",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:02128a7bc750450d99fe78d6843e07c7ddff33f6e88cb518c1fd28b8922bd443",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990000633510205171",
+   "source_value": "Library of the Admor of Karlin-Stolin, ha-Rav Shochet Jerusalem Israel lat Ms. 64",
+   "qid": "Q141746965",
+   "evidence": {
+    "holder": "Library of the Admor of Karlin-Stolin, ha-Rav Shochet",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:32d6f9906698b581bcdefa805897a4a28d670866e8e2efb10c0938efbd724ed2",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990000633940205171",
+   "source_value": "Wallach, Isaac Israel lat current owner PreferredLanguageHeading",
+   "qid": "Q141746966",
+   "evidence": {
+    "holder": "Wallach, Isaac",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:28230f8850cc7176652df6c686792e6e7c152228e13b2c6445b32d9459cd1398",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990000633940205171",
+   "source_value": "Wallach, Isaac Israel lat Ms. 100",
+   "qid": "Q141746966",
+   "evidence": {
+    "holder": "Wallach, Isaac",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:61d5a1c05daf0c5f8cc9e648631a8ff050acedde525b09e9ef3f7773279721ee",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990000677150205171",
+   "source_value": "Library of the Admor of Karlin-Stolin, ha-Rav Shochet Jerusalem Israel lat current owner PreferredLanguageHeading",
+   "qid": "Q141746997",
+   "evidence": {
+    "holder": "Library of the Admor of Karlin-Stolin, ha-Rav Shochet",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:84f0593bf76a427bcde6e11f4cbbfc46129e853190faae0b96aeb35c7a028118",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990000683720205171",
+   "source_value": "Library of the Admor of Karlin-Stolin, ha-Rav Shochet Jerusalem Israel lat current owner PreferredLanguageHeading",
+   "qid": "Q141747001",
+   "evidence": {
+    "holder": "Library of the Admor of Karlin-Stolin, ha-Rav Shochet",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:c5f824347c241780c5a2449150d695b730b360ce65a535af59d3d664b4ebcab4",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990000698660205171",
+   "source_value": "Nehorai, Joseph Tel Aviv Israel lat current owner PreferredLanguageHeading",
+   "qid": "Q141747009",
+   "evidence": {
+    "holder": "Nehorai, Joseph",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:43db724bdad7de49d85398853de70ce064388ba1432a32cfc7439f8ab224fcd1",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990000698660205171",
+   "source_value": "Nehorai, Joseph Tel Aviv Israel lat Ms. 1",
+   "qid": "Q141747009",
+   "evidence": {
+    "holder": "Nehorai, Joseph",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:f1080bcd2b3771dbabb0335af87be1afc164262b26687f0f3e3f7b756addec25",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990001771680205171",
+   "source_value": "Wallach, Isaac Israel lat current owner PreferredLanguageHeading",
+   "qid": "Q141748081",
+   "evidence": {
+    "holder": "Wallach, Isaac",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:c140c8ca1e5594261f6497c18df129406b189cb79b40f611467b5f9aa10e022e",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990001771680205171",
+   "source_value": "Wallach, Isaac Israel lat Ms. 379",
+   "qid": "Q141748081",
+   "evidence": {
+    "holder": "Wallach, Isaac",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:0fb19496fb187c3e7f5e27fa41265471a347f69b4b41fca7db084ef5cbcf765b",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990001821700205171",
+   "source_value": "Library of the Admor of Karlin-Stolin, ha-Rav Shochet Jerusalem Israel lat current owner PreferredLanguageHeading",
+   "qid": "Q141748118",
+   "evidence": {
+    "holder": "Library of the Admor of Karlin-Stolin, ha-Rav Shochet",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:cd51325383911af9283b68e9a88536d76043bfb30b0b65c820768fcbcec37ba0",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990001946190205171",
+   "source_value": "Pekter, Naftali Jerusalem Israel lat current owner PreferredLanguageHeading",
+   "qid": "Q141748331",
+   "evidence": {
+    "holder": "Pekter, Naftali",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:e19144fbf21c8eb6840f2a3c21e9b8ae70d322a66e2e197e9c7488dbaed98369",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990001974710205171",
+   "source_value": "Iraqi HaCohen, Yosef Bnei Brak Israel lat current owner PreferredLanguageHeading",
+   "qid": "Q141748344",
+   "evidence": {
+    "holder": "Iraqi HaCohen, Yosef",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:d518f7d6330e712ff86d4801471fdf2885208692b6830e212900b169db3dd4f3",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990001974710205171",
+   "source_value": "Iraqi HaCohen, Yosef Bnei Brak Israel lat Ms. 200",
+   "qid": "Q141748344",
+   "evidence": {
+    "holder": "Iraqi HaCohen, Yosef",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:a32f5ac3468960bcba486a59dffd09da00d9f4fdaf0b7097f17b6ff5d76a6bab",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990001974710205171",
+   "source_value": "Yaakov, Menachem and Saida Nahariya Israel lat Ms. 200",
+   "qid": "Q141748344",
+   "evidence": {
+    "holder": "Yaakov, Menachem and Saida",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:ffd5f41142d3021e42e9310340e38a3a4a30da5637e3322a9312f8c3ac8fc336",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990001974720205171",
+   "source_value": "Iraqi HaCohen, Yosef Bnei Brak Israel lat current owner PreferredLanguageHeading",
+   "qid": "Q141748398",
+   "evidence": {
+    "holder": "Iraqi HaCohen, Yosef",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:e4e622a52718e5da827550eb9b1c1b0da1a2caed851a8292d6061a9242fd87aa",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990001974720205171",
+   "source_value": "Iraqi HaCohen, Yosef Bnei Brak Israel lat Ms. 201",
+   "qid": "Q141748398",
+   "evidence": {
+    "holder": "Iraqi HaCohen, Yosef",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:46c4f715fc06aad362efd0ddccdb3420309e8fb5dbd8e2fcaa92c786e2eea9ec",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990001974720205171",
+   "source_value": "Yaakov, Menachem and Saida Nahariya Israel lat Ms. 201",
+   "qid": "Q141748398",
+   "evidence": {
+    "holder": "Yaakov, Menachem and Saida",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:cf19508012d163ad613b1ff30071db245d0320946161d7aa70b2a3de338503e6",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990001975660205171",
+   "source_value": "Iraqi HaCohen, Yosef Bnei Brak Israel lat current owner PreferredLanguageHeading",
+   "qid": "Q141748399",
+   "evidence": {
+    "holder": "Iraqi HaCohen, Yosef",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:8ba8f0921b2af6cc69e5de163ca34a20c742d53b46353581dc26a6093aaa4734",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990001975660205171",
+   "source_value": "Iraqi HaCohen, Yosef Bnei Brak Israel lat Ms. 226",
+   "qid": "Q141748399",
+   "evidence": {
+    "holder": "Iraqi HaCohen, Yosef",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:9cfcacb747d194e6bb61c70a6a352787e57c8b772dcf0bd8292518ab2a43155c",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990001975660205171",
+   "source_value": "Yaakov, Menachem and Saida Nahariya Israel lat Ms. 226",
+   "qid": "Q141748399",
+   "evidence": {
+    "holder": "Yaakov, Menachem and Saida",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:0d1213f556a3dd0d6d3673cd33a26b8c3130f25c22718b6d0fab1a7badd2d56f",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990001979390205171",
+   "source_value": "Iraqi HaCohen, Yosef Bnei Brak Israel lat current owner PreferredLanguageHeading",
+   "qid": "Q141748400",
+   "evidence": {
+    "holder": "Iraqi HaCohen, Yosef",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:848036fa4a15384b936788193cfa2da18906931ebb471c3199449f634607d2f8",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990001979390205171",
+   "source_value": "Iraqi HaCohen, Yosef Bnei Brak Israel lat Ms. 335",
+   "qid": "Q141748400",
+   "evidence": {
+    "holder": "Iraqi HaCohen, Yosef",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:9df2a864b8ff8e0deb21def2b5f1d82ecab5e080bcbe67c217fa79682d18e594",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990001979390205171",
+   "source_value": "Yaakov, Menachem and Saida Nahariya Israel lat Ms. 335",
+   "qid": "Q141748400",
+   "evidence": {
+    "holder": "Yaakov, Menachem and Saida",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:369ce05c2c7cf242c78030147f14b5527312947d5c86226dcd7e350c283d6d2a",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990026035260205171",
+   "source_value": "Ha-Levi, Yehuda Yitzchak Holon Israel lat current owner PreferredLanguageHeading",
+   "qid": "Q141748418",
+   "evidence": {
+    "holder": "Ha-Levi, Yehuda Yitzchak",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:43b6000d297175d7d15e9fb083f77c30606a6729fdf8d8ece82eef05a346dbad",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990026035260205171",
+   "source_value": "Ha-Levi, Yehuda Yitzchak Holon Israel lat Ms. 1",
+   "qid": "Q141748418",
+   "evidence": {
+    "holder": "Ha-Levi, Yehuda Yitzchak",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:46e244c7dec8cb247ff5fe4e718c35fcbbb3520b2ac078b1565145eedca56810",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990032561810205171",
+   "source_value": "Carmi, Yosef Rehovot Israel lat Ms. 1",
+   "qid": "Q141748429",
+   "evidence": {
+    "holder": "Carmi, Yosef",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:598d02621fac1ea1a0898c675defd6b4d172daaa335e81444379d224f0d482fb",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990033648400205171",
+   "source_value": "Library of the Admor of Karlin-Stolin, ha-Rav Shochet Jerusalem Israel lat current owner PreferredLanguageHeading",
+   "qid": "Q141748431",
+   "evidence": {
+    "holder": "Library of the Admor of Karlin-Stolin, ha-Rav Shochet",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:14b5d0179dc6d136086fdf389ebbc4275ec307057f0f15660d8dd36a3c9037d5",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990034232700205171",
+   "source_value": "Wallach, Isaac Israel lat current owner PreferredLanguageHeading",
+   "qid": "Q141748437",
+   "evidence": {
+    "holder": "Wallach, Isaac",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
+  },
+  {
+   "case_id": "passage:8bc69e92d98717d0b80e0ae6a0cb500fa5bba6f963514bb57a134f59821e8a3e",
+   "state": "closed",
+   "reason": "not_provable_collector_has_no_wikidata_item",
+   "reviewer": "Alexander Goldberg (decision of 2026-12-12: a collector without a person item closes with evidence)",
+   "date": "2026-12-13",
+   "control_number": "990034232700205171",
+   "source_value": "Wallach, Isaac Israel lat Ms. 100",
+   "qid": "Q141748437",
+   "evidence": {
+    "holder": "Wallach, Isaac",
+    "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
+    "person_items": 0
+   }
   }
  ],
  "readd_after_removal": {
