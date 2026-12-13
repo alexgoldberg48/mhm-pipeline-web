@@ -55,6 +55,9 @@ A write or a review proves most cases. Some cases can never be proved: no Wikida
 | 13 Dec | `4b07944f` (v968: approved holders and titles, W-436) | 903 | 1,321 |
 | 13 Dec | `6c4516c6` (v969: LC places and headings) | 804 | 1,222 |
 | 13 Dec | `99c26ae4` (v970: W-437, person closures) | 690 | 1,134 |
+| 13 Dec | `ec0b804b` (v971: W-438 to W-440) | 662 | 1,106 |
+| 13 Dec | `6d3a0749` (v972: W-441, field closures) | 600 | 1,020 |
+| 13 Dec | `96b637ca` (v973: W-439 fix, W-442) | 574 | 971 |
 
 ## Review tables (step 4), 13 December
 
@@ -77,3 +80,11 @@ Next steps, in order:
 5. **The write run** (Chrome and the user's sign-in): places, headings, second numbers, volume sets, approved holder and title links. Preview first, then one item, then batches of 50 or fewer.
 6. **Gila:** the model, `ממנו`, 10 holder conflicts. Mail: `docs/audits/gila-mail-draft-2026-12-12.md`.
 7. **Final D3 closure** of what still has no proof, then the last audit.
+
+## Status before the mail (13 December, evening)
+
+- Everything that needs no write and no answer from Gila is done (rules W-435 to W-442).
+- Write preview `5121d599` (v974): 470 project items; 245 eligible cases in requirement 7 and 99 in requirement 8; 51 + 3 planned edits held for review (W-402 guard or history). The write run needs Chrome and the user's sign-in: preview, one item, then batches of 50 or fewer.
+- The mail (`gila-mail-draft-2026-12-12.md`) asks four questions: the model, `ממנו`, the 10 holder conflicts, and MARC 942 indicator 6 (about 70 passages).
+- After the writes and the answers: one final audit, then D3 for what still has no proof.
+
