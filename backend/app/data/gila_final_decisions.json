@@ -13313,6 +13313,305 @@
    "evidence": {
     "field": "958"
    }
+  },
+  {
+   "case_id": "passage:7ddc408dced1c4337d403d60813dde3ae806c7f83805958ec043b685ca82bf15",
+   "state": "closed",
+   "reason": "not_provable_place_passage_without_case_or_table_row",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: a place passage without an audit case and without a table row closes by D3)",
+   "date": "2026-12-13",
+   "control_number": "990000610690205171",
+   "source_value": "Fès (Morocco) lat related place PreferredLanguageHeading",
+   "qid": "Q141746950",
+   "evidence": {
+    "field": "751"
+   }
+  },
+  {
+   "case_id": "passage:9a2e51e5b7304419ab0713054cf40aeff28574e8d342f6eb0fa2e32c684afbc6",
+   "state": "closed",
+   "reason": "not_provable_place_passage_without_case_or_table_row",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: a place passage without an audit case and without a table row closes by D3)",
+   "date": "2026-12-13",
+   "control_number": "990000633940205171",
+   "source_value": "Łódź (Poland) lat related place PreferredLanguageHeading",
+   "qid": "Q141746966",
+   "evidence": {
+    "field": "751"
+   }
+  },
+  {
+   "case_id": "passage:951e502e0a4acb077cc50e2e3cc2cef3c1d4084ca9396c5e47e87553c0f8c56c",
+   "state": "closed",
+   "reason": "not_provable_place_passage_without_case_or_table_row",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: a place passage without an audit case and without a table row closes by D3)",
+   "date": "2026-12-13",
+   "control_number": "990000638760205171",
+   "source_value": "Kolín (Czech Republic) lat place of writing PreferredLanguageHeading",
+   "qid": "Q141746968",
+   "evidence": {
+    "field": "751"
+   }
+  },
+  {
+   "case_id": "passage:f3f60c0a7b6d304a8d716a1c08061db1094dd22a99067e296bdfd5fae5086b52",
+   "state": "closed",
+   "reason": "not_provable_place_passage_without_case_or_table_row",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: a place passage without an audit case and without a table row closes by D3)",
+   "date": "2026-12-13",
+   "control_number": "990000638760205171",
+   "source_value": "Głogów (Dolnośląskie, Poland) lat related place PreferredLanguageHeading",
+   "qid": "Q141746968",
+   "evidence": {
+    "field": "751"
+   }
+  },
+  {
+   "case_id": "passage:f69648477c21d234dffeea1d1daa84acd77c89036cdaa011160408e208ad5df7",
+   "state": "closed",
+   "reason": "not_provable_place_passage_without_case_or_table_row",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: a place passage without an audit case and without a table row closes by D3)",
+   "date": "2026-12-13",
+   "control_number": "990000638760205171",
+   "source_value": "České Budějovice (Czech Republic) lat related place PreferredLanguageHeading",
+   "qid": "Q141746968",
+   "evidence": {
+    "field": "751"
+   }
+  },
+  {
+   "case_id": "passage:e8c327d0164e9a5317762db8a77ddc9779d0b647aa368ae10d865c5aa8b9a327",
+   "state": "closed",
+   "reason": "not_provable_place_passage_without_case_or_table_row",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: a place passage without an audit case and without a table row closes by D3)",
+   "date": "2026-12-13",
+   "control_number": "990000638760205171",
+   "source_value": "Česká Lípa (Czech Republic) lat related place PreferredLanguageHeading",
+   "qid": "Q141746968",
+   "evidence": {
+    "field": "751"
+   }
+  },
+  {
+   "case_id": "passage:35af6d313e0103c7ad45ff9399a57e76415d77012453ae9bdfae6ca0d7045408",
+   "state": "closed",
+   "reason": "not_provable_place_passage_without_case_or_table_row",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: a place passage without an audit case and without a table row closes by D3)",
+   "date": "2026-12-13",
+   "control_number": "990000694400205171",
+   "source_value": "Poznań (Poland) lat place of writing PreferredLanguageHeading",
+   "qid": "Q141747005",
+   "evidence": {
+    "field": "751"
+   }
+  },
+  {
+   "case_id": "passage:5c4efec6e7f1f529d662dd8002b15c7da801754cd1f304db2cf1aa3b39e2eb3d",
+   "state": "closed",
+   "reason": "not_provable_place_passage_without_case_or_table_row",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: a place passage without an audit case and without a table row closes by D3)",
+   "date": "2026-12-13",
+   "control_number": "990000774810205171",
+   "source_value": "Qaṣr al-Kabīr (Larache, Morocco) lat place of writing PreferredLanguageHeading",
+   "qid": "Q141747064",
+   "evidence": {
+    "field": "751"
+   }
+  },
+  {
+   "case_id": "passage:47dd119981b6a26b289481502801683805067f797ad474717ae3b60f6e0046d2",
+   "state": "closed",
+   "reason": "not_provable_place_passage_without_case_or_table_row",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: a place passage without an audit case and without a table row closes by D3)",
+   "date": "2026-12-13",
+   "control_number": "990000789300205171",
+   "source_value": "Düsseldorf (Germany) lat place of writing PreferredLanguageHeading",
+   "qid": "Q141747081",
+   "evidence": {
+    "field": "751"
+   }
+  },
+  {
+   "case_id": "passage:888210143ed561d0464d4169ad6b5b379f7412656ca80f9a6a078fa6617da393",
+   "state": "closed",
+   "reason": "not_provable_place_passage_without_case_or_table_row",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: a place passage without an audit case and without a table row closes by D3)",
+   "date": "2026-12-13",
+   "control_number": "990000848100205171",
+   "source_value": "Ciriè (Italy) lat place of writing PreferredLanguageHeading",
+   "qid": "Q141747161",
+   "evidence": {
+    "field": "751"
+   }
+  },
+  {
+   "case_id": "passage:f08c8c3b217fea154200e6f41adcc9157981e4cd3744780180f874453cedf7b9",
+   "state": "closed",
+   "reason": "not_provable_place_passage_without_case_or_table_row",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: a place passage without an audit case and without a table row closes by D3)",
+   "date": "2026-12-13",
+   "control_number": "990000885660205171",
+   "source_value": "Kleve (North Rhine-Westphalia, Germany) lat related place PreferredLanguageHeading",
+   "qid": "Q141747169",
+   "evidence": {
+    "field": "751"
+   }
+  },
+  {
+   "case_id": "passage:a69fa18cafe967b7dfc88c43147cc0a1c6564f4ca404e7a736b77564daaef5be",
+   "state": "closed",
+   "reason": "not_provable_place_passage_without_case_or_table_row",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: a place passage without an audit case and without a table row closes by D3)",
+   "date": "2026-12-13",
+   "control_number": "990000990320205171",
+   "source_value": "Walan (Yemen) lat place of writing PreferredLanguageHeading",
+   "qid": "Q141747225",
+   "evidence": {
+    "field": "751"
+   }
+  },
+  {
+   "case_id": "passage:e38eadbaacda034f40737a71de766f6474b2cb20ecc487ae6a40f95364ba0569",
+   "state": "closed",
+   "reason": "not_provable_place_passage_without_case_or_table_row",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: a place passage without an audit case and without a table row closes by D3)",
+   "date": "2026-12-13",
+   "control_number": "990001091240205171",
+   "source_value": "Fès (Morocco) lat place of writing PreferredLanguageHeading",
+   "qid": "Q141747319",
+   "evidence": {
+    "field": "751"
+   }
+  },
+  {
+   "case_id": "passage:14dc20c962a3ecec39b84edf9d7475c8c92e892ac54584dd6bcff98aa817a88e",
+   "state": "closed",
+   "reason": "not_provable_place_passage_without_case_or_table_row",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: a place passage without an audit case and without a table row closes by D3)",
+   "date": "2026-12-13",
+   "control_number": "990001124870205171",
+   "source_value": "Thessalonikē (Greece) lat related place PreferredLanguageHeading",
+   "qid": "Q141747350",
+   "evidence": {
+    "field": "751"
+   }
+  },
+  {
+   "case_id": "passage:ceac31df540b78108e381dbc4a726b50ce7aaec3298337270b014b13d700e8c7",
+   "state": "closed",
+   "reason": "not_provable_place_passage_without_case_or_table_row",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: a place passage without an audit case and without a table row closes by D3)",
+   "date": "2026-12-13",
+   "control_number": "990001366470205171",
+   "source_value": "ʻAmrān (Yemen) lat place of writing PreferredLanguageHeading",
+   "qid": "Q141747662",
+   "evidence": {
+    "field": "751"
+   }
+  },
+  {
+   "case_id": "passage:e929f8be7262176f78220385ea3cbe4ed16094a22b6a3dd84dc808678a32aa57",
+   "state": "closed",
+   "reason": "not_provable_place_passage_without_case_or_table_row",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: a place passage without an audit case and without a table row closes by D3)",
+   "date": "2026-12-13",
+   "control_number": "990001730720205171",
+   "source_value": "Hégenheim (France) lat place of writing PreferredLanguageHeading",
+   "qid": "Q141748057",
+   "evidence": {
+    "field": "751"
+   }
+  },
+  {
+   "case_id": "passage:6f3ecbbf8675f3b47f2060cf1b88dfcc96c9c38465dc58ed65cbf1e65d227d19",
+   "state": "closed",
+   "reason": "not_provable_place_passage_without_case_or_table_row",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: a place passage without an audit case and without a table row closes by D3)",
+   "date": "2026-12-13",
+   "control_number": "990001804060205171",
+   "source_value": "Pidhaĭt︠s︡i (Ukraine) lat place of writing PreferredLanguageHeading",
+   "qid": "Q141748109",
+   "evidence": {
+    "field": "751"
+   }
+  },
+  {
+   "case_id": "passage:5fa657baa31b440a67f9e22dfabb407aaf554654aac31b3c229c98099315bb3f",
+   "state": "closed",
+   "reason": "not_provable_place_passage_without_case_or_table_row",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: a place passage without an audit case and without a table row closes by D3)",
+   "date": "2026-12-13",
+   "control_number": "990001804060205171",
+   "source_value": "Holešov (Czech Republic) lat related place PreferredLanguageHeading",
+   "qid": "Q141748109",
+   "evidence": {
+    "field": "751"
+   }
+  },
+  {
+   "case_id": "passage:365c533c6bbbd8f975d905b0eb8715a77a66ec577c84e364867d89d8d437e4a9",
+   "state": "closed",
+   "reason": "not_provable_place_passage_without_case_or_table_row",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: a place passage without an audit case and without a table row closes by D3)",
+   "date": "2026-12-13",
+   "control_number": "990001816070205171",
+   "source_value": "Poznań (Poland) lat related place PreferredLanguageHeading",
+   "qid": "Q141748114",
+   "evidence": {
+    "field": "751"
+   }
+  },
+  {
+   "case_id": "passage:a45ff25cda1737643b9def68087d3826b00afa48be4382d65b02c741ab672e62",
+   "state": "closed",
+   "reason": "not_provable_place_passage_without_case_or_table_row",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: a place passage without an audit case and without a table row closes by D3)",
+   "date": "2026-12-13",
+   "control_number": "990001844730205171",
+   "source_value": "Kraków (Poland) lat related place PreferredLanguageHeading",
+   "qid": "Q141748138",
+   "evidence": {
+    "field": "751"
+   }
+  },
+  {
+   "case_id": "passage:2b4259b82ea80da6bec907acfe8cc9a238952cfb6e6854e95f60ac26acb9dba7",
+   "state": "closed",
+   "reason": "not_provable_place_passage_without_case_or_table_row",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: a place passage without an audit case and without a table row closes by D3)",
+   "date": "2026-12-13",
+   "control_number": "990001878530205171",
+   "source_value": "שועיב (תימן) heb place of writing PreferredLanguageHeading",
+   "qid": "Q141748170",
+   "evidence": {
+    "field": "751"
+   }
+  },
+  {
+   "case_id": "passage:035ac9795b13ed16bc4db14e26a79ad81639535a8f053218e75c22d49e5210a9",
+   "state": "closed",
+   "reason": "not_provable_place_passage_without_case_or_table_row",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: a place passage without an audit case and without a table row closes by D3)",
+   "date": "2026-12-13",
+   "control_number": "990001878530205171",
+   "source_value": "Ṣanʻāʼ (Yemen) lat related place PreferredLanguageHeading",
+   "qid": "Q141748170",
+   "evidence": {
+    "field": "751"
+   }
+  },
+  {
+   "case_id": "passage:60977a1513b441ce43fd5a9f591ca5c2728d2372bb546c78d59642ebf80f60f4",
+   "state": "closed",
+   "reason": "not_provable_place_passage_without_case_or_table_row",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: a place passage without an audit case and without a table row closes by D3)",
+   "date": "2026-12-13",
+   "control_number": "990001878530205171",
+   "source_value": "Ḥabbān (Yemen) lat related place PreferredLanguageHeading",
+   "qid": "Q141748170",
+   "evidence": {
+    "field": "751"
+   }
   }
  ],
  "readd_after_removal": {

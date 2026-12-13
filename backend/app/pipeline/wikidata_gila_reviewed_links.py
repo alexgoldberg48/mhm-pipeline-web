@@ -295,6 +295,26 @@ def access_link_patches(record, manuscript, cn, build_claim) -> list:
     return patches
 
 
+def catalogue_number_patches(record, manuscript, cn, build_claim) -> list:
+    """Rule W-442: a MARC 942 catalogue number without a cited P528 claim gets one (W-431)."""
+    if set(_claim_values(manuscript, "P3959")) != {cn}:
+        return []
+    existing = {
+        _snak_text(claim.get("mainsnak")) for claim in (manuscript.get("claims") or {}).get("P528", [])
+        if claim.get("rank") != "deprecated"
+    }
+    numbers = []
+    for row in marc.occurrences(record):
+        names, values = marc.values(row, "a"), [value.strip() for value in marc.values(row, "z")]
+        if (row["tag"] == "942" and len(names) == 1 and names[0].strip().casefold().startswith("catalogue")
+                and len(values) == 1 and values[0] and values[0] not in existing and values[0] not in numbers):
+            numbers.append(values[0])
+    return [
+        build_claim(WikidataStatement("P528", number, "string", references=nli_reference(cn)))
+        for number in numbers
+    ]
+
+
 def _qualifier_texts(claim, pid: str) -> list[str]:
     return [_snak_text(snak) for snak in (claim.get("qualifiers") or {}).get(pid, [])]
 
@@ -351,6 +371,7 @@ async def plan_reviewed_links(cases, records, *, check, build_claim, reader=None
             *person_role_patches(records[cn], manuscript, cn, build_claim),
             *inscription_patches(records[cn], manuscript, cn, build_claim),
             *access_link_patches(records[cn], manuscript, cn, build_claim),
+            *catalogue_number_patches(records[cn], manuscript, cn, build_claim),
         ]
         if patches:
             plans.append(PlannedEdit(manuscript, patches, [], {qid: manuscript["lastrevid"]}))

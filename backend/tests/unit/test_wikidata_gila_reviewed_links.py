@@ -165,3 +165,12 @@ def test_an_audited_current_owner_gets_p195_with_its_shelfmark():
     [patch] = holder_patches(record, _entity(), CN, lambda statement: statement)
     assert (patch.property_id, patch.value) == ("P195", "Q188915")
     assert patch.qualifiers == [{"property": "P217", "value": "Ms. Heb. 8", "type": "string"}]
+
+
+def test_a_catalogue_number_without_a_p528_claim_gets_one():
+    from app.pipeline.wikidata_gila_reviewed_links import catalogue_number_patches
+
+    record = {"001": CN, "marc_occurrences": [_field("942", 1, ("a", "Catalogue Brumer"), ("z", "17"), indicator="3")]}
+    [patch] = catalogue_number_patches(record, _entity(), CN, lambda statement: statement)
+    assert (patch.property_id, patch.value) == ("P528", "17")
+    assert catalogue_number_patches(record, _entity(P528=[_claim("P528", "17")]), CN, lambda s: s) == []

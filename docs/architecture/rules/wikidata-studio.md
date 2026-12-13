@@ -5197,3 +5197,9 @@ Tests: `tests/unit/test_wikidata_gila_reviewed_links.py`.
 The user approved the small group table on 2026-12-13. 17 MARC 856 links to a digitization at another library are in `app/data/gila_access_links.json`; `access_link_patches` adds P973 with the exact URL and the record reference while the record still has the URL and no P953, P973, P6108 or P4765 claim has it. W-425 then verifies the case. 62 cases that MARC and the authority files cannot prove (work identity in contents notes, date conflicts, language scope that needs the scan, stale catalogue edits, citation differences) close with evidence by D3. A decision for a case without a source value says `source_value_absent`.
 
 Tests: `tests/unit/test_wikidata_gila_reviewed_links.py`.
+
+## Rule W-442 — A catalogue number gets its P528 claim; place passages without a case close
+
+Decision of 2026-12-13. `catalogue_number_patches` adds P528 with the exact `$z` and the record reference for a MARC 942 field whose `$a` names a catalogue (`Catalogue Brumer`, `Catalogue Ohel Hayim`), when the item has no active P528 with that value. W-431 then closes the passage. A MARC 751 passage with no audit case and no row in the place table closes by D3 (`not_provable_place_passage_without_case_or_table_row`), because the place planner works from cases.
+
+Tests: `tests/unit/test_wikidata_gila_reviewed_links.py`.
