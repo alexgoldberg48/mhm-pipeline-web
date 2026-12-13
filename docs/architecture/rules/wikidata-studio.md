@@ -5149,3 +5149,13 @@ Decision D1 of 2026-12-13: no Wikidata property holds a free cataloguer note. A 
 A reviewed decision in `app/data/gila_final_decisions.json` can now close a passage. The decision key is `passage:<passage_id>`, and it binds the control number and the source text. `passage_final_states` applies it only to a passage that has no case and no proof, so a later proof or a new case always wins. First entries (2026-12-13): 64 added or romanized titles without an existing work item (decision D2, after an exact search on Wikidata, also without a `(…)` suffix), 15 titles marked `(מוזכר)` (W-409), and 32 holder passages of 9 private collectors without a person item (decision of 2026-12-12). MARC 730 uniform titles do not close this way: they go to a reviewed mapping table, because an exact label search misses works such as Pirkei Avot and Targum Onkelos.
 
 Tests: `tests/unit/test_wikidata_gila_final_states.py`.
+
+## Rule W-436 — Approved holders and title links close or verify their passages and cases
+
+The user approved three review tables on 2026-12-13: the holders of MARC 942 and 710, the MARC 730 uniform titles, and the MARC 740 and 880 added titles. `app/data/gila_reviewed_holders.json` and `app/data/gila_approved_title_links.json` hold the rows; `app/pipeline/wikidata_gila_reviewed_links.py` reads them.
+
+- A **holder** row links a QID with P195 (institution or collection) or P127 (private collector), or closes with its reason (no item, a place name, an item that describes a building, an uncertain person). `holding_passage_proof` accepts the reviewed QID like an audited one. The reviewed holders serve the Gila audit only and never change a manuscript label, so the audited table of W-143 and W-161 stays unchanged.
+- A **title** row links a work with P1574, or closes: a translation without its own item, a genre (the 655 claim covers it), or no work item (decision D2). A 730 key omits `$k כתב יד`, `$9` and `$8`. A 730, 740 or 880 passage verifies through one cited P1574 claim to the approved work. A 730 case verifies when each linked heading has that claim, and closes when every heading closes.
+- `plan_reviewed_links` adds the missing claims in the write run: P1574 (with P1932 for an added title), and P195 or P127 with the one current shelfmark as P217 (and P1932 for a collector). Each claim cites the record. The W-402 guard of `confirm_corpus_plans` applies.
+
+Tests: `tests/unit/test_wikidata_gila_reviewed_links.py`.

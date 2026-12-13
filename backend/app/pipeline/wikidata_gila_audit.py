@@ -129,6 +129,7 @@ def build_gila_audit_report(
     from app.pipeline.wikidata_gila_people import people_role_cases
     from app.pipeline.wikidata_gila_sources import full_source_cases, source_colophon
     from app.pipeline.wikidata_gila_uniform_titles import reviewed_uniform_title
+    from app.pipeline.wikidata_gila_reviewed_links import uniform_title_case_state
     from converter.wikidata.content_projection import _work_title_key  # noqa: PLC0415
     from converter.wikidata.work_candidates import uniform_title_matches
 
@@ -376,6 +377,9 @@ def build_gila_audit_report(
                         cases[-1].update(reviewed_uniform_title(
                             cn, full_people_source, matches, public_item, live_entities or {},
                         ))
+                        if not cases[-1].get("verified") and not cases[-1].get("source_repair"):
+                            # Rule W-436: the approved title table links or closes each heading.
+                            cases[-1].update(uniform_title_case_state(cn, matches, public_item))
             elif candidate.get("identity_scope") == "record":
                 case(
                     3,

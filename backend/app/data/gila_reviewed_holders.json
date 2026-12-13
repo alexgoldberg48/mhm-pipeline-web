@@ -1,0 +1,665 @@
+{
+ "version": 1,
+ "reviewer": "Alexander Goldberg (holder table approved as proposed on 2026-12-13)",
+ "date": "2026-12-13",
+ "source": "docs/audits/gila-live-wikidata-2026-12-06/holder_table_review_2026-12-12.md",
+ "rule": "W-436: a reviewed holder for the Gila audit only; it does not change manuscript labels (W-161).",
+ "holders": {
+  "benayahu, meir": {
+   "name": "Benayahu, Meir",
+   "place": "Jerusalem Israel",
+   "kind": "collector",
+   "passages_in_939ecfd9": 26,
+   "action": "link",
+   "property": "P127",
+   "qid": "Q10969993"
+  },
+  "the ben zvi institute": {
+   "name": "The Ben Zvi Institute",
+   "place": "Jerusalem Israel",
+   "kind": "institution",
+   "passages_in_939ecfd9": 25,
+   "action": "link",
+   "property": "P195",
+   "qid": "Q99770351"
+  },
+  "sassoon, david solomon": {
+   "name": "Sassoon, David Solomon",
+   "place": "London England",
+   "kind": "collector",
+   "passages_in_939ecfd9": 25,
+   "action": "link",
+   "property": "P195",
+   "qid": "Q133502124"
+  },
+  "the schocken institute for jewish research": {
+   "name": "The Schocken Institute for Jewish Research",
+   "place": "Jerusalem Israel",
+   "kind": "institution",
+   "passages_in_939ecfd9": 16,
+   "action": "link",
+   "property": "P195",
+   "qid": "Q99756105"
+  },
+  "the montefiore library": {
+   "name": "The Montefiore Library",
+   "place": "London England",
+   "kind": "institution",
+   "passages_in_939ecfd9": 14,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "zürich central library": {
+   "name": "Zürich Central Library",
+   "place": "Zurich Switzerland",
+   "kind": "institution",
+   "passages_in_939ecfd9": 12,
+   "action": "close",
+   "reason": "no clear item for the holder"
+  },
+  "california state library, sutro branch": {
+   "name": "California State Library, Sutro Branch",
+   "place": "San Francisco, CA USA",
+   "kind": "institution",
+   "passages_in_939ecfd9": 12,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "manfred and anne lehmann foundation": {
+   "name": "Manfred and Anne Lehmann Foundation",
+   "place": "New York, NY USA",
+   "kind": "institution",
+   "passages_in_939ecfd9": 11,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "rabbinical school of france": {
+   "name": "Rabbinical School of France",
+   "place": "Paris France",
+   "kind": "institution",
+   "passages_in_939ecfd9": 9,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "krupp, michael": {
+   "name": "Krupp, Michael",
+   "place": "Jerusalem Israel",
+   "kind": "collector",
+   "passages_in_939ecfd9": 8,
+   "action": "link",
+   "property": "P127",
+   "qid": "Q1928314"
+  },
+  "iraqi hacohen, yosef": {
+   "name": "Iraqi HaCohen, Yosef",
+   "place": "Bnei Brak Israel",
+   "kind": "collector",
+   "passages_in_939ecfd9": 8,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "library of the admor of karlin-stolin, ha-rav shochet": {
+   "name": "Library of the Admor of Karlin-Stolin, ha-Rav Shochet",
+   "place": "Jerusalem Israel",
+   "kind": "collector",
+   "passages_in_939ecfd9": 7,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "wallach, isaac": {
+   "name": "Wallach, Isaac",
+   "place": "Israel",
+   "kind": "collector",
+   "passages_in_939ecfd9": 6,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "the jewish museum in prague": {
+   "name": "The Jewish Museum in Prague",
+   "place": "Prague Czech Republic",
+   "kind": "institution",
+   "passages_in_939ecfd9": 6,
+   "action": "link",
+   "property": "P195",
+   "qid": "Q707850"
+  },
+  "shuvi nafshi": {
+   "name": "Shuvi Nafshi",
+   "place": "Jerusalem Israel",
+   "kind": "institution",
+   "passages_in_939ecfd9": 6,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "kapah, joseph": {
+   "name": "Kapah, Joseph",
+   "place": "Jerusalem Israel",
+   "kind": "collector",
+   "passages_in_939ecfd9": 6,
+   "action": "link",
+   "property": "P127",
+   "qid": "Q2911194"
+  },
+  "hartman family collection of maimonides manuscripts and rare books": {
+   "name": "Hartman Family Collection of Maimonides Manuscripts and Rare Books",
+   "place": "Chicago, IL USA",
+   "kind": "institution",
+   "passages_in_939ecfd9": 6,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "national central library of florence": {
+   "name": "National Central Library of Florence",
+   "place": "Florence Italy",
+   "kind": "institution",
+   "passages_in_939ecfd9": 6,
+   "action": "link",
+   "property": "P195",
+   "qid": "Q460907"
+  },
+  "spertus institute for jewish learning and leadership": {
+   "name": "Spertus Institute for Jewish Learning and Leadership",
+   "place": "Chicago, IL USA",
+   "kind": "institution",
+   "passages_in_939ecfd9": 4,
+   "action": "close",
+   "reason": "the only item describes a building, not the collection"
+  },
+  "library of the alliance israélite universelle": {
+   "name": "Library of the Alliance Israélite Universelle",
+   "place": "Paris France",
+   "kind": "institution",
+   "passages_in_939ecfd9": 4,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "jewish community of mantua": {
+   "name": "Jewish Community of Mantua",
+   "place": "Mantua Italy",
+   "kind": "institution",
+   "passages_in_939ecfd9": 4,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "trinity college library": {
+   "name": "Trinity College Library",
+   "place": "Cambridge England",
+   "kind": "institution",
+   "passages_in_939ecfd9": 4,
+   "action": "link",
+   "property": "P195",
+   "qid": "Q81165027"
+  },
+  "university of california library": {
+   "name": "University of California Library",
+   "place": "Los Angeles, CA USA",
+   "kind": "institution",
+   "passages_in_939ecfd9": 4,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "yaakov, menachem and saida": {
+   "name": "Yaakov, Menachem and Saida",
+   "place": "Nahariya Israel",
+   "kind": "collector",
+   "passages_in_939ecfd9": 4,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "the beth din & beth hamidrash library": {
+   "name": "The Beth Din & Beth Hamidrash Library",
+   "place": "London England",
+   "kind": "institution",
+   "passages_in_939ecfd9": 3,
+   "action": "link",
+   "property": "P195",
+   "qid": "Q139085276"
+  },
+  "feldman, menachem": {
+   "name": "Feldman, Menachem",
+   "place": "Jerusalem Israel",
+   "kind": "collector",
+   "passages_in_939ecfd9": 3,
+   "action": "link",
+   "property": "P195",
+   "qid": "Q133514521"
+  },
+  "archives of jewish traditions and customs benvenuto and alessandro terracini": {
+   "name": "Archives of Jewish Traditions and Customs Benvenuto and Alessandro Terracini",
+   "place": "Turin Italy",
+   "kind": "institution",
+   "passages_in_939ecfd9": 3,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "umberto nahon museum of italian jewish art": {
+   "name": "Umberto Nahon Museum of Italian Jewish Art",
+   "place": "Jerusalem Israel",
+   "kind": "institution",
+   "passages_in_939ecfd9": 3,
+   "action": "link",
+   "property": "P195",
+   "qid": "Q20501925"
+  },
+  "gross, william l": {
+   "name": "Gross, William L.",
+   "place": "Tel Aviv Israel",
+   "kind": "collector",
+   "passages_in_939ecfd9": 3,
+   "action": "link",
+   "property": "P127",
+   "qid": "Q111079971"
+  },
+  "johns hopkins university library": {
+   "name": "Johns Hopkins University Library",
+   "place": "Baltimore, MD USA",
+   "kind": "institution",
+   "passages_in_939ecfd9": 3,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "elberg, yehuda": {
+   "name": "Elberg, Yehuda",
+   "place": "Montréal, Québec Canada",
+   "kind": "collector",
+   "passages_in_939ecfd9": 3,
+   "action": "link",
+   "property": "P127",
+   "qid": "Q16683667"
+  },
+  "eilat collection": {
+   "name": "Eilat Collection",
+   "place": "Israel",
+   "kind": "institution",
+   "passages_in_939ecfd9": 2,
+   "action": "link",
+   "property": "P195",
+   "qid": "Q123361194"
+  },
+  "ורונה": {
+   "name": "ורונה.",
+   "place": "",
+   "kind": "institution",
+   "passages_in_939ecfd9": 2,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "hekhal shlomo": {
+   "name": "Hekhal Shlomo",
+   "place": "Jerusalem Israel",
+   "kind": "institution",
+   "passages_in_939ecfd9": 2,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "talmud tora library of livorno": {
+   "name": "Talmud Tora Library of Livorno",
+   "place": "Livorno Italy",
+   "kind": "institution",
+   "passages_in_939ecfd9": 2,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "the jewish museum berlin": {
+   "name": "The Jewish Museum Berlin",
+   "place": "Berlin Germany",
+   "kind": "institution",
+   "passages_in_939ecfd9": 2,
+   "action": "link",
+   "property": "P195",
+   "qid": "Q157003"
+  },
+  "stern, salomon gottlieb": {
+   "name": "Stern, Salomon Gottlieb",
+   "place": "",
+   "kind": "collector",
+   "passages_in_939ecfd9": 2,
+   "action": "link",
+   "property": "P127",
+   "qid": "Q55131124"
+  },
+  "nehorai, joseph": {
+   "name": "Nehorai, Joseph",
+   "place": "Tel Aviv Israel",
+   "kind": "collector",
+   "passages_in_939ecfd9": 2,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "christ church library": {
+   "name": "Christ Church Library",
+   "place": "Oxford England",
+   "kind": "institution",
+   "passages_in_939ecfd9": 2,
+   "action": "link",
+   "property": "P195",
+   "qid": "Q5108809"
+  },
+  "adler, elkan nathan": {
+   "name": "Adler, Elkan Nathan",
+   "place": "",
+   "kind": "collector",
+   "passages_in_939ecfd9": 2,
+   "action": "link",
+   "property": "P127",
+   "qid": "Q1170731"
+  },
+  "society of manuscripts of french insurers": {
+   "name": "Society of Manuscripts of French Insurers",
+   "place": "Paris France",
+   "kind": "institution",
+   "passages_in_939ecfd9": 2,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "uppsala university library": {
+   "name": "Uppsala University Library",
+   "place": "Uppsala Sweden",
+   "kind": "institution",
+   "passages_in_939ecfd9": 2,
+   "action": "link",
+   "property": "P195",
+   "qid": "Q2901382"
+  },
+  "gans, mozes heiman": {
+   "name": "Gans, Mozes Heiman",
+   "place": "Amsterdam Netherlands",
+   "kind": "collector",
+   "passages_in_939ecfd9": 2,
+   "action": "link",
+   "property": "P127",
+   "qid": "Q65851104"
+  },
+  "basel university library": {
+   "name": "Basel University Library",
+   "place": "Basel Switzerland",
+   "kind": "institution",
+   "passages_in_939ecfd9": 2,
+   "action": "link",
+   "property": "P195",
+   "qid": "Q683842"
+  },
+  "library of geneva": {
+   "name": "Library of Geneva",
+   "place": "Geneva Switzerland",
+   "kind": "institution",
+   "passages_in_939ecfd9": 2,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "library of the santa maria de montserrat abbey": {
+   "name": "Library of the Santa Maria de Montserrat Abbey",
+   "place": "Montserrat Spain",
+   "kind": "institution",
+   "passages_in_939ecfd9": 2,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "jewish community of copenhagen": {
+   "name": "Jewish Community of Copenhagen",
+   "place": "Copenhagen Denmark",
+   "kind": "institution",
+   "passages_in_939ecfd9": 2,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "merseyside county museum": {
+   "name": "Merseyside County Museum",
+   "place": "Liverpool England",
+   "kind": "institution",
+   "passages_in_939ecfd9": 2,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "national széchényi library": {
+   "name": "National Széchényi Library",
+   "place": "Budapest Hungary",
+   "kind": "institution",
+   "passages_in_939ecfd9": 2,
+   "action": "link",
+   "property": "P195",
+   "qid": "Q1063819"
+  },
+  "ha-levi, yehuda yitzchak": {
+   "name": "Ha-Levi, Yehuda Yitzchak",
+   "place": "Holon Israel",
+   "kind": "collector",
+   "passages_in_939ecfd9": 2,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "jeselsohn, david and jemima": {
+   "name": "Jeselsohn, David and Jemima",
+   "place": "Zurich Switzerland",
+   "kind": "collector",
+   "passages_in_939ecfd9": 2,
+   "action": "link",
+   "property": "P127",
+   "qid": "Q113785755"
+  },
+  "inguimbertine library": {
+   "name": "Inguimbertine Library",
+   "place": "Carpentras France",
+   "kind": "institution",
+   "passages_in_939ecfd9": 1,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "wellcome institute for the history of medicine": {
+   "name": "Wellcome Institute for the History of Medicine",
+   "place": "London England",
+   "kind": "institution",
+   "passages_in_939ecfd9": 1,
+   "action": "link",
+   "property": "P195",
+   "qid": "Q19600144"
+  },
+  "ha-levi, yechiel": {
+   "name": "Ha-Levi, Yechiel",
+   "place": "Jerusalem Israel",
+   "kind": "collector",
+   "passages_in_939ecfd9": 1,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "razhabi, yehuda": {
+   "name": "Razhabi, Yehuda",
+   "place": "Tel Aviv Israel",
+   "kind": "collector",
+   "passages_in_939ecfd9": 1,
+   "action": "link",
+   "property": "P127",
+   "qid": "Q7064673"
+  },
+  "berlin": {
+   "name": "Berlin.",
+   "place": "",
+   "kind": "institution",
+   "passages_in_939ecfd9": 1,
+   "action": "close",
+   "reason": "the name is a place, not a holder"
+  },
+  "hebrew union college-jewish institute of religion": {
+   "name": "Hebrew Union College-Jewish Institute of Religion",
+   "place": "New York, NY USA",
+   "kind": "institution",
+   "passages_in_939ecfd9": 1,
+   "action": "link",
+   "property": "P195",
+   "qid": "Q107265838"
+  },
+  "ונציה": {
+   "name": "ונציה.",
+   "place": "",
+   "kind": "institution",
+   "passages_in_939ecfd9": 1,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "ישועות משיחו (ישיבה)": {
+   "name": "ישועות משיחו (ישיבה)",
+   "place": "",
+   "kind": "institution",
+   "passages_in_939ecfd9": 1,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "קהילה קדושה ספרדים (לונדון)": {
+   "name": "קהילה קדושה ספרדים (לונדון)",
+   "place": "",
+   "kind": "institution",
+   "passages_in_939ecfd9": 1,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "library passerini-landi": {
+   "name": "Library Passerini-Landi",
+   "place": "Piacenza Italy",
+   "kind": "institution",
+   "passages_in_939ecfd9": 1,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "duchess anna amalia library": {
+   "name": "Duchess Anna Amalia Library",
+   "place": "Weimar Germany",
+   "kind": "institution",
+   "passages_in_939ecfd9": 1,
+   "action": "link",
+   "property": "P195",
+   "qid": "Q50711"
+  },
+  "university library of erlangen-nürnberg": {
+   "name": "University Library of Erlangen-Nürnberg",
+   "place": "Erlangen Germany",
+   "kind": "institution",
+   "passages_in_939ecfd9": 1,
+   "action": "link",
+   "property": "P195",
+   "qid": "Q15979678"
+  },
+  "the national library of the czech republic": {
+   "name": "The National Library of the Czech Republic",
+   "place": "Prague Czech Republic",
+   "kind": "institution",
+   "passages_in_939ecfd9": 1,
+   "action": "link",
+   "property": "P195",
+   "qid": "Q1967876"
+  },
+  "the university of haifa library": {
+   "name": "The University of Haifa Library",
+   "place": "Haifa Israel",
+   "kind": "institution",
+   "passages_in_939ecfd9": 1,
+   "action": "link",
+   "property": "P195",
+   "qid": "Q4766558"
+  },
+  "scientific city library": {
+   "name": "Scientific City Library",
+   "place": "Mainz Germany",
+   "kind": "institution",
+   "passages_in_939ecfd9": 1,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "alei teiman": {
+   "name": "Alei Teiman",
+   "place": "Israel",
+   "kind": "institution",
+   "passages_in_939ecfd9": 1,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "library of mans": {
+   "name": "Library of Mans",
+   "place": "Le Mans France",
+   "kind": "institution",
+   "passages_in_939ecfd9": 1,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "hebrew theological college libraries": {
+   "name": "Hebrew Theological College Libraries",
+   "place": "Skokie, IL USA",
+   "kind": "institution",
+   "passages_in_939ecfd9": 1,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "teicher, jacob leib": {
+   "name": "Teicher, Jacob Leib",
+   "place": "Cambridge England",
+   "kind": "collector",
+   "passages_in_939ecfd9": 1,
+   "action": "link",
+   "property": "P127",
+   "qid": "Q89026300"
+  },
+  "ha-levi, ratzon": {
+   "name": "Ha-Levi, Ratzon",
+   "place": "Tel Aviv Israel",
+   "kind": "collector",
+   "passages_in_939ecfd9": 1,
+   "action": "close",
+   "reason": "the identity of the person item is not certain"
+  },
+  "קהיר (מצרים)": {
+   "name": "קהיר (מצרים).",
+   "place": "",
+   "kind": "institution",
+   "passages_in_939ecfd9": 1,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "karaite community in israel": {
+   "name": "Karaite Community in Israel",
+   "place": "Ramle Israel",
+   "kind": "institution",
+   "passages_in_939ecfd9": 1,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "pekter, naftali": {
+   "name": "Pekter, Naftali",
+   "place": "Jerusalem Israel",
+   "kind": "collector",
+   "passages_in_939ecfd9": 1,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "city and provincial archives": {
+   "name": "City and Provincial Archives",
+   "place": "Vienna Austria",
+   "kind": "institution",
+   "passages_in_939ecfd9": 1,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "chabad lubavitch library": {
+   "name": "Chabad Lubavitch Library",
+   "place": "Brooklyn, NY USA",
+   "kind": "institution",
+   "passages_in_939ecfd9": 1,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "carmi, yosef": {
+   "name": "Carmi, Yosef",
+   "place": "Rehovot Israel",
+   "kind": "collector",
+   "passages_in_939ecfd9": 1,
+   "action": "close",
+   "reason": "no Wikidata item for the holder"
+  },
+  "jewish historical museum": {
+   "name": "Jewish Historical Museum",
+   "place": "Amsterdam Netherlands",
+   "kind": "institution",
+   "passages_in_939ecfd9": 1,
+   "action": "close",
+   "reason": "the name does not identify one museum"
+  }
+ }
+}

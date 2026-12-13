@@ -57,6 +57,8 @@ SOURCE_CLOSURES = {
     "no_physical_extent_in_source": "source_gap",
     "no_current_942_shelfmark_in_source": "source_gap",
     "image_name_does_not_prove_form": "source_gap",
+    # Rule W-436: every 730 heading of the case closes in the approved title table.
+    "uniform_title_closed_by_reviewed_table": "reviewed_title_table_W-436",
 }
 _DATA = Path(__file__).resolve().parents[1] / "data" / "gila_final_decisions.json"
 _DECISION_STATES = {"closed", "outside_scope"}
@@ -247,7 +249,11 @@ def holding_passage_proof(
     holder, mark = _name_words(holders[0]), (marks[0] if marks else "")
     # Rule W-432: an alternative number is published without its `(alternative)` suffix.
     mark = re.sub(r"\s*\(alternative\)\s*$", "", mark, flags=re.IGNORECASE).strip()
-    holder_qid = resolve_holder(holders[0]).qid
+    from app.pipeline.wikidata_gila_reviewed_links import reviewed_holder_qid
+
+    # Rule W-436: a holder of the approved review table proves like an audited one.
+    holder_qid = resolve_holder(holders[0]).qid or reviewed_holder_qid(holders[0])
+
     def active(pid):
         return cited_claims(entity, pid, cn)
 
@@ -438,6 +444,29 @@ def _unknown_holder(occurrence) -> bool:
     )
 
 
+def _closed_holder(occurrence):
+    from app.pipeline.wikidata_gila_reviewed_links import closed_holder
+
+    return closed_holder(occurrence)
+
+
+def _approved_title_update(passage, occurrence, cn, tag, entities):
+    """Rule W-436: the approved table links a title to a work, or closes it."""
+    from app.pipeline.wikidata_gila_reviewed_links import approved_title, title_link_proof
+
+    approved = approved_title(occurrence, cn, tag, passage.get("source_text"))
+    if not approved:
+        return None
+    if approved["action"] == "close":
+        return {"disposition": "closed", "status": "closed_passage",
+                "reason": f"title_closed_by_reviewed_table:{approved['reason']}"}
+    entity = (entities or {}).get(str(passage.get("qid") or ""))
+    if proof := title_link_proof(entity, cn, approved["qid"]):
+        return {"disposition": "verified", "status": "verified_passage",
+                "reason": "approved_title_link_verified", "proof_statement_ids": proof}
+    return None
+
+
 def passage_final_states(
     passages: list[dict[str, object]],
     cases: Iterable[Mapping[str, object]],
@@ -551,6 +580,13 @@ def passage_final_states(
         ):
             update = {"disposition": "verified", "status": "verified_passage",
                       "reason": "added_title_states_linked_work", "proof_statement_ids": title}
+        elif not linked and (tag in {"730", "740"} or _romanized_title(occurrence)) and (
+            approved_update := _approved_title_update(passage, occurrence, cn, tag, entities)
+        ):
+            update = approved_update
+        elif not linked and tag in {"942", "710"} and (holder := _closed_holder(occurrence)):
+            update = {"disposition": "closed", "status": "closed_passage",
+                      "reason": f"holder_closed_by_reviewed_table:{holder['reason']}"}
         elif not linked and tag in _FIELD_NOTE_TYPES and (
             note := catalogue_note_type(passage.get("source_text"), tag)
         ):

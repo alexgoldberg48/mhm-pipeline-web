@@ -1,0 +1,91 @@
+from app.pipeline.wikidata_gila_final_states import passage_final_states
+from app.pipeline.wikidata_gila_reviewed_links import (
+    approved_title,
+    closed_holder,
+    holder_patches,
+    reviewed_holder,
+    title_link_patches,
+    uniform_title_case_state,
+    uniform_title_key,
+)
+
+CN = "990000559760205171"
+REF = [{"snaks": {"P3959": [{"property": "P3959", "snaktype": "value", "datavalue": {"value": CN}}]}}]
+
+
+def _field(tag, occurrence, *subfields, indicator="1"):
+    return {"tag": tag, "occurrence": occurrence, "indicators": [indicator, " "],
+            "subfields": [{"code": code, "value": value} for code, value in subfields]}
+
+
+def _snak(pid, value):
+    data = {"entity-type": "item", "id": value} if str(value).startswith("Q") else value
+    return {"property": pid, "snaktype": "value", "datavalue": {"value": data}}
+
+
+def _claim(pid, value, refs=REF, claim_id="Q1$1"):
+    return {"id": claim_id, "rank": "normal", "mainsnak": _snak(pid, value), "references": refs, "qualifiers": {}}
+
+
+def _entity(**claims):
+    return {"id": "Q1", "lastrevid": 7, "claims": {"P3959": [_claim("P3959", CN)], **claims}}
+
+
+PSALMS = _field("730", 1, ("a", 'תנ"ך.'), ("p", "תהלים."), ("k", "כתב יד"), ("9", "heb"),
+                ("8", "PreferredLanguageHeading"))
+LAMENTATIONS = _field("730", 1, ("a", 'תנ"ך.'), ("p", "איכה."), ("l", "ערבית-יהודית."))
+
+
+def test_a_uniform_title_key_omits_the_form_and_the_heading_marker():
+    assert uniform_title_key('תנ"ך. תהלים. כתב יד heb PreferredLanguageHeading') == uniform_title_key('תנ"ך. תהלים.')
+    assert approved_title(PSALMS, CN, "730")["qid"] == "Q41064"
+    assert approved_title(LAMENTATIONS, CN, "730")["action"] == "close"
+
+
+def test_a_uniform_title_case_verifies_with_the_cited_link_and_closes_without_a_work():
+    linked = _entity(P1574=[_claim("P1574", "Q41064", claim_id="Q1$9")])
+    state = uniform_title_case_state(CN, [PSALMS], linked)
+    assert state["verified"] is True and state["verified_matches"] == [{"statement_id": "Q1$9", "value": "Q41064"}]
+    assert uniform_title_case_state(CN, [PSALMS], _entity())["reason"] == "approved_uniform_title_waits_for_write"
+    uncited = _entity(P1574=[_claim("P1574", "Q41064", refs=[])])
+    assert "verified" not in uniform_title_case_state(CN, [PSALMS], uncited)
+    assert uniform_title_case_state(CN, [LAMENTATIONS], _entity())["reason"] == "uniform_title_closed_by_reviewed_table"
+    unknown = _field("730", 1, ("a", "כותרת שלא נבדקה."))
+    assert uniform_title_case_state(CN, [PSALMS, unknown], linked) == {}
+
+
+def test_the_planner_links_an_approved_title_once_and_never_a_closed_one():
+    record = {"001": CN, "marc_occurrences": [PSALMS, {**LAMENTATIONS, "occurrence": 2}]}
+    patches = title_link_patches(record, _entity(), CN, lambda statement: statement)
+    assert [(patch.property_id, patch.value) for patch in patches] == [("P1574", "Q41064")]
+    assert title_link_patches(record, _entity(P1574=[_claim("P1574", "Q41064")]), CN, lambda s: s) == []
+
+
+def test_a_reviewed_holder_gets_its_property_with_the_current_shelfmark():
+    record = {"001": CN, "marc_occurrences": [
+        _field("942", 1, ("a", "The Ben Zvi Institute"), ("z", "Ms. 1100")),
+        _field("942", 2, ("a", "The Ben Zvi Institute"), ("z", "Acc. 4"), indicator="4"),
+        _field("710", 1, ("a", "The Ben Zvi Institute"), ("e", "current owner")),
+    ]}
+    assert reviewed_holder("The Ben Zvi Institute")["qid"] == "Q99770351"
+    [patch] = holder_patches(record, _entity(), CN, lambda statement: statement)
+    assert (patch.property_id, patch.value) == ("P195", "Q99770351")
+    assert patch.qualifiers == [{"property": "P217", "value": "Ms. 1100", "type": "string"}]
+    assert holder_patches(record, _entity(P195=[_claim("P195", "Q99770351")]), CN, lambda s: s) == []
+
+
+def test_a_reviewed_closure_closes_the_holder_and_the_title_passages():
+    holder = {"passage_id": "942:1", "control_number": CN, "source_field": "942", "source_key": "942:1",
+              "disposition": "not_checked", "points": [1], "qid": "Q1",
+              "source_occurrence": _field("942", 1, ("a", "Berlin."))}
+    title = {"passage_id": "730:1", "control_number": CN, "source_field": "730", "source_key": "730:1",
+             "disposition": "not_checked", "points": [3], "qid": "Q1", "source_occurrence": LAMENTATIONS,
+             "source_text": 'תנ"ך. איכה. ערבית-יהודית.'}
+    psalms = {**title, "passage_id": "730:2", "source_key": "730:2", "source_occurrence": PSALMS,
+              "source_text": 'תנ"ך. תהלים. כתב יד heb PreferredLanguageHeading'}
+    assert closed_holder(holder["source_occurrence"])["action"] == "close"
+    entities = {"Q1": _entity(P1574=[_claim("P1574", "Q41064", claim_id="Q1$5")])}
+    passage_final_states([holder, title, psalms], [], entities=entities)
+    assert holder["disposition"] == "closed" and holder["reason"].startswith("holder_closed_by_reviewed_table")
+    assert title["disposition"] == "closed" and title["reason"].startswith("title_closed_by_reviewed_table")
+    assert psalms["disposition"] == "verified" and psalms["proof_statement_ids"] == ["Q1$5"]

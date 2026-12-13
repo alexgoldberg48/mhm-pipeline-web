@@ -1,0 +1,808 @@
+{
+ "version": 1,
+ "reviewer": "Alexander Goldberg (tables approved as proposed on 2026-12-13)",
+ "date": "2026-12-13",
+ "sources": [
+  "docs/audits/gila-live-wikidata-2026-12-06/uniform_titles_review_2026-12-13.md",
+  "docs/audits/gila-live-wikidata-2026-12-06/added_titles_review_2026-12-13.md"
+ ],
+ "rule": "W-436",
+ "uniform_titles": {
+  "תנ ך תורה": {
+   "action": "link",
+   "qid": "Q34990",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. תורה. כתב יד heb PreferredLanguageHeading"
+  },
+  "תנ ך תורה ארמית": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_translation_without_item",
+   "heading": "תנ\"ך. תורה. ארמית. כתב יד heb PreferredLanguageHeading"
+  },
+  "תנ ך תורה ערבית יהודית": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_translation_without_item",
+   "heading": "תנ\"ך. תורה. ערבית-יהודית. כתב יד heb PreferredLanguageHeading"
+  },
+  "הפטרות": {
+   "action": "link",
+   "qid": "Q929389",
+   "reason": "the uniform title names this work",
+   "heading": "הפטרות."
+  },
+  "הפטרות ארמית": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_translation_without_item",
+   "heading": "הפטרות. ארמית. כתב יד heb PreferredLanguageHeading"
+  },
+  "תנ ך אסתר ערבית יהודית": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_translation_without_item",
+   "heading": "תנ\"ך. אסתר. ערבית-יהודית. כתב יד heb PreferredLanguageHeading"
+  },
+  "תנ ך אסתר": {
+   "action": "link",
+   "qid": "Q131068",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. אסתר."
+  },
+  "תנ ך אסתר א טז כ כא": {
+   "action": "link",
+   "qid": "Q131068",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. אסתר א,טז-כ,כא."
+  },
+  "תנ ך אסתר ה ט ו ג": {
+   "action": "link",
+   "qid": "Q131068",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. אסתר ה,ט-ו,ג."
+  },
+  "תנ ך שמות": {
+   "action": "link",
+   "qid": "Q9190",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. שמות. כתב יד heb PreferredLanguageHeading"
+  },
+  "תנ ך שמות ג יד טו": {
+   "action": "link",
+   "qid": "Q9190",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. שמות ג,יד-טו."
+  },
+  "תנ ך שמות בשלח יתרו ארמית": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_translation_without_item",
+   "heading": "תנ\"ך. שמות. בשלח-יתרו. ארמית."
+  },
+  "תנ ך שמות כ יידיש": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_translation_without_item",
+   "heading": "תנ\"ך. שמות כ. יידיש."
+  },
+  "תנ ך שמות ארמית": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_translation_without_item",
+   "heading": "תנ\"ך. שמות. ארמית."
+  },
+  "תנ ך שמות ערבית יהודית": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_translation_without_item",
+   "heading": "תנ\"ך. שמות. ערבית-יהודית."
+  },
+  "תנ ך שמות שומרוני": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_translation_without_item",
+   "heading": "תנ\"ך. שמות. שומרוני. כתב יד heb PreferredLanguageHeading"
+  },
+  "תנ ך איכה ערבית יהודית": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_translation_without_item",
+   "heading": "תנ\"ך. איכה. ערבית-יהודית. כתב יד heb PreferredLanguageHeading"
+  },
+  "סליחות": {
+   "action": "close",
+   "qid": null,
+   "reason": "uniform_title_is_a_genre_655_covers_it",
+   "heading": "סליחות. כתב יד heb PreferredLanguageHeading"
+  },
+  "תנ ך תהלים": {
+   "action": "link",
+   "qid": "Q41064",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. תהלים."
+  },
+  "תנ ך תהלים סח": {
+   "action": "link",
+   "qid": "Q41064",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. תהלים סח."
+  },
+  "תנ ך תהלים קמג": {
+   "action": "link",
+   "qid": "Q41064",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. תהלים קמג."
+  },
+  "תנ ך תהלים קיז": {
+   "action": "link",
+   "qid": "Q41064",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. תהלים קיז."
+  },
+  "תנ ך תהלים קיט": {
+   "action": "link",
+   "qid": "Q41064",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. תהלים קיט. כתב יד heb PreferredLanguageHeading"
+  },
+  "bible italian": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_translation_without_item",
+   "heading": "Bible. Italian."
+  },
+  "תנ ך דברים": {
+   "action": "link",
+   "qid": "Q42614",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. דברים."
+  },
+  "תנ ך דברים ערבית יהודית": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_translation_without_item",
+   "heading": "תנ\"ך. דברים. ערבית-יהודית."
+  },
+  "תנ ך דברים כט ט לא ל": {
+   "action": "link",
+   "qid": "Q42614",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. דברים כט,ט-לא,ל."
+  },
+  "תנ ך דברים לג א לד יב": {
+   "action": "link",
+   "qid": "Q42614",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. דברים לג,א-לד,יב."
+  },
+  "תנ ך דברים כו לד": {
+   "action": "link",
+   "qid": "Q42614",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. דברים כו-לד. כתב יד heb PreferredLanguageHeading"
+  },
+  "תנ ך דברים כו לד ערבית יהודית": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_translation_without_item",
+   "heading": "תנ\"ך. דברים כו-לד. ערבית-יהודית. כתב יד heb PreferredLanguageHeading"
+  },
+  "תנ ך דברים לקוטים": {
+   "action": "link",
+   "qid": "Q42614",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. דברים. לקוטים. כתב יד heb PreferredLanguageHeading"
+  },
+  "תנ ך דברים ערבית יהודית לקוטים": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_translation_without_item",
+   "heading": "תנ\"ך. דברים. ערבית-יהודית. לקוטים. כתב יד heb PreferredLanguageHeading"
+  },
+  "הפטרות מנהג תימן": {
+   "action": "link",
+   "qid": "Q929389",
+   "reason": "the uniform title names this work",
+   "heading": "הפטרות (מנהג תימן)."
+  },
+  "הפטרות מנהג תימן ארמית": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_translation_without_item",
+   "heading": "הפטרות (מנהג תימן). ארמית."
+  },
+  "תנ ך שיר השירים ערבית יהודית": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_translation_without_item",
+   "heading": "תנ\"ך. שיר השירים. ערבית-יהודית."
+  },
+  "תנ ך שיר השירים": {
+   "action": "link",
+   "qid": "Q51670",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. שיר השירים."
+  },
+  "תנ ך שיר השירים ארמית": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_translation_without_item",
+   "heading": "תנ\"ך. שיר השירים. ארמית."
+  },
+  "הגדה של פסח": {
+   "action": "link",
+   "qid": "Q623354",
+   "reason": "the uniform title names this work",
+   "heading": "הגדה של פסח. כתב יד heb PreferredLanguageHeading"
+  },
+  "הגדה של פסח קרפנטרץ": {
+   "action": "link",
+   "qid": "Q623354",
+   "reason": "the uniform title names this work",
+   "heading": "הגדה של פסח. כתבי יד. קרפנטרץ heb PreferredLanguageHeading"
+  },
+  "הגדה של פסח ערבית יהודית": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_translation_without_item",
+   "heading": "הגדה של פסח. ערבית-יהודית. כתב יד heb PreferredLanguageHeading"
+  },
+  "משנה יומא": {
+   "action": "link",
+   "qid": "Q1063210",
+   "reason": "the uniform title names this work",
+   "heading": "משנה. יומא. כתב יד heb PreferredLanguageHeading"
+  },
+  "משנה יומא לקוטים": {
+   "action": "link",
+   "qid": "Q1063210",
+   "reason": "the uniform title names this work",
+   "heading": "משנה. יומא. לקוטים. כתב יד heb PreferredLanguageHeading"
+  },
+  "תנ ך ויקרא דברים ערבית יהודית": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_no_work_item",
+   "heading": "תנ\"ך. ויקרא-דברים. ערבית-יהודית. כתב יד heb PreferredLanguageHeading"
+  },
+  "ספירת העומר": {
+   "action": "link",
+   "qid": "Q749173",
+   "reason": "the uniform title names this work",
+   "heading": "ספירת העומר."
+  },
+  "תנ ך דברי הימים ארמית": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_translation_without_item",
+   "heading": "תנ\"ך. דברי הימים. ארמית."
+  },
+  "תנ ך דברי הימים": {
+   "action": "link",
+   "qid": "Q161953",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. דברי הימים."
+  },
+  "תנ ך דברי הימים לקוטים": {
+   "action": "link",
+   "qid": "Q161953",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. דברי הימים. לקוטים. כתב יד heb PreferredLanguageHeading"
+  },
+  "תנ ך מלכים": {
+   "action": "link",
+   "qid": "Q4224666",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. מלכים."
+  },
+  "תנ ך מלכים ערבית יהודית": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_translation_without_item",
+   "heading": "תנ\"ך. מלכים. ערבית-יהודית. כתב יד heb PreferredLanguageHeading"
+  },
+  "תנ ך מלכים לקוטים": {
+   "action": "link",
+   "qid": "Q4224666",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. מלכים. לקוטים. כתב יד heb PreferredLanguageHeading"
+  },
+  "תנ ך תורה ארמית אונקלוס": {
+   "action": "link",
+   "qid": "Q1508627",
+   "reason": "the translation has its own item",
+   "heading": "תנ\"ך. תורה. ארמית. אונקלוס. כתב יד heb PreferredLanguageHeading"
+  },
+  "תנ ך בראשית": {
+   "action": "link",
+   "qid": "Q9184",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. בראשית. כתב יד heb PreferredLanguageHeading"
+  },
+  "קינות": {
+   "action": "link",
+   "qid": "Q2908812",
+   "reason": "the uniform title names this work",
+   "heading": "קינות. כתב יד heb PreferredLanguageHeading"
+  },
+  "תיקון חצות": {
+   "action": "link",
+   "qid": "Q2740944",
+   "reason": "the uniform title names this work",
+   "heading": "תיקון חצות. כתב יד heb PreferredLanguageHeading"
+  },
+  "ברכת הלבנה": {
+   "action": "link",
+   "qid": "Q2496923",
+   "reason": "the uniform title names this work",
+   "heading": "ברכת הלבנה."
+  },
+  "תנ ך ארמית": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_translation_without_item",
+   "heading": "תנ\"ך. ארמית."
+  },
+  "תנ ך שיר השירים תרגום ארמי ערבית יהודית": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_no_work_item",
+   "heading": "תנ\"ך. שיר השירים תרגום ארמי. ערבית-יהודית."
+  },
+  "סליחות מנהג קרפנטרץ": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_no_work_item",
+   "heading": "סליחות (מנהג קרפנטרץ)."
+  },
+  "תנ ך נביאים": {
+   "action": "link",
+   "qid": "Q216383",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. נביאים."
+  },
+  "תנ ך כתובים": {
+   "action": "link",
+   "qid": "Q208190",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. כתובים."
+  },
+  "תנ ך דברי הימים ב יז יח יח ז": {
+   "action": "link",
+   "qid": "Q209720",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. דברי הימים ב יז,יח-יח,ז."
+  },
+  "תנ ך דברים לב א לב נב": {
+   "action": "link",
+   "qid": "Q42614",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. דברים לב,א-לב נב."
+  },
+  "ברכות": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_no_work_item",
+   "heading": "ברכות."
+  },
+  "תיקון יום כיפור קטן": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_no_work_item",
+   "heading": "תיקון יום כיפור קטן. כתב יד heb PreferredLanguageHeading"
+  },
+  "הושענות": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_no_work_item",
+   "heading": "הושענות. כתב יד heb PreferredLanguageHeading"
+  },
+  "משנה כלים א ו ב א": {
+   "action": "link",
+   "qid": "Q2525046",
+   "reason": "the uniform title names this work",
+   "heading": "משנה. כלים א,ו-ב,א. כתב יד heb PreferredLanguageHeading"
+  },
+  "סליחות מנהג תימן": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_no_work_item",
+   "heading": "סליחות (מנהג תימן). כתב יד heb PreferredLanguageHeading"
+  },
+  "bible psalms italian": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_translation_without_item",
+   "heading": "Bible. Psalms. Italian. Manuscript lat PreferredLanguageHeading"
+  },
+  "תנ ך אסתר תרגום שני ארמית": {
+   "action": "link",
+   "qid": "Q3515687",
+   "reason": "the translation has its own item",
+   "heading": "תנ\"ך. אסתר תרגום שני. ארמית. כתב יד heb PreferredLanguageHeading"
+  },
+  "משנה נזיקין": {
+   "action": "link",
+   "qid": "Q2356596",
+   "reason": "the uniform title names this work",
+   "heading": "משנה. נזיקין. כתב יד heb PreferredLanguageHeading"
+  },
+  "bible genesis french": {
+   "action": "link",
+   "qid": "Q9184",
+   "reason": "the uniform title names this work",
+   "heading": "Bible. Genesis. French. Manuscript lat PreferredLanguageHeading"
+  },
+  "תנ ך יונה מלאכי ערבית יהודית": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_no_work_item",
+   "heading": "תנ\"ך. יונה-מלאכי. ערבית-יהודית. כתב יד heb PreferredLanguageHeading"
+  },
+  "תנ ך תרי עשר": {
+   "action": "link",
+   "qid": "Q245248",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. תרי עשר. כתב יד heb PreferredLanguageHeading"
+  },
+  "משנה לקוטים": {
+   "action": "link",
+   "qid": "Q191825",
+   "reason": "the uniform title names this work",
+   "heading": "משנה. לקוטים. כתב יד heb PreferredLanguageHeading"
+  },
+  "משנה תמיד": {
+   "action": "link",
+   "qid": "Q2911423",
+   "reason": "the uniform title names this work",
+   "heading": "משנה. תמיד. כתב יד heb PreferredLanguageHeading"
+  },
+  "משנה אבות": {
+   "action": "link",
+   "qid": "Q40157677",
+   "reason": "the uniform title names this work",
+   "heading": "משנה. אבות. כתב יד heb PreferredLanguageHeading"
+  },
+  "משנה סנהדרין": {
+   "action": "link",
+   "qid": "Q2358436",
+   "reason": "the uniform title names this work",
+   "heading": "משנה. סנהדרין. כתב יד heb PreferredLanguageHeading"
+  },
+  "משנה מכות": {
+   "action": "link",
+   "qid": "Q2536036",
+   "reason": "the uniform title names this work",
+   "heading": "משנה. מכות. כתב יד heb PreferredLanguageHeading"
+  },
+  "תלמוד בבלי לטינית": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_no_work_item",
+   "heading": "תלמוד בבלי. לטינית heb PreferredLanguageHeading"
+  },
+  "משנה מועד": {
+   "action": "link",
+   "qid": "Q1195034",
+   "reason": "the uniform title names this work",
+   "heading": "משנה. מועד. כתב יד heb PreferredLanguageHeading"
+  },
+  "משנה סוכה א": {
+   "action": "link",
+   "qid": "Q1789179",
+   "reason": "the uniform title names this work",
+   "heading": "משנה. סוכה א. כתב יד heb PreferredLanguageHeading"
+  },
+  "תנ ך חמש מגילות": {
+   "action": "link",
+   "qid": "Q774446",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. חמש מגילות. כתב יד heb PreferredLanguageHeading"
+  },
+  "משנה זרעים": {
+   "action": "link",
+   "qid": "Q2270619",
+   "reason": "the uniform title names this work",
+   "heading": "משנה. זרעים. כתב יד heb PreferredLanguageHeading"
+  },
+  "משנה קדשים": {
+   "action": "link",
+   "qid": "Q1093644",
+   "reason": "the uniform title names this work",
+   "heading": "משנה. קדשים. כתב יד heb PreferredLanguageHeading"
+  },
+  "תנ ך בראשית ארמית אונקלוס": {
+   "action": "link",
+   "qid": "Q1508627",
+   "reason": "the translation has its own item",
+   "heading": "תנ\"ך. בראשית. ארמית. אונקלוס. כתב יד heb PreferredLanguageHeading"
+  },
+  "תנ ך שמות ארמית אונקלוס": {
+   "action": "link",
+   "qid": "Q1508627",
+   "reason": "the translation has its own item",
+   "heading": "תנ\"ך. שמות. ארמית. אונקלוס. כתב יד heb PreferredLanguageHeading"
+  },
+  "תנ ך מלכים ב ד א ז תוספתא ארמית": {
+   "action": "close",
+   "qid": null,
+   "reason": "not_provable_translation_without_item",
+   "heading": "תנ\"ך. מלכים ב ד,א-ז תוספתא. ארמית. כתב יד heb PreferredLanguageHeading"
+  },
+  "תנ ך איוב": {
+   "action": "link",
+   "qid": "Q4577",
+   "reason": "the uniform title names this work",
+   "heading": "תנ\"ך. איוב. כתב יד heb PreferredLanguageHeading"
+  }
+ },
+ "added_titles": {
+  "990001492570205171|740|entretenimentes gustosos": {
+   "action": "link",
+   "qid": "Q141990267",
+   "title": "Entretenimentes Gustosos.",
+   "reason": "one existing work has the title"
+  },
+  "990001761720205171|740|אגרת הוכוח": {
+   "action": "link",
+   "qid": "Q141754637",
+   "title": "אגרת הוכוח",
+   "reason": "one existing work has the title"
+  },
+  "990000844540205171|740|אזמר בשבחין": {
+   "action": "close",
+   "qid": null,
+   "title": "אזמר בשבחין",
+   "reason": "not_provable_two_project_work_items_for_the_title",
+   "candidates": [
+    "Q58216547",
+    "Q58216048"
+   ]
+  },
+  "990000844540205171|740|אל אדון על כל המעשים": {
+   "action": "link",
+   "qid": "Q6824080",
+   "title": "אל אדון על כל המעשים",
+   "reason": "one existing work has the title"
+  },
+  "990000844540205171|740|אסדר לסעודתא": {
+   "action": "close",
+   "qid": null,
+   "title": "אסדר לסעודתא",
+   "reason": "not_provable_two_project_work_items_for_the_title",
+   "candidates": [
+    "Q58216589",
+    "Q58215947"
+   ]
+  },
+  "990000844540205171|740|אשר גלה חכמה ליעקב": {
+   "action": "link",
+   "qid": "Q141990200",
+   "title": "אשר גלה חכמה ליעקב",
+   "reason": "one existing work has the title"
+  },
+  "990000844540205171|740|אשר נגלה למשה בסיני": {
+   "action": "link",
+   "qid": "Q141990202",
+   "title": "אשר נגלה למשה בסיני",
+   "reason": "one existing work has the title"
+  },
+  "990001863380205171|740|באר הגולה": {
+   "action": "link",
+   "qid": "Q54810960",
+   "title": "באר הגולה",
+   "reason": "one existing work has the title"
+  },
+  "990000844540205171|740|בריך שמיה": {
+   "action": "link",
+   "qid": "Q7012070",
+   "title": "בריך שמיה",
+   "reason": "one existing work has the title"
+  },
+  "990000844540205171|740|ברכי אצולה מרוח הקדש": {
+   "action": "link",
+   "qid": "Q141990240",
+   "title": "ברכי אצולה מרוח הקדש",
+   "reason": "one existing work has the title"
+  },
+  "990000844540205171|740|המהולל לעולם ולעולמי עולמים": {
+   "action": "link",
+   "qid": "Q141990782",
+   "title": "המהולל לעולם ולעולמי עולמים",
+   "reason": "one existing work has the title"
+  },
+  "990001028160205171|740|הערות בהלכה בערבית": {
+   "action": "link",
+   "qid": "Q141990795",
+   "title": "הערות בהלכה בערבית",
+   "reason": "one existing work has the title"
+  },
+  "990000610900205171|740|זהר ספר בראשית פרשנות איסרליש משה בן ישראל": {
+   "action": "link",
+   "qid": "Q141990848",
+   "title": "זהר (ספר בראשית) פרשנות: איסרליש, משה בן ישראל",
+   "reason": "one existing work has the title"
+  },
+  "990000454350205171|740|חבצלת השרון": {
+   "action": "close",
+   "qid": null,
+   "title": "חבצלת השרון",
+   "reason": "not_provable_two_project_work_items_for_the_title",
+   "candidates": [
+    "Q2920189",
+    "Q141990811",
+    "Q11249980"
+   ]
+  },
+  "990000592310205171|740|יחודים": {
+   "action": "link",
+   "qid": "Q141990768",
+   "title": "יחודים",
+   "reason": "one existing work has the title"
+  },
+  "990000885680205171|740|כרוניקה על גזירות תתנ ו קצור": {
+   "action": "link",
+   "qid": "Q141990856",
+   "title": "כרוניקה על גזירות תתנ\"ו (קצור)",
+   "reason": "one existing work has the title"
+  },
+  "990000943210205171|740|כתר מלכות": {
+   "action": "close",
+   "qid": null,
+   "title": "כתר מלכות",
+   "reason": "not_provable_two_project_work_items_for_the_title",
+   "candidates": [
+    "Q18387842",
+    "Q126902762",
+    "Q141990204"
+   ]
+  },
+  "990000844540205171|740|מגלת אנטיוכוס בארמית": {
+   "action": "link",
+   "qid": "Q141990712",
+   "title": "מגלת אנטיוכוס בארמית",
+   "reason": "one existing work has the title"
+  },
+  "990026898070205171|740|מגלת בני חשמונאי בארמית": {
+   "action": "link",
+   "qid": "Q141990721",
+   "title": "מגלת בני חשמונאי בארמית",
+   "reason": "one existing work has the title"
+  },
+  "990026898070205171|740|מגלת בני חשמונאי בערבית": {
+   "action": "link",
+   "qid": "Q141990730",
+   "title": "מגלת בני חשמונאי בערבית",
+   "reason": "one existing work has the title"
+  },
+  "990000844540205171|740|מי שברך": {
+   "action": "link",
+   "qid": "Q12409052",
+   "title": "מי שברך",
+   "reason": "one existing work has the title"
+  },
+  "990001240470205171|740|משנה תורה ספר מדע": {
+   "action": "link",
+   "qid": "Q141990660",
+   "title": "משנה תורה (ספר מדע)",
+   "reason": "one existing work has the title"
+  },
+  "990027840460205171|740|סוד פורים": {
+   "action": "link",
+   "qid": "Q141990621",
+   "title": "סוד פורים",
+   "reason": "one existing work has the title"
+  },
+  "990000592310205171|740|ספר הדרושים": {
+   "action": "link",
+   "qid": "Q133501514",
+   "title": "ספר הדרושים",
+   "reason": "one existing work has the title"
+  },
+  "990027840460205171|740|ספר הדרושים": {
+   "action": "link",
+   "qid": "Q133501514",
+   "title": "ספר הדרושים",
+   "reason": "one existing work has the title"
+  },
+  "990000571790205171|740|ספר יצירה": {
+   "action": "link",
+   "qid": "Q1147199",
+   "title": "ספר יצירה",
+   "reason": "one existing work has the title"
+  },
+  "990000610690205171|740|ספר יצירה": {
+   "action": "link",
+   "qid": "Q1147199",
+   "title": "ספר יצירה",
+   "reason": "one existing work has the title"
+  },
+  "990000592310205171|740|ספר יצירה קטע": {
+   "action": "link",
+   "qid": "Q1147199",
+   "title": "ספר יצירה (קטע)",
+   "reason": "one existing work has the title"
+  },
+  "990000844540205171|740|עבור השנים": {
+   "action": "link",
+   "qid": "Q141990967",
+   "title": "עבור השנים",
+   "reason": "one existing work has the title"
+  },
+  "990000844540205171|740|פעמון זהב ורמון": {
+   "action": "link",
+   "qid": "Q141991935",
+   "title": "פעמון זהב ורמון",
+   "reason": "one existing work has the title"
+  },
+  "990001240470205171|740|פרקי משה מאמר יז כ": {
+   "action": "close",
+   "qid": null,
+   "title": "פרקי משה (מאמר יז-כ)",
+   "reason": "not_provable_two_project_work_items_for_the_title",
+   "candidates": [
+    "Q141754708",
+    "Q141754704"
+   ]
+  },
+  "990000779510205171|740|שם של ארבע אותיות": {
+   "action": "link",
+   "qid": "Q141990628",
+   "title": "שם של ארבע אותיות",
+   "reason": "one existing work has the title"
+  },
+  "990000592310205171|880|245 01 b gala ʽamiḳta ḥeleḳ 1 2": {
+   "action": "link",
+   "qid": "Q141990768",
+   "title": "Gala ʽamiḳta (ḥeleḳ 1, 2)",
+   "reason": "one existing work has the title"
+  },
+  "990001254240205171|880|245 01 b ḳol be ramah": {
+   "action": "close",
+   "qid": null,
+   "title": "Ḳol be-ramah",
+   "reason": "not_provable_two_project_work_items_for_the_title",
+   "candidates": [
+    "Q141175581",
+    "Q141990838"
+   ]
+  },
+  "990000568810205171|880|midrash ha gadol ba midbar 245 10 b": {
+   "action": "close",
+   "qid": null,
+   "title": "Midrash ha-gadol (Ba-midbar)",
+   "reason": "not_provable_two_project_work_items_for_the_title",
+   "candidates": [
+    "Q141990777",
+    "Q141950163"
+   ]
+  },
+  "990001240470205171|880|245 01 b morashah ḳehilat yaʻaḳov": {
+   "action": "close",
+   "qid": null,
+   "title": "Morashah ḳehilat Yaʻaḳov",
+   "reason": "not_provable_two_project_work_items_for_the_title",
+   "candidates": [
+    "Q141755236",
+    "Q141990660"
+   ]
+  },
+  "990001244050205171|880|245 01 b sefer havdalot": {
+   "action": "close",
+   "qid": null,
+   "title": "Sefer Havdalot",
+   "reason": "not_provable_two_project_work_items_for_the_title",
+   "candidates": [
+    "Q141992038",
+    "Q141755209"
+   ]
+  },
+  "990001255910205171|880|245 01 b sefer ha mispar": {
+   "action": "link",
+   "qid": "Q42195422",
+   "title": "Sefer ha-mispar",
+   "reason": "one existing work has the title"
+  }
+ }
+}
