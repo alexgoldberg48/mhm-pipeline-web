@@ -360,6 +360,43 @@ def fixed_field_cases(text: str, record_cases) -> list | None:
     return [*languages, *dates]
 
 
+def _title_key(text) -> str:
+    clean = re.sub(r"[\u0591-\u05C7]", "", unicodedata.normalize("NFC", str(text or "")))
+    return " ".join("".join(ch if ch.isalnum() else " " for ch in clean).split()).casefold()
+
+
+def added_title_proof(
+    occurrence, entity, cn: str, entities, deleted: frozenset[str] = frozenset(),
+) -> list[str] | None:
+    """A MARC 740 title that one cited P1574 work link states (Rule W-433).
+
+    The work item has the exact title as a label, an alias or a P1476 title. A work in
+    the deletion request is not a proof, and two matching works leave the passage open.
+    """
+    subfields = occurrence.get("subfields") if isinstance(occurrence, Mapping) else None
+    if not isinstance(subfields, list) or not isinstance(entity, Mapping):
+        return None
+    titles = [str(row["value"]) for row in subfields if row.get("code") == "a"]
+    if len(titles) != 1 or not (key := _title_key(titles[0])):
+        return None
+    found = []
+    for claim in cited_claims(entity, "P1574", cn):
+        work = (entities or {}).get(target := _snak_text(claim.get("mainsnak")))
+        if not isinstance(work, Mapping) or target in deleted:
+            continue
+        names = [row.get("value") for row in (work.get("labels") or {}).values()]
+        names += [row.get("value") for rows in (work.get("aliases") or {}).values() for row in rows]
+        names += [
+            (snak.get("datavalue") or {}).get("value", {}).get("text")
+            for row in (work.get("claims") or {}).get("P1476", []) if row.get("rank") != "deprecated"
+            for snak in [row.get("mainsnak") or {}]
+            if isinstance((snak.get("datavalue") or {}).get("value"), Mapping)
+        ]
+        if any(_title_key(name) == key for name in names if name):
+            found.append(str(claim.get("id")))
+    return found if len(found) == 1 else None
+
+
 _HOLDING_CASE_REASONS = frozenset({
     "holding_associations_require_original_occurrences", "current_holding_requires_review",
 })
@@ -386,6 +423,7 @@ def passage_final_states(
     *,
     foreign_controls: frozenset[str] = frozenset(),
     entities: Mapping[str, object] | None = None,
+    deleted: frozenset[str] = frozenset(),
 ) -> None:
     """Derive each unverified passage state from the cases of the same MARC occurrence.
 
@@ -461,6 +499,13 @@ def passage_final_states(
             update = {"disposition": "closed", "status": "closed_passage",
                       "reason": "catalogue_number_published_catalogue_has_no_item",
                       "proof_statement_ids": catalogue}
+        elif not linked and tag == "740" and entities is not None and (
+            title := added_title_proof(
+                occurrence, entities.get(str(passage.get("qid") or "")), cn, entities, deleted,
+            )
+        ):
+            update = {"disposition": "verified", "status": "verified_passage",
+                      "reason": "added_title_states_linked_work", "proof_statement_ids": title}
         elif not linked and tag in _FIELD_NOTE_TYPES and (
             note := catalogue_note_type(passage.get("source_text"), tag)
         ):
@@ -556,7 +601,8 @@ def apply_final_states(
     passages = packet["source_passages"]
     before = Counter(str(row["disposition"]) for row in passages)
     passage_final_states(passages, [*packet["cases"], *additional_cases],
-                         foreign_controls=foreign_controls, entities=entities)
+                         foreign_controls=foreign_controls, entities=entities,
+                         deleted=frozenset(deletion))
     after = Counter(str(row["disposition"]) for row in passages)
     counts = points[9]["counts"]
     for state in set(before) | set(after):

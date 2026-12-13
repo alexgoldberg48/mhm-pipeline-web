@@ -5129,3 +5129,9 @@ MARC 942 with the first indicator `3` names a catalogue and its number (`Catalog
 The MARC 942 first indicator separates the numbers: `1` the current shelfmark, `3` a catalogue number, `4` another number at the current holder (an accession number, `Acc. 1769`, `Ms. EMC 852`), `5` the number at a former holder (W-419), `6` another shelfmark at the current holder whose meaning is not certain, `2` a holder of a copy. Decision of the user on 2026-12-12: each indicator-`4` number of an audited current holder becomes one more P217 claim with the P195 holder qualifier and the record reference, and the one main shelfmark gets preferred rank. An `(alternative)` suffix is removed; an `(old no.)` number is not published. A record whose item has another form of the main shelfmark, or two main shelfmarks, is held. Indicator `6` is held for review. The holding proof (W-417) removes the same suffix before it compares.
 
 Tests: `tests/unit/test_wikidata_gila_final_states.py`, `tests/unit/test_wikidata_gila_second_numbers.py`, `tests/unit/test_wikidata_gila_holding_sets.py`.
+
+## Rule W-433 — A MARC 740 added title verifies through one cited work link
+
+A MARC 740 field names a title in the manuscript. `added_title_proof` in `app/pipeline/wikidata_gila_final_states.py` verifies the passage when exactly one active P1574 claim of the manuscript cites the record and links a work whose label, alias or P1476 title equals the 740 `$a` (compared without cantillation marks, punctuation and case). A work in the deletion request is not a proof, and two matching works leave the passage open. Audit `c3a300ea`: 570 of 671 open 740 passages; the other 101 have no linked work with the title and wait for the work decisions. MARC 730 uniform titles are not covered (W-305: they need a reviewed work item).
+
+Tests: `tests/unit/test_wikidata_gila_final_states.py`.

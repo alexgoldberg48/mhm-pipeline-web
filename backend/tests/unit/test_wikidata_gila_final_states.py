@@ -492,3 +492,36 @@ def test_a_catalogue_number_closes_only_with_one_cited_p528_claim() -> None:
         row = passage()
         passage_final_states([row], [], entities=entities)
         assert row["disposition"] == "not_checked"
+
+
+def test_an_added_title_verifies_through_one_cited_work_link_with_that_title() -> None:
+    ref = [{"snaks": {"P3959": [{"property": "P3959", "snaktype": "value", "datavalue": {"value": "cn1"}}]}}]
+
+    def passage(title="אגדתא דאסתר"):
+        return {**_passage("740:1", "740"), "qid": "Q1",
+                "source_occurrence": {"tag": "740", "subfields": [{"code": "a", "value": title}]}}
+
+    def link(target, refs=ref):
+        return {"id": f"Q1${target}", "rank": "normal", "references": refs,
+                "mainsnak": {"property": "P1574", "snaktype": "value",
+                             "datavalue": {"value": {"entity-type": "item", "id": target}}}}
+
+    work = {"id": "Q7", "labels": {"he": {"language": "he", "value": "אגדתא דאסתר."}}, "claims": {}}
+    other = {"id": "Q8", "labels": {"he": {"language": "he", "value": "מדרש אחר"}}, "claims": {}}
+
+    def entities(*links):
+        return {"Q1": {"id": "Q1", "claims": {"P1574": list(links)}}, "Q7": work, "Q8": other,
+                "Q9": {**work, "id": "Q9"}}
+
+    row = passage()
+    passage_final_states([row], [], entities=entities(link("Q7"), link("Q8")))
+    assert row["disposition"] == "verified" and row["proof_statement_ids"] == ["Q1$Q7"]
+    for links, deleted in (
+        ((link("Q7", refs=[]),), frozenset()),
+        ((link("Q8"),), frozenset()),
+        ((link("Q7"), link("Q9")), frozenset()),
+        ((link("Q7"),), frozenset({"Q7"})),
+    ):
+        row = passage()
+        passage_final_states([row], [], entities=entities(*links), deleted=deleted)
+        assert row["disposition"] == "not_checked", (links, deleted)
