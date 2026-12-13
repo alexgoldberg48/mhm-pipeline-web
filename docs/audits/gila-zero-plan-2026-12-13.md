@@ -53,6 +53,8 @@ A write or a review proves most cases. Some cases can never be proved: no Wikida
 | 13 Dec | `b550ba00` | 928 | 2,786 |
 | 13 Dec | `72457020` (v966: D1, D2 titles, collectors) | 929 | 1,550 |
 | 13 Dec | `4b07944f` (v968: approved holders and titles, W-436) | 903 | 1,321 |
+| 13 Dec | `6c4516c6` (v969: LC places and headings) | 804 | 1,222 |
+| 13 Dec | `99c26ae4` (v970: W-437, person closures) | 690 | 1,134 |
 
 ## Review tables (step 4), 13 December
 
