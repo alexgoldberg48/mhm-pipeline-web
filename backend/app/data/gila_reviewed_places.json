@@ -745,6 +745,310 @@
    "qid": "Q393828",
    "label": "Žemaičių Naumiestis",
    "description": "town in Klaipėda county, Lithuania"
+  },
+  {
+   "heading": "Jerusalem (Israel)",
+   "qid": "Q1218",
+   "label": "Jerusalem",
+   "description": "city in the Middle East, holy to the three Abrahamic religions",
+   "lc_id": "n81126877",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Israel",
+   "qid": "Q801",
+   "label": "Israel",
+   "description": "country in West Asia",
+   "lc_id": "n79003285",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Mantua (Italy)",
+   "qid": "Q6247",
+   "label": "Mantua",
+   "description": "Italian comune and city",
+   "lc_id": "n79027121",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Italy",
+   "qid": "Q38",
+   "label": "Italy",
+   "description": "country in southern Europe",
+   "lc_id": "n79021783",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Kurdistan",
+   "qid": "Q41470",
+   "label": "Kurdistan",
+   "description": "geographic region in the Middle East",
+   "lc_id": "sh85073466",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Egypt",
+   "qid": "Q79",
+   "label": "Egypt",
+   "description": "country in Northeast Africa and Southwest Asia",
+   "lc_id": "n80061791",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Morocco",
+   "qid": "Q1028",
+   "label": "Morocco",
+   "description": "sovereign state in North Africa",
+   "lc_id": "n79069715",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Modena (Italy)",
+   "qid": "Q279",
+   "label": "Modena",
+   "description": "Italian city and municipality",
+   "lc_id": "n79084709",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Chufut-Kale (Ukraine)",
+   "qid": "Q1017178",
+   "label": "Chufut-Kale",
+   "description": "historic fortress in Crimea",
+   "lc_id": "n96099951",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Ukraine",
+   "qid": "Q212",
+   "label": "Ukraine",
+   "description": "country in Eastern Europe",
+   "lc_id": "n81017756",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Acqui Terme (Italy)",
+   "qid": "Q17244",
+   "label": "Acqui Terme",
+   "description": "Italian comune",
+   "lc_id": "n79072696",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Luzzara (Italy)",
+   "qid": "Q53690",
+   "label": "Luzzara",
+   "description": "Italian comune",
+   "lc_id": "nr91036241",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Senigallia (Italy)",
+   "qid": "Q124925",
+   "label": "Senigallia",
+   "description": "Italian comune",
+   "lc_id": "n80038192",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Reggio Emilia (Italy)",
+   "qid": "Q13360",
+   "label": "Reggio Emilia",
+   "description": "Italian commune (comune) in Emilia-Romagna",
+   "lc_id": "n79039627",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Fossano (Italy)",
+   "qid": "Q20050",
+   "label": "Fossano",
+   "description": "Italian comune",
+   "lc_id": "n84175004",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Ancona (Italy)",
+   "qid": "Q3415",
+   "label": "Ancona",
+   "description": "Italian city in the Marches region",
+   "lc_id": "n80001338",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Hungary",
+   "qid": "Q28",
+   "label": "Hungary",
+   "description": "country in Central Europe",
+   "lc_id": "n79053090",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Pesaro (Italy)",
+   "qid": "Q13134",
+   "label": "Pesaro",
+   "description": "town and comune in the Italian region of the Marche",
+   "lc_id": "n79041988",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Pardubice (Czech Republic)",
+   "qid": "Q36989",
+   "label": "Pardubice",
+   "description": "city in Czechia",
+   "lc_id": "n80060327",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Florence (Italy)",
+   "qid": "Q2044",
+   "label": "Florence",
+   "description": "Italian city and commune, located in Tuscany",
+   "lc_id": "n79027120",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Viterbo (Italy)",
+   "qid": "Q13395",
+   "label": "Viterbo",
+   "description": "Italian commune (comune) in Lazio",
+   "lc_id": "n81104344",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Guastalla (Italy)",
+   "qid": "Q111205",
+   "label": "Guastalla",
+   "description": "Italian comune",
+   "lc_id": "n84158868",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "I︠E︡vpatorii︠a︡ (Ukraine)",
+   "qid": "Q33345",
+   "label": "Yevpatoriya",
+   "description": "city in Crimea, Ukraine",
+   "lc_id": "n86118274",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Germany",
+   "qid": "Q183",
+   "label": "Germany",
+   "description": "country in Central Europe",
+   "lc_id": "n80125931",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Ērakleion (Greece)",
+   "qid": "Q160544",
+   "label": "Heraklion",
+   "description": "city in the island of Crete, Greece",
+   "lc_id": "n81003348",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Yemen (Republic)",
+   "qid": "Q805",
+   "label": "Yemen",
+   "description": "country in West Asia",
+   "lc_id": "n81053408",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Motalʹ (Belarus)",
+   "qid": "Q773891",
+   "label": "Motal",
+   "description": "agrotown in Belarus",
+   "lc_id": "n82080152",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "San Marino",
+   "qid": "Q238",
+   "label": "San Marino",
+   "description": "sovereign state in southern Europe, enclaved within Italy",
+   "lc_id": "n81117285",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Cagli (Italy)",
+   "qid": "Q190514",
+   "label": "Cagli",
+   "description": "Italian comune",
+   "lc_id": "n87917930",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Lʹviv (Ukraine)",
+   "qid": "Q36036",
+   "label": "Lviv",
+   "description": "capital city of Lviv Oblast in western Ukraine",
+   "lc_id": "n80089801",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Patra (Greece)",
+   "qid": "Q133123",
+   "label": "Patras",
+   "description": "city in Greece",
+   "lc_id": "n82106250",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Chieri (Italy)",
+   "qid": "Q9269",
+   "label": "Chieri",
+   "description": "Italian comune",
+   "lc_id": "n87849493",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Hannover (Germany)",
+   "qid": "Q1715",
+   "label": "Hanover",
+   "description": "capital city of the German federated state of Lower Saxony",
+   "lc_id": "n79093323",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Bukovina (Romania and Ukraine)",
+   "qid": "Q105206",
+   "label": "Bukovina",
+   "description": "historical region in Central Europe",
+   "lc_id": "sh88001430",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Galicia (Poland and Ukraine)",
+   "qid": "Q180086",
+   "label": "Galicia",
+   "description": "historical and geographic region in western Ukraine and southern Poland",
+   "lc_id": "sh85052792",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Fossombrone (Italy)",
+   "qid": "Q190646",
+   "label": "Fossombrone",
+   "description": "Italian comune",
+   "lc_id": "n79006826",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Castelnovo ne' Monti (Italy)",
+   "qid": "Q111165",
+   "label": "Castelnovo ne' Monti",
+   "description": "Italian comune",
+   "lc_id": "n85070700",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
+  },
+  {
+   "heading": "Brescello (Italy)",
+   "qid": "Q111113",
+   "label": "Brescello",
+   "description": "Italian comune",
+   "lc_id": "no98088185",
+   "approved": "2026-12-13 (Library of Congress ID matches P244)"
   }
  ]
 }

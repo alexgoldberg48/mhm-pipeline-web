@@ -91,6 +91,190 @@
    "heading": "Piyutim",
    "qid": "Q781402",
    "label": "piyyut"
+  },
+  {
+   "tag": "655",
+   "heading": "Registers of births, etc.",
+   "qid": "Q18562479",
+   "label": "vital record",
+   "lc_id": "sh85112383",
+   "approved": "2026-12-13 (LCSH ID matches P244)"
+  },
+  {
+   "tag": "650",
+   "heading": "Jewish magic",
+   "qid": "Q6379467",
+   "label": "practical Kabbalah",
+   "lc_id": "sh85079616",
+   "approved": "2026-12-13 (LCSH ID matches P244)"
+  },
+  {
+   "tag": "650",
+   "heading": "Jewish women",
+   "qid": "Q131192140",
+   "label": "Jewish women",
+   "lc_id": "sh85147377",
+   "approved": "2026-12-13 (LCSH ID matches P244)"
+  },
+  {
+   "tag": "650",
+   "heading": "Excommunication (Jewish law)",
+   "qid": "Q18192027",
+   "label": "Excommunication",
+   "lc_id": "sh85046258",
+   "approved": "2026-12-13 (LCSH ID matches P244)"
+  },
+  {
+   "tag": "650",
+   "heading": "Travelers",
+   "qid": "Q12356615",
+   "label": "traveler",
+   "lc_id": "sh85137170",
+   "approved": "2026-12-13 (LCSH ID matches P244)"
+  },
+  {
+   "tag": "650",
+   "heading": "Loans",
+   "qid": "Q189539",
+   "label": "loan",
+   "lc_id": "sh85077863",
+   "approved": "2026-12-13 (LCSH ID matches P244)"
+  },
+  {
+   "tag": "650",
+   "heading": "Rain and rainfall",
+   "qid": "Q7925",
+   "label": "rain",
+   "lc_id": "sh85111188",
+   "approved": "2026-12-13 (LCSH ID matches P244)"
+  },
+  {
+   "tag": "650",
+   "heading": "Nature",
+   "qid": "Q7860",
+   "label": "nature",
+   "lc_id": "sh85090277",
+   "approved": "2026-12-13 (LCSH ID matches P244)"
+  },
+  {
+   "tag": "650",
+   "heading": "Jewish cemeteries",
+   "qid": "Q846659",
+   "label": "Jewish cemetery",
+   "lc_id": "sh95006635",
+   "approved": "2026-12-13 (LCSH ID matches P244)"
+  },
+  {
+   "tag": "650",
+   "heading": "Horses",
+   "qid": "Q726",
+   "label": "horse",
+   "lc_id": "sh85062160",
+   "approved": "2026-12-13 (LCSH ID matches P244)"
+  },
+  {
+   "tag": "650",
+   "heading": "Confession",
+   "qid": "Q183959",
+   "label": "confession",
+   "lc_id": "sh85030904",
+   "approved": "2026-12-13 (LCSH ID matches P244)"
+  },
+  {
+   "tag": "650",
+   "heading": "Scribes, Jewish",
+   "qid": "Q508743",
+   "label": "sofer",
+   "lc_id": "sh85118968",
+   "approved": "2026-12-13 (LCSH ID matches P244)"
+  },
+  {
+   "tag": "650",
+   "heading": "Yeshivot",
+   "qid": "Q154773",
+   "label": "yeshiva",
+   "lc_id": "sh99000181",
+   "approved": "2026-12-13 (LCSH ID matches P244)"
+  },
+  {
+   "tag": "650",
+   "heading": "Rosh Hodesh",
+   "qid": "Q913852",
+   "label": "Rosh Chodesh",
+   "lc_id": "sh85091378",
+   "approved": "2026-12-13 (LCSH ID matches P244)"
+  },
+  {
+   "tag": "655",
+   "heading": "Fiction",
+   "qid": "Q8253",
+   "label": "fiction",
+   "lc_id": "sh85048050",
+   "approved": "2026-12-13 (LCSH ID matches P244)"
+  },
+  {
+   "tag": "650",
+   "heading": "Aggada",
+   "qid": "Q393148",
+   "label": "aggadah",
+   "lc_id": "sh85002181",
+   "approved": "2026-12-13 (LCSH ID matches P244)"
+  },
+  {
+   "tag": "650",
+   "heading": "War",
+   "qid": "Q198",
+   "label": "war",
+   "lc_id": "sh85145114",
+   "approved": "2026-12-13 (LCSH ID matches P244)"
+  },
+  {
+   "tag": "650",
+   "heading": "Cantors (Judaism)",
+   "qid": "Q1067977",
+   "label": "hazzan",
+   "lc_id": "sh85019818",
+   "approved": "2026-12-13 (LCSH ID matches P244)"
+  },
+  {
+   "tag": "650",
+   "heading": "Crypto-Jews",
+   "qid": "Q1468229",
+   "label": "Crypto-Judaism",
+   "lc_id": "sh2006007461",
+   "approved": "2026-12-13 (LCSH ID matches P244)"
+  },
+  {
+   "tag": "650",
+   "heading": "Arranged marriage",
+   "qid": "Q1923231",
+   "label": "arranged marriage",
+   "lc_id": "sh98004366",
+   "approved": "2026-12-13 (LCSH ID matches P244)"
+  },
+  {
+   "tag": "650",
+   "heading": "World War, 1914-1918",
+   "qid": "Q361",
+   "label": "World War I",
+   "lc_id": "sh85148236",
+   "approved": "2026-12-13 (LCSH ID matches P244)"
+  },
+  {
+   "tag": "650",
+   "heading": "Latin language",
+   "qid": "Q397",
+   "label": "Latin",
+   "lc_id": "sh85074944",
+   "approved": "2026-12-13 (LCSH ID matches P244)"
+  },
+  {
+   "tag": "650",
+   "heading": "Comets",
+   "qid": "Q3559",
+   "label": "comet",
+   "lc_id": "sh85028854",
+   "approved": "2026-12-13 (LCSH ID matches P244)"
   }
  ]
 }

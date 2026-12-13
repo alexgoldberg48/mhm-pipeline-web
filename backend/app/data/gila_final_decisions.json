@@ -8117,6 +8117,1476 @@
     "search": "Wikidata wbsearchentities with spelling variants, 2026-12-13",
     "person_items": 0
    }
+  },
+  {
+   "case_id": "source:990000532010205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000532010205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141746854",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990000543440205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000543440205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141746859",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990000553740205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000553740205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141746870",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990000594240205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000594240205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141746942",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990000610690205171:evidence:650:3:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000610690205171",
+   "source_value": "Sefirot (Cabala)",
+   "qid": "Q141746950",
+   "evidence": {
+    "heading": "Sefirot (Cabala)",
+    "lc_id": "sh96002416",
+    "label_candidate": "Q660267"
+   }
+  },
+  {
+   "case_id": "source:990000610900205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000610900205171",
+   "source_value": "Approbations (Rabbinical literature)",
+   "qid": "Q141746951",
+   "evidence": {
+    "heading": "Approbations (Rabbinical literature)",
+    "lc_id": "sh85006183",
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990000633510205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000633510205171",
+   "source_value": "Gittin",
+   "qid": "Q141746965",
+   "evidence": {
+    "heading": "Gittin",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990000633940205171:evidence:650:2:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000633940205171",
+   "source_value": "Jewish ghettos",
+   "qid": "Q141746966",
+   "evidence": {
+    "heading": "Jewish ghettos",
+    "lc_id": "sh95007077",
+    "label_candidate": "Q152018"
+   }
+  },
+  {
+   "case_id": "source:990000633940205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000633940205171",
+   "source_value": "Approbations (Rabbinical literature)",
+   "qid": "Q141746966",
+   "evidence": {
+    "heading": "Approbations (Rabbinical literature)",
+    "lc_id": "sh85006183",
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990000638790205171:evidence:650:4:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000638790205171",
+   "source_value": "Visiting the sick (Judaism)",
+   "qid": "Q141746969",
+   "evidence": {
+    "heading": "Visiting the sick (Judaism)",
+    "lc_id": "sh85143903",
+    "label_candidate": "Q546842"
+   }
+  },
+  {
+   "case_id": "source:990000638790205171:evidence:650:7:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000638790205171",
+   "source_value": "Scribes, Jewish (Jewish law)",
+   "qid": "Q141746969",
+   "evidence": {
+    "heading": "Scribes, Jewish (Jewish law)",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990000638790205171:evidence:650:8:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000638790205171",
+   "source_value": "Wine",
+   "qid": "Q141746969",
+   "evidence": {
+    "heading": "Wine",
+    "lc_id": "sh85146968",
+    "label_candidate": "Q282"
+   }
+  },
+  {
+   "case_id": "source:990000649970205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000649970205171",
+   "source_value": "Calendars",
+   "qid": "Q141746974",
+   "evidence": {
+    "heading": "Calendars",
+    "lc_id": "sh85018851",
+    "label_candidate": "Q12132"
+   }
+  },
+  {
+   "case_id": "source:990000669660205171:evidence:650:3:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000669660205171",
+   "source_value": "Purity, Ritual",
+   "qid": "Q141746993",
+   "evidence": {
+    "heading": "Purity, Ritual",
+    "lc_id": "sh85109196",
+    "label_candidate": "Q358404"
+   }
+  },
+  {
+   "case_id": "source:990000705510205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000705510205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141747014",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990000738230205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000738230205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141747017",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990000776020205171:evidence:650:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000776020205171",
+   "source_value": "Jewish funeral sermons",
+   "qid": "Q141175745",
+   "evidence": {
+    "heading": "Jewish funeral sermons",
+    "lc_id": "sh85052424",
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990000810710205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000810710205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141747100",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990000825080205171:evidence:650:5:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000825080205171",
+   "source_value": "Slavery (Jewish law)",
+   "qid": "Q141175769",
+   "evidence": {
+    "heading": "Slavery (Jewish law)",
+    "lc_id": "sh85123338",
+    "label_candidate": "Q1964472"
+   }
+  },
+  {
+   "case_id": "source:990000840890205171:evidence:650:2:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000840890205171",
+   "source_value": "Forms (Jewish law)",
+   "qid": "Q141747155",
+   "evidence": {
+    "heading": "Forms (Jewish law)",
+    "lc_id": "sh85050837",
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990000844540205171:evidence:650:11:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "Jewish martyrs in rabbinical literature",
+   "qid": "Q141747158",
+   "evidence": {
+    "heading": "Jewish martyrs in rabbinical literature",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990000880550205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000880550205171",
+   "source_value": "Illustrated works (Manuscript)",
+   "qid": "Q141175777",
+   "evidence": {
+    "heading": "Illustrated works (Manuscript)",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990000961800205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000961800205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141747219",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990000987120205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000987120205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141747220",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001078470205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001078470205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141747296",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001087660205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001087660205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141747312",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001088830205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001088830205171",
+   "source_value": "Illustrated works (Manuscript)",
+   "qid": "Q141747314",
+   "evidence": {
+    "heading": "Illustrated works (Manuscript)",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001089360205171:evidence:650:2:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001089360205171",
+   "source_value": "Repentance",
+   "qid": "Q141175788",
+   "evidence": {
+    "heading": "Repentance",
+    "lc_id": "sh85112909",
+    "label_candidate": "Q497263"
+   }
+  },
+  {
+   "case_id": "source:990001089510205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001089510205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141747317",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001089680205171:evidence:655:2:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001089680205171",
+   "source_value": "Forms (Jewish law)",
+   "qid": "Q141747318",
+   "evidence": {
+    "heading": "Forms (Jewish law)",
+    "lc_id": "sh85050837",
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001093620205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001093620205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141747323",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001118020205171:evidence:650:3:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001118020205171",
+   "source_value": "Women (Jewish law)",
+   "qid": "Q141175789",
+   "evidence": {
+    "heading": "Women (Jewish law)",
+    "lc_id": "sh85147317",
+    "label_candidate": "Q4220428"
+   }
+  },
+  {
+   "case_id": "source:990001132180205171:evidence:650:2:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001132180205171",
+   "source_value": "Commandments (Judaism)",
+   "qid": "Q141747353",
+   "evidence": {
+    "heading": "Commandments (Judaism)",
+    "lc_id": "sh85028883",
+    "label_candidate": "Q265424"
+   }
+  },
+  {
+   "case_id": "source:990001135400205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001135400205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141175790",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001143740205171:evidence:650:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001143740205171",
+   "source_value": "Halakhic Midrashim",
+   "qid": "Q141747434",
+   "evidence": {
+    "heading": "Halakhic Midrashim",
+    "lc_id": "sh85058402",
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001190060205171:evidence:650:2:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001190060205171",
+   "source_value": "Agunahs",
+   "qid": "Q141747462",
+   "evidence": {
+    "heading": "Agunahs",
+    "lc_id": "sh85002519",
+    "label_candidate": "Q2917605"
+   }
+  },
+  {
+   "case_id": "source:990001224070205171:evidence:650:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001224070205171",
+   "source_value": "Halakhic Midrashim",
+   "qid": "Q141747513",
+   "evidence": {
+    "heading": "Halakhic Midrashim",
+    "lc_id": "sh85058402",
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001224070205171:evidence:650:2:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001224070205171",
+   "source_value": "Halakhic Midrashim",
+   "qid": "Q141747513",
+   "evidence": {
+    "heading": "Halakhic Midrashim",
+    "lc_id": "sh85058402",
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001236420205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001236420205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141747515",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001270690205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001270690205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141747594",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001326670205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001326670205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141747622",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001347920205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001347920205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141747638",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001354970205171:evidence:650:2:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001354970205171",
+   "source_value": "Interest (Jewish law)",
+   "qid": "Q141747649",
+   "evidence": {
+    "heading": "Interest (Jewish law)",
+    "lc_id": "sh85067239",
+    "label_candidate": "Q170924"
+   }
+  },
+  {
+   "case_id": "source:990001402040205171:evidence:650:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001402040205171",
+   "source_value": "Sick",
+   "qid": "Q141747694",
+   "evidence": {
+    "heading": "Sick",
+    "lc_id": "sh85122266",
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001492570205171:evidence:650:3:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001492570205171",
+   "source_value": "Sonnets, Spanish",
+   "qid": "Q141747776",
+   "evidence": {
+    "heading": "Sonnets, Spanish",
+    "lc_id": "sh85125259",
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001492570205171:evidence:650:5:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001492570205171",
+   "source_value": "Spanish poetry",
+   "qid": "Q141747776",
+   "evidence": {
+    "heading": "Spanish poetry",
+    "lc_id": "sh85126289",
+    "label_candidate": "Q3426697"
+   }
+  },
+  {
+   "case_id": "source:990001499320205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001499320205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141175809",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001679010205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001679010205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141747898",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001689560205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001689560205171",
+   "source_value": "Illustrated works (Manuscript)",
+   "qid": "Q141747901",
+   "evidence": {
+    "heading": "Illustrated works (Manuscript)",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001722330205171:evidence:650:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001722330205171",
+   "source_value": "Jewish sermons, Portuguese",
+   "qid": "Q141748056",
+   "evidence": {
+    "heading": "Jewish sermons, Portuguese",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001737540205171:evidence:650:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001737540205171",
+   "source_value": "Christian Hebraists",
+   "qid": "Q141748060",
+   "evidence": {
+    "heading": "Christian Hebraists",
+    "lc_id": "sh85059862",
+    "label_candidate": "Q1084115"
+   }
+  },
+  {
+   "case_id": "source:990001742350205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001742350205171",
+   "source_value": "Gittin",
+   "qid": "Q141748064",
+   "evidence": {
+    "heading": "Gittin",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001747080205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001747080205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141748065",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001792130205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001792130205171",
+   "source_value": "Illustrated works (Manuscript)",
+   "qid": "Q141748099",
+   "evidence": {
+    "heading": "Illustrated works (Manuscript)",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001794810205171:evidence:655:2:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001794810205171",
+   "source_value": "Approbations (Rabbinical literature)",
+   "qid": "Q141748102",
+   "evidence": {
+    "heading": "Approbations (Rabbinical literature)",
+    "lc_id": "sh85006183",
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001827870205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001827870205171",
+   "source_value": "Illustrated works (Manuscript)",
+   "qid": "Q141175885",
+   "evidence": {
+    "heading": "Illustrated works (Manuscript)",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001843990205171:evidence:650:2:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001843990205171",
+   "source_value": "Women (Jewish law)",
+   "qid": "Q141748136",
+   "evidence": {
+    "heading": "Women (Jewish law)",
+    "lc_id": "sh85147317",
+    "label_candidate": "Q4220428"
+   }
+  },
+  {
+   "case_id": "source:990001848360205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001848360205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141748140",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001856020205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001856020205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141748148",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001860230205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001860230205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141748158",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001884800205171:evidence:650:3:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001884800205171",
+   "source_value": "Ḥevra kaddisha",
+   "qid": "Q141748172",
+   "evidence": {
+    "heading": "Ḥevra kaddisha",
+    "lc_id": "sh91003043",
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001892910205171:evidence:650:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001892910205171",
+   "source_value": "Karaite philosophy",
+   "qid": "Q141748173",
+   "evidence": {
+    "heading": "Karaite philosophy",
+    "lc_id": "sh2008006137",
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990001973970205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001973970205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141748342",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990025887520205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990025887520205171",
+   "source_value": "Gittin",
+   "qid": "Q141748413",
+   "evidence": {
+    "heading": "Gittin",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990025887520205171:evidence:655:3:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990025887520205171",
+   "source_value": "Forms (Jewish law)",
+   "qid": "Q141748413",
+   "evidence": {
+    "heading": "Forms (Jewish law)",
+    "lc_id": "sh85050837",
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990026143620205171:evidence:655:2:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990026143620205171",
+   "source_value": "Illustrated works (Manuscript)",
+   "qid": "Q141748419",
+   "evidence": {
+    "heading": "Illustrated works (Manuscript)",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990026929000205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990026929000205171",
+   "source_value": "Censored manuscripts",
+   "qid": "Q141748422",
+   "evidence": {
+    "heading": "Censored manuscripts",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990033741350205171:evidence:650:2:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990033741350205171",
+   "source_value": "Women (Jewish law)",
+   "qid": "Q141748433",
+   "evidence": {
+    "heading": "Women (Jewish law)",
+    "lc_id": "sh85147317",
+    "label_candidate": "Q4220428"
+   }
+  },
+  {
+   "case_id": "source:990033790980205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990033790980205171",
+   "source_value": "Illustrated works (Manuscript)",
+   "qid": "Q141748435",
+   "evidence": {
+    "heading": "Illustrated works (Manuscript)",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "source:990048961620205171:evidence:655:1:1",
+   "state": "closed",
+   "reason": "not_provable_heading_without_lcsh_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990048961620205171",
+   "source_value": "Illustrated works (Manuscript)",
+   "qid": "Q141748461",
+   "evidence": {
+    "heading": "Illustrated works (Manuscript)",
+    "lc_id": null,
+    "label_candidate": null
+   }
+  },
+  {
+   "case_id": "fact:4fbb0bc983588c8fdc3f519fdea89632cc824c6114ff6371a00697bf169a6ea7",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000539310205171",
+   "source_value": "Al-Tawilah (Yemen)",
+   "qid": "Q141746858",
+   "evidence": {
+    "heading": "Al-Tawilah (Yemen)",
+    "lc_id": null,
+    "search_candidate": "Q4812416"
+   }
+  },
+  {
+   "case_id": "fact:29235d0163fada9065455da26d6f1d3b9d2968c6a4d4f571b8f600c2eb8210c2",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000550950205171",
+   "source_value": "Maabar (Yemen)",
+   "qid": "Q141746863",
+   "evidence": {
+    "heading": "Maabar (Yemen)",
+    "lc_id": null,
+    "search_candidate": null
+   }
+  },
+  {
+   "case_id": "fact:76b323a3003f322fc508502798af5fe34c7191e2753fcf3b8e7ab0c40fbd29a8",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000558260205171",
+   "source_value": "Delag (Yemen)",
+   "qid": "Q141746872",
+   "evidence": {
+    "heading": "Delag (Yemen)",
+    "lc_id": null,
+    "search_candidate": null
+   }
+  },
+  {
+   "case_id": "fact:2ae8ac4e3944398f516923d374742ea8013edb73076f6e257531a885ebec7ba6",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000598840205171",
+   "source_value": "Al-Tawilah (Yemen)",
+   "qid": "Q141746945",
+   "evidence": {
+    "heading": "Al-Tawilah (Yemen)",
+    "lc_id": null,
+    "search_candidate": "Q4812416"
+   }
+  },
+  {
+   "case_id": "fact:44d33404916de3b958c9ff0d7d7fca0db3fffbbefc6921ee57c314e20ed33e23",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000683720205171",
+   "source_value": "Gaza (Gaza Strip)",
+   "qid": "Q141747001",
+   "evidence": {
+    "heading": "Gaza (Gaza Strip)",
+    "lc_id": null,
+    "search_candidate": null
+   }
+  },
+  {
+   "case_id": "fact:8834415b8a5735d3f64a716af7ad1fd018edbd37b2229c3aa44e87e2ce2950f6",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000801720205171",
+   "source_value": "Gaza (Gaza Strip)",
+   "qid": "Q141747096",
+   "evidence": {
+    "heading": "Gaza (Gaza Strip)",
+    "lc_id": null,
+    "search_candidate": null
+   }
+  },
+  {
+   "case_id": "fact:7ae910d7ebd31cd7547b01d2151253fb44ecbfd029b3c1bf50a4f26288d212f6",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000801730205171",
+   "source_value": "Gaza (Gaza Strip)",
+   "qid": "Q141747097",
+   "evidence": {
+    "heading": "Gaza (Gaza Strip)",
+    "lc_id": null,
+    "search_candidate": null
+   }
+  },
+  {
+   "case_id": "fact:5ffbfa09c460c6b9fc7940760bd55b8f87f3ce5182f3741afa7460c4a0e8eea1",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000824830205171",
+   "source_value": "Kearny (N.J.)",
+   "qid": "Q141747148",
+   "evidence": {
+    "heading": "Kearny (N.J.)",
+    "lc_id": "n82056084",
+    "search_candidate": null
+   }
+  },
+  {
+   "case_id": "fact:c9ed3aa1541a4f1d7cb67c480d59dad5a46513c487e6500687daa36be6a55a7b",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000898590205171",
+   "source_value": "Al-Tawilah (Yemen)",
+   "qid": "Q141747184",
+   "evidence": {
+    "heading": "Al-Tawilah (Yemen)",
+    "lc_id": null,
+    "search_candidate": "Q4812416"
+   }
+  },
+  {
+   "case_id": "fact:7db4b4dfc3579099b81b3557a4efbc0d9561b66e0df562f2b144ca811c6fede3",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000932940205171",
+   "source_value": "Treis (Germany)",
+   "qid": "Q141747198",
+   "evidence": {
+    "heading": "Treis (Germany)",
+    "lc_id": "n90664428",
+    "search_candidate": "Q656110"
+   }
+  },
+  {
+   "case_id": "fact:ac49c38436c70fdce7605cd7f296e031d3905807c3c731039a974ee9f100d3e1",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001022900205171",
+   "source_value": "Maabar (Yemen)",
+   "qid": "Q141747248",
+   "evidence": {
+    "heading": "Maabar (Yemen)",
+    "lc_id": null,
+    "search_candidate": null
+   }
+  },
+  {
+   "case_id": "fact:e460ce432414b87bfae775df0ecc08b5d12bc19bf8658f73489df32cbf6ab032",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001022910205171",
+   "source_value": "Maabar (Yemen)",
+   "qid": "Q141747249",
+   "evidence": {
+    "heading": "Maabar (Yemen)",
+    "lc_id": null,
+    "search_candidate": null
+   }
+  },
+  {
+   "case_id": "fact:ca0a83655c46b4ec890ed771a734ab17343f55af78c06db8139bb9ed96ee8aa5",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001041130205171",
+   "source_value": "Maabar (Yemen)",
+   "qid": "Q141747265",
+   "evidence": {
+    "heading": "Maabar (Yemen)",
+    "lc_id": null,
+    "search_candidate": null
+   }
+  },
+  {
+   "case_id": "fact:e3d6da7db992a33f4c3aa07c1277ebf702663208594c1c289ec05a7110f8ea3e",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001062450205171",
+   "source_value": "Tanam (Yemen)",
+   "qid": "Q141747278",
+   "evidence": {
+    "heading": "Tanam (Yemen)",
+    "lc_id": null,
+    "search_candidate": null
+   }
+  },
+  {
+   "case_id": "fact:4d08f40e5f0188af4528e35a24972faa527b6b71284127f742c415eeb87b049c",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001065680205171",
+   "source_value": "Maabar (Yemen)",
+   "qid": "Q141747288",
+   "evidence": {
+    "heading": "Maabar (Yemen)",
+    "lc_id": null,
+    "search_candidate": null
+   }
+  },
+  {
+   "case_id": "fact:d31c707ace598e8a85708f5f13b58369971e8c9732e632792ef37eb10bad8c72",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001121620205171",
+   "source_value": "Maabar (Yemen)",
+   "qid": "Q141747341",
+   "evidence": {
+    "heading": "Maabar (Yemen)",
+    "lc_id": null,
+    "search_candidate": null
+   }
+  },
+  {
+   "case_id": "fact:94a2b1006e9b3afc3f0893331ac1c77429d8d5f9a02d6eeb1836c0fe9261d270",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001135390205171",
+   "source_value": "Mondolfo (Italy)",
+   "qid": "Q141747358",
+   "evidence": {
+    "heading": "Mondolfo (Italy)",
+    "lc_id": "no2014054840",
+    "search_candidate": "Q207185"
+   }
+  },
+  {
+   "case_id": "fact:50c9eacb4c0ed8e08d58a59bc0a25499b2861cf20a2c11d5703f1a895fcfe24f",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001191230205171",
+   "source_value": "Akka (Morocco)",
+   "qid": "Q141747466",
+   "evidence": {
+    "heading": "Akka (Morocco)",
+    "lc_id": null,
+    "search_candidate": null
+   }
+  },
+  {
+   "case_id": "fact:d002c3ed7dd1e5875bd58a6047e53d2d226220480124c57651ef8c57f6c1ff8d",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001209920205171",
+   "source_value": "אלמצ'מאד (תימן)",
+   "qid": "Q141747487",
+   "evidence": {
+    "heading": "אלמצ'מאד (תימן)",
+    "lc_id": null,
+    "search_candidate": null
+   }
+  },
+  {
+   "case_id": "fact:2d03462b4058c4f94107b26405a3be976dbec0950b42a5cb4f436f22e47b9988",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001238980205171",
+   "source_value": "Akka (Morocco)",
+   "qid": "Q141362080",
+   "evidence": {
+    "heading": "Akka (Morocco)",
+    "lc_id": null,
+    "search_candidate": null
+   }
+  },
+  {
+   "case_id": "fact:a5e71fed097939de703a58b6b1e9b059a0b0fa992ee514d47b64bbc5a97f3bbd",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001239200205171",
+   "source_value": "Bayt al-Ajal (Yemen)",
+   "qid": "Q141747517",
+   "evidence": {
+    "heading": "Bayt al-Ajal (Yemen)",
+    "lc_id": null,
+    "search_candidate": null
+   }
+  },
+  {
+   "case_id": "fact:6caf3048dfa1ac9f0b0f48479352ca9cd7cfa1746cdec723648e1940432366dc",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001286970205171",
+   "source_value": "Delag (Yemen)",
+   "qid": "Q141175799",
+   "evidence": {
+    "heading": "Delag (Yemen)",
+    "lc_id": null,
+    "search_candidate": null
+   }
+  },
+  {
+   "case_id": "fact:06512202655d6d773f82f768e1871fde880054eabef0147636e8f63d42792f9c",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001349520205171",
+   "source_value": "Mathab (Yemen)",
+   "qid": "Q141747640",
+   "evidence": {
+    "heading": "Mathab (Yemen)",
+    "lc_id": null,
+    "search_candidate": null
+   }
+  },
+  {
+   "case_id": "fact:be2dc77eafb4d3d8574c5587f86446dcb33644a97d67aae790ae9ff14f51e877",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001354970205171",
+   "source_value": "Morano sul Po Site (Italy)",
+   "qid": "Q141747649",
+   "evidence": {
+    "heading": "Morano sul Po Site (Italy)",
+    "lc_id": "sh2004003088",
+    "search_candidate": null
+   }
+  },
+  {
+   "case_id": "fact:e5d8fbfe6eecbc9cef87a80d4c4fbb9e798d100db7114eb67e802f4789de4796",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001816060205171",
+   "source_value": "Akka (Morocco)",
+   "qid": "Q141748113",
+   "evidence": {
+    "heading": "Akka (Morocco)",
+    "lc_id": null,
+    "search_candidate": null
+   }
+  },
+  {
+   "case_id": "fact:99a2c80dc264234b91401c5c9c10b96dba091c3f1e00597685cee3c54f3bfce8",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001816070205171",
+   "source_value": "Mainz Kastel (Wiesbaden, Germany)",
+   "qid": "Q141748114",
+   "evidence": {
+    "heading": "Mainz Kastel (Wiesbaden, Germany)",
+    "lc_id": null,
+    "search_candidate": "Q567545"
+   }
+  },
+  {
+   "case_id": "fact:83637358f94933539aa513916d21a9adfdd657f20fa25a68e063b5938c8b9680",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001878160205171",
+   "source_value": "Bayt al-Ajal (Yemen)",
+   "qid": "Q141748169",
+   "evidence": {
+    "heading": "Bayt al-Ajal (Yemen)",
+    "lc_id": null,
+    "search_candidate": null
+   }
+  },
+  {
+   "case_id": "fact:7cd9d3082c9b0508fb15cee3aecf7d0013c9d7914520e1fc17376479b578d8a3",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg (review of 2026-12-13: only rows with a matching Library of Congress ID link; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990032561810205171",
+   "source_value": "Katzbet Tzalima (Yemen)",
+   "qid": "Q141748429",
+   "evidence": {
+    "heading": "Katzbet Tzalima (Yemen)",
+    "lc_id": null,
+    "search_candidate": null
+   }
   }
  ],
  "readd_after_removal": {
