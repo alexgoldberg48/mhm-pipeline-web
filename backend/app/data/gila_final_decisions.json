@@ -9587,6 +9587,1723 @@
     "lc_id": null,
     "search_candidate": null
    }
+  },
+  {
+   "case_id": "source:990000649970205171:person:700:11:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000649970205171",
+   "source_value": "ונה, יצחק בן אברהם",
+   "qid": "Q141746974",
+   "evidence": {
+    "name": "ונה, יצחק בן אברהם",
+    "mazal_records": [
+     "987007306043405171",
+     "987007600003005171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q118926551"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990000671520205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000671520205171",
+   "source_value": "ונה, יצחק בן אברהם",
+   "qid": "Q141746995",
+   "evidence": {
+    "name": "ונה, יצחק בן אברהם",
+    "mazal_records": [
+     "987007306043405171",
+     "987007600003005171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q118926551"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990000844540205171:person:700:17:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "ונה, יצחק בן אברהם",
+   "qid": "Q141747158",
+   "evidence": {
+    "name": "ונה, יצחק בן אברהם",
+    "mazal_records": [
+     "987007306043405171",
+     "987007600003005171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q118926551"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990001062460205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001062460205171",
+   "source_value": "ונה, יצחק בן אברהם",
+   "qid": "Q141747279",
+   "evidence": {
+    "name": "ונה, יצחק בן אברהם",
+    "mazal_records": [
+     "987007306043405171",
+     "987007600003005171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q118926551"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990001064240205171:person:700:3:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001064240205171",
+   "source_value": "ונה, יצחק בן אברהם",
+   "qid": "Q141747283",
+   "evidence": {
+    "name": "ונה, יצחק בן אברהם",
+    "mazal_records": [
+     "987007306043405171",
+     "987007600003005171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q118926551"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990001065680205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001065680205171",
+   "source_value": "ונה, יצחק בן אברהם",
+   "qid": "Q141747288",
+   "evidence": {
+    "name": "ונה, יצחק בן אברהם",
+    "mazal_records": [
+     "987007306043405171",
+     "987007600003005171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q118926551"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990001154490205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001154490205171",
+   "source_value": "ונה, יצחק בן אברהם",
+   "qid": "Q141747443",
+   "evidence": {
+    "name": "ונה, יצחק בן אברהם",
+    "mazal_records": [
+     "987007306043405171",
+     "987007600003005171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q118926551"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990001154530205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001154530205171",
+   "source_value": "ונה, יצחק בן אברהם",
+   "qid": "Q141747445",
+   "evidence": {
+    "name": "ונה, יצחק בן אברהם",
+    "mazal_records": [
+     "987007306043405171",
+     "987007600003005171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q118926551"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990001192190205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001192190205171",
+   "source_value": "ונה, יצחק בן אברהם",
+   "qid": "Q141747471",
+   "evidence": {
+    "name": "ונה, יצחק בן אברהם",
+    "mazal_records": [
+     "987007306043405171",
+     "987007600003005171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q118926551"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990001338390205171:person:700:3:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001338390205171",
+   "source_value": "ונה, יצחק בן אברהם",
+   "qid": "Q141747629",
+   "evidence": {
+    "name": "ונה, יצחק בן אברהם",
+    "mazal_records": [
+     "987007306043405171",
+     "987007600003005171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q118926551"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990001361140205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001361140205171",
+   "source_value": "ונה, יצחק בן אברהם",
+   "qid": "Q141747656",
+   "evidence": {
+    "name": "ונה, יצחק בן אברהם",
+    "mazal_records": [
+     "987007306043405171",
+     "987007600003005171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q118926551"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990001856940205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001856940205171",
+   "source_value": "ונה, יצחק בן אברהם",
+   "qid": "Q141748149",
+   "evidence": {
+    "name": "ונה, יצחק בן אברהם",
+    "mazal_records": [
+     "987007306043405171",
+     "987007600003005171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q118926551"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990001902240205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001902240205171",
+   "source_value": "ונה, יצחק בן אברהם",
+   "qid": "Q141748192",
+   "evidence": {
+    "name": "ונה, יצחק בן אברהם",
+    "mazal_records": [
+     "987007306043405171",
+     "987007600003005171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q118926551"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990001921540205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001921540205171",
+   "source_value": "ונה, יצחק בן אברהם",
+   "qid": "Q141748308",
+   "evidence": {
+    "name": "ונה, יצחק בן אברהם",
+    "mazal_records": [
+     "987007306043405171",
+     "987007600003005171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q118926551"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990001950770205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001950770205171",
+   "source_value": "ונה, יצחק בן אברהם",
+   "qid": "Q141748336",
+   "evidence": {
+    "name": "ונה, יצחק בן אברהם",
+    "mazal_records": [
+     "987007306043405171",
+     "987007600003005171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q118926551"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990000827290205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000827290205171",
+   "source_value": "קרפי, יהודה חיים בן שמואל גבריאל",
+   "qid": "Q141175770",
+   "evidence": {
+    "name": "קרפי, יהודה חיים בן שמואל גבריאל",
+    "mazal_records": [
+     "987007396336605171",
+     "987007407445605171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000827290205171:person:100:1:ae65a94864434b1c",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000827290205171",
+   "source_value": "קרפי, יהודה חיים בן שמואל גבריאל",
+   "qid": "Q141175770",
+   "evidence": {
+    "name": "קרפי, יהודה חיים בן שמואל גבריאל",
+    "mazal_records": [
+     "987007396336605171",
+     "987007407445605171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000827290205171:person:100:1:6d43b73121f076f0",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000827290205171",
+   "source_value": "קרפי, יהודה חיים בן שמואל גבריאל",
+   "qid": "Q141175770",
+   "evidence": {
+    "name": "קרפי, יהודה חיים בן שמואל גבריאל",
+    "mazal_records": [
+     "987007396336605171",
+     "987007407445605171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000413710205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000413710205171",
+   "source_value": "סיד, שמואל בן מרדכי אבן",
+   "qid": "Q141746845",
+   "evidence": {
+    "name": "סיד, שמואל בן מרדכי אבן",
+    "mazal_records": [
+     "987007313484805171",
+     "987007568969905171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000776020205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000776020205171",
+   "source_value": "סיד, שמואל בן מרדכי אבן",
+   "qid": "Q141175745",
+   "evidence": {
+    "name": "סיד, שמואל בן מרדכי אבן",
+    "mazal_records": [
+     "987007313484805171",
+     "987007568969905171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000610900205171:person:700:5:559d7e3a8b6d9b4f",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000610900205171",
+   "source_value": "פתחיה בן יוסף",
+   "qid": "Q141746951",
+   "evidence": {
+    "name": "פתחיה בן יוסף",
+    "mazal_records": [
+     "987007308710005171",
+     "987007509960405171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000665220205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000665220205171",
+   "source_value": "פתחיה בן יוסף",
+   "qid": "Q141746985",
+   "evidence": {
+    "name": "פתחיה בן יוסף",
+    "mazal_records": [
+     "987007308710005171",
+     "987007509960405171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000649970205171:person:700:3:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000649970205171",
+   "source_value": "לונזנו, מנחם בן יהודה די",
+   "qid": "Q141746974",
+   "evidence": {
+    "name": "לונזנו, מנחם בן יהודה די",
+    "mazal_records": [
+     "987007264618505171",
+     "987007518860505171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q2899427"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990027840460205171:person:100:1:ae65a94864434b1c",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990027840460205171",
+   "source_value": "לונזנו, מנחם בן יהודה די",
+   "qid": "Q141748426",
+   "evidence": {
+    "name": "לונזנו, מנחם בן יהודה די",
+    "mazal_records": [
+     "987007264618505171",
+     "987007518860505171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q2899427"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990000896070205171:person:700:1:ffb301e28a65f304",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000896070205171",
+   "source_value": "משה יצחק בן אברהם",
+   "qid": "Q141747178",
+   "evidence": {
+    "name": "משה יצחק בן אברהם",
+    "mazal_records": [],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000896090205171:person:700:1:ffb301e28a65f304",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000896090205171",
+   "source_value": "משה יצחק בן אברהם",
+   "qid": "Q141747180",
+   "evidence": {
+    "name": "משה יצחק בן אברהם",
+    "mazal_records": [],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001392580205171:person:700:1:cc1598f7ce17065a",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001392580205171",
+   "source_value": "טרני, יוסף בן משה די",
+   "qid": "Q141747689",
+   "evidence": {
+    "name": "טרני, יוסף בן משה די",
+    "mazal_records": [
+     "987007416095805171",
+     "987007500721705171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q633076"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990001794810205171:person:700:2:559d7e3a8b6d9b4f",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001794810205171",
+   "source_value": "טרני, יוסף בן משה די",
+   "qid": "Q141748102",
+   "evidence": {
+    "name": "טרני, יוסף בן משה די",
+    "mazal_records": [
+     "987007416095805171",
+     "987007500721705171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q633076"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990000409090205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000409090205171",
+   "source_value": "פאנו, יצחק ברכיה בן יהודה אריה",
+   "qid": "Q141746833",
+   "evidence": {
+    "name": "פאנו, יצחק ברכיה בן יהודה אריה",
+    "mazal_records": [
+     "987007326902305171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000417500205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000417500205171",
+   "source_value": "פואה, אליעזר נחמן בן שמואל",
+   "qid": "Q141746846",
+   "evidence": {
+    "name": "פואה, אליעזר נחמן בן שמואל",
+    "mazal_records": [
+     "987007301250705171",
+     "987007421138305171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q112207525"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990000463550205171:person:700:1:ffb301e28a65f304",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000463550205171",
+   "source_value": "נפתלי בן שמואל",
+   "qid": "Q141746849",
+   "evidence": {
+    "name": "נפתלי בן שמואל",
+    "mazal_records": [],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000552170205171:person:700:1:ffb301e28a65f304",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000552170205171",
+   "source_value": "לנדסהוט, שמשון בן יוחנן",
+   "qid": "Q141746868",
+   "evidence": {
+    "name": "לנדסהוט, שמשון בן יוחנן",
+    "mazal_records": [],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000571790205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000571790205171",
+   "source_value": "שער אריה, שמואל בן אלישע",
+   "qid": "Q141746902",
+   "evidence": {
+    "name": "שער אריה, שמואל בן אלישע",
+    "mazal_records": [
+     "987007513511605171",
+     "987007525162405171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000574500205171:person:700:1:ffb301e28a65f304",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000574500205171",
+   "source_value": "משה",
+   "qid": "Q141746907",
+   "evidence": {
+    "name": "משה",
+    "mazal_records": [
+     "987007265215505171",
+     "987007265648405171",
+     "987007265654805171",
+     "987007265656405171",
+     "987007272829805171",
+     "987007275546505171",
+     "987007288743705171",
+     "987007288963005171",
+     "987007290457105171",
+     "987007290457405171",
+     "987007290544005171",
+     "987007290544105171",
+     "987007290544205171",
+     "987007290625805171",
+     "987007290625905171",
+     "987007292441105171",
+     "987007292441205171",
+     "987007292441305171",
+     "987007293355405171",
+     "987007294639205171",
+     "987007294639305171",
+     "987007295356505171",
+     "987007296240705171",
+     "987007300898305171",
+     "987007301800005171",
+     "987007303905905171",
+     "987007304579605171",
+     "987007304688605171",
+     "987007305893305171",
+     "987007306769005171",
+     "987007308087805171",
+     "987007308691505171",
+     "987007309232905171",
+     "987007309258305171",
+     "987007310562805171",
+     "987007310793605171",
+     "987007310961205171",
+     "987007311548305171",
+     "987007312981605171",
+     "987007313125705171",
+     "987007314256705171",
+     "987007314256805171",
+     "987007314256905171",
+     "987007317073505171",
+     "987007333675305171",
+     "987007333675405171",
+     "987007333675505171",
+     "987007333675605171",
+     "987007333675705171",
+     "987007334191205171",
+     "987007334191305171",
+     "987007334191405171",
+     "987007339080605171",
+     "987007376070105171",
+     "987007378055105171",
+     "987007383098205171",
+     "987007383336905171",
+     "987007386045705171",
+     "987007448238505171",
+     "987007448239205171",
+     "987007455963105171",
+     "987007504546205171",
+     "987007506220305171",
+     "987007508144405171",
+     "987007509511405171",
+     "987007509511505171",
+     "987007510077205171",
+     "987007511471405171",
+     "987007513530105171",
+     "987007522746205171",
+     "987007523162205171",
+     "987007568307305171",
+     "987007581659105171",
+     "987007601990805171",
+     "987008553198905171",
+     "987008572328605171",
+     "987009085218005171",
+     "987009349710505171",
+     "987009771549105171",
+     "987010206159505171",
+     "987011566265405171",
+     "987012431270105171",
+     "987012431270205171",
+     "987012581954405171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q110567794",
+     "Q110892159",
+     "Q113376140",
+     "Q113766826",
+     "Q118917084",
+     "Q118925044",
+     "Q118925597",
+     "Q118927402",
+     "Q12235578",
+     "Q1394599",
+     "Q1949055",
+     "Q1949234",
+     "Q20502615",
+     "Q2904983",
+     "Q30526764",
+     "Q365695",
+     "Q61126047",
+     "Q6916012",
+     "Q6916016",
+     "Q7031563",
+     "Q76997",
+     "Q9077"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990000605740205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000605740205171",
+   "source_value": "מונטיליץ, יוסף בן אברהם",
+   "qid": "Q141746948",
+   "evidence": {
+    "name": "מונטיליץ, יוסף בן אברהם",
+    "mazal_records": [
+     "987007593128705171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000610690205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000610690205171",
+   "source_value": "אבן צור, יוסף",
+   "qid": "Q141746950",
+   "evidence": {
+    "name": "אבן צור, יוסף",
+    "mazal_records": [
+     "987007346306405171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000621640205171:person:700:1:ffb301e28a65f304",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000621640205171",
+   "source_value": "שמחה בן חננאל",
+   "qid": "Q141746961",
+   "evidence": {
+    "name": "שמחה בן חננאל",
+    "mazal_records": [
+     "987009841265105171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000649970205171:person:700:8:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000649970205171",
+   "source_value": "ישועה",
+   "qid": "Q141746974",
+   "evidence": {
+    "name": "ישועה",
+    "mazal_records": [
+     "987007311534305171",
+     "987007402961205171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000694400205171:person:700:1:ffb301e28a65f304",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000694400205171",
+   "source_value": "שמחה בן יצחק אייזק",
+   "qid": "Q141747005",
+   "evidence": {
+    "name": "שמחה בן יצחק אייזק",
+    "mazal_records": [],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000767700205171:person:100:1:b3cbb37938703e75",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000767700205171",
+   "source_value": "משה עשרים וארבע",
+   "qid": "Q141747061",
+   "evidence": {
+    "name": "משה עשרים וארבע",
+    "mazal_records": [
+     "987007457938705171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000799150205171:person:700:2:cc1598f7ce17065a",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000799150205171",
+   "source_value": "יעקב בן אבא מארי אנטולי",
+   "qid": "Q141747094",
+   "evidence": {
+    "name": "יעקב בן אבא מארי אנטולי",
+    "mazal_records": [
+     "987007310586205171",
+     "987007602028005171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q958438"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990000801720205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000801720205171",
+   "source_value": "שמואל בן דוד",
+   "qid": "Q141747096",
+   "evidence": {
+    "name": "שמואל בן דוד",
+    "mazal_records": [
+     "987007290342005171",
+     "987007308281005171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q118928053"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990000810710205171:person:700:4:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000810710205171",
+   "source_value": "דוד בן אלעזר אבן בקודה",
+   "qid": "Q141747100",
+   "evidence": {
+    "name": "דוד בן אלעזר אבן בקודה",
+    "mazal_records": [
+     "987007309268705171",
+     "987007400655605171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000810710205171:person:700:6:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000810710205171",
+   "source_value": "פלקון, שניאור בן יהודה",
+   "qid": "Q141747100",
+   "evidence": {
+    "name": "פלקון, שניאור בן יהודה",
+    "mazal_records": [
+     "987007309091705171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000819050205171:person:700:5:cc1598f7ce17065a",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000819050205171",
+   "source_value": "קמחי, יוסף בן יצחק",
+   "qid": "Q141747145",
+   "evidence": {
+    "name": "קמחי, יוסף בן יצחק",
+    "mazal_records": [
+     "987007263691705171",
+     "987007420621105171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q1371519"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990000840890205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000840890205171",
+   "source_value": "מילי, אליעזר",
+   "qid": "Q141747155",
+   "evidence": {
+    "name": "מילי, אליעזר",
+    "mazal_records": [
+     "987007445864205171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000844540205171:person:700:6:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000844540205171",
+   "source_value": "חבר, אהרן",
+   "qid": "Q141747158",
+   "evidence": {
+    "name": "חבר, אהרן",
+    "mazal_records": [
+     "987007306715805171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000848100205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000848100205171",
+   "source_value": "סלם, משלם בן יצחק",
+   "qid": "Q141747161",
+   "evidence": {
+    "name": "סלם, משלם בן יצחק",
+    "mazal_records": [
+     "987007509973005171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000885680205171:person:700:3:51c55fa57392df2f",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000885680205171",
+   "source_value": "משה בן יהודה",
+   "qid": "Q141747170",
+   "evidence": {
+    "name": "משה בן יהודה",
+    "mazal_records": [
+     "987007299370205171",
+     "987007581667505171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q55908543"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990000904220205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000904220205171",
+   "source_value": "איסרלש, משה בן יצחק",
+   "qid": "Q141747185",
+   "evidence": {
+    "name": "איסרלש, משה בן יצחק",
+    "mazal_records": [
+     "987007308987405171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000904290205171:person:700:1:2591b018d81dd24f",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000904290205171",
+   "source_value": "כץ, יהושע ולק בן אלכסנדר",
+   "qid": "Q141747186",
+   "evidence": {
+    "name": "כץ, יהושע ולק בן אלכסנדר",
+    "mazal_records": [
+     "987007306696505171",
+     "987007508143505171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q12407870"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990000961800205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000961800205171",
+   "source_value": "רוויגו, אברהם בן מנחם",
+   "qid": "Q141747219",
+   "evidence": {
+    "name": "רוויגו, אברהם בן מנחם",
+    "mazal_records": [
+     "987007525155305171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990000987120205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990000987120205171",
+   "source_value": "כרסני, יהודה בן יוסף",
+   "qid": "Q141747220",
+   "evidence": {
+    "name": "כרסני, יהודה בן יוסף",
+    "mazal_records": [
+     "987007588552705171",
+     "987007608626305171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001030090205171:person:700:1:ffb301e28a65f304",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001030090205171",
+   "source_value": "חביב שמיע",
+   "qid": "Q141747257",
+   "evidence": {
+    "name": "חביב שמיע",
+    "mazal_records": [],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001041130205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001041130205171",
+   "source_value": "שלמה בן דוד",
+   "qid": "Q141747265",
+   "evidence": {
+    "name": "שלמה בן דוד",
+    "mazal_records": [
+     "987007307023905171",
+     "987007408496405171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001062450205171:person:700:5:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001062450205171",
+   "source_value": "שלום בן יוסף",
+   "qid": "Q141747278",
+   "evidence": {
+    "name": "שלום בן יוסף",
+    "mazal_records": [
+     "987007268055405171",
+     "987007299528005171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001077400205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001077400205171",
+   "source_value": "הנובר, נתן נטע בן משה",
+   "qid": "Q141747295",
+   "evidence": {
+    "name": "הנובר, נתן נטע בן משה",
+    "mazal_records": [
+     "987007262212105171",
+     "987007396458505171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q12407906",
+     "Q657866"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990001086610205171:person:700:1:ffb301e28a65f304",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001086610205171",
+   "source_value": "מרשן, יעקב בן מאיר",
+   "qid": "Q141747309",
+   "evidence": {
+    "name": "מרשן, יעקב בן מאיר",
+    "mazal_records": [],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001119980205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001119980205171",
+   "source_value": "בליליוס, דניאל",
+   "qid": "Q141747340",
+   "evidence": {
+    "name": "בליליוס, דניאל",
+    "mazal_records": [
+     "987007394584305171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001162850205171:person:700:1:ffb301e28a65f304",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001162850205171",
+   "source_value": "רובירה",
+   "qid": "Q141747450",
+   "evidence": {
+    "name": "רובירה",
+    "mazal_records": [],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001206550205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001206550205171",
+   "source_value": "נורצי, ידידיה שלמה רפאל בן אברהם",
+   "qid": "Q141747481",
+   "evidence": {
+    "name": "נורצי, ידידיה שלמה רפאל בן אברהם",
+    "mazal_records": [
+     "987007266032705171",
+     "987007412800105171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q16132754",
+     "Q6172793"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990001210620205171:person:100:1:7bcff99e8336deb3",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001210620205171",
+   "source_value": "עדני, שלמה בן ישועה",
+   "qid": "Q141747490",
+   "evidence": {
+    "name": "עדני, שלמה בן ישועה",
+    "mazal_records": [
+     "987009611112105171",
+     "987012517976505171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001219480205171:person:700:1:ffb301e28a65f304",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001219480205171",
+   "source_value": "אלמוסאי, מימון בן סעדיה בן משה",
+   "qid": "Q141747509",
+   "evidence": {
+    "name": "אלמוסאי, מימון בן סעדיה בן משה",
+    "mazal_records": [],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001236420205171:person:700:4:b3cbb37938703e75",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001236420205171",
+   "source_value": "אבן גיאת, יצחק בן יהודה",
+   "qid": "Q141747515",
+   "evidence": {
+    "name": "אבן גיאת, יצחק בן יהודה",
+    "mazal_records": [
+     "987007262820505171",
+     "987007399234905171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q2909247"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990001243370205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001243370205171",
+   "source_value": "אורבינו, יוסף ברוך בן ידידיה זכריה",
+   "qid": "Q141747522",
+   "evidence": {
+    "name": "אורבינו, יוסף ברוך בן ידידיה זכריה",
+    "mazal_records": [
+     "987007306758305171",
+     "987007503990405171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001255900205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001255900205171",
+   "source_value": "קצנלנבוגן, יצחק בן משה",
+   "qid": "Q141747537",
+   "evidence": {
+    "name": "קצנלנבוגן, יצחק בן משה",
+    "mazal_records": [
+     "987007307527505171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001255900205171:person:700:1:ffb301e28a65f304",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001255900205171",
+   "source_value": "מאיר בן בצלאל",
+   "qid": "Q141747537",
+   "evidence": {
+    "name": "מאיר בן בצלאל",
+    "mazal_records": [],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001270550205171:person:700:1:ffb301e28a65f304",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001270550205171",
+   "source_value": "פרובנצלו",
+   "qid": "Q141747592",
+   "evidence": {
+    "name": "פרובנצלו",
+    "mazal_records": [],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001321540205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001321540205171",
+   "source_value": "אבן צור, משה בן יצחק",
+   "qid": "Q141747616",
+   "evidence": {
+    "name": "אבן צור, משה בן יצחק",
+    "mazal_records": [
+     "987007310131905171",
+     "987012146478805171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q132752907"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990001327370205171:person:700:1:ffb301e28a65f304",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001327370205171",
+   "source_value": "אברהם בן מרדכי",
+   "qid": "Q141747624",
+   "evidence": {
+    "name": "אברהם בן מרדכי",
+    "mazal_records": [
+     "987007258166805171",
+     "987007306806305171",
+     "987007309134005171",
+     "987007395086005171",
+     "987007450739505171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q118912822",
+     "Q12261359"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990001372150205171:person:700:1:ffb301e28a65f304",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001372150205171",
+   "source_value": "מיליאב, עמנואל בן גד",
+   "qid": "Q141747676",
+   "evidence": {
+    "name": "מיליאב, עמנואל בן גד",
+    "mazal_records": [],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001375760205171:person:700:1:ffb301e28a65f304",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001375760205171",
+   "source_value": "שמואל בן משה",
+   "qid": "Q141747680",
+   "evidence": {
+    "name": "שמואל בן משה",
+    "mazal_records": [
+     "987007267925005171",
+     "987007305636005171",
+     "987007383135605171",
+     "987007396329805171",
+     "987007407453205171",
+     "987007593112105171",
+     "987008980979605171",
+     "987012238466305171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q118925386",
+     "Q55913805"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990001381470205171:person:700:1:ffb301e28a65f304",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001381470205171",
+   "source_value": "אברהם בן פינחס",
+   "qid": "Q141747683",
+   "evidence": {
+    "name": "אברהם בן פינחס",
+    "mazal_records": [],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001704450205171:person:700:1:ffb301e28a65f304",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001704450205171",
+   "source_value": "לוי בן אליעזר",
+   "qid": "Q141747944",
+   "evidence": {
+    "name": "לוי בן אליעזר",
+    "mazal_records": [],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001738930205171:person:700:4:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001738930205171",
+   "source_value": "באר, שבתי",
+   "qid": "Q141748062",
+   "evidence": {
+    "name": "באר, שבתי",
+    "mazal_records": [
+     "987007500961805171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001740360205171:person:700:2:9d5f1a030a0afa78",
+   "state": "closed",
+   "reason": "not_provable_several_authority_records_or_items",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001740360205171",
+   "source_value": "אבוהב, יצחק בן מתתיה",
+   "qid": "Q141748063",
+   "evidence": {
+    "name": "אבוהב, יצחק בן מתתיה",
+    "mazal_records": [
+     "987007257201105171",
+     "987009977009005171"
+    ],
+    "wikidata_items_with_p8189": [
+     "Q97585762"
+    ]
+   }
+  },
+  {
+   "case_id": "source:990001767770205171:person:700:1:ffb301e28a65f304",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001767770205171",
+   "source_value": "יהודה בן מאיר",
+   "qid": "Q141748080",
+   "evidence": {
+    "name": "יהודה בן מאיר",
+    "mazal_records": [],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001771680205171:person:710:2:db1fc014c4b94f4c",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001771680205171",
+   "source_value": "Azoulay, Yehudah",
+   "qid": "Q141748081",
+   "evidence": {
+    "name": "Azoulay, Yehudah",
+    "mazal_records": [],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001804060205171:person:700:1:ffb301e28a65f304",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001804060205171",
+   "source_value": "למלן, אהרן בן יעקב",
+   "qid": "Q141748109",
+   "evidence": {
+    "name": "למלן, אהרן בן יעקב",
+    "mazal_records": [],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001816060205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001816060205171",
+   "source_value": "פרגאן, יעקב הצורף בן יצחק",
+   "qid": "Q141748113",
+   "evidence": {
+    "name": "פרגאן, יעקב הצורף בן יצחק",
+    "mazal_records": [
+     "987012750874605171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001818810205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001818810205171",
+   "source_value": "תשבי, אליהו בן יהודה",
+   "qid": "Q141748115",
+   "evidence": {
+    "name": "תשבי, אליהו בן יהודה",
+    "mazal_records": [
+     "987007522357405171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001819490205171:person:700:1:ffb301e28a65f304",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001819490205171",
+   "source_value": "יעקב בן שלמה",
+   "qid": "Q141748116",
+   "evidence": {
+    "name": "יעקב בן שלמה",
+    "mazal_records": [
+     "987007306472305171",
+     "987007310585905171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001830400205171:person:700:1:ffb301e28a65f304",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001830400205171",
+   "source_value": "דדיניאה, יהודה בן יצחק",
+   "qid": "Q141175886",
+   "evidence": {
+    "name": "דדיניאה, יהודה בן יצחק",
+    "mazal_records": [],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001835410205171:person:700:1:ffb301e28a65f304",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001835410205171",
+   "source_value": "אברהם בן ידידיה",
+   "qid": "Q141748133",
+   "evidence": {
+    "name": "אברהם בן ידידיה",
+    "mazal_records": [],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001858540205171:person:700:2:559d7e3a8b6d9b4f",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001858540205171",
+   "source_value": "גרשון, יצחק בן מרדכי",
+   "qid": "Q141748156",
+   "evidence": {
+    "name": "גרשון, יצחק בן מרדכי",
+    "mazal_records": [
+     "987007401310905171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001882630205171:person:710:2:db1fc014c4b94f4c",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001882630205171",
+   "source_value": "Pekter, Naftali",
+   "qid": "Q141175893",
+   "evidence": {
+    "name": "Pekter, Naftali",
+    "mazal_records": [],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001949060205171:person:710:2:db1fc014c4b94f4c",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001949060205171",
+   "source_value": "Abrahams, Shlomo",
+   "qid": "Q141748333",
+   "evidence": {
+    "name": "Abrahams, Shlomo",
+    "mazal_records": [],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990001957620205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990001957620205171",
+   "source_value": "בלי, אברהם בן יעקב",
+   "qid": "Q141748341",
+   "evidence": {
+    "name": "בלי, אברהם בן יעקב",
+    "mazal_records": [
+     "987007304305805171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990026012220205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990026012220205171",
+   "source_value": "אזוביב, יוסף בן נהוראי",
+   "qid": "Q141748416",
+   "evidence": {
+    "name": "אזוביב, יוסף בן נהוראי",
+    "mazal_records": [
+     "987007507900105171"
+    ],
+    "wikidata_items_with_p8189": []
+   }
+  },
+  {
+   "case_id": "source:990033741350205171:person:710:2:db1fc014c4b94f4c",
+   "state": "closed",
+   "reason": "not_provable_no_authority_record",
+   "reviewer": "Alexander Goldberg (person review of 2026-12-13: only one Mazal record with one Wikidata item links; D3 closes the others)",
+   "date": "2026-12-13",
+   "control_number": "990033741350205171",
+   "source_value": "Boesky, Ivan",
+   "qid": "Q141748433",
+   "evidence": {
+    "name": "Boesky, Ivan",
+    "mazal_records": [],
+    "wikidata_items_with_p8189": []
+   }
   }
  ],
  "readd_after_removal": {
