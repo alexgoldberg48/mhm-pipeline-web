@@ -129,11 +129,19 @@ def source_case(cn, occurrence, source, reason, *, entity=None, pid=None, value=
     return case
 
 
+def _overlap_or_part_proof(cn, occurrence, source, entity):
+    """Rule W-439: one cited claim (or one ` | ` part) with exactly the note proves it."""
+    row = {"tag": str(occurrence).split(":")[0]}
+    return whole_note_inscription(cn, occurrence, row, source, entity) or source_case(
+        cn, occurrence, source, "inscription_text_overlap",
+    )
+
+
 def _reviewed_inscriptions(cn, occurrence, source, entity, proof):
     inscriptions = [proof, *proof["additional_inscriptions"]]
     folios = {row["qualifiers"].get("P7416") for row in inscriptions}
     if None in folios or "" in folios or len(folios) != len(inscriptions):
-        return source_case(cn, occurrence, source, "inscription_text_overlap")
+        return _overlap_or_part_proof(cn, occurrence, source, entity)
     permitted_claims = {
         match["claim_id"]
         for row in inscriptions
@@ -142,7 +150,7 @@ def _reviewed_inscriptions(cn, occurrence, source, entity, proof):
         )
     }
     if any(claim.get("id") not in permitted_claims for claim in entity.get("claims", {}).get("P1684", [])):
-        return source_case(cn, occurrence, source, "inscription_text_overlap")
+        return _overlap_or_part_proof(cn, occurrence, source, entity)
     cases = [
         source_case(
             cn, occurrence, source, "reviewed_source_proof", entity=entity, pid="P1684",
@@ -161,7 +169,7 @@ def _reviewed_inscriptions(cn, occurrence, source, entity, proof):
             ],
         }
     if any(not row.get("source_repair") for row in pending):
-        return source_case(cn, occurrence, source, "inscription_text_overlap")
+        return _overlap_or_part_proof(cn, occurrence, source, entity)
     first, *others = pending
     return {
         **first,
@@ -485,17 +493,17 @@ def full_source_cases(cn, raw, project_record, entity, entities, catalog_choices
                     )
                     for other_text, other_scope in quotations
                 )
-                # Rule W-439: two quotations with one scope cannot choose a claim by scope,
-                # but one cited claim (or one ` | ` part) with exactly this text proves it.
-                if overlapping and (
+                case = source_case(cn, occurrence, source,
+                                   "inscription_text_overlap" if overlapping else "inscription_requires_transcription_proof",
+                                   entity=None if overlapping else source_entity, pid="P1684", value=text, qualifiers=qualifiers,
+                                   kind="monolingualtext", language="he")
+                # Rule W-439: the scope cannot choose a claim (two quotations, or a merged live
+                # claim), but one cited claim (or one ` | ` part) with exactly this text proves it.
+                if case.get("reason") == "inscription_text_overlap" and (
                     proved := whole_note_inscription(cn, occurrence, row, source, source_entity)
                 ):
-                    yield proved
-                    continue
-                yield source_case(cn, occurrence, source,
-                                  "inscription_text_overlap" if overlapping else "inscription_requires_transcription_proof",
-                                  entity=None if overlapping else source_entity, pid="P1684", value=text, qualifiers=qualifiers,
-                                  kind="monolingualtext", language="he")
+                    case = proved
+                yield case
             elif tag == "856":
                 pid = _scan_property(row, source, source_entity) or cited_url_property(
                     source_entity, source, cn,
