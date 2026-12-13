@@ -14,6 +14,7 @@ audit only: they never change a manuscript label (W-161).
 from __future__ import annotations
 
 import json
+import re
 from copy import deepcopy
 from functools import lru_cache
 from pathlib import Path
@@ -280,6 +281,10 @@ def access_links() -> dict[str, list[dict]]:
 _URL_PROPERTIES = ("P953", "P973", "P6108", "P4765")
 
 
+def _valid_url(url: str) -> bool:
+    return bool(re.fullmatch(r"https?://\S+", url))
+
+
 def access_link_patches(record, manuscript, cn, build_claim) -> list:
     """Rule W-441: an approved MARC 856 link is P973 with the exact URL (W-425 verifies it)."""
     if set(_claim_values(manuscript, "P3959")) != {cn}:
@@ -287,7 +292,7 @@ def access_link_patches(record, manuscript, cn, build_claim) -> list:
     urls = {str(value).strip() for row in marc.occurrences(record) if row["tag"] == "856" for value in marc.values(row, "u")}
     patches = []
     for link in access_links().get(cn, []):
-        if link["qid"] != manuscript.get("id") or link["url"] not in urls:
+        if link["qid"] != manuscript.get("id") or link["url"] not in urls or not _valid_url(link["url"]):
             continue
         if any(_active(manuscript, pid, link["url"]) for pid in _URL_PROPERTIES):
             continue

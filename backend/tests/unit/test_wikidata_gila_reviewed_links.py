@@ -174,3 +174,13 @@ def test_a_catalogue_number_without_a_p528_claim_gets_one():
     [patch] = catalogue_number_patches(record, _entity(), CN, lambda statement: statement)
     assert (patch.property_id, patch.value) == ("P528", "17")
     assert catalogue_number_patches(record, _entity(P528=[_claim("P528", "17")]), CN, lambda s: s) == []
+
+
+def test_an_access_link_with_a_space_is_not_planned(monkeypatch):
+    from app.pipeline import wikidata_gila_reviewed_links as links
+    from app.pipeline.wikidata_gila_people_batch import repair_claim_builder
+
+    url = "http://merhav.nli.org.il/primo-explore/search?query=any,contains, 997012813174705171"
+    monkeypatch.setattr(links, "access_links", lambda: {CN: [{"control_number": CN, "qid": "Q1", "url": url}]})
+    record = {"001": CN, "marc_occurrences": [_field("856", 1, ("u", url))]}
+    assert links.access_link_patches(record, _entity(), CN, repair_claim_builder()) == []

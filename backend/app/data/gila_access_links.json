@@ -36,12 +36,6 @@
    "case_id": "source:990001177810205171:evidence:856:2:1"
   },
   {
-   "control_number": "990001339680205171",
-   "qid": "Q141747631",
-   "url": "http://merhav.nli.org.il/primo-explore/search?query=any,contains, 997012813174705171&tab=default_tab&search_scope=RAMBI&vid=NLI_Rambi&lang=iw_IL&offset=0",
-   "case_id": "source:990001339680205171:evidence:856:1:1"
-  },
-  {
    "control_number": "990001347920205171",
    "qid": "Q141747638",
    "url": "https://search.rsl.ru/ru/record/01006549328",
@@ -58,12 +52,6 @@
    "qid": "Q141747698",
    "url": "https://search.rsl.ru/ru/record/01009599121",
    "case_id": "source:990001465920205171:evidence:856:1:1"
-  },
-  {
-   "control_number": "990001488110205171",
-   "qid": "Q141747704",
-   "url": "http://merhav.nli.org.il/primo-explore/search?query=any,contains, 997015036667005171&tab=default_tab&search_scope=RAMBI&vid=NLI_Rambi&lang=iw_IL&offset=0",
-   "case_id": "source:990001488110205171:evidence:856:1:1"
   },
   {
    "control_number": "990001751720205171",
@@ -90,22 +78,10 @@
    "case_id": "source:990001866430205171:evidence:856:2:1"
   },
   {
-   "control_number": "990027840460205171",
-   "qid": "Q141748426",
-   "url": "http://merhav.nli.org.il/primo-explore/search?query=any,contains, 997013348484105171&tab=default_tab&search_scope=RAMBI&vid=NLI_Rambi&lang=iw_IL&offset=0",
-   "case_id": "source:990027840460205171:evidence:856:1:1"
-  },
-  {
    "control_number": "990032561810205171",
    "qid": "Q141748429",
    "url": "https://winners-auctions.com/items/%D7%9B%D7%AA%D7%91-%D7%99%D7%93-%D7%97%D7%AA%D7%95%D7%9D-%D7%A1%D7%A4%D7%A8-%D7%94%D7%A2%D7%A8%D7%95%D7%9A-%D7%A2%D7%9D-%D7%9B%D7%95%D7%AA%D7%A8%D7%95%D7%AA-%D7%A6%D7%91%D7%A2%D7%95%D7%A0%D7%99/",
    "case_id": "source:990032561810205171:evidence:856:1:1"
-  },
-  {
-   "control_number": "990033790980205171",
-   "qid": "Q141748435",
-   "url": "http://merhav.nli.org.il/primo-explore/search?query=any,contains, 997014808547005171&tab=default_tab&search_scope=RAMBI&vid=NLI_Rambi&lang=iw_IL&offset=0",
-   "case_id": "source:990033790980205171:evidence:856:1:1"
   }
  ]
 }

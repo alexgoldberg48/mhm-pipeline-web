@@ -13612,6 +13612,62 @@
    "evidence": {
     "field": "751"
    }
+  },
+  {
+   "case_id": "source:990001339680205171:evidence:856:1:1",
+   "state": "closed",
+   "reason": "not_provable_source_url_is_not_a_valid_url",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001339680205171",
+   "source_value": "http://merhav.nli.org.il/primo-explore/search?query=any,contains, 997012813174705171&tab=default_tab&search_scope=RAMBI&vid=NLI_Rambi&lang=iw_IL&offset=0",
+   "qid": "Q141747631",
+   "evidence": {
+    "url": "http://merhav.nli.org.il/primo-explore/search?query=any,contains, 997012813174705171&tab=default_tab&search_scope=RAMBI&vid=NLI_Rambi&lang=iw_IL&offset=0",
+    "problem": "the MARC 856 URL contains a space and is a RAMBI search page"
+   }
+  },
+  {
+   "case_id": "source:990001488110205171:evidence:856:1:1",
+   "state": "closed",
+   "reason": "not_provable_source_url_is_not_a_valid_url",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001488110205171",
+   "source_value": "http://merhav.nli.org.il/primo-explore/search?query=any,contains, 997015036667005171&tab=default_tab&search_scope=RAMBI&vid=NLI_Rambi&lang=iw_IL&offset=0",
+   "qid": "Q141747704",
+   "evidence": {
+    "url": "http://merhav.nli.org.il/primo-explore/search?query=any,contains, 997015036667005171&tab=default_tab&search_scope=RAMBI&vid=NLI_Rambi&lang=iw_IL&offset=0",
+    "problem": "the MARC 856 URL contains a space and is a RAMBI search page"
+   }
+  },
+  {
+   "case_id": "source:990027840460205171:evidence:856:1:1",
+   "state": "closed",
+   "reason": "not_provable_source_url_is_not_a_valid_url",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990027840460205171",
+   "source_value": "http://merhav.nli.org.il/primo-explore/search?query=any,contains, 997013348484105171&tab=default_tab&search_scope=RAMBI&vid=NLI_Rambi&lang=iw_IL&offset=0",
+   "qid": "Q141748426",
+   "evidence": {
+    "url": "http://merhav.nli.org.il/primo-explore/search?query=any,contains, 997013348484105171&tab=default_tab&search_scope=RAMBI&vid=NLI_Rambi&lang=iw_IL&offset=0",
+    "problem": "the MARC 856 URL contains a space and is a RAMBI search page"
+   }
+  },
+  {
+   "case_id": "source:990033790980205171:evidence:856:1:1",
+   "state": "closed",
+   "reason": "not_provable_source_url_is_not_a_valid_url",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990033790980205171",
+   "source_value": "http://merhav.nli.org.il/primo-explore/search?query=any,contains, 997014808547005171&tab=default_tab&search_scope=RAMBI&vid=NLI_Rambi&lang=iw_IL&offset=0",
+   "qid": "Q141748435",
+   "evidence": {
+    "url": "http://merhav.nli.org.il/primo-explore/search?query=any,contains, 997014808547005171&tab=default_tab&search_scope=RAMBI&vid=NLI_Rambi&lang=iw_IL&offset=0",
+    "problem": "the MARC 856 URL contains a space and is a RAMBI search page"
+   }
   }
  ],
  "readd_after_removal": {
