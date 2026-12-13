@@ -61,3 +61,17 @@ A write or a review proves most cases. Some cases can never be proved: no Wikida
 - `gila-live-wikidata-2026-12-06/holder_table_review_2026-12-12.md` — the holders, with the collector update of 13 December.
 - `gila-live-wikidata-2026-12-06/places_review_2026-12-13.md` — 53 place headings: 38 with an LC-matched item, 4 by search, 11 close.
 - `gila-live-wikidata-2026-12-06/headings_review_2026-12-13.md` — 52 subject and genre headings: 23 with an LCSH-matched item, 14 by label, 15 close.
+
+## Handoff (13 December, afternoon)
+
+Done without writes: D1, D2, D3 closures; approved holder, title, place, heading and person tables (W-435, W-436, W-437). Latest deploy: v970.
+
+Next steps, in order:
+
+1. **Person links (37 cases, approved).** `persons_link_plan_2026-12-13.json` has 27 names with one Mazal record and one Wikidata item (P8189 = Mazal ID). Add each case to `app/pipeline/wikidata_reviewed_role_sources.json` (`ReviewedPersonRole`: field, name, field_digest and note_digest from the full MARC on the server, property and role from `_ROLE_QUALIFIERS` and `ROLE_PROPERTIES`, `person_qid`, `authority_id` = Mazal ID). Uncertain roles (`מיוחס לו`, `מעתיק?`) close by D3.
+2. **Inscriptions (87 cases):** 55 `inscription_requires_transcription_proof`, 32 `inscription_text_overlap`. Compare each P1684 text with the note; prepare a table (replace the text on a project item, or close).
+3. **Holding cases (51):** 26 `holding_associations_require_original_occurrences`, 25 `current_holding_requires_review` (10 wait for Gila).
+4. **Small groups (about 78):** access links (17), stale catalogue edits (6), dates (9), language scope (8), work targets (about 30), citations (3); 958 scripts (31 passages), 008 (20 passages).
+5. **The write run** (Chrome and the user's sign-in): places, headings, second numbers, volume sets, approved holder and title links. Preview first, then one item, then batches of 50 or fewer.
+6. **Gila:** the model, `ממנו`, 10 holder conflicts. Mail: `docs/audits/gila-mail-draft-2026-12-12.md`.
+7. **Final D3 closure** of what still has no proof, then the last audit.

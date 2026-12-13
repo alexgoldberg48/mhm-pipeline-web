@@ -1,0 +1,480 @@
+{
+ "approved": "2026-12-13 (Link the 27, close the rest)",
+ "rows": [
+  {
+   "name": "בשירי, יחיא",
+   "person_qid": "Q22935567",
+   "mazal_id": "987007297333705171",
+   "mazal_dates": "active 17th century",
+   "cases": [
+    {
+     "case_id": "source:990001192130205171:person:700:2:0a367b92cf0b037d",
+     "control_number": "990001192130205171",
+     "qid": "Q141175793",
+     "occurrence": "700:2",
+     "person_role": "sender"
+    },
+    {
+     "case_id": "source:990001192250205171:person:700:1:0a367b92cf0b037d",
+     "control_number": "990001192250205171",
+     "qid": "Q141747472",
+     "occurrence": "700:1",
+     "person_role": "sender"
+    },
+    {
+     "case_id": "source:990026898070205171:person:700:1:0a367b92cf0b037d",
+     "control_number": "990026898070205171",
+     "qid": "Q141748421",
+     "occurrence": "700:1",
+     "person_role": "sender"
+    },
+    {
+     "case_id": "source:990034538980205171:person:700:3:0a367b92cf0b037d",
+     "control_number": "990034538980205171",
+     "qid": "Q141748441",
+     "occurrence": "700:3",
+     "person_role": "sender"
+    }
+   ]
+  },
+  {
+   "name": "מלינובסקי, יוסף בן מרדכי",
+   "person_qid": "Q141175598",
+   "mazal_id": "987007310299505171",
+   "mazal_dates": null,
+   "cases": [
+    {
+     "case_id": "source:990000621640205171:person:700:2:0a367b92cf0b037d",
+     "control_number": "990000621640205171",
+     "qid": "Q141746961",
+     "occurrence": "700:2",
+     "person_role": "sender"
+    },
+    {
+     "case_id": "source:990001379460205171:person:700:1:0a367b92cf0b037d",
+     "control_number": "990001379460205171",
+     "qid": "Q141175804",
+     "occurrence": "700:1",
+     "person_role": "sender"
+    }
+   ]
+  },
+  {
+   "name": "קארו, יוסף בן אפרים",
+   "person_qid": "Q467148",
+   "mazal_id": "987007259568405171",
+   "mazal_dates": "1488-1575",
+   "cases": [
+    {
+     "case_id": "source:990000759620205171:person:100:1:636485868971eac5",
+     "control_number": "990000759620205171",
+     "qid": "Q141175744",
+     "occurrence": "100:1",
+     "person_role": "author"
+    },
+    {
+     "case_id": "source:990001902100205171:person:100:1:636485868971eac5",
+     "control_number": "990001902100205171",
+     "qid": "Q141748190",
+     "occurrence": "100:1",
+     "person_role": "author"
+    }
+   ]
+  },
+  {
+   "name": "משתא, יוסף בן ישראל",
+   "person_qid": "Q30526553",
+   "mazal_id": "987007574429005171",
+   "mazal_dates": "active 16th century-17th century",
+   "cases": [
+    {
+     "case_id": "source:990001041130205171:person:700:2:0a367b92cf0b037d",
+     "control_number": "990001041130205171",
+     "qid": "Q141747265",
+     "occurrence": "700:2",
+     "person_role": "sender"
+    },
+    {
+     "case_id": "source:990001062450205171:person:700:3:0a367b92cf0b037d",
+     "control_number": "990001062450205171",
+     "qid": "Q141747278",
+     "occurrence": "700:3",
+     "person_role": "sender"
+    }
+   ]
+  },
+  {
+   "name": "סוסאן, יששכר בן מרדכי",
+   "person_qid": "Q6088021",
+   "mazal_id": "987007506316105171",
+   "mazal_dates": "approximately 1510-",
+   "cases": [
+    {
+     "case_id": "source:990001273580205171:person:700:2:0a367b92cf0b037d",
+     "control_number": "990001273580205171",
+     "qid": "Q141747598",
+     "occurrence": "700:2",
+     "person_role": "sender"
+    },
+    {
+     "case_id": "source:990001921540205171:person:700:3:0a367b92cf0b037d",
+     "control_number": "990001921540205171",
+     "qid": "Q141748308",
+     "occurrence": "700:3",
+     "person_role": "sender"
+    }
+   ]
+  },
+  {
+   "name": "וירגא, שלמה בן יהודה",
+   "person_qid": "Q1290831",
+   "mazal_id": "987007262868705171",
+   "mazal_dates": "1460-1554",
+   "cases": [
+    {
+     "case_id": "source:990001671470205171:person:100:1:636485868971eac5",
+     "control_number": "990001671470205171",
+     "qid": "Q141747813",
+     "occurrence": "100:1",
+     "person_role": "author"
+    },
+    {
+     "case_id": "source:990001779170205171:person:100:1:636485868971eac5",
+     "control_number": "990001779170205171",
+     "qid": "Q141748087",
+     "occurrence": "100:1",
+     "person_role": "author"
+    }
+   ]
+  },
+  {
+   "name": "סרוק, ישראל",
+   "person_qid": "Q464001",
+   "mazal_id": "987007306973805171",
+   "mazal_dates": "active 1590-1610",
+   "cases": [
+    {
+     "case_id": "source:990001785780205171:person:700:6:0a367b92cf0b037d",
+     "control_number": "990001785780205171",
+     "qid": "Q141748092",
+     "occurrence": "700:6",
+     "person_role": "sender"
+    },
+    {
+     "case_id": "source:990026929000205171:person:700:1:0a367b92cf0b037d",
+     "control_number": "990026929000205171",
+     "qid": "Q141748422",
+     "occurrence": "700:1",
+     "person_role": "sender"
+    }
+   ]
+  },
+  {
+   "name": "אפרים בן יצחק",
+   "person_qid": "Q1296489",
+   "mazal_id": "987007260734705171",
+   "mazal_dates": "1110-1175",
+   "cases": [
+    {
+     "case_id": "source:990001922600205171:person:700:1:0a367b92cf0b037d",
+     "control_number": "990001922600205171",
+     "qid": "Q141748316",
+     "occurrence": "700:1",
+     "person_role": "sender"
+    },
+    {
+     "case_id": "source:990001929740205171:person:700:5:0a367b92cf0b037d",
+     "control_number": "990001929740205171",
+     "qid": "Q141748321",
+     "occurrence": "700:5",
+     "person_role": "sender"
+    }
+   ]
+  },
+  {
+   "name": "אליקום בן משה",
+   "person_qid": "Q141175695",
+   "mazal_id": "987007307984705171",
+   "mazal_dates": null,
+   "cases": [
+    {
+     "case_id": "source:990000763560205171:person:700:2:559d7e3a8b6d9b4f",
+     "control_number": "990000763560205171",
+     "qid": "Q141747059",
+     "occurrence": "700:2",
+     "person_role": "מסכים"
+    }
+   ]
+  },
+  {
+   "name": "אלדבי, מאיר בן יצחק",
+   "person_qid": "Q6810276",
+   "mazal_id": "987007296661905171",
+   "mazal_dates": "approximately 1310-approximately 1360",
+   "cases": [
+    {
+     "case_id": "source:990000788440205171:person:700:4:0a367b92cf0b037d",
+     "control_number": "990000788440205171",
+     "qid": "Q141747076",
+     "occurrence": "700:4",
+     "person_role": "sender"
+    }
+   ]
+  },
+  {
+   "name": "בכרך, שמעון",
+   "person_qid": "Q788106",
+   "mazal_id": "987007258034605171",
+   "mazal_dates": "1823-1891",
+   "cases": [
+    {
+     "case_id": "source:990000821320205171:person:100:1:636485868971eac5",
+     "control_number": "990000821320205171",
+     "qid": "Q141747146",
+     "occurrence": "100:1",
+     "person_role": "author"
+    }
+   ]
+  },
+  {
+   "name": "פרובנצלו, אברהם בן דוד",
+   "person_qid": "Q141175656",
+   "mazal_id": "987007462560805171",
+   "mazal_dates": "פעל במאה ה16-17",
+   "cases": [
+    {
+     "case_id": "source:990000827290205171:person:700:7:0a367b92cf0b037d",
+     "control_number": "990000827290205171",
+     "qid": "Q141175770",
+     "occurrence": "700:7",
+     "person_role": "sender"
+    }
+   ]
+  },
+  {
+   "name": "שמואל בן חנניה",
+   "person_qid": "Q26235795",
+   "mazal_id": "987007267676005171",
+   "mazal_dates": null,
+   "cases": [
+    {
+     "case_id": "source:990000844540205171:person:700:15:0a367b92cf0b037d",
+     "control_number": "990000844540205171",
+     "qid": "Q141747158",
+     "occurrence": "700:15",
+     "person_role": "sender"
+    }
+   ]
+  },
+  {
+   "name": "יונה, ג'ובני בטיסטה",
+   "person_qid": "Q5563872",
+   "mazal_id": "987007310194705171",
+   "mazal_dates": "1588-1668",
+   "cases": [
+    {
+     "case_id": "source:990000959100205171:person:100:1:636485868971eac5",
+     "control_number": "990000959100205171",
+     "qid": "Q141747218",
+     "occurrence": "100:1",
+     "person_role": "author"
+    }
+   ]
+  },
+  {
+   "name": "תמרלש, יעקב בן אליעזר ליפמן",
+   "person_qid": "Q124476308",
+   "mazal_id": "987007308431505171",
+   "mazal_dates": "-1666",
+   "cases": [
+    {
+     "case_id": "source:990000988150205171:person:700:1:0a367b92cf0b037d",
+     "control_number": "990000988150205171",
+     "qid": "Q141747222",
+     "occurrence": "700:1",
+     "person_role": "sender"
+    }
+   ]
+  },
+  {
+   "name": "אוחנה, סולימן",
+   "person_qid": "Q55650101",
+   "mazal_id": "987007306304505171",
+   "mazal_dates": null,
+   "cases": [
+    {
+     "case_id": "source:990001143740205171:person:100:1:636485868971eac5",
+     "control_number": "990001143740205171",
+     "qid": "Q141747434",
+     "occurrence": "100:1",
+     "person_role": "author"
+    }
+   ]
+  },
+  {
+   "name": "דיאנה, עזריאל בן שלמה",
+   "person_qid": "Q18484924",
+   "mazal_id": "987007310207605171",
+   "mazal_dates": "-1536",
+   "cases": [
+    {
+     "case_id": "source:990001350000205171:person:700:2:cc1598f7ce17065a",
+     "control_number": "990001350000205171",
+     "qid": "Q141747643",
+     "occurrence": "700:2",
+     "person_role": "מיוחס לו"
+    }
+   ]
+  },
+  {
+   "name": "Godines, Binyamin Senior",
+   "person_qid": "Q79118397",
+   "mazal_id": "987009879790105171",
+   "mazal_dates": null,
+   "cases": [
+    {
+     "case_id": "source:990001492200205171:person:700:2:65db8c764322e4f5",
+     "control_number": "990001492200205171",
+     "qid": "Q141747774",
+     "occurrence": "700:2",
+     "person_role": "illustrator"
+    }
+   ]
+  },
+  {
+   "name": "בסן, יחיאל בן חיים",
+   "person_qid": "Q124988995",
+   "mazal_id": "987007296663905171",
+   "mazal_dates": "active 17th century",
+   "cases": [
+    {
+     "case_id": "source:990001794810205171:person:700:1:559d7e3a8b6d9b4f",
+     "control_number": "990001794810205171",
+     "qid": "Q141748102",
+     "occurrence": "700:1",
+     "person_role": "מסכים"
+    }
+   ]
+  },
+  {
+   "name": "מונסון, אברהם",
+   "person_qid": "Q114038729",
+   "mazal_id": "987007588450405171",
+   "mazal_dates": "1555-1619",
+   "cases": [
+    {
+     "case_id": "source:990001794810205171:person:700:3:559d7e3a8b6d9b4f",
+     "control_number": "990001794810205171",
+     "qid": "Q141748102",
+     "occurrence": "700:3",
+     "person_role": "מסכים"
+    }
+   ]
+  },
+  {
+   "name": "רקנטי, מנחם",
+   "person_qid": "Q186452",
+   "mazal_id": "987007298647905171",
+   "mazal_dates": "active 13th century-14th century",
+   "cases": [
+    {
+     "case_id": "source:990001800810205171:person:700:4:0a367b92cf0b037d",
+     "control_number": "990001800810205171",
+     "qid": "Q141748107",
+     "occurrence": "700:4",
+     "person_role": "sender"
+    }
+   ]
+  },
+  {
+   "name": "סמיגה, יוסף בן בנימין",
+   "person_qid": "Q25490301",
+   "mazal_id": "987007463120905171",
+   "mazal_dates": "-1629",
+   "cases": [
+    {
+     "case_id": "source:990001858540205171:person:700:4:559d7e3a8b6d9b4f",
+     "control_number": "990001858540205171",
+     "qid": "Q141748156",
+     "occurrence": "700:4",
+     "person_role": "מסכים"
+    }
+   ]
+  },
+  {
+   "name": "אוליורה, שלמה בן דוד די",
+   "person_qid": "Q6827064",
+   "mazal_id": "987007266144205171",
+   "mazal_dates": "-1708",
+   "cases": [
+    {
+     "case_id": "source:990001865510205171:person:100:1:636485868971eac5",
+     "control_number": "990001865510205171",
+     "qid": "Q141748163",
+     "occurrence": "100:1",
+     "person_role": "author"
+    }
+   ]
+  },
+  {
+   "name": "חלימי, אברהם בן בנימין",
+   "person_qid": "Q118915271",
+   "mazal_id": "987007262241605171",
+   "mazal_dates": null,
+   "cases": [
+    {
+     "case_id": "source:990001929740205171:person:700:3:0a367b92cf0b037d",
+     "control_number": "990001929740205171",
+     "qid": "Q141748321",
+     "occurrence": "700:3",
+     "person_role": "sender"
+    }
+   ]
+  },
+  {
+   "name": "גלנטי, אברהם בן מרדכי",
+   "person_qid": "Q4669262",
+   "mazal_id": "987007307495005171",
+   "mazal_dates": "active 16th century",
+   "cases": [
+    {
+     "case_id": "source:990001950770205171:person:700:1:0a367b92cf0b037d",
+     "control_number": "990001950770205171",
+     "qid": "Q141748336",
+     "occurrence": "700:1",
+     "person_role": "sender"
+    }
+   ]
+  },
+  {
+   "name": "ויטל, שמואל בן חיים",
+   "person_qid": "Q2897186",
+   "mazal_id": "987007277533505171",
+   "mazal_dates": "1598-approximately 1678",
+   "cases": [
+    {
+     "case_id": "source:990026973440205171:person:700:1:787e44c355b7440b",
+     "control_number": "990026973440205171",
+     "qid": "Q141748423",
+     "occurrence": "700:1",
+     "person_role": "מעתיק?"
+    }
+   ]
+  },
+  {
+   "name": "Aboab, Matatia de Isaac",
+   "person_qid": "Q142322872",
+   "mazal_id": "987007574195905171",
+   "mazal_dates": null,
+   "cases": [
+    {
+     "case_id": "source:990032575610205171:person:100:1:636485868971eac5",
+     "control_number": "990032575610205171",
+     "qid": "Q141748430",
+     "occurrence": "100:1",
+     "person_role": "author"
+    }
+   ]
+  }
+ ]
+}
