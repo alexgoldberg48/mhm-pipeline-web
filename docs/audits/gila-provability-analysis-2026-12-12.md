@@ -94,3 +94,13 @@ Request 5 has two verified cases less than in `5ae12151` (915, was 917). The cau
 | Closed passages | 5,637 | 5,637 | 7,184 |
 
 Rules W-429 to W-431 moved 1,611 passages to a final state (66 verified, 1,545 closed with evidence). W-432 and the volume sets are planned writes; they take effect after the write run.
+
+## 9. Measured result: audits `8075ac31` and `b550ba00` (13 December, releases v964 and v965)
+
+| Passages | `c3a300ea` | `8075ac31` (W-433) | `b550ba00` (W-434, 880) |
+| --- | ---: | ---: | ---: |
+| Without proof | 3,400 | 2,830 | 2,786 |
+| Verified | 10,741 | 11,311 | 11,356 |
+| Closed | 7,184 | 7,184 | 7,185 |
+
+W-433 verified exactly the 570 added titles that the measurement found. W-434 and the 880 extension verified 45 more passages: most place passages in records with several 751 fields link to a place case that is still open, because its claim waits for the approved place write.
