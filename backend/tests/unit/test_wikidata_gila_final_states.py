@@ -516,6 +516,14 @@ def test_an_added_title_verifies_through_one_cited_work_link_with_that_title() -
     row = passage()
     passage_final_states([row], [], entities=entities(link("Q7"), link("Q8")))
     assert row["disposition"] == "verified" and row["proof_statement_ids"] == ["Q1$Q7"]
+    romanized = {**_passage("880:1", "880"), "qid": "Q1", "source_occurrence": {"tag": "880", "subfields": [
+        {"code": "6", "value": "245-01/(B"}, {"code": "a", "value": "אגדתא דאסתר :"}]}}
+    passage_final_states([romanized], [], entities=entities(link("Q7")))
+    assert romanized["disposition"] == "verified"
+    other_link = {**romanized, "source_occurrence": {"tag": "880", "subfields": [
+        {"code": "6", "value": "100-01/(B"}, {"code": "a", "value": "אגדתא דאסתר"}]}, "disposition": "not_checked"}
+    passage_final_states([other_link], [], entities=entities(link("Q7")))
+    assert other_link["disposition"] == "not_checked"
     for links, deleted in (
         ((link("Q7", refs=[]),), frozenset()),
         ((link("Q8"),), frozenset()),

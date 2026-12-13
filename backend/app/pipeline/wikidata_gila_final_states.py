@@ -397,6 +397,15 @@ def added_title_proof(
     return found if len(found) == 1 else None
 
 
+def _romanized_title(occurrence) -> bool:
+    """A MARC 880 field whose `$6` links it to a title field (Rule W-276, W-433)."""
+    subfields = occurrence.get("subfields") if isinstance(occurrence, Mapping) else None
+    if not isinstance(subfields, list) or occurrence.get("tag") != "880":
+        return False
+    links = [str(row["value"]) for row in subfields if row.get("code") == "6"]
+    return len(links) == 1 and links[0][:3] in {"245", "246", "740"}
+
+
 _PLACE_TAG = "751"
 
 
@@ -525,7 +534,7 @@ def passage_final_states(
             update = {"disposition": "closed", "status": "closed_passage",
                       "reason": "catalogue_number_published_catalogue_has_no_item",
                       "proof_statement_ids": catalogue}
-        elif not linked and tag == "740" and entities is not None and (
+        elif not linked and (tag == "740" or _romanized_title(occurrence)) and entities is not None and (
             title := added_title_proof(
                 occurrence, entities.get(str(passage.get("qid") or "")), cn, entities, deleted,
             )
