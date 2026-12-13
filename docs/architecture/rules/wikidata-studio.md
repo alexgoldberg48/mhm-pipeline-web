@@ -5156,7 +5156,7 @@ The user approved three review tables on 2026-12-13: the holders of MARC 942 and
 
 - A **holder** row links a QID with P195 (institution or collection) or P127 (private collector), or closes with its reason (no item, a place name, an item that describes a building, an uncertain person). `holding_passage_proof` accepts the reviewed QID like an audited one. The reviewed holders serve the Gila audit only and never change a manuscript label, so the audited table of W-143 and W-161 stays unchanged.
 - A **title** row links a work with P1574, or closes: a translation without its own item, a genre (the 655 claim covers it), or no work item (decision D2). A 730 key omits `$k כתב יד`, `$9` and `$8`. A 730, 740 or 880 passage verifies through one cited P1574 claim to the approved work. A 730 case verifies when each linked heading has that claim, and closes when every heading closes.
-- `plan_reviewed_links` adds the missing claims in the write run: P1574 (with P1932 for an added title), and P195 or P127 with the one current shelfmark as P217 (and P1932 for a collector). Each claim cites the record. The W-402 guard of `confirm_corpus_plans` applies.
+- `plan_reviewed_links` adds the missing claims in the write run: P1574 (with P1932 for an added title), and P195 or P127 with the one current shelfmark as P217 (and P1932 for a collector). An audited institution of W-143 that MARC 710 names as the current owner also gets P195; W-75 forbids a default holder, not the holder that the record states. Each claim cites the record. The W-402 guard of `confirm_corpus_plans` applies.
 
 Tests: `tests/unit/test_wikidata_gila_reviewed_links.py`.
 

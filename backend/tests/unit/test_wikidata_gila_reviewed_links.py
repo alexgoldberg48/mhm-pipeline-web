@@ -155,3 +155,13 @@ def test_an_approved_access_link_becomes_one_p973_claim(monkeypatch):
     assert patch["mainsnak"]["property"] == "P973" and patch["mainsnak"]["datavalue"]["value"] == url
     assert links.access_link_patches(record, _entity(P973=[_claim("P973", url)]), CN, repair_claim_builder()) == []
     assert links.access_link_patches({"001": CN, "marc_occurrences": []}, _entity(), CN, repair_claim_builder()) == []
+
+
+def test_an_audited_current_owner_gets_p195_with_its_shelfmark():
+    record = {"001": CN, "marc_occurrences": [
+        _field("942", 1, ("a", "The National Library of Israel"), ("z", "Ms. Heb. 8")),
+        _field("710", 1, ("a", "The National Library of Israel"), ("e", "current owner")),
+    ]}
+    [patch] = holder_patches(record, _entity(), CN, lambda statement: statement)
+    assert (patch.property_id, patch.value) == ("P195", "Q188915")
+    assert patch.qualifiers == [{"property": "P217", "value": "Ms. Heb. 8", "type": "string"}]

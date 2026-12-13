@@ -24,6 +24,7 @@ from app.pipeline.wikidata_gila_people_batch import PlannedEdit, _load_items
 from app.pipeline.wikidata_reference_reader import ReferenceItemReader
 from app.pipeline.wikidata_reviewed_person_roles import reviewed_roles
 from app.pipeline.wikidata_source_choices import _claim_values
+from converter.wikidata.holding_institutions import resolve_holder
 from converter.wikidata.item_models import WikidataStatement
 from converter.wikidata.property_mapping import Q_COLOPHON, nli_reference
 
@@ -185,7 +186,13 @@ def holder_patches(record, manuscript, cn, build_claim) -> list:
     if set(_claim_values(manuscript, "P3959")) != {cn}:
         return []
     current = _current_holders(record)
-    if len(current) != 1 or not (row := reviewed_holder(current[0])) or row["action"] != "link":
+    if len(current) != 1:
+        return []
+    # An audited institution (W-143) that MARC 710 names as the current owner gets P195 like a
+    # reviewed one. W-75 forbids a default holder, not the holder that the record states.
+    audited = resolve_holder(current[0]).qid
+    row = reviewed_holder(current[0]) or ({"action": "link", "property": "P195", "qid": audited} if audited else None)
+    if not row or row["action"] != "link":
         return []
     if _active(manuscript, row["property"], row["qid"]):
         return []
