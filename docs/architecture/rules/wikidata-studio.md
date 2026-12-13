@@ -5177,3 +5177,9 @@ The user approved on 2026-12-13 the person rows with exactly one Mazal record wh
 - The other approved rows close: a role without a model property (approbator, illustrator), an uncertain role (`מיוחס לו`, `מעתיק?`), and an item with two NLI IDs.
 
 Tests: `tests/unit/test_wikidata_gila_reviewed_links.py`.
+
+## Rule W-439 — Overlapping transcriptions verify through one exact claim part
+
+When a record has two quotations with the same inscription scope, the audit cannot assign a claim by scope (`inscription_text_overlap`). The uploader merged such notes into one P1684 claim with ` | ` parts (W-286). `full_source_cases` now tries the W-428 proof first: one cited P1684 claim, whose whole text or exactly one part equals the note, verifies the case. A colophon label with a kind and a folio (`קולופון המחבר (דף קלה ע"א):`) is stripped like the plain `קולופון:` label. Audit `b550ba00`: 24 of 32 overlap cases.
+
+Tests: `tests/unit/test_wikidata_gila_corpus_repair.py`.

@@ -275,6 +275,11 @@ def _note_text(text):
 _TRANSCRIPTION_PART_SEPARATOR = " | "
 
 
+# Rule W-439: a colophon note can name its kind before the colon (`קולופון המחבר (דף קלה ע"א):`).
+# The label ends at the first colon before any quote mark.
+_NOTE_LABEL_RE = re.compile(r'^\s*קולופון(?:[^:"״(]|\([^)]*\)){0,60}[:：]\s*')
+
+
 def _note_forms(text):
     """The note, and the note without its outer quote marks and its terminal period."""
     forms = {_note_text(text)}
@@ -304,7 +309,7 @@ def whole_note_inscription(cn, occurrence, row, source, entity):
     if not entity:
         return None
     texts = _note_forms(source)
-    if row["tag"] == "957" and (label := _COLOPHON_LABEL_RE.match(source)):
+    if row["tag"] == "957" and (label := _COLOPHON_LABEL_RE.match(source) or _NOTE_LABEL_RE.match(source)):
         texts |= _note_forms(source[label.end():])
     claims = [
         claim for claim in _live_claims(entity, "P1684")
@@ -480,6 +485,13 @@ def full_source_cases(cn, raw, project_record, entity, entities, catalog_choices
                     )
                     for other_text, other_scope in quotations
                 )
+                # Rule W-439: two quotations with one scope cannot choose a claim by scope,
+                # but one cited claim (or one ` | ` part) with exactly this text proves it.
+                if overlapping and (
+                    proved := whole_note_inscription(cn, occurrence, row, source, source_entity)
+                ):
+                    yield proved
+                    continue
                 yield source_case(cn, occurrence, source,
                                   "inscription_text_overlap" if overlapping else "inscription_requires_transcription_proof",
                                   entity=None if overlapping else source_entity, pid="P1684", value=text, qualifiers=qualifiers,

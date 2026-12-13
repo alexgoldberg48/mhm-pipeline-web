@@ -503,6 +503,22 @@ def test_distinct_source_transcriptions_without_separate_folios_require_review()
     assert all(row["reason"] == "inscription_text_overlap" and "source_repair" not in row for row in reviews)
 
 
+def test_overlapping_transcriptions_verify_through_one_part_of_a_merged_claim():
+    # Rule W-439: the two quotations share a scope, but one cited claim holds each text.
+    target = item()
+    patch = corpus._source_patch(inscription(target), target, repair_claim_builder())
+    patch["id"] = "Q1$merged"
+    patch["mainsnak"]["datavalue"]["value"]["text"] = "ונשלמה המלאכה | כאן נשלמה המלאכה"
+    target["claims"]["P1684"] = [patch]
+    record = source()
+    record["marc_occurrences"].append({
+        "tag": "957", "subfields": [{"code": "a", "value": 'קולופון: "כאן נשלמה המלאכה"'}],
+    })
+    rows = [row for row in full_source_cases(CN, record, {}, target, {}, {}) if row["occurrence"].startswith("957:")]
+    assert len(rows) == 2 and all(row["verified"] for row in rows)
+    assert {match["statement_id"] for row in rows for match in row["verified_matches"]} == {"Q1$merged"}
+
+
 def test_people_evidence_batch_preserves_all_decisions_and_rejects_target_changes():
     selected, inventory, _ = evidence_batch([])
     assert not selected
