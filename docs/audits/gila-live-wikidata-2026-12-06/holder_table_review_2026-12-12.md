@@ -84,3 +84,18 @@ Proposed actions: **P195** — a collection or institution item; **P127** — a 
 | 1 | Chabad Lubavitch Library | Brooklyn, NY USA | institution | — | decide (no item) |
 | 1 | Carmi, Yosef | Rehovot Israel | collector | — | close (no item) |
 | 1 | Jewish Historical Museum | Amsterdam Netherlands | institution | Q702726 Jewish Museum — Jewish history, culture, and religion museum in Amsterdam, Netherlands; Q3330608 Jewish Historical Museum — Jewish museum in Belgrade, Serbia; Q130758146 Jewish Historical Museum Posters — exhibition at the Jewish Museum, Amsterdam, The Netherlands (2009) | decide (several candidates) |
+
+## Update of 13 December 2026: collectors
+
+A second search with spelling variants checked the 14 collectors that had no candidate.
+
+- **Closed (decision of 2026-12-12, no person item):** Iraqi HaCohen, Yosef; Library of the Admor of Karlin-Stolin; Wallach, Isaac; Yaakov, Menachem and Saida; Nehorai, Joseph; Ha-Levi, Yehuda Yitzchak; Ha-Levi, Yechiel; Pekter, Naftali; Carmi, Yosef. 32 passages close by Rule W-435.
+- **New candidates for P127 (check the person):**
+
+| Holder | Candidate | Note |
+| --- | --- | --- |
+| Kapah, Joseph | Q2911194 Yosef Qafih — Yemenite-Israeli rabbi and scholar (1917–2000) | already the P3342 target in project items |
+| Stern, Salomon Gottlieb | Q55131124 Salomon G. Stern | no description |
+| Jeselsohn, David and Jemima | Q113785755 David Jeselsohn | the MARC names a couple |
+| Razhabi, Yehuda | Q7064673 Y. Ratzaby — Israeli linguist (1916–2009) | spelling differs |
+| Ha-Levi, Ratzon | Q18192184 Ratson Halevi — Israeli poet (1922–2007) | identity not certain |
