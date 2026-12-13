@@ -480,6 +480,16 @@ def test_a_reviewed_decision_closes_only_a_passage_without_a_case_and_with_its_s
     assert linked["disposition"] == "not_checked" and linked["reason"] == "source_case_open"
 
 
+def test_each_language_code_passage_links_to_the_p407_case_with_its_code() -> None:
+    rows = [{**_passage("041:1", "041"), "source_text": "heb"},
+            {**_passage("041:2", "041"), "source_text": "jrb"}]
+    cases = [_case("heb", "verified", property="P407", source_value="heb", source_field="041"),
+             _case("jrb", "manual_review", property="P407", source_value="jrb", source_field="041")]
+    passage_final_states(rows, cases)
+    assert rows[0]["disposition"] == "verified" and rows[0]["proof_case_ids"] == ["heb"]
+    assert rows[1]["disposition"] == "not_checked" and rows[1]["open_case_ids"] == ["jrb"]
+
+
 def test_approved_561_and_340_note_types_close_and_a_free_note_closes_as_evidence() -> None:
     rows = [
         {**_passage("561:1", "561"), "source_text": "לפנים בספריית ששון, מס' 12."},

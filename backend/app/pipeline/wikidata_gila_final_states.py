@@ -500,6 +500,12 @@ def passage_final_states(
                 row for row in by_field.get((cn, tag), [])
                 if " ".join(str(row.get("source_value") or "").split()) == heading
             ]
+        if not linked and tag == "041":
+            # A record with two language codes has two 041 passages: each links to the
+            # P407 case with its own code (Rule W-435).
+            code = str(passage.get("source_text") or "").strip()
+            linked = [row for row in by_record[cn]
+                      if row.get("property") == "P407" and str(row.get("source_value") or "") == code]
         if not linked and tag == "008":
             linked = fixed_field_cases(str(passage.get("source_text") or ""), by_record[cn]) or []
         if not linked and tag in {"942", "710"} and _unknown_holder(passage.get("source_occurrence")):
