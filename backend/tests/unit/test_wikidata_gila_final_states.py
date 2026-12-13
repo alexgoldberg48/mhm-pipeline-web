@@ -459,6 +459,18 @@ def test_an_unknown_holder_passage_takes_the_state_of_the_record_holding_cases()
         assert passage["disposition"] == "not_checked"
 
 
+def test_the_record_place_closes_when_each_751_case_of_the_record_is_final() -> None:
+    record_place = _case("p", reason="production_place_not_resolved", points=[7], source_field="751/260")
+    final = _case("a", "verified", points=[7], source_field="751")
+    open_place = _case("b", points=[7], source_field="751", control_number="cn2")
+    other = {**record_place, "case_id": "q", "control_number": "cn2"}
+    packet = _packet([record_place, final, open_place, other])
+    apply_final_states(packet, [], foreign=frozenset(), decisions=_NONE)
+    assert record_place["disposition"] == "closed"
+    assert record_place["completion_reason"] == "record_place_follows_its_final_751_cases_W-437"
+    assert other["disposition"] == "manual_review"
+
+
 def test_a_reviewed_decision_closes_only_a_passage_without_a_case_and_with_its_source() -> None:
     decisions = {"passage:740:1": {
         "case_id": "passage:740:1", "state": "closed", "reason": "not_provable_no_work_item",

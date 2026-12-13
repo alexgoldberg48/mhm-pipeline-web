@@ -685,6 +685,27 @@ def apply_final_states(
         row["completion_reason"] = reason
         moved[f"case_{state}"] += 1
 
+    # Rule W-437: the record place (751/260) states the same fact as the 751 place cases
+    # of the record, so it closes when each of them is final.
+    places: dict[str, set[str]] = defaultdict(set)
+    for row in [*packet["cases"], *additional_cases]:
+        if str(row.get("source_field") or "") == "751":
+            places[str(row.get("control_number") or "")].add(str(row["disposition"]))
+    for row in [*packet["cases"], *additional_cases]:
+        cn = str(row.get("control_number") or "")
+        if (row.get("reason") != "production_place_not_resolved" or row["disposition"] in FINAL
+                or not places.get(cn) or not places[cn] <= FINAL):
+            continue
+        old = str(row["disposition"])
+        move(row, old, "closed")
+        totals[old] -= 1
+        if not totals[old]:
+            del totals[old]
+        totals["closed"] = totals.get("closed", 0) + 1
+        row["disposition"] = "closed"
+        row["completion_reason"] = "record_place_follows_its_final_751_cases_W-437"
+        moved["case_closed"] += 1
+
     records = {row["control_number"]: row.get("qid") for row in packet["checked_manuscripts"]}
     foreign_controls = frozenset(cn for cn, qid in records.items() if qid in foreign) | frozenset(
         decisions.get("deletion_controls", ()),

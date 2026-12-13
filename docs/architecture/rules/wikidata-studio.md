@@ -5159,3 +5159,11 @@ The user approved three review tables on 2026-12-13: the holders of MARC 942 and
 - `plan_reviewed_links` adds the missing claims in the write run: P1574 (with P1932 for an added title), and P195 or P127 with the one current shelfmark as P217 (and P1932 for a collector). Each claim cites the record. The W-402 guard of `confirm_corpus_plans` applies.
 
 Tests: `tests/unit/test_wikidata_gila_reviewed_links.py`.
+
+## Rule W-437 — The record place follows the 751 place cases of its record
+
+The audit opens a `production_place_not_resolved` case (field `751/260`) when the record has a place and the built item has no P1071. Each of these 80 records (audit `b550ba00`) also has its own 751 place cases, which state the same fact with the reviewed place table (W-423). `apply_final_states` closes the record-place case when every 751 case of its record is final (`record_place_follows_its_final_751_cases_W-437`). An open 751 case keeps it open.
+
+The place and heading tables gained the rows of the 2026-12-13 review whose Wikidata item carries the Library of Congress ID of the heading (P244): 38 places and 23 subject or genre headings. The other reviewed rows close by decision D3 (`not_provable_place_without_lc_matched_item`, `not_provable_heading_without_lcsh_matched_item`).
+
+Tests: `tests/unit/test_wikidata_gila_final_states.py`.
