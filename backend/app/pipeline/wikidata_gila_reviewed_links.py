@@ -259,6 +259,35 @@ def inscription_patches(record, manuscript, cn, build_claim) -> list:
     return patches
 
 
+@lru_cache(maxsize=1)
+def access_links() -> dict[str, list[dict]]:
+    data = json.loads((_DATA / "gila_access_links.json").read_text(encoding="utf-8"))
+    if data.get("version") != 1 or not data.get("reviewer") or not data.get("date"):
+        raise ValueError("The access link file needs version 1, a reviewer and a date.")
+    links: dict[str, list[dict]] = {}
+    for row in data["links"]:
+        links.setdefault(row["control_number"], []).append(row)
+    return links
+
+
+_URL_PROPERTIES = ("P953", "P973", "P6108", "P4765")
+
+
+def access_link_patches(record, manuscript, cn, build_claim) -> list:
+    """Rule W-441: an approved MARC 856 link is P973 with the exact URL (W-425 verifies it)."""
+    if set(_claim_values(manuscript, "P3959")) != {cn}:
+        return []
+    urls = {str(value).strip() for row in marc.occurrences(record) if row["tag"] == "856" for value in marc.values(row, "u")}
+    patches = []
+    for link in access_links().get(cn, []):
+        if link["qid"] != manuscript.get("id") or link["url"] not in urls:
+            continue
+        if any(_active(manuscript, pid, link["url"]) for pid in _URL_PROPERTIES):
+            continue
+        patches.append(build_claim(WikidataStatement("P973", link["url"], "url", references=nli_reference(cn))))
+    return patches
+
+
 def _qualifier_texts(claim, pid: str) -> list[str]:
     return [_snak_text(snak) for snak in (claim.get("qualifiers") or {}).get(pid, [])]
 
@@ -314,6 +343,7 @@ async def plan_reviewed_links(cases, records, *, check, build_claim, reader=None
             *title_link_patches(records[cn], manuscript, cn, build_claim),
             *person_role_patches(records[cn], manuscript, cn, build_claim),
             *inscription_patches(records[cn], manuscript, cn, build_claim),
+            *access_link_patches(records[cn], manuscript, cn, build_claim),
         ]
         if patches:
             plans.append(PlannedEdit(manuscript, patches, [], {qid: manuscript["lastrevid"]}))

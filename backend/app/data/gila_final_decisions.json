@@ -11704,6 +11704,874 @@
     "item_claim": null,
     "similarity": 0
    }
+  },
+  {
+   "case_id": "source:990001252740205171:4",
+   "state": "closed",
+   "reason": "not_provable_verify_language_scope_against_scan",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001252740205171",
+   "qid": "Q141747534",
+   "evidence": {
+    "audit_reason": "verify_language_scope_against_scan",
+    "property": null
+   },
+   "source_value_absent": true
+  },
+  {
+   "case_id": "source:990001373940205171:evidence:581:project:1",
+   "state": "closed",
+   "reason": "not_provable_citation_differs_from_full_marc",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001373940205171",
+   "qid": "Q141747679",
+   "evidence": {
+    "audit_reason": "citation_differs_from_full_marc",
+    "property": null
+   },
+   "source_value": "I. Mendelsohn, Descriptive catalogue of Semitic manuscripts (mostly Hebrew) in the libraries of Columbia University (typewritten PH 3857, F 17153, F 18337), no."
+  },
+  {
+   "case_id": "source:990001748970205171:5",
+   "state": "closed",
+   "reason": "not_provable_latin_title_requires_authority",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001748970205171",
+   "qid": "Q141175880",
+   "evidence": {
+    "audit_reason": "latin_title_requires_authority",
+    "property": null
+   },
+   "source_value_absent": true
+  },
+  {
+   "case_id": "source:990001850070205171:evidence:581:project:1",
+   "state": "closed",
+   "reason": "not_provable_citation_differs_from_full_marc",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001850070205171",
+   "qid": "Q141748143",
+   "evidence": {
+    "audit_reason": "citation_differs_from_full_marc",
+    "property": null
+   },
+   "source_value": "Mendel Metzger, \"The John Rylands Megillah and Some Other Illustrated Megilloth of the 15th to 17th Centuries\", Bulletin of the John Rylands Library 45 (1962): 165-166."
+  },
+  {
+   "case_id": "source:990001857360205171:3",
+   "state": "closed",
+   "reason": "not_provable_verify_language_scope_against_scan",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001857360205171",
+   "qid": "Q141748151",
+   "evidence": {
+    "audit_reason": "verify_language_scope_against_scan",
+    "property": null
+   },
+   "source_value_absent": true
+  },
+  {
+   "case_id": "source:990001915920205171:3",
+   "state": "closed",
+   "reason": "not_provable_verify_language_scope_against_scan",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001915920205171",
+   "qid": "Q141748280",
+   "evidence": {
+    "audit_reason": "verify_language_scope_against_scan",
+    "property": null
+   },
+   "source_value_absent": true
+  },
+  {
+   "case_id": "source:990001915930205171:3",
+   "state": "closed",
+   "reason": "not_provable_verify_language_scope_against_scan",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001915930205171",
+   "qid": "Q141175895",
+   "evidence": {
+    "audit_reason": "verify_language_scope_against_scan",
+    "property": null
+   },
+   "source_value_absent": true
+  },
+  {
+   "case_id": "source:990001915940205171:3",
+   "state": "closed",
+   "reason": "not_provable_verify_language_scope_against_scan",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001915940205171",
+   "qid": "Q141748281",
+   "evidence": {
+    "audit_reason": "verify_language_scope_against_scan",
+    "property": null
+   },
+   "source_value_absent": true
+  },
+  {
+   "case_id": "source:990001915950205171:3",
+   "state": "closed",
+   "reason": "not_provable_verify_language_scope_against_scan",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001915950205171",
+   "qid": "Q141748282",
+   "evidence": {
+    "audit_reason": "verify_language_scope_against_scan",
+    "property": null
+   },
+   "source_value_absent": true
+  },
+  {
+   "case_id": "source:990001915960205171:3",
+   "state": "closed",
+   "reason": "not_provable_verify_language_scope_against_scan",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001915960205171",
+   "qid": "Q141748284",
+   "evidence": {
+    "audit_reason": "verify_language_scope_against_scan",
+    "property": null
+   },
+   "source_value_absent": true
+  },
+  {
+   "case_id": "source:990001915970205171:3",
+   "state": "closed",
+   "reason": "not_provable_verify_language_scope_against_scan",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001915970205171",
+   "qid": "Q141748304",
+   "evidence": {
+    "audit_reason": "verify_language_scope_against_scan",
+    "property": null
+   },
+   "source_value_absent": true
+  },
+  {
+   "case_id": "source:990025916320205171:evidence:581:project:1",
+   "state": "closed",
+   "reason": "not_provable_citation_differs_from_full_marc",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990025916320205171",
+   "qid": "Q141754509",
+   "evidence": {
+    "audit_reason": "citation_differs_from_full_marc",
+    "property": null
+   },
+   "source_value": "Mendel Metzger, \"The John Rylands Megillah and Some Other Illustrated Megilloth of the 15th to 17th Centuries\", Bulletin of the John Rylands Library 45 (1962): 165-166."
+  },
+  {
+   "case_id": "fact:600cdb4c73eb41e0a0d7045d482dede59018d98dd1c2fbb1d1b0c04efbb1d0f0",
+   "state": "closed",
+   "reason": "not_provable_public_target_requires_resolution",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000454350205171",
+   "qid": "Q141746848",
+   "evidence": {
+    "audit_reason": "public_target_requires_resolution",
+    "property": "P1574"
+   },
+   "source_value": "דף 106א-117א: מגלת אסתר עם נקוד וטעמים. בסופה חתימה: \"\"ספרא חיים בא\"\"מ אברהם ברב סעדיה אלבשירי [הוא ר' יחיא בשירי]\"\"."
+  },
+  {
+   "case_id": "fact:14319a4c35d62a44ae487d8510dd79648a278826231b99dcdf31e934aab2b6c3",
+   "state": "closed",
+   "reason": "not_provable_public_target_requires_resolution",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000654100205171",
+   "qid": "Q141746981",
+   "evidence": {
+    "audit_reason": "public_target_requires_resolution",
+    "property": "P1574"
+   },
+   "source_value": "עץ חיים"
+  },
+  {
+   "case_id": "fact:3c18620d2b5031197b83de4f46e1d09604d62891088d586f554a238c9b9846f4",
+   "state": "closed",
+   "reason": "not_provable_public_target_requires_resolution",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000665780205171",
+   "qid": "Q141746989",
+   "evidence": {
+    "audit_reason": "public_target_requires_resolution",
+    "property": "P1574"
+   },
+   "source_value": "חסד לאברהם"
+  },
+  {
+   "case_id": "fact:579e9950318b48b18248153ac73638cadd355d62ca4a87f61c9b5de13486e5f7",
+   "state": "closed",
+   "reason": "not_provable_unknown_text_superseded_by_specific_exemplar",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000667860205171",
+   "qid": "Q141746992",
+   "evidence": {
+    "audit_reason": "unknown_text_superseded_by_specific_exemplar",
+    "property": "P1574"
+   },
+   "source_value": "כולל: תקונים, ומדרש הנעלם לבראשית, שיה\"\"ש ורות"
+  },
+  {
+   "case_id": "fact:a03aef4bfd425e7d802dea7f05d6655aca550c1ce4a9e4b5089db358ef9df846",
+   "state": "closed",
+   "reason": "not_provable_unknown_text_blocked_by_existing_exemplar",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000671520205171",
+   "qid": "Q141746995",
+   "evidence": {
+    "audit_reason": "unknown_text_blocked_by_existing_exemplar",
+    "property": "P1574"
+   },
+   "source_value": "כולל פרושים שונים בשוליים: \"\"חדושין\"\" (=פעמון זהב ורמון) לקוטים מהרמב\"\"ם ומשלחן ערוך"
+  },
+  {
+   "case_id": "fact:09edbe8d6d1c7c99fd1e1a189a26e0923e64becfd7dde72984facdb97df8050f",
+   "state": "closed",
+   "reason": "not_provable_public_target_requires_resolution",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000694400205171",
+   "qid": "Q141747005",
+   "evidence": {
+    "audit_reason": "public_target_requires_resolution",
+    "property": "P1574"
+   },
+   "source_value": "מדרש החכמה"
+  },
+  {
+   "case_id": "fact:d5c67519deee4de0bee3070e165be4d8c762a6e50f873d799aa60d28da409502",
+   "state": "closed",
+   "reason": "not_provable_public_target_requires_resolution",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000759620205171",
+   "qid": "Q141175744",
+   "evidence": {
+    "audit_reason": "public_target_requires_resolution",
+    "property": "P1574"
+   },
+   "source_value": "מגיד מישרים"
+  },
+  {
+   "case_id": "fact:cd5810a59791202c6975d4fd261d16005037754610ceba8c09ac1f199e04f799",
+   "state": "closed",
+   "reason": "not_provable_source_date_conflict_or_boundary_requires_review",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000825080205171",
+   "qid": "Q141175769",
+   "evidence": {
+    "audit_reason": "source_date_conflict_or_boundary_requires_review",
+    "property": "P571"
+   },
+   "source_value": "מאה ט\"ז-י\"ז, לפני תל\"ו (1676)"
+  },
+  {
+   "case_id": "fact:0e82ae6a6d6321a29e5b1d64223a43a3976a6fb63529023d530003aeff47de98",
+   "state": "closed",
+   "reason": "not_provable_work_author_or_source_requires_review",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000827290205171",
+   "qid": "Q141175770",
+   "evidence": {
+    "audit_reason": "work_author_or_source_requires_review",
+    "property": "P1574"
+   },
+   "source_value": "כולל פיוטים ווידויים ותרגומים ממחברים נוספים בין השאר סוניטה (באיטלקית) \"\"הר\"\"ר יהודה סיני יצ\"\"ו\"\" קולוניה כנראה לכבוד המחבר י[חזקיה] ריאטי (דף 1ב), \"\"ויכוח לשחרית צ\"\"כ [=צום כפור] קודם ברכי נפשי חברו האלוף כמה\"\"ר אברהם פרווינצאלי ממנטובה\"\""
+  },
+  {
+   "case_id": "fact:d3a6e62f2ad93262dc668be51f5eab2cd37dc195f05ba43b7580030b8cc0ac0a",
+   "state": "closed",
+   "reason": "not_provable_source_date_conflict_or_boundary_requires_review",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000846660205171",
+   "qid": "Q141747160",
+   "evidence": {
+    "audit_reason": "source_date_conflict_or_boundary_requires_review",
+    "property": "P571"
+   },
+   "source_value": "שס\"ג (1603), מאה י\"ט"
+  },
+  {
+   "case_id": "fact:397c30093c85864afb52747d87e21a283070cc27104ad49c6b1a6d918f7cecb4",
+   "state": "closed",
+   "reason": "not_provable_unknown_text_blocked_by_existing_exemplar",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000856010205171",
+   "qid": "Q141175772",
+   "evidence": {
+    "audit_reason": "unknown_text_blocked_by_existing_exemplar",
+    "property": "P1574"
+   },
+   "source_value": "כולל: \"\"סדר קריאת השבוע\"\" ו\"\"סדר קריאת השבתות\"\" ומועדים, \"\"מי שברך\"\" (54א-55ב), כולל גם נוסח ביוונית, \"\"יקום פורקן\"\", \"\"אב הרחמים\"\", ו\"\"יזכור\"\" לאישים מרכזיים בקהילת קנדיאה (חכמים ונדבנים"
+  },
+  {
+   "case_id": "fact:28a790d73b69acee93a394eea8f1593468152e1a3313e6275f60f4d66df7dc20",
+   "state": "closed",
+   "reason": "not_provable_unknown_text_blocked_by_existing_exemplar",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000856010205171",
+   "qid": "Q141175772",
+   "evidence": {
+    "audit_reason": "unknown_text_blocked_by_existing_exemplar",
+    "property": "P1574"
+   },
+   "source_value": "כולל: \"\"סדר קריאת השבוע\"\" ו\"\"סדר קריאת השבתות\"\" ומועדים, \"\"מי שברך\"\" (54א-55ב), כולל גם נוסח ביוונית, \"\"יקום פורקן\"\", \"\"אב הרחמים\"\", ו\"\"יזכור\"\" לאישים מרכזיים בקהילת קנדיאה (חכמים ונדבנים"
+  },
+  {
+   "case_id": "fact:048f93c1d154c4ea98f92da1005f2690aa4887a53196da2835979031f30c1624",
+   "state": "closed",
+   "reason": "not_provable_public_target_requires_resolution",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001029260205171",
+   "qid": "Q141747255",
+   "evidence": {
+    "audit_reason": "public_target_requires_resolution",
+    "property": "P1574"
+   },
+   "source_value": "בעל ברית אברהם"
+  },
+  {
+   "case_id": "fact:15b32c4c73eda7029c611e179b2407be39c34f08ebc7d209d44c4c2078bb3768",
+   "state": "closed",
+   "reason": "not_provable_source_date_conflict_or_boundary_requires_review",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001062450205171",
+   "qid": "Q141747278",
+   "evidence": {
+    "audit_reason": "source_date_conflict_or_boundary_requires_review",
+    "property": "P571"
+   },
+   "source_value": "1620, מאה י\"ז-י\"ח"
+  },
+  {
+   "case_id": "fact:ae296010dde68750e2cddcd037f394f8f1be3e80be0df270649562c7bae2560c",
+   "state": "closed",
+   "reason": "not_provable_public_target_requires_resolution",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001127540205171",
+   "qid": "Q141747351",
+   "evidence": {
+    "audit_reason": "public_target_requires_resolution",
+    "property": "P1574"
+   },
+   "source_value": "אור זרוע"
+  },
+  {
+   "case_id": "fact:e2d0d5d6636080378291e298e23126ccec2d5386ae8eb363264d1ca554e34f21",
+   "state": "closed",
+   "reason": "not_provable_public_target_requires_resolution",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001291720205171",
+   "qid": "Q141747604",
+   "evidence": {
+    "audit_reason": "public_target_requires_resolution",
+    "property": "P1574"
+   },
+   "source_value": "פרוש כתובים ליפת בן עלי (שיר השירים)"
+  },
+  {
+   "case_id": "fact:337f98a128a4170969ce35c993890a4deb37fbf07ca82aca7897420ef55507c8",
+   "state": "closed",
+   "reason": "not_provable_source_date_conflict_or_boundary_requires_review",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001324370205171",
+   "qid": "Q141747618",
+   "evidence": {
+    "audit_reason": "source_date_conflict_or_boundary_requires_review",
+    "property": "P571"
+   },
+   "source_value": "מאה י\"ז, תי\"ח (1658)"
+  },
+  {
+   "case_id": "fact:4abbf298d2c795e89fd36548ed8cb1285daf36b92427501264761c2f38bb0355",
+   "state": "closed",
+   "reason": "not_provable_source_date_conflict_or_boundary_requires_review",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001324750205171",
+   "qid": "Q141747621",
+   "evidence": {
+    "audit_reason": "source_date_conflict_or_boundary_requires_review",
+    "property": "P571"
+   },
+   "source_value": "מאה י\"ז, א'תתקכ\"א לשטרות, (1610) תי\"ו (1656), תקי\"ב (1752)"
+  },
+  {
+   "case_id": "fact:ff331f80b0b479ae9db6da7810645b554c727636ccb1e027ffee2d2a833fd691",
+   "state": "closed",
+   "reason": "not_provable_source_date_conflict_or_boundary_requires_review",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001326670205171",
+   "qid": "Q141747622",
+   "evidence": {
+    "audit_reason": "source_date_conflict_or_boundary_requires_review",
+    "property": "P571"
+   },
+   "source_value": "מאה י\"ז (לפני 1618)"
+  },
+  {
+   "case_id": "fact:c336d2ebbbc9b1c6782a54a0e49d14fc006c8b56aec21ad3119159fc01dedb38",
+   "state": "closed",
+   "reason": "not_provable_public_target_requires_resolution",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001345390205171",
+   "qid": "Q141747634",
+   "evidence": {
+    "audit_reason": "public_target_requires_resolution",
+    "property": "P1574"
+   },
+   "source_value": "הליכות עולם"
+  },
+  {
+   "case_id": "fact:0569a0c53ca1c12a2edbae010dd189b829b838b9e4ce5e22d0e36ba374fadde9",
+   "state": "closed",
+   "reason": "not_provable_public_target_requires_resolution",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001375760205171",
+   "qid": "Q141747680",
+   "evidence": {
+    "audit_reason": "public_target_requires_resolution",
+    "property": "P1574"
+   },
+   "source_value": "בדפים 1א-3ב: \"\"מספר הכוכבים ושמותיהן לר' אברהם בר חייא\"\". פותח: \"\"מספר כוכבי שבת שחקקו הקדמוני' מקומותן בספריהן הן אלף כוכב\"\"."
+  },
+  {
+   "case_id": "fact:192792888a428d67112c4394d74a2ad6ff47f4eb0d62173af4cc25de76b39060",
+   "state": "closed",
+   "reason": "not_provable_public_target_requires_resolution",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001398050205171",
+   "qid": "Q141747691",
+   "evidence": {
+    "audit_reason": "public_target_requires_resolution",
+    "property": "P1574"
+   },
+   "source_value": "צורת הארץ"
+  },
+  {
+   "case_id": "fact:af5d00e73a354466280a000c8060ca269373ff385a96647bae7ec3239fd7f69c",
+   "state": "closed",
+   "reason": "not_provable_live_work_author_or_source_requires_review",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001510630205171",
+   "qid": "Q141747778",
+   "evidence": {
+    "audit_reason": "live_work_author_or_source_requires_review",
+    "property": "P1574"
+   },
+   "source_value": "מעבר יבק"
+  },
+  {
+   "case_id": "fact:da1601b7a6e5940a2f22fbcff4e4a1c32f4a685d9fbcf04002ce0c1a3351d45f",
+   "state": "closed",
+   "reason": "not_provable_public_target_requires_resolution",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001514710205171",
+   "qid": "Q141747780",
+   "evidence": {
+    "audit_reason": "public_target_requires_resolution",
+    "property": "P1574"
+   },
+   "source_value": "פרוש כתובים ליפת בן עלי (תהלים, ספר ב)"
+  },
+  {
+   "case_id": "fact:b48a4e4c94622c15be0dff32c44e5ad33c79eb3e37572ea6b99ad24a28c620c1",
+   "state": "closed",
+   "reason": "not_provable_source_date_conflict_or_boundary_requires_review",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001719610205171",
+   "qid": "Q141747952",
+   "evidence": {
+    "audit_reason": "source_date_conflict_or_boundary_requires_review",
+    "property": "P571"
+   },
+   "source_value": "מאה י\"ז-י\"ח (אחרי שנת 1694, שנת מותה של המלכה)"
+  },
+  {
+   "case_id": "fact:0c6698b5b36da737de717b46900b91c9fa5d9a7e7c9fa30ffe2ee4fd6906cfad",
+   "state": "closed",
+   "reason": "not_provable_latin_title_requires_authority",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001748970205171",
+   "qid": "Q141175880",
+   "evidence": {
+    "audit_reason": "latin_title_requires_authority",
+    "property": "P1574"
+   },
+   "source_value": "Diodati Segre"
+  },
+  {
+   "case_id": "fact:674f19b6f7fc68eb59d9d430b432325d98a24ac83dba89e05d18c90010d5d90d",
+   "state": "closed",
+   "reason": "not_provable_public_target_requires_resolution",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001761710205171",
+   "qid": "Q141748075",
+   "evidence": {
+    "audit_reason": "public_target_requires_resolution",
+    "property": "P1574"
+   },
+   "source_value": "נחמת הפילוסופיה"
+  },
+  {
+   "case_id": "fact:48774034f7f2cfc49daa0d1985577cd5e70197b3c03884496657f03c76baf948",
+   "state": "closed",
+   "reason": "not_provable_work_author_or_source_requires_review",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001859230205171",
+   "qid": "Q141748157",
+   "evidence": {
+    "audit_reason": "work_author_or_source_requires_review",
+    "property": "P1574"
+   },
+   "source_value": "שערי אורה"
+  },
+  {
+   "case_id": "fact:78c671237861e1b6a951c93fa099256e98f06dd0563f6b3249f85c9733586a3f",
+   "state": "closed",
+   "reason": "not_provable_public_target_requires_resolution",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001902100205171",
+   "qid": "Q141748190",
+   "evidence": {
+    "audit_reason": "public_target_requires_resolution",
+    "property": "P1574"
+   },
+   "source_value": "שלחן ערוך"
+  },
+  {
+   "case_id": "fact:e19a785b80faec3e4e2172382b0b600c09ed6e18b265a745abf5230985a13f49",
+   "state": "closed",
+   "reason": "not_provable_public_target_requires_resolution",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001926380205171",
+   "qid": "Q141748320",
+   "evidence": {
+    "audit_reason": "public_target_requires_resolution",
+    "property": "P1574"
+   },
+   "source_value": "ילקוט ראובני"
+  },
+  {
+   "case_id": "fact:abdc18f10635795f42ba81ebd8e7e1cfda8c98c390a5b337b3d91bbe1f127b2d",
+   "state": "closed",
+   "reason": "not_provable_public_target_requires_resolution",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001929740205171",
+   "qid": "Q141748321",
+   "evidence": {
+    "audit_reason": "public_target_requires_resolution",
+    "property": "P1574"
+   },
+   "source_value": "ספר השרשים"
+  },
+  {
+   "case_id": "fact:37e9304e2c4828da8aea2234b251e043647515191966cae775eeca917dcfa4c4",
+   "state": "closed",
+   "reason": "not_provable_public_target_requires_resolution",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001949060205171",
+   "qid": "Q141748333",
+   "evidence": {
+    "audit_reason": "public_target_requires_resolution",
+    "property": "P1574"
+   },
+   "source_value": "ספר ההקדמות"
+  },
+  {
+   "case_id": "fact:fb0627fa6a402a2d3ede0711496906f5ab41ac74cc72d0944de0b3a8a0c36967",
+   "state": "closed",
+   "reason": "not_provable_unknown_text_blocked_by_existing_exemplar",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990025887520205171",
+   "qid": "Q141748413",
+   "evidence": {
+    "audit_reason": "unknown_text_blocked_by_existing_exemplar",
+    "property": "P1574"
+   },
+   "source_value": "כולל בין השאר: תפלות של חול, שבת, \"\"מסכת אבות\"\" ([13]ב-[20]א), \"\"פסח\"\" ([23]א-[44]ב) ובו גם: \"\"פירוש ההגדה\"\" בעברית ובערבית, \"\"תפלת התעניות\"\" ([45]א-[51]ב), \"\"תפלת ראש השנה\"\" ([45]ב-[55]א), \"\"תפלת עשרת ימי תשובה\"\" ו\"\"תפלת כפורים\"\" ([55]ב-[58]א), \"\"תפלת חג הסוכות\"\" ([58]א-[59]א), \"\"תפלת שמיני עצרת\"\" ([59]א-[66]ב), \"\"סדר העשייה בשמונת ימי חנוכה\"\" הכולל גם את \"\"מגלת בני חשמנאי\"\" בערבית ([66]ב-[71]ב), \"\"תפלת פורים\"\" כולל גם את מגלת אסתר עם תרגום רס\"\"ג ([71]ב-[84]ב), \"\"נוסח ברכת אירוסין\"\" ([129]א-[130]ב), \"\"ברכות המילה\"\" ([130]ב-[133]א), \"\"עבור השנים\"\" ([135]ב-[146]ב) הלוח מתחיל ב\"\"מחזור רפ\"\"ה\"\" שנת הת\"\"ו, \"\"נוסח הכתובות והגטין והשטרות\"\" ([147]א-[154]א), \"\"תפסיר איכה\"\" ([165]ב-[168]ב)"
+  },
+  {
+   "case_id": "fact:97ad94204b95b9429e83a981998b4b813b31f8777256784e970e4b1e57a77331",
+   "state": "closed",
+   "reason": "not_provable_work_target_identity_requires_review",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990026898070205171",
+   "qid": "Q141748421",
+   "evidence": {
+    "audit_reason": "work_target_identity_requires_review",
+    "property": "P1574"
+   },
+   "source_value": "כולל תפילות לכל השנה וביניהם: פירוש בערבית להגדה של פסח מאת יחיא בשירי, מגילת איכה עם תרגום לערבית, מגילת בני חשמונאי בארמית עם תרגום לערבית, מגילת אסתר עם תרגום לערבית, \"\"עיבור השנים\"\" בערבית מאת מעוצ'ה בן שלמה בן מנצור אללדאני, ואחריו לוחות המתחילות באמצע מחזור רפ\"\"ה בשנת \"\"התג\"\" והיא כנראה שנת כתיבתו של התכלאל"
+  },
+  {
+   "case_id": "fact:8b714b04d2e72b2eba5b406da07ca3b34e3ff9069555383e2da746cf15d34102",
+   "state": "closed",
+   "reason": "not_provable_work_target_identity_requires_review",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990026898070205171",
+   "qid": "Q141748421",
+   "evidence": {
+    "audit_reason": "work_target_identity_requires_review",
+    "property": "P1574"
+   },
+   "source_value": "כולל תפילות לכל השנה וביניהם: פירוש בערבית להגדה של פסח מאת יחיא בשירי, מגילת איכה עם תרגום לערבית, מגילת בני חשמונאי בארמית עם תרגום לערבית, מגילת אסתר עם תרגום לערבית, \"\"עיבור השנים\"\" בערבית מאת מעוצ'ה בן שלמה בן מנצור אללדאני, ואחריו לוחות המתחילות באמצע מחזור רפ\"\"ה בשנת \"\"התג\"\" והיא כנראה שנת כתיבתו של התכלאל"
+  },
+  {
+   "case_id": "fact:bdca0fb20b4c2aa1cea40a3a1f42776ccfe36a99336bee6705e014af40ac774d",
+   "state": "closed",
+   "reason": "not_provable_public_target_requires_resolution",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990027840460205171",
+   "qid": "Q141748426",
+   "evidence": {
+    "audit_reason": "public_target_requires_resolution",
+    "property": "P1574"
+   },
+   "source_value": "דרושים"
+  },
+  {
+   "case_id": "fact:11a9e3b01cc84427dce88c0b6a6119cd3d4e334c83ef89a5380085df177e4200",
+   "state": "closed",
+   "reason": "not_provable_source_date_conflict_or_boundary_requires_review",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990033648400205171",
+   "qid": "Q141748431",
+   "evidence": {
+    "audit_reason": "source_date_conflict_or_boundary_requires_review",
+    "property": "P571"
+   },
+   "source_value": "מאה י\"ז (1646 בערך)"
+  },
+  {
+   "case_id": "fact:25fd5ec9d75b2d86308a1903aaccc5d7e5aa6e4ff07d0c53f092a98b1210d8c2",
+   "state": "closed",
+   "reason": "not_provable_source_date_conflict_or_boundary_requires_review",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990033790980205171",
+   "qid": "Q141748435",
+   "evidence": {
+    "audit_reason": "source_date_conflict_or_boundary_requires_review",
+    "property": "P571"
+   },
+   "source_value": "מאה י\"ז (1640 לערך)"
+  },
+  {
+   "case_id": "fact:7646d0934cc2caf0a6e7ac1349edb269bd3fee11d8461a24fd91edb0fd899c6a",
+   "state": "closed",
+   "reason": "not_provable_public_target_requires_resolution",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990034376070205171",
+   "qid": "Q141748440",
+   "evidence": {
+    "audit_reason": "public_target_requires_resolution",
+    "property": "P1574"
+   },
+   "source_value": "Ledger"
+  },
+  {
+   "case_id": "fact:3da3bc795b25f6927d6a65575dbcd0242a9b6a46c29158cf7eb65d2479221b6f",
+   "state": "closed",
+   "reason": "not_provable_public_target_requires_resolution",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990038692590205171",
+   "qid": "Q141175902",
+   "evidence": {
+    "audit_reason": "public_target_requires_resolution",
+    "property": "P1574"
+   },
+   "source_value": "דף 1ב-2ב: ספר הצווי מאת משה בן מימון, פותח: \"\"זה הקונדריס מדבר בדברי מוסר וצוואה שצוה הרב הגדול רבינו משה בן מימון ז\"\"ל לבנו החכם ר' אברהם ומקצתו כתוב בו שאלות ותשובות מהרב הנזכר ז\"\"ל\"\". הצוואה קצרה יותר מהנוסח שפרסם ש\"\"א וורטהיימר, בספר ספר זכרון לראשונים ולאחרונים (ירושלים תרס\"\"ט) ופותח: \"\"דע בני אברהם ירחמך האל ית' כי ראוי לנו שנדע באמת ...\"\"."
+  },
+  {
+   "case_id": "stale-catalogue-edit:QDraft_MS_990000645310205171",
+   "state": "closed",
+   "reason": "not_provable_stale_catalogue_edit",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000645310205171",
+   "qid": null,
+   "evidence": {
+    "audit_reason": "stale_catalogue_edit",
+    "property": null
+   },
+   "source_value_absent": true
+  },
+  {
+   "case_id": "stale-catalogue-edit:QDraft_MS_990000656400205171",
+   "state": "closed",
+   "reason": "not_provable_stale_catalogue_edit",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000656400205171",
+   "qid": null,
+   "evidence": {
+    "audit_reason": "stale_catalogue_edit",
+    "property": null
+   },
+   "source_value_absent": true
+  },
+  {
+   "case_id": "stale-catalogue-edit:QDraft_MS_990000665230205171",
+   "state": "closed",
+   "reason": "not_provable_stale_catalogue_edit",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000665230205171",
+   "qid": null,
+   "evidence": {
+    "audit_reason": "stale_catalogue_edit",
+    "property": null
+   },
+   "source_value_absent": true
+  },
+  {
+   "case_id": "stale-catalogue-edit:QDraft_MS_990000896070205171",
+   "state": "closed",
+   "reason": "not_provable_stale_catalogue_edit",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000896070205171",
+   "qid": null,
+   "evidence": {
+    "audit_reason": "stale_catalogue_edit",
+    "property": null
+   },
+   "source_value_absent": true
+  },
+  {
+   "case_id": "stale-catalogue-edit:QDraft_MS_990001028930205171",
+   "state": "closed",
+   "reason": "not_provable_stale_catalogue_edit",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001028930205171",
+   "qid": null,
+   "evidence": {
+    "audit_reason": "stale_catalogue_edit",
+    "property": null
+   },
+   "source_value_absent": true
+  },
+  {
+   "case_id": "stale-catalogue-edit:QDraft_MS_990001218770205171",
+   "state": "closed",
+   "reason": "not_provable_stale_catalogue_edit",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001218770205171",
+   "qid": null,
+   "evidence": {
+    "audit_reason": "stale_catalogue_edit",
+    "property": null
+   },
+   "source_value_absent": true
+  },
+  {
+   "case_id": "fact:48c6fc1e7b508d658b66a5be9c530c8c15273efd96f65316fd3979b286d393e3",
+   "state": "closed",
+   "reason": "not_provable_source_identity_or_scope_requires_review",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001190060205171",
+   "qid": "Q141747462",
+   "evidence": {
+    "audit_reason": "source_identity_or_scope_requires_review",
+    "property": null
+   },
+   "source_value": "כולל עדות על \"\"ארבעה וחמשה אנשים מבני אשכנז\"\" על העלמותו של \"\"יאודה בעלה של מרים חתנו של יצחק הלוי\"\" בהתקפת \"\"הטאטאר\"\" על עיר \"\"מיקולוניס\"\" שבע שנים לפני מתן העדות ב\"\"שנת התמ\"\"ב ליצירה בקושטנדינה\"\" בעדות תאור של המצור וההתקפה על העיר הנ\"\"ל"
+  },
+  {
+   "case_id": "fact:4e742699595f0662aecebea571b1e66650936a7812cbb947b48c6df82a1205bb",
+   "state": "closed",
+   "reason": "not_provable_source_identity_or_scope_requires_review",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001354970205171",
+   "qid": "Q141747649",
+   "evidence": {
+    "audit_reason": "source_identity_or_scope_requires_review",
+    "property": null
+   },
+   "source_value": "כולל מקומות שבו בוצעה ההלוואה, בין השאר: \"\"ויללא נווא\"\", \"\"טיסניצו\"\", \"\"וואלמאקא\"\", \"\"קאסינא מונסו\"\", \"\"מוראנו\"\", \"\"קאסלי\"\" [מונפיראטו], \"\"גייארולי\"\" \"\"אללאפיללא\"\""
+  },
+  {
+   "case_id": "fact:d82ef3bdb2051ca026930e5d013bfe83e71469fe2189ab9ceac6720ef7b77bc0",
+   "state": "closed",
+   "reason": "not_provable_source_identity_or_scope_requires_review",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001761790205171",
+   "qid": "Q141748077",
+   "evidence": {
+    "audit_reason": "source_identity_or_scope_requires_review",
+    "property": null
+   },
+   "source_value": "דף 1א-10ב: חדושים מסודרים בסדר א\"\"ב של ערבים, מגיע עד \"\"ערך משה\"\"."
+  },
+  {
+   "case_id": "fact:dd85ca68287e40636793035288783e25715743958df0c4b2629680a135283247",
+   "state": "closed",
+   "reason": "not_provable_source_identity_or_scope_requires_review",
+   "reviewer": "Alexander Goldberg (small group review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990032561810205171",
+   "qid": "Q141748429",
+   "evidence": {
+    "audit_reason": "source_identity_or_scope_requires_review",
+    "property": null
+   },
+   "source_value": "כולל כמה ציורים, ציור גדול וצבעוני בערך \"\"בר שניא\"\""
   }
  ],
  "readd_after_removal": {

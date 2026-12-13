@@ -5191,3 +5191,9 @@ The user approved the inscription table on 2026-12-13. `app/data/gila_inscriptio
 `inscription_patches` (in `wikidata_gila_reviewed_links.py`) applies a fix only while the record has the note and no claim states it yet. A replacement keeps the claim, its qualifiers and its references, and changes only the text; `preserves_claim_evidence` accepts that change only for an approved text in the same language. An addition is a new P1684 claim in Hebrew with the colophon role (P3831 Q372474) and the record reference. 20 notes without a transcription, or title-page text already on the item, close with evidence.
 
 Tests: `tests/unit/test_wikidata_gila_reviewed_links.py`.
+
+## Rule W-441 — Approved access links and the small group closures
+
+The user approved the small group table on 2026-12-13. 17 MARC 856 links to a digitization at another library are in `app/data/gila_access_links.json`; `access_link_patches` adds P973 with the exact URL and the record reference while the record still has the URL and no P953, P973, P6108 or P4765 claim has it. W-425 then verifies the case. 62 cases that MARC and the authority files cannot prove (work identity in contents notes, date conflicts, language scope that needs the scan, stale catalogue edits, citation differences) close with evidence by D3. A decision for a case without a source value says `source_value_absent`.
+
+Tests: `tests/unit/test_wikidata_gila_reviewed_links.py`.

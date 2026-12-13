@@ -142,3 +142,16 @@ def test_an_approved_colophon_text_replaces_the_different_text_or_is_added(monke
     assert links.inscription_patches(record, _entity(P1684=[patch]), CN, repair_claim_builder()) == []
     changed = {"001": CN, "marc_occurrences": [_field("957", 1, ("a", "קולופון: אחר"))]}
     assert links.inscription_patches(changed, _entity(), CN, repair_claim_builder()) == []
+
+
+def test_an_approved_access_link_becomes_one_p973_claim(monkeypatch):
+    from app.pipeline import wikidata_gila_reviewed_links as links
+    from app.pipeline.wikidata_gila_people_batch import repair_claim_builder
+
+    url = "https://search.rsl.ru/ru/record/01009549991"
+    monkeypatch.setattr(links, "access_links", lambda: {CN: [{"control_number": CN, "qid": "Q1", "url": url}]})
+    record = {"001": CN, "marc_occurrences": [_field("856", 1, ("u", url))]}
+    [patch] = links.access_link_patches(record, _entity(), CN, repair_claim_builder())
+    assert patch["mainsnak"]["property"] == "P973" and patch["mainsnak"]["datavalue"]["value"] == url
+    assert links.access_link_patches(record, _entity(P973=[_claim("P973", url)]), CN, repair_claim_builder()) == []
+    assert links.access_link_patches({"001": CN, "marc_occurrences": []}, _entity(), CN, repair_claim_builder()) == []

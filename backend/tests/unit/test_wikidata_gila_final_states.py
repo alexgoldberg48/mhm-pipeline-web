@@ -433,7 +433,8 @@ def test_cases_that_the_sources_cannot_prove_close_with_their_reason() -> None:
     reasons = {row["reason"] for row in data["decisions"].values()}
     assert {"not_provable_no_authority_record", "not_provable_homonym_in_authority_file",
             "not_provable_place_role_not_stated"} <= reasons
-    assert all(row.get("source_value") and row.get("control_number")
+    # A case without a source value (a stale catalogue edit) says so explicitly.
+    assert all((row.get("source_value") or row.get("source_value_absent")) and row.get("control_number")
                for row in data["decisions"].values())
 
 
