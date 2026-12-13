@@ -12572,6 +12572,747 @@
     "property": null
    },
    "source_value": "כולל כמה ציורים, ציור גדול וצבעוני בערך \"\"בר שניא\"\""
+  },
+  {
+   "case_id": "passage:89ccb27b2a8ba0e71b609c0950948f3750c1018252a8bbd792a1c7f7d6708afb",
+   "state": "closed",
+   "reason": "coded_field_008_states_the_041_and_260_facts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000558260205171",
+   "source_value": "070917s1683    ye      r     000 0 heb d",
+   "qid": "Q141746872",
+   "evidence": {
+    "field": "008"
+   }
+  },
+  {
+   "case_id": "passage:28829f4fd3d86f6f387f372e6faa8b2a1b7b8b42c489ec34ba2a6eac1208bba7",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000610900205171",
+   "source_value": "רש\"י",
+   "qid": "Q141746951",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:18b0037078e9622357706c9822d989c2e30acdca3f8bbc7b08afd3555448b1fa",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000672460205171",
+   "source_value": "מזרחית?",
+   "qid": "Q141746996",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:753771781bdaf7b6f60a57918e08c5004d49741795dc1bbe142e1aa632d863ae",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000799150205171",
+   "source_value": "קראית",
+   "qid": "Q141747094",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:c0c69899589d83fb5aea4e12b1997a940ff05bdc15db8f5cb079afb6be775146",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000801730205171",
+   "source_value": "קראית",
+   "qid": "Q141747097",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:6c2cbae87dbe56e2a6bf668c7305d63d608f4942de995e3cacd436aba2fb5004",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000818510205171",
+   "source_value": "קראית",
+   "qid": "Q141747144",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:16a1b690651ccaab8c4fbb88cd87eb9a540c05e77e5da0d9c55af4ed59d88f66",
+   "state": "closed",
+   "reason": "coded_field_008_states_the_041_and_260_facts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000825080205171",
+   "source_value": "070802s1676    xx      r     000 0 heb d",
+   "qid": "Q141175769",
+   "evidence": {
+    "field": "008"
+   }
+  },
+  {
+   "case_id": "passage:6cc88169636e73538ccd5eada5fa9625d9c474a5b4d4f47d4b7b7bea1bbfb3f4",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000829710205171",
+   "source_value": "קראית",
+   "qid": "Q141747152",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:2ae72a8fc0a141a00c59f2f922d348afa95c1e4385963b708441527a988cbbf5",
+   "state": "closed",
+   "reason": "coded_field_008_states_the_041_and_260_facts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000846660205171",
+   "source_value": "060806s1603    xx      r     000 0 heb d",
+   "qid": "Q141747160",
+   "evidence": {
+    "field": "008"
+   }
+  },
+  {
+   "case_id": "passage:6bc81520a9d5a205b6c5778e3d9eb19a580ee07da89d7ee09282fd11af46d3e3",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000864590205171",
+   "source_value": "קראית",
+   "qid": "Q141175776",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:f6455f77335142b7ac0f3753da6f76ea69cbd715f6fb3ef668fd87ab341410f2",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000864630205171",
+   "source_value": "קראית",
+   "qid": "Q141747167",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:d0e8082fa371bc7e5dc93b841d955ccb8b9b85994aa20ed17b45f0982824c4c8",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000870540205171",
+   "source_value": "קראית",
+   "qid": "Q141747168",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:8f34bfb65bac864de61535c90b32251eb0c6bdd8b90c551c723351f6787feca9",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000880710205171",
+   "source_value": "נוצרית",
+   "qid": "Q141175778",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:761edc9603db88a015720a5b4a56e721c31ed87695ab8cad5555f96f415e081e",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000943910205171",
+   "source_value": "נוצרית",
+   "qid": "Q141747203",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:2bbddc22554938d17678776680d48ed31e153ffb04fe0c90ca90a0a873f7469a",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990000959100205171",
+   "source_value": "נוצרית",
+   "qid": "Q141747218",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:176e532af2a6a0c92a09ac0d481171b76c71e267b89ca87ad8d8f67e1e1dcc4d",
+   "state": "closed",
+   "reason": "not_provable_variant_title_without_work_item",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001042390205171",
+   "source_value": "מפתח שלמה בצרפתית",
+   "qid": "Q141747268",
+   "evidence": {
+    "field": "246"
+   }
+  },
+  {
+   "case_id": "passage:499fe77b135df8b94634e9b76d893bfc9a2e7840e85653dcd9606a221baa379a",
+   "state": "closed",
+   "reason": "coded_field_008_states_the_041_and_260_facts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001062450205171",
+   "source_value": "070917m16uu18uuxx      r     000 0 ara d",
+   "qid": "Q141747278",
+   "evidence": {
+    "field": "008"
+   }
+  },
+  {
+   "case_id": "passage:92cfd7713e776529498bf3a5fe67b773ff3b36e7674d9aa92bd7c77a889dc66e",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001068010205171",
+   "source_value": "מערבית?",
+   "qid": "Q141747293",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:81585434d18c8bef4e5f9be7f35a09192faa330b56f774252b9707a811dfad47",
+   "state": "closed",
+   "reason": "not_provable_variant_title_without_work_item",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001111010205171",
+   "source_value": "Clavis Linguae Sanctae, 1666.",
+   "qid": "Q141747329",
+   "evidence": {
+    "field": "246"
+   }
+  },
+  {
+   "case_id": "passage:6b27c3b7e2c22a6b860678749b7df721e1666e5a1d212d86d19dc6ba0ef62e74",
+   "state": "closed",
+   "reason": "coded_field_008_states_the_041_and_260_facts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001119980205171",
+   "source_value": "050529s1693    xx      r     000 0 por d",
+   "qid": "Q141747340",
+   "evidence": {
+    "field": "008"
+   }
+  },
+  {
+   "case_id": "passage:14e7f528f3c766a7545c599a89101e1ecda0a1916667aafe24f7c4cb989a3cd4",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001134130205171",
+   "source_value": "שומרונית",
+   "qid": "Q141747355",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:603439b7c767a06211582a688c22290baa483c64eab835f47b8902239e525d06",
+   "state": "closed",
+   "reason": "script_value_in_record_with_two_scripts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001134600205171",
+   "source_value": "איטלקית",
+   "qid": "Q141747356",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:d013d64f898985936d5dcaaa14694dded212be363f498ef85482f5ebf4a29afb",
+   "state": "closed",
+   "reason": "script_value_in_record_with_two_scripts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001134600205171",
+   "source_value": "ספרדית",
+   "qid": "Q141747356",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:6280e05fe685e8d43a543f3985fa33b04426eeb5819ee87405bd16d4a7dbdf4d",
+   "state": "closed",
+   "reason": "coded_field_008_states_the_041_and_260_facts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001155760205171",
+   "source_value": "070917s1677    xx      r     000 0 ita d",
+   "qid": "Q141747446",
+   "evidence": {
+    "field": "008"
+   }
+  },
+  {
+   "case_id": "passage:2ce034dd06b00bd219586b9388b7ddaa91bacea700f4d430d48c946d00fa3df1",
+   "state": "closed",
+   "reason": "coded_field_008_states_the_041_and_260_facts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001162290205171",
+   "source_value": "060103s1688    xx      r     000 0 jrb d",
+   "qid": "Q141747449",
+   "evidence": {
+    "field": "008"
+   }
+  },
+  {
+   "case_id": "passage:fe496d0ae1ad068485d6adc407a3547f9e6b36c1b3d879652dd7186055af6d4b",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001210900205171",
+   "source_value": "נוצרית",
+   "qid": "Q141747491",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:5db007dac4df8e3e2c7630eaaf67546f3938146b7c047520426fb6d6fdce1186",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001243900205171",
+   "source_value": "שומרונית",
+   "qid": "Q141747523",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:b7684222b8e27a5653810015aa4113a30e78cd0f80a5f4dd3cfd37df972bc663",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001251960205171",
+   "source_value": "שומרונית",
+   "qid": "Q141747531",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:c7489f51254f76fcdbc17789f229b26db6334837bc2570d56c3894755c34c783",
+   "state": "closed",
+   "reason": "coded_field_008_states_the_041_and_260_facts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001254240205171",
+   "source_value": "070917q16551660xx      r     000 0 heb d",
+   "qid": "Q141175798",
+   "evidence": {
+    "field": "008"
+   }
+  },
+  {
+   "case_id": "passage:525fe209e3ba242ba08f67057552ac9998a9da5b83eff45934c8b4c0b0f9bac3",
+   "state": "closed",
+   "reason": "not_provable_anonymous_donor",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001266830205171",
+   "source_value": "Donor 303",
+   "qid": "Q141747544",
+   "evidence": {
+    "field": "541"
+   }
+  },
+  {
+   "case_id": "passage:4c0f45d41fc8514d58268dbdddd2f20f27c42bb397d3e1f16c5c04e91cbb8eba",
+   "state": "closed",
+   "reason": "coded_field_008_states_the_041_and_260_facts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001324370205171",
+   "source_value": "070917s1658    xx      r     000 0 ara d",
+   "qid": "Q141747618",
+   "evidence": {
+    "field": "008"
+   }
+  },
+  {
+   "case_id": "passage:1a8e981df776c95cb170f03ae9632b13a4e4ea641643d535717f6c183e7c9c69",
+   "state": "closed",
+   "reason": "coded_field_008_states_the_041_and_260_facts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001324750205171",
+   "source_value": "070917s1610    xx      r     000 0 ara d",
+   "qid": "Q141747621",
+   "evidence": {
+    "field": "008"
+   }
+  },
+  {
+   "case_id": "passage:13414d5a117c3a58075e0e3df803449e88562dfc955ef39d3bca52481535a26f",
+   "state": "closed",
+   "reason": "coded_field_008_states_the_041_and_260_facts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001326670205171",
+   "source_value": "070917q16uu1617xx      r     000 0 heb d",
+   "qid": "Q141747622",
+   "evidence": {
+    "field": "008"
+   }
+  },
+  {
+   "case_id": "passage:eee2d57c33b0176a9cbea0c661ff05858a1bfbdb85eb7433e7265dcd7e98e7d4",
+   "state": "closed",
+   "reason": "coded_field_008_states_the_041_and_260_facts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001339510205171",
+   "source_value": "070917s1659    xx      r     000 0 spa d",
+   "qid": "Q141747630",
+   "evidence": {
+    "field": "008"
+   }
+  },
+  {
+   "case_id": "passage:591d66a5a279b19cb4f171f4dfcd0acab0966ee94385aae660a35c31a5039bac",
+   "state": "closed",
+   "reason": "script_value_in_record_with_two_scripts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001373940205171",
+   "source_value": "תימנית",
+   "qid": "Q141747679",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:daea4682b0c4b5d557903f8eec3b9e0bd4d215ed0f365ee9795f1bd07b2d83ac",
+   "state": "closed",
+   "reason": "coded_field_008_states_the_041_and_260_facts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001719610205171",
+   "source_value": "050527s1694    xx      r     000 0 heb d",
+   "qid": "Q141747952",
+   "evidence": {
+    "field": "008"
+   }
+  },
+  {
+   "case_id": "passage:be354c2c8932894de74c21758c6600896b462994db4d752116e78b53232ab333",
+   "state": "closed",
+   "reason": "coded_field_008_states_the_041_and_260_facts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001721960205171",
+   "source_value": "191105s1793    xx      r     000 0 heb d",
+   "qid": "Q141747953",
+   "evidence": {
+    "field": "008"
+   }
+  },
+  {
+   "case_id": "passage:8a2d7c2e4bd16f742abd701f1a4be87138fa718925ba5336e7bb2c2c9e3f1908",
+   "state": "closed",
+   "reason": "coded_field_008_states_the_041_and_260_facts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001722330205171",
+   "source_value": "050529s1691    xx      r     000 0 por d",
+   "qid": "Q141748056",
+   "evidence": {
+    "field": "008"
+   }
+  },
+  {
+   "case_id": "passage:2bf47a329c776778f6bf8e228970f5e01cd052018500cdd627a960da551fb075",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001737540205171",
+   "source_value": "נוצרית",
+   "qid": "Q141748060",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:259f68b18db3f44595ad0f41450506ab64cf481542a39ca408e5352ab3cd72f5",
+   "state": "closed",
+   "reason": "script_value_in_record_with_two_scripts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001738930205171",
+   "source_value": "איטלקית",
+   "qid": "Q141748062",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:c6b266d2cf5e1879670d3f7266f4d771f77b71e2562dc72abe4f17b0ae69d8f8",
+   "state": "closed",
+   "reason": "script_value_in_record_with_two_scripts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001738930205171",
+   "source_value": "איטלקית מרובעת",
+   "qid": "Q141748062",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:bf42e696e91c2e5351103aafc15f8a752daadd8aa6f9b07501d78f4c95560828",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001753270205171",
+   "source_value": "קראית",
+   "qid": "Q141748069",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:e13fcf8d96057dc8a49c68bf44113b40e7b141000d5475a091ce494e5eae217b",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001761720205171",
+   "source_value": "קראית",
+   "qid": "Q141748076",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:ae43ce70a932e44b0e5ee014b3396e0d77e9ec2cc80d40ef00d971ef1af54520",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001775480205171",
+   "source_value": "נוצרית",
+   "qid": "Q141748084",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:c715f6d3e1997b6b2422d6401388834de12e0bfeb4ba5921b0e93322627cc8ea",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001818810205171",
+   "source_value": "קראית",
+   "qid": "Q141748115",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:751fbf96ef01e7ce2f1a72e87a1cd66d07b941a18d469bcfbfd0920b953a7fe1",
+   "state": "closed",
+   "reason": "coded_field_008_states_the_041_and_260_facts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001835410205171",
+   "source_value": "070917s1668    xx      r     000 0 jrb d",
+   "qid": "Q141748133",
+   "evidence": {
+    "field": "008"
+   }
+  },
+  {
+   "case_id": "passage:cfbc7a52cfd20ed83eb7794e16f9ef50b727f6a8645d7d133a680b92d4313b9c",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001836700205171",
+   "source_value": "שומרונית",
+   "qid": "Q141748135",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:aad2a04f1d46b34590b0d3dd77650771f0d5e1bce0961f36a8ff11f0f4c3f643",
+   "state": "closed",
+   "reason": "coded_field_008_states_the_041_and_260_facts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001845770205171",
+   "source_value": "050527s1690    xx      r     000 0 jrb d",
+   "qid": "Q141748139",
+   "evidence": {
+    "field": "008"
+   }
+  },
+  {
+   "case_id": "passage:0c05e54c99bc59bf090777b8edadf3f6e00bde6feb55c89fcc2953291bf72959",
+   "state": "closed",
+   "reason": "not_provable_corporate_body_without_item",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001858880205171",
+   "source_value": "חברת בקור חולים. וירונה heb PreferredLanguageHeading",
+   "qid": "Q141175888",
+   "evidence": {
+    "field": "110"
+   }
+  },
+  {
+   "case_id": "passage:96818fcf9805c58bd85c4952e087beee013a3e3871dc9b7322d288a0e518e686",
+   "state": "closed",
+   "reason": "not_provable_anonymous_donor",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001869850205171",
+   "source_value": "Donor 303",
+   "qid": "Q141362082",
+   "evidence": {
+    "field": "541"
+   }
+  },
+  {
+   "case_id": "passage:c5450d5b1eb2c5790b25d2cbf82de60d77a1c4746ab428a66b4d9dbfc4bda4c0",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001936650205171",
+   "source_value": "נוצרית",
+   "qid": "Q141748326",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:6ed4e755c995f55605b2bf5a7a4163a0cd438d68f6a6fe490af4b0d5d3fdb1dd",
+   "state": "closed",
+   "reason": "coded_field_008_states_the_041_and_260_facts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001937770205171",
+   "source_value": "070917s1625    xx      r     000 0 jrb d",
+   "qid": "Q141748328",
+   "evidence": {
+    "field": "008"
+   }
+  },
+  {
+   "case_id": "passage:7ddb15e7a201011f3f4925b7f01d7fc57e67594f7ed72afc5a1c703aad342aa9",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990001983830205171",
+   "source_value": "נוצרית",
+   "qid": "Q141748401",
+   "evidence": {
+    "field": "958"
+   }
+  },
+  {
+   "case_id": "passage:15fb68949c91e56ba47e8c9b378c4504c2ab9aeea9553e0c8021d94a447eceb5",
+   "state": "closed",
+   "reason": "not_provable_anonymous_donor",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990025843430205171",
+   "source_value": "Donor 222",
+   "qid": "Q141748412",
+   "evidence": {
+    "field": "541"
+   }
+  },
+  {
+   "case_id": "passage:af09207319ff0f56714ae67ef92144520338b43d6bb7cc9333997e8a2a66442a",
+   "state": "closed",
+   "reason": "coded_field_008_states_the_041_and_260_facts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990033648400205171",
+   "source_value": "120109s1646    xx      r     000 0 heb d",
+   "qid": "Q141748431",
+   "evidence": {
+    "field": "008"
+   }
+  },
+  {
+   "case_id": "passage:91427b9c2a718f9b28fa9fabea6b16008d35cf8e255d25218042eaa238210532",
+   "state": "closed",
+   "reason": "coded_field_008_states_the_041_and_260_facts",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990033790980205171",
+   "source_value": "070917s1640    ne      r     000 0 heb d",
+   "qid": "Q141748435",
+   "evidence": {
+    "field": "008"
+   }
+  },
+  {
+   "case_id": "passage:2e01c1bee48772896ce2e531fbbbd8cf5725077baabb9a2f587ab8afa5758332",
+   "state": "closed",
+   "reason": "not_provable_script_without_wikidata_item_or_uncertain",
+   "reviewer": "Alexander Goldberg (field passage review of 2026-12-13, D3)",
+   "date": "2026-12-13",
+   "control_number": "990048961620205171",
+   "source_value": "סת\"ם",
+   "qid": "Q141748461",
+   "evidence": {
+    "field": "958"
+   }
   }
  ],
  "readd_after_removal": {
