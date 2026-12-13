@@ -525,3 +525,20 @@ def test_an_added_title_verifies_through_one_cited_work_link_with_that_title() -
         row = passage()
         passage_final_states([row], [], entities=entities(*links), deleted=deleted)
         assert row["disposition"] == "not_checked", (links, deleted)
+
+
+def test_a_field_level_place_case_links_to_the_751_passage_with_its_heading() -> None:
+    def place(key, heading):
+        return {**_passage(key, "751"), "source_occurrence": {"tag": "751", "subfields": [
+            {"code": "a", "value": heading}, {"code": "e", "value": "place of writing"}]}}
+
+    case = _case("fact:1", "verified", points=[7], source_field="751", property="P1071",
+                 source_value="Istanbul (Turkey)")
+    rows = [place("751:1", "Istanbul (Turkey)"), place("751:2", "Gallipoli (Turkey)")]
+    passage_final_states(rows, [case])
+    assert [row["disposition"] for row in rows] == ["verified", "not_checked"]
+    assert rows[0]["proof_case_ids"] == ["fact:1"]
+
+    twice = [place("751:1", "Istanbul (Turkey)"), place("751:2", "Istanbul (Turkey)")]
+    passage_final_states(twice, [case])
+    assert [row["disposition"] for row in twice] == ["not_checked", "not_checked"]

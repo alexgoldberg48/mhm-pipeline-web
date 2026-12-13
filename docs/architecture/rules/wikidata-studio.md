@@ -5135,3 +5135,9 @@ Tests: `tests/unit/test_wikidata_gila_final_states.py`, `tests/unit/test_wikidat
 A MARC 740 field names a title in the manuscript. `added_title_proof` in `app/pipeline/wikidata_gila_final_states.py` verifies the passage when exactly one active P1574 claim of the manuscript cites the record and links a work whose label, alias or P1476 title equals the 740 `$a` (compared without cantillation marks, punctuation and case). A work in the deletion request is not a proof, and two matching works leave the passage open. Audit `c3a300ea`: 570 of 671 open 740 passages; the other 101 have no linked work with the title and wait for the work decisions. MARC 730 uniform titles are not covered (W-305: they need a reviewed work item).
 
 Tests: `tests/unit/test_wikidata_gila_final_states.py`.
+
+## Rule W-434 — A field-level place case links to the 751 passage with its heading
+
+A place fact case (P1071, P7153) names only its field (`751`) and its heading (`Istanbul (Turkey)`), not the occurrence. A field-level case links to a passage only when the record has one field of that tag, so in a record with two or more 751 fields every place passage stayed open (audit `c3a300ea`: 240 passages in records with 2 to 9 place fields). `passage_final_states` now links a field-level 751 case to the one 751 passage of the record whose `$a` equals the case source value. Two passages with the same heading stay open. The passage is verified only when every linked case is verified.
+
+Tests: `tests/unit/test_wikidata_gila_final_states.py`.

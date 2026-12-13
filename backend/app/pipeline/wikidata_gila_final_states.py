@@ -397,6 +397,18 @@ def added_title_proof(
     return found if len(found) == 1 else None
 
 
+_PLACE_TAG = "751"
+
+
+def _place_heading(occurrence) -> str | None:
+    """The one `$a` heading of a MARC 751 field, with its spaces normalized."""
+    subfields = occurrence.get("subfields") if isinstance(occurrence, Mapping) else None
+    if not isinstance(subfields, list):
+        return None
+    headings = [" ".join(str(row["value"]).split()) for row in subfields if row.get("code") == "a"]
+    return headings[0] if len(headings) == 1 and headings[0] else None
+
+
 _HOLDING_CASE_REASONS = frozenset({
     "holding_associations_require_original_occurrences", "current_holding_requires_review",
 })
@@ -452,6 +464,13 @@ def passage_final_states(
         (str(row.get("control_number") or ""), str(row.get("source_field") or ""))
         for row in passages
     )
+    # Rule W-434: a field-level place case names its heading. It links to the one 751
+    # passage of the record with that exact `$a`, also when the record has several 751s.
+    heading_counts = Counter(
+        (str(row.get("control_number") or ""), heading)
+        for row in passages if row.get("source_field") == _PLACE_TAG
+        and (heading := _place_heading(row.get("source_occurrence")))
+    )
     for passage in passages:
         if passage.get("disposition") == "verified":
             continue
@@ -461,6 +480,13 @@ def passage_final_states(
         linked = by_occurrence.get((cn, key)) or (
             by_field.get((cn, tag), []) if field_counts[(cn, tag)] == 1 else []
         )
+        if not linked and tag == _PLACE_TAG and (
+            heading := _place_heading(passage.get("source_occurrence"))
+        ) and heading_counts[(cn, heading)] == 1:
+            linked = [
+                row for row in by_field.get((cn, tag), [])
+                if " ".join(str(row.get("source_value") or "").split()) == heading
+            ]
         if not linked and tag == "008":
             linked = fixed_field_cases(str(passage.get("source_text") or ""), by_record[cn]) or []
         if not linked and tag in {"942", "710"} and _unknown_holder(passage.get("source_occurrence")):
