@@ -25,7 +25,7 @@ from app.pipeline.wikidata_reference_reader import ReferenceItemReader
 from app.pipeline.wikidata_reviewed_person_roles import reviewed_roles
 from app.pipeline.wikidata_source_choices import _claim_values
 from converter.wikidata.item_models import WikidataStatement
-from converter.wikidata.property_mapping import nli_reference
+from converter.wikidata.property_mapping import Q_COLOPHON, nli_reference
 
 _DATA = Path(__file__).resolve().parents[1] / "data"
 _CURRENT = ("current owner", "בעלים נוכחיים")
@@ -203,6 +203,62 @@ def holder_patches(record, manuscript, cn, build_claim) -> list:
     ))]
 
 
+@lru_cache(maxsize=1)
+def inscription_fixes() -> dict[str, list[dict]]:
+    data = json.loads((_DATA / "gila_inscription_fixes.json").read_text(encoding="utf-8"))
+    if data.get("version") != 1 or not data.get("reviewer") or not data.get("date"):
+        raise ValueError("The inscription fix file needs version 1, a reviewer and a date.")
+    fixes: dict[str, list[dict]] = {}
+    for row in data["fixes"]:
+        fixes.setdefault(row["control_number"], []).append(row)
+    return fixes
+
+
+def _p1684_text(claim) -> str:
+    value = ((claim.get("mainsnak") or {}).get("datavalue") or {}).get("value")
+    return str(value.get("text") or "") if isinstance(value, dict) else ""
+
+
+def inscription_patches(record, manuscript, cn, build_claim) -> list:
+    """Rule W-440: the approved colophon text replaces a different text, or is added.
+
+    A fix applies only while the record still has the reviewed note. A replacement keeps
+    the claim, its qualifiers and its references, and changes only the text.
+    """
+    from app.pipeline.wikidata_gila_sources import _note_forms, _states_note
+
+    if set(_claim_values(manuscript, "P3959")) != {cn}:
+        return []
+    notes = {
+        " ".join(str(value) for value in marc.values(row, "a"))
+        for row in marc.occurrences(record) if row["tag"] in {"957", "500"}
+    }
+    claims = [
+        claim for claim in (manuscript.get("claims") or {}).get("P1684", [])
+        if claim.get("rank") != "deprecated"
+    ]
+    patches = []
+    for fix in inscription_fixes().get(cn, []):
+        if fix["qid"] != manuscript.get("id") or fix["source_value"] not in notes:
+            continue
+        if any(_states_note(_p1684_text(claim), _note_forms(fix["text"])) for claim in claims):
+            continue
+        if fix["action"] == "replace":
+            old = [claim for claim in claims if claim.get("id") == fix["claim_id"]]
+            if len(old) != 1:
+                continue
+            patch = deepcopy(old[0])
+            patch["mainsnak"]["datavalue"]["value"]["text"] = fix["text"]
+            patches.append(patch)
+        else:
+            patches.append(build_claim(WikidataStatement(
+                "P1684", fix["text"], "monolingualtext", language="he",
+                qualifiers=[{"property": "P3831", "value": Q_COLOPHON, "type": "item"}],
+                references=nli_reference(cn),
+            )))
+    return patches
+
+
 def _qualifier_texts(claim, pid: str) -> list[str]:
     return [_snak_text(snak) for snak in (claim.get("qualifiers") or {}).get(pid, [])]
 
@@ -257,6 +313,7 @@ async def plan_reviewed_links(cases, records, *, check, build_claim, reader=None
             *holder_patches(records[cn], manuscript, cn, build_claim),
             *title_link_patches(records[cn], manuscript, cn, build_claim),
             *person_role_patches(records[cn], manuscript, cn, build_claim),
+            *inscription_patches(records[cn], manuscript, cn, build_claim),
         ]
         if patches:
             plans.append(PlannedEdit(manuscript, patches, [], {qid: manuscript["lastrevid"]}))

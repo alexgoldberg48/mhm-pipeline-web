@@ -5183,3 +5183,11 @@ Tests: `tests/unit/test_wikidata_gila_reviewed_links.py`.
 When a record has two quotations with the same inscription scope, the audit cannot assign a claim by scope (`inscription_text_overlap`). The uploader merged such notes into one P1684 claim with ` | ` parts (W-286). `full_source_cases` now tries the W-428 proof first: one cited P1684 claim, whose whole text or exactly one part equals the note, verifies the case. A colophon label with a kind and a folio (`קולופון המחבר (דף קלה ע"א):`) is stripped like the plain `קולופון:` label. Audit `b550ba00`: 24 of 32 overlap cases.
 
 Tests: `tests/unit/test_wikidata_gila_corpus_repair.py`.
+
+## Rule W-440 — Approved colophon fixes replace a different text or add the missing note
+
+The user approved the inscription table on 2026-12-13. `app/data/gila_inscription_fixes.json` holds 12 replacements and 31 additions, each bound to the record and the MARC note. The new text is the note without its colophon label, its outer quote marks and its terminal period, so the W-428 proof accepts it.
+
+`inscription_patches` (in `wikidata_gila_reviewed_links.py`) applies a fix only while the record has the note and no claim states it yet. A replacement keeps the claim, its qualifiers and its references, and changes only the text; `preserves_claim_evidence` accepts that change only for an approved text in the same language. An addition is a new P1684 claim in Hebrew with the colophon role (P3831 Q372474) and the record reference. 20 notes without a transcription, or title-page text already on the item, close with evidence.
+
+Tests: `tests/unit/test_wikidata_gila_reviewed_links.py`.

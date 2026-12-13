@@ -115,3 +115,30 @@ def test_a_reviewed_sender_fills_the_named_unknown_claim_or_adds_one(monkeypatch
     assert "id" not in new and new["mainsnak"]["datavalue"]["value"]["id"] == "Q22935567"
     done = _entity(P3342=[{**unknown, "mainsnak": _snak("P3342", "Q22935567")}])
     assert links.person_role_patches({}, done, CN, repair_claim_builder()) == []
+
+
+def test_an_approved_colophon_text_replaces_the_different_text_or_is_added(monkeypatch):
+    from app.pipeline import wikidata_gila_reviewed_links as links
+    from app.pipeline.wikidata_gila_corpus_repair import preserves_claim_evidence
+    from app.pipeline.wikidata_gila_people_batch import PlannedEdit, repair_claim_builder
+
+    note = 'קולופון: "נשלם שנת אתתקצ"ה [=1683]"'
+    fixes = {CN: [
+        {"control_number": CN, "qid": "Q1", "source_value": note, "action": "replace", "claim_id": "Q1$c",
+         "text": 'נשלם שנת אתתקצ"ה [=1683]'},
+    ]}
+    monkeypatch.setattr(links, "inscription_fixes", lambda: fixes)
+    record = {"001": CN, "marc_occurrences": [_field("957", 1, ("a", note))]}
+    old = {"id": "Q1$c", "rank": "normal", "references": REF, "qualifiers": {},
+           "mainsnak": {"property": "P1684", "snaktype": "value", "datavalue": {
+               "type": "monolingualtext", "value": {"text": 'נשלם שנת אתתקצ"ה [=1684]', "language": "he"}}}}
+    manuscript = _entity(P1684=[old])
+    [patch] = links.inscription_patches(record, manuscript, CN, repair_claim_builder())
+    assert patch["id"] == "Q1$c" and patch["mainsnak"]["datavalue"]["value"]["text"].endswith("[=1683]")
+    assert preserves_claim_evidence(PlannedEdit(manuscript, [patch], [], {"Q1": 7}))
+    fixes[CN][0].update(action="add", claim_id=None)
+    [added] = links.inscription_patches(record, _entity(), CN, repair_claim_builder())
+    assert "id" not in added and added["mainsnak"]["datavalue"]["value"]["text"].endswith("[=1683]")
+    assert links.inscription_patches(record, _entity(P1684=[patch]), CN, repair_claim_builder()) == []
+    changed = {"001": CN, "marc_occurrences": [_field("957", 1, ("a", "קולופון: אחר"))]}
+    assert links.inscription_patches(changed, _entity(), CN, repair_claim_builder()) == []

@@ -372,6 +372,18 @@ async def plan_full_corpus(cases, records, *, check, progress, counts, inventory
     return [*plans, *named, *holdings, *places, *volume_sets, *second, *links]
 
 
+def _approved_text_change(old_snak, new_snak) -> bool:
+    """Rule W-440: an approved colophon fix changes only the P1684 text, not its language."""
+    if not (old_snak.get("property") == new_snak.get("property") == "P1684"):
+        return False
+    old_value = (old_snak.get("datavalue") or {}).get("value") or {}
+    new_value = (new_snak.get("datavalue") or {}).get("value") or {}
+    from app.pipeline.wikidata_gila_reviewed_links import inscription_fixes
+
+    approved = {fix["text"] for rows in inscription_fixes().values() for fix in rows if fix["action"] == "replace"}
+    return new_value.get("text") in approved and old_value.get("language") == new_value.get("language")
+
+
 def preserves_claim_evidence(plan):
     """Require each patch to preserve the statement and its existing evidence."""
     def payloads(rows):
@@ -400,7 +412,7 @@ def preserves_claim_evidence(plan):
         if semantic_entity(old_snak) != semantic_entity(new_snak) and not (
             old_snak["property"] == new_snak["property"] and old_snak["property"] in {"P11603", "P3342"}
             and old_snak["snaktype"] == "somevalue" and new_snak["snaktype"] == "value"
-        ):
+        ) and not _approved_text_change(old_snak, new_snak):
             return False
     return True
 

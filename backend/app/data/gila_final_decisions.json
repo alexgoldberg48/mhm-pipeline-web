@@ -11424,6 +11424,286 @@
     "person_qid": "Q2897186",
     "mazal_id": "987007277533505171"
    }
+  },
+  {
+   "case_id": "source:990000553740205171:evidence:957:1:1",
+   "state": "closed",
+   "reason": "not_provable_note_has_no_transcription",
+   "reviewer": "Alexander Goldberg (inscription review of 2026-12-13)",
+   "date": "2026-12-13",
+   "control_number": "990000553740205171",
+   "source_value": "אחריו קולופון באיטלקית (אותיות לטיניות):",
+   "qid": "Q141746870",
+   "evidence": {
+    "item_claim": null,
+    "similarity": 0
+   }
+  },
+  {
+   "case_id": "source:990000633940205171:evidence:500:4:1",
+   "state": "closed",
+   "reason": "title_page_text_already_on_the_item",
+   "reviewer": "Alexander Goldberg (inscription review of 2026-12-13)",
+   "date": "2026-12-13",
+   "control_number": "990000633940205171",
+   "source_value": "בשער: \"ואפריין נמטייה להגביר ... דוד יצחק יאושע בואינו נר\"ו שהזיל זהב מכיס להוציא לאור תעלומות הספר הזה\". אך אין דפוס ידוע. (וראה בן יעקב).",
+   "qid": "Q141746966",
+   "evidence": {
+    "item_claim": "Q141746966$B30ECFE9-B11C-494A-9D35-1C81958E0DBF",
+    "similarity": 0.838
+   }
+  },
+  {
+   "case_id": "source:990000687740205171:evidence:500:2:1",
+   "state": "closed",
+   "reason": "title_page_text_already_on_the_item",
+   "reviewer": "Alexander Goldberg (inscription review of 2026-12-13)",
+   "date": "2026-12-13",
+   "control_number": "990000687740205171",
+   "source_value": "בשער: \"פה ויניציאה שנת ומאוי אושעה\" [תמ\"ה].",
+   "qid": "Q141747003",
+   "evidence": {
+    "item_claim": "Q141747003$1B343F4A-DFD1-49C9-B450-C2DDA9D7EC87",
+    "similarity": 0.928
+   }
+  },
+  {
+   "case_id": "source:990000788500205171:evidence:957:2:1",
+   "state": "closed",
+   "reason": "not_provable_note_has_no_transcription",
+   "reviewer": "Alexander Goldberg (inscription review of 2026-12-13)",
+   "date": "2026-12-13",
+   "control_number": "990000788500205171",
+   "source_value": "על המעתיק ראה: י' מאן, T+S כרך 2 עמ' 835, הע' 376.",
+   "qid": "Q141747077",
+   "evidence": {
+    "item_claim": null,
+    "similarity": 0
+   }
+  },
+  {
+   "case_id": "source:990000790230205171:evidence:500:2:1",
+   "state": "closed",
+   "reason": "title_page_text_already_on_the_item",
+   "reviewer": "Alexander Goldberg (inscription review of 2026-12-13)",
+   "date": "2026-12-13",
+   "control_number": "990000790230205171",
+   "source_value": "בשער: \"שאגת אריה על קול סכל ומיני כופרים נטעו ידם, היינו השגה ותשובה מאתי הנעצב וצעיר יהודה אריה ממודינא (חמש מלים אחרונות הועבר עליהן קולמוס) על ספר כתב איש רבי אמתי בר ידעיה ן' רז שנת הר\"ס בעיר אלקלעה בא לידי סיון השפ\"ב פה ויניציאה",
+   "qid": "Q141747085",
+   "evidence": {
+    "item_claim": "Q141747085$1C6F2EDE-4D0D-45CF-A499-4DBE69336635",
+    "similarity": 0.966
+   }
+  },
+  {
+   "case_id": "source:990000864630205171:evidence:957:3:1",
+   "state": "closed",
+   "reason": "not_provable_note_has_no_transcription",
+   "reviewer": "Alexander Goldberg (inscription review of 2026-12-13)",
+   "date": "2026-12-13",
+   "control_number": "990000864630205171",
+   "source_value": "סוף הקולופון חסר.",
+   "qid": "Q141747167",
+   "evidence": {
+    "item_claim": null,
+    "similarity": 0
+   }
+  },
+  {
+   "case_id": "source:990000959100205171:evidence:500:2:1",
+   "state": "closed",
+   "reason": "title_page_text_already_on_the_item",
+   "reviewer": "Alexander Goldberg (inscription review of 2026-12-13)",
+   "date": "2026-12-13",
+   "control_number": "990000959100205171",
+   "source_value": "בשער: \"חלופין שבין שלשה תרגומים נמצאים בשלשה מקראות גדולות ... ברומה בוואטיקאנו א' מהם כ\"י בקלף בדף גדול שמביא מאורבינו [כ\"י אורבינטי 1, ס' 726]: הב' שנדפסת באנווירשאה [=אנטוורפן] שנת אלף תקסט למשיחנו ונקראת ריגיה:",
+   "qid": "Q141747218",
+   "evidence": {
+    "item_claim": "Q141747218$5696DD41-471F-475E-A381-56573D7E1E01",
+    "similarity": 0.712
+   }
+  },
+  {
+   "case_id": "source:990000961800205171:evidence:957:2:1",
+   "state": "closed",
+   "reason": "not_provable_note_has_no_transcription",
+   "reviewer": "Alexander Goldberg (inscription review of 2026-12-13)",
+   "date": "2026-12-13",
+   "control_number": "990000961800205171",
+   "source_value": "אחרי הקולופון שיר בשבח החבור וחתימת המעתיק יוסף ריאטי.",
+   "qid": "Q141747219",
+   "evidence": {
+    "item_claim": null,
+    "similarity": 0
+   }
+  },
+  {
+   "case_id": "source:990000987120205171:evidence:957:1:1",
+   "state": "closed",
+   "reason": "not_provable_note_has_no_transcription",
+   "reviewer": "Alexander Goldberg (inscription review of 2026-12-13)",
+   "date": "2026-12-13",
+   "control_number": "990000987120205171",
+   "source_value": "בראש כה\"י קולופון בלטינית משנת 1601 ברומא:",
+   "qid": "Q141747220",
+   "evidence": {
+    "item_claim": null,
+    "similarity": 0
+   }
+  },
+  {
+   "case_id": "source:990000987120205171:evidence:957:2:1",
+   "state": "closed",
+   "reason": "not_provable_note_has_no_transcription",
+   "reviewer": "Alexander Goldberg (inscription review of 2026-12-13)",
+   "date": "2026-12-13",
+   "control_number": "990000987120205171",
+   "source_value": "Jo Bened[ett]o Biancucci ho scritto il presente libro ... per ... Card[inal]e Borromeo per ordine del Sig. Gio[vanni] Paulo Eustachio, finito q[uar]to di 19 di Genn[ai]o 1601 in Roma.",
+   "qid": "Q141747220",
+   "evidence": {
+    "item_claim": null,
+    "similarity": 0
+   }
+  },
+  {
+   "case_id": "source:990001190040205171:evidence:957:2:1",
+   "state": "closed",
+   "reason": "not_provable_note_has_no_transcription",
+   "reviewer": "Alexander Goldberg (inscription review of 2026-12-13)",
+   "date": "2026-12-13",
+   "control_number": "990001190040205171",
+   "source_value": "על המעתיק וכתבי יד אחרים שהעתיק ראה: י' טובי, שירים חדשים לרבי שלום שבזי, ירושלים תשל\"ו, עמ' 26.",
+   "qid": "Q141747461",
+   "evidence": {
+    "item_claim": null,
+    "similarity": 0
+   }
+  },
+  {
+   "case_id": "source:990001205840205171:evidence:957:3:1",
+   "state": "closed",
+   "reason": "not_provable_note_has_no_transcription",
+   "reviewer": "Alexander Goldberg (inscription review of 2026-12-13)",
+   "date": "2026-12-13",
+   "control_number": "990001205840205171",
+   "source_value": "בקולופון בסוף רשימות המסורה בדף 110ב בכרך השלישי כתוב שכתב-היד נכתב \"על תיקון הספר שהיה במצרים שהגיהו בן אשר ודקדקו בו שנים רבות כמו שהעתיקו",
+   "qid": "Q141175794",
+   "evidence": {
+    "item_claim": null,
+    "similarity": 0
+   }
+  },
+  {
+   "case_id": "source:990001381470205171:evidence:957:1:1",
+   "state": "closed",
+   "reason": "not_provable_note_has_no_transcription",
+   "reviewer": "Alexander Goldberg (inscription review of 2026-12-13)",
+   "date": "2026-12-13",
+   "control_number": "990001381470205171",
+   "source_value": "שני מעתיקים. הראשון העתיק את החלק על חמשה חומשי תורה והשני החלק לנביאים וכתובים.",
+   "qid": "Q141747683",
+   "evidence": {
+    "item_claim": null,
+    "similarity": 0
+   }
+  },
+  {
+   "case_id": "source:990001625330205171:evidence:957:1:1",
+   "state": "closed",
+   "reason": "not_provable_note_has_no_transcription",
+   "reviewer": "Alexander Goldberg (inscription review of 2026-12-13)",
+   "date": "2026-12-13",
+   "control_number": "990001625330205171",
+   "source_value": "בסוף האינדקס קולופון משנת ת\"ז.",
+   "qid": "Q141747783",
+   "evidence": {
+    "item_claim": null,
+    "similarity": 0
+   }
+  },
+  {
+   "case_id": "source:990001775480205171:evidence:957:1:1",
+   "state": "closed",
+   "reason": "not_provable_note_has_no_transcription",
+   "reviewer": "Alexander Goldberg (inscription review of 2026-12-13)",
+   "date": "2026-12-13",
+   "control_number": "990001775480205171",
+   "source_value": "בסופו קולופון בלטינית משנת 1653.",
+   "qid": "Q141748084",
+   "evidence": {
+    "item_claim": null,
+    "similarity": 0
+   }
+  },
+  {
+   "case_id": "source:990001936620205171:evidence:957:1:1",
+   "state": "closed",
+   "reason": "not_provable_note_has_no_transcription",
+   "reviewer": "Alexander Goldberg (inscription review of 2026-12-13)",
+   "date": "2026-12-13",
+   "control_number": "990001936620205171",
+   "source_value": "ראה קולופון בסוף כ\"י סינסינטי 982 (ס' 19274).",
+   "qid": "Q141748323",
+   "evidence": {
+    "item_claim": null,
+    "similarity": 0
+   }
+  },
+  {
+   "case_id": "source:990001936630205171:evidence:957:1:1",
+   "state": "closed",
+   "reason": "not_provable_note_has_no_transcription",
+   "reviewer": "Alexander Goldberg (inscription review of 2026-12-13)",
+   "date": "2026-12-13",
+   "control_number": "990001936630205171",
+   "source_value": "ראה קולופון בסוף כ\"י סינסינטי 982 (ס' 19274).",
+   "qid": "Q141748324",
+   "evidence": {
+    "item_claim": null,
+    "similarity": 0
+   }
+  },
+  {
+   "case_id": "source:990001936650205171:evidence:500:3:1",
+   "state": "closed",
+   "reason": "not_provable_note_has_no_transcription",
+   "reviewer": "Alexander Goldberg (inscription review of 2026-12-13)",
+   "date": "2026-12-13",
+   "control_number": "990001936650205171",
+   "source_value": "בשער:",
+   "qid": "Q141748326",
+   "evidence": {
+    "item_claim": null,
+    "similarity": 0
+   }
+  },
+  {
+   "case_id": "source:990001936650205171:evidence:957:1:1",
+   "state": "closed",
+   "reason": "not_provable_note_has_no_transcription",
+   "reviewer": "Alexander Goldberg (inscription review of 2026-12-13)",
+   "date": "2026-12-13",
+   "control_number": "990001936650205171",
+   "source_value": "עם קולופון בלטינית (דף 29א):",
+   "qid": "Q141748326",
+   "evidence": {
+    "item_claim": null,
+    "similarity": 0
+   }
+  },
+  {
+   "case_id": "source:990001936650205171:evidence:957:2:1",
+   "state": "closed",
+   "reason": "not_provable_note_has_no_transcription",
+   "reviewer": "Alexander Goldberg (inscription review of 2026-12-13)",
+   "date": "2026-12-13",
+   "control_number": "990001936650205171",
+   "source_value": "Julius Bartoloccius Libro. Haebraicos in Bibliotheca Vaticane sriptor, ScribebaT anno D[omi]ni 1657.",
+   "qid": "Q141748326",
+   "evidence": {
+    "item_claim": null,
+    "similarity": 0
+   }
   }
  ],
  "readd_after_removal": {
