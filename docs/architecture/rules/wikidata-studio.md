@@ -5214,3 +5214,5 @@ Tests: `tests/unit/test_wikidata_gila_reviewed_links.py`, `tests/unit/test_wikid
 
 Batch 1b (2026-12-14) found two more causes. A MARC value in NFD (`Berlin-Tübingen`, U+0308) was saved by Wikidata in NFC, so the read-back after a correct edit differed. `nfc_patches` now normalizes every patch to NFC before the write, and the catalogue-number and shelfmark comparisons normalize both sides. An uncertain receipt no longer blocks an item when the planned item still has the base revision of that receipt: the write did not land (Q141175769).
 
+On 2026-12-14 the person planner also selected older reviewed role entries (former owners whose person items the community deleted, W-403; their claims are named unknown values on purpose). Wikidata rejected the edit (`modification-failed: Q141953248 not found`), so nothing was saved. `person_role_patches` and the author planner now plan only the 29 approved rows in `app/data/gila_person_links.json` (record, field, person). `changed_patches` also drops a patch that equals its live claim, because Wikidata validates it with the edit.
+

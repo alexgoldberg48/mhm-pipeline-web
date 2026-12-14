@@ -594,6 +594,26 @@ def nfc_patches(patches):
     return [_nfc(patch) for patch in patches]
 
 
+def _claim_core(claim):
+    return semantic_entity({key: claim.get(key) for key in ("rank", "mainsnak", "qualifiers", "references")})
+
+
+def changed_patches(entity, patches):
+    """Drop a patch that equals its live claim (W-443).
+
+    Such a patch changes nothing, but Wikidata validates it with the edit: a claim whose
+    value is a deleted item (`modification-failed: Q… not found`) fails the whole edit.
+    """
+    live = {
+        claim.get("id"): claim for rows in (entity.get("claims") or {}).values() for claim in rows
+        if claim.get("id")
+    }
+    return [
+        patch for patch in patches
+        if not (patch.get("id") in live and _claim_core(patch) == _claim_core(live[patch["id"]]))
+    ]
+
+
 def unique_reference_patches(patches):
     """Drop a reference block that repeats another block of the same claim.
 
@@ -664,6 +684,10 @@ async def apply_planned_edits(
             counts["unavailable_targets"] += len(case_ids)
             continue
 
+        patches = changed_patches(before, patches)
+        if not patches and plan.en_label is None and plan.en_description is None:
+            counts["no_change"] += len(case_ids)
+            continue
         revision = before["lastrevid"]
         receipt = {"qid": qid, "revision": revision, "case_ids": case_ids, "claims": patches}
         if plan.en_label is not None:

@@ -103,6 +103,7 @@ def test_a_reviewed_sender_fills_the_named_unknown_claim_or_adds_one(monkeypatch
         urls=("https://www.nli.org.il/he/a-topic/987007",), authority_id="987007",
     )
     monkeypatch.setattr(links, "reviewed_roles", lambda cn, record: (proof,))
+    monkeypatch.setattr(links, "approved_person_links", lambda: frozenset({(CN, "700:1", "Q22935567")}))
     unknown = {"id": "Q1$7", "rank": "normal", "references": REF,
                "mainsnak": {"property": "P3342", "snaktype": "somevalue"},
                "qualifiers": {"P1932": [_snak("P1932", "בשירי, יחיא")], "P3831": [_snak("P3831", "Q10359183")]}}
@@ -211,3 +212,26 @@ def test_patches_are_normalized_to_nfc_before_the_write():
     [patch] = nfc_patches([{"mainsnak": {"property": "P528", "datavalue": {"type": "string", "value": nfd}}}])
     value = patch["mainsnak"]["datavalue"]["value"]
     assert value == "Berlin-Tübingen 42" and unicodedata.is_normalized("NFC", value)
+
+
+def test_an_older_reviewed_role_is_never_planned_without_the_approval(monkeypatch):
+    from app.pipeline import wikidata_gila_reviewed_links as links
+    from app.pipeline.wikidata_gila_people_batch import repair_claim_builder
+    from app.pipeline.wikidata_reviewed_person_roles import ReviewedPersonRole
+
+    old = ReviewedPersonRole(
+        field="700:3", name="אשנבי, יוסף בן שמואל", field_digest="x", note_field="561:1", note_digest="x",
+        property_id="P3342", person_qid="Q141953248", role_qid="Q136357543",
+    )
+    monkeypatch.setattr(links, "reviewed_roles", lambda cn, record: (old,))
+    assert links.person_role_patches({}, _entity(), CN, repair_claim_builder()) == []
+
+
+def test_a_patch_that_equals_its_live_claim_is_not_written():
+    from app.pipeline.wikidata_gila_people_batch import changed_patches
+
+    live = _claim("P3342", "Q9", claim_id="Q1$x")
+    entity = _entity(P3342=[live])
+    assert changed_patches(entity, [dict(live)]) == []
+    changed = {**live, "rank": "preferred"}
+    assert changed_patches(entity, [changed]) == [changed]

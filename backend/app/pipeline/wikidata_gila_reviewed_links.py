@@ -322,6 +322,19 @@ def catalogue_number_patches(record, manuscript, cn, build_claim) -> list:
     ]
 
 
+@lru_cache(maxsize=1)
+def approved_person_links() -> frozenset[tuple[str, str, str]]:
+    """Rule W-438: only the person rows that the user approved on 2026-12-13 are planned."""
+    data = json.loads((_DATA / "gila_person_links.json").read_text(encoding="utf-8"))
+    if data.get("version") != 1 or not data.get("reviewer") or not data.get("date"):
+        raise ValueError("The person link file needs version 1, a reviewer and a date.")
+    return frozenset((row["control_number"], row["field"], row["person_qid"]) for row in data["links"])
+
+
+def _approved(cn, proof) -> bool:
+    return (cn, proof.field, proof.person_qid) in approved_person_links()
+
+
 def _qualifier_texts(claim, pid: str) -> list[str]:
     return [_snak_text(snak) for snak in (claim.get("qualifiers") or {}).get(pid, [])]
 
@@ -336,7 +349,8 @@ def person_role_patches(record, manuscript, cn, build_claim) -> list:
         return []
     patches = []
     for proof in reviewed_roles(cn, record):
-        if not proof.person_qid or proof.excluded_qid or proof.property_id not in {"P3342", "P11603"}:
+        if (not proof.person_qid or proof.excluded_qid or proof.property_id not in {"P3342", "P11603"}
+                or not _approved(cn, proof)):
             continue
         claims = [
             claim for claim in (manuscript.get("claims") or {}).get(proof.property_id, [])
@@ -399,7 +413,8 @@ async def _plan_reviewed_authors(manuscripts, records, entities, reader, check, 
 
     wanted = {
         cn: proofs for cn in manuscripts
-        if (proofs := [p for p in reviewed_roles(cn, records[cn]) if p.property_id == "P50" and p.person_qid])
+        if (proofs := [p for p in reviewed_roles(cn, records[cn])
+                       if p.property_id == "P50" and p.person_qid and _approved(cn, p)])
     }
     works = {
         _snak_text(claim.get("mainsnak")) for cn in wanted

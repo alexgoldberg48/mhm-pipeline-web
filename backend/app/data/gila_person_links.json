@@ -1,0 +1,154 @@
+{
+ "version": 1,
+ "reviewer": "Alexander Goldberg (person table approved on 2026-12-13: link the 27)",
+ "date": "2026-12-13",
+ "source": "docs/audits/gila-live-wikidata-2026-12-06/persons_review_2026-12-13.md",
+ "rule": "W-438",
+ "links": [
+  {
+   "control_number": "990000621640205171",
+   "field": "700:2",
+   "person_qid": "Q141175598"
+  },
+  {
+   "control_number": "990000759620205171",
+   "field": "100:1",
+   "person_qid": "Q467148"
+  },
+  {
+   "control_number": "990000788440205171",
+   "field": "700:4",
+   "person_qid": "Q6810276"
+  },
+  {
+   "control_number": "990000821320205171",
+   "field": "100:1",
+   "person_qid": "Q788106"
+  },
+  {
+   "control_number": "990000827290205171",
+   "field": "700:7",
+   "person_qid": "Q141175656"
+  },
+  {
+   "control_number": "990000844540205171",
+   "field": "700:15",
+   "person_qid": "Q26235795"
+  },
+  {
+   "control_number": "990000988150205171",
+   "field": "700:1",
+   "person_qid": "Q124476308"
+  },
+  {
+   "control_number": "990001041130205171",
+   "field": "700:2",
+   "person_qid": "Q30526553"
+  },
+  {
+   "control_number": "990001062450205171",
+   "field": "700:3",
+   "person_qid": "Q30526553"
+  },
+  {
+   "control_number": "990001143740205171",
+   "field": "100:1",
+   "person_qid": "Q55650101"
+  },
+  {
+   "control_number": "990001192130205171",
+   "field": "700:2",
+   "person_qid": "Q22935567"
+  },
+  {
+   "control_number": "990001192250205171",
+   "field": "700:1",
+   "person_qid": "Q22935567"
+  },
+  {
+   "control_number": "990001273580205171",
+   "field": "700:2",
+   "person_qid": "Q6088021"
+  },
+  {
+   "control_number": "990001379460205171",
+   "field": "700:1",
+   "person_qid": "Q141175598"
+  },
+  {
+   "control_number": "990001671470205171",
+   "field": "100:1",
+   "person_qid": "Q1290831"
+  },
+  {
+   "control_number": "990001779170205171",
+   "field": "100:1",
+   "person_qid": "Q1290831"
+  },
+  {
+   "control_number": "990001785780205171",
+   "field": "700:6",
+   "person_qid": "Q464001"
+  },
+  {
+   "control_number": "990001800810205171",
+   "field": "700:4",
+   "person_qid": "Q186452"
+  },
+  {
+   "control_number": "990001865510205171",
+   "field": "100:1",
+   "person_qid": "Q6827064"
+  },
+  {
+   "control_number": "990001902100205171",
+   "field": "100:1",
+   "person_qid": "Q467148"
+  },
+  {
+   "control_number": "990001921540205171",
+   "field": "700:3",
+   "person_qid": "Q6088021"
+  },
+  {
+   "control_number": "990001922600205171",
+   "field": "700:1",
+   "person_qid": "Q1296489"
+  },
+  {
+   "control_number": "990001929740205171",
+   "field": "700:3",
+   "person_qid": "Q118915271"
+  },
+  {
+   "control_number": "990001929740205171",
+   "field": "700:5",
+   "person_qid": "Q1296489"
+  },
+  {
+   "control_number": "990001950770205171",
+   "field": "700:1",
+   "person_qid": "Q4669262"
+  },
+  {
+   "control_number": "990026898070205171",
+   "field": "700:1",
+   "person_qid": "Q22935567"
+  },
+  {
+   "control_number": "990026929000205171",
+   "field": "700:1",
+   "person_qid": "Q464001"
+  },
+  {
+   "control_number": "990032575610205171",
+   "field": "100:1",
+   "person_qid": "Q142322872"
+  },
+  {
+   "control_number": "990034538980205171",
+   "field": "700:3",
+   "person_qid": "Q22935567"
+  }
+ ]
+}
