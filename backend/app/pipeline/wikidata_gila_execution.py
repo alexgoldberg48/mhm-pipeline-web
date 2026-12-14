@@ -327,7 +327,9 @@ class LiveRepairGateway:
                             error, retry_after_seconds=delay,
                         ),
                     )
-                raise RuntimeError("The API returned an uncertain write outcome.")
+                code = error.get("code") if isinstance(error, dict) else None
+                info = str(error.get("info") or "")[:300] if isinstance(error, dict) else ""
+                raise RuntimeError(f"The API returned an uncertain write outcome ({code}: {info}).")
             response.raise_for_status()
             entity = result.get("entity")
             if (
