@@ -5203,3 +5203,11 @@ Tests: `tests/unit/test_wikidata_gila_reviewed_links.py`.
 Decision of 2026-12-13. `catalogue_number_patches` adds P528 with the exact `$z` and the record reference for a MARC 942 field whose `$a` names a catalogue (`Catalogue Brumer`, `Catalogue Ohel Hayim`), when the item has no active P528 with that value. W-431 then closes the passage. A MARC 751 passage with no audit case and no row in the place table closes by D3 (`not_provable_place_passage_without_case_or_table_row`), because the place planner works from cases.
 
 Tests: `tests/unit/test_wikidata_gila_reviewed_links.py`.
+
+## Rule W-443 — A repair write never repeats a reference block; GND reads wait longer
+
+Batch 1 of 2026-12-14 stopped on Q141175769: the plan appended to two existing P3342 claims a reference block that each claim already had, in another key layout (no hash, no datatype keys). Wikidata rejected the whole edit with an error code outside the known rejections, so the job recorded an uncertain outcome and stopped; the live item did not change. `unique_reference_patches` now drops a reference block whose snaks (property, snak type, value) repeat another block of the same claim, before the receipt and the write. The uncertain-write error now logs the API code and message.
+
+lobid.org (the GND service) stopped three audits on 2026-12-13 and 2026-12-14 with `ConnectTimeout`. W-385 still stops the audit when GND does not answer, but a read now waits up to 15 seconds and retries four times (2, 5, 8 and 15 seconds).
+
+Tests: `tests/unit/test_wikidata_gila_reviewed_links.py`, `tests/unit/test_wikidata_gila_people.py`.

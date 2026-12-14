@@ -184,3 +184,19 @@ def test_an_access_link_with_a_space_is_not_planned(monkeypatch):
     monkeypatch.setattr(links, "access_links", lambda: {CN: [{"control_number": CN, "qid": "Q1", "url": url}]})
     record = {"001": CN, "marc_occurrences": [_field("856", 1, ("u", url))]}
     assert links.access_link_patches(record, _entity(), CN, repair_claim_builder()) == []
+
+
+def test_a_repeated_reference_block_is_dropped_before_the_write():
+    from app.pipeline.wikidata_gila_people_batch import unique_reference_patches
+
+    live = {"hash": "abc", "snaks-order": ["P248", "P3959"], "snaks": {
+        "P248": [{"property": "P248", "snaktype": "value", "datatype": "wikibase-item",
+                  "datavalue": {"type": "wikibase-entityid", "value": {"id": "Q118384267"}}}],
+        "P3959": [{"property": "P3959", "snaktype": "value", "datatype": "external-id",
+                   "datavalue": {"type": "string", "value": CN}}]}}
+    copy = {"snaks": {
+        "P3959": [{"property": "P3959", "snaktype": "value", "datavalue": {"type": "string", "value": CN}}],
+        "P248": [{"property": "P248", "snaktype": "value", "datavalue": {"type": "wikibase-entityid", "value": {"id": "Q118384267"}}}]}}
+    other = {"snaks": {"P3959": [{"property": "P3959", "snaktype": "value", "datavalue": {"type": "string", "value": "990"}}]}}
+    [patch] = unique_reference_patches([{"id": "Q1$1", "references": [live, copy, other]}])
+    assert patch["references"] == [live, other]

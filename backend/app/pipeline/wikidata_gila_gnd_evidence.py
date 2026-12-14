@@ -34,7 +34,8 @@ def cited_gnd_ids(entity):
 
 async def _read_record(client, identifier):
     url = f"https://lobid.org/gnd/{identifier}.json"
-    for delay in (1, 2):
+    # Rule W-385: lobid.org can be slow for minutes; four retries over about 30 seconds.
+    for delay in (2, 5, 8, 15):
         try:
             return await client.get(url)
         except httpx.TransportError as exc:
@@ -46,7 +47,7 @@ async def _read_record(client, identifier):
 async def read_gnd_sources(identifiers):
     results = {}
     async with httpx.AsyncClient(
-        timeout=8, follow_redirects=False, headers={"User-Agent": WIKIDATA_PUBLIC_USER_AGENT},
+        timeout=15, follow_redirects=False, headers={"User-Agent": WIKIDATA_PUBLIC_USER_AGENT},
     ) as client:
         for identifier in sorted(identifiers):
             if not re.fullmatch(_GND_ID, identifier):

@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import json
+
 import asyncio
 import logging
 from collections import defaultdict
@@ -561,6 +563,40 @@ async def plan_people_batch(
     return plans
 
 
+def _reference_content(reference) -> str:
+    """The snaks of a reference block, without hashes, order or datatype keys."""
+    snaks = reference.get("snaks") if isinstance(reference, dict) else None
+    rows = sorted(
+        (str(snak.get("property")), str(snak.get("snaktype")),
+         json.dumps((snak.get("datavalue") or {}).get("value"), sort_keys=True, ensure_ascii=False))
+        for values in (snaks or {}).values() for snak in values
+    )
+    return json.dumps(rows, ensure_ascii=False)
+
+
+def unique_reference_patches(patches):
+    """Drop a reference block that repeats another block of the same claim.
+
+    Wikidata rejects a claim with two equal references. A planner can append a block that
+    the claim already has, in another key layout (no hash, no datatype); the claim keeps
+    the first block (W-443).
+    """
+    out = []
+    for patch in patches:
+        references = patch.get("references") if isinstance(patch, dict) else None
+        if not references:
+            out.append(patch)
+            continue
+        seen, kept = set(), []
+        for reference in references:
+            key = _reference_content(reference)
+            if key not in seen:
+                seen.add(key)
+                kept.append(reference)
+        out.append({**patch, "references": kept} if len(kept) != len(references) else patch)
+    return out
+
+
 async def apply_planned_edits(
     plans, *, credential, check, check_source, progress, journal, counts, uncertain_qids, maxlag,
 ):
@@ -578,7 +614,7 @@ async def apply_planned_edits(
     verified = []
     written = {}
     for index, plan in enumerate(plans):
-        before, patches, case_ids = plan.target, plan.patches, plan.case_ids
+        before, patches, case_ids = plan.target, unique_reference_patches(plan.patches), plan.case_ids
         qid = before["id"]
         await check()
         await progress("corpus_apply", index, len(plans), "items",

@@ -1229,7 +1229,7 @@ async def test_gnd_retries_a_disconnected_read(monkeypatch):
     result = await gnd._read_record(SimpleNamespace(get=get), "142126152")
     assert result is response
     assert get.await_count == 2
-    wait.assert_awaited_once_with(1)
+    wait.assert_awaited_once_with(2)
 
 
 def test_reviewed_author_correction_retains_the_old_statement_and_requires_exact_evidence():
