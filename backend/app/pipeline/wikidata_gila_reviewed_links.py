@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import json
 import re
+import unicodedata
 from copy import deepcopy
 from functools import lru_cache
 from pathlib import Path
@@ -305,12 +306,13 @@ def catalogue_number_patches(record, manuscript, cn, build_claim) -> list:
     if set(_claim_values(manuscript, "P3959")) != {cn}:
         return []
     existing = {
-        _snak_text(claim.get("mainsnak")) for claim in (manuscript.get("claims") or {}).get("P528", [])
-        if claim.get("rank") != "deprecated"
+        unicodedata.normalize("NFC", _snak_text(claim.get("mainsnak")))
+        for claim in (manuscript.get("claims") or {}).get("P528", []) if claim.get("rank") != "deprecated"
     }
     numbers = []
     for row in marc.occurrences(record):
-        names, values = marc.values(row, "a"), [value.strip() for value in marc.values(row, "z")]
+        names = marc.values(row, "a")
+        values = [unicodedata.normalize("NFC", value.strip()) for value in marc.values(row, "z")]
         if (row["tag"] == "942" and len(names) == 1 and names[0].strip().casefold().startswith("catalogue")
                 and len(values) == 1 and values[0] and values[0] not in existing and values[0] not in numbers):
             numbers.append(values[0])

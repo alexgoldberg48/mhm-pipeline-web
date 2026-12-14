@@ -547,11 +547,14 @@ class RepairCycle:
             previous_receipts = await db.scalars(select(RunJob.params["_gila_people_receipts"]).where(
                 RunJob.run_id == self.run_id, RunJob.kind == JOB_KIND_WIKIDATA_GILA_REPAIR,
             ))
-            uncertain = {
-                qid for receipts in previous_receipts if isinstance(receipts, dict)
-                for qid, receipt in receipts.items()
-                if receipt["state"] in {"intent", "uncertain"} and open_ids.intersection(receipt["case_ids"])
-            }
+            uncertain_revisions: dict[str, set] = {}
+            for receipts in previous_receipts:
+                if not isinstance(receipts, dict):
+                    continue
+                for qid, receipt in receipts.items():
+                    if receipt["state"] in {"intent", "uncertain"} and open_ids.intersection(receipt["case_ids"]):
+                        uncertain_revisions.setdefault(qid, set()).add(receipt.get("revision"))
+            uncertain = set(uncertain_revisions)
         plans = [] if self.full_corpus or self.source_evidence_batch or self.holdings_contents else await plan_people_batch(
             cases, records, check=check, progress=progress, counts=counts,
             **({"inventory": inventory} if inventory is not None else {}), **planner_options,
@@ -627,6 +630,14 @@ class RepairCycle:
                         [row for row in cases if not row.get("source_repair")],
                         records, check=check, inventory=inventory,
                     ))
+            # Rule W-443: an uncertain write did not land when the planned item still has the
+            # base revision of every uncertain receipt; the item is free for a fresh edit.
+            unchanged = {
+                plan.target["id"] for plan in plans
+                if plan.target.get("id") in uncertain_revisions
+                and uncertain_revisions[plan.target["id"]] == {plan.target.get("lastrevid")}
+            }
+            uncertain -= unchanged
             with paced_wikidata_evidence_reads():
                 plans = await confirm_corpus_plans(
                     plans, inventory, check=check, progress=progress, uncertain=uncertain,

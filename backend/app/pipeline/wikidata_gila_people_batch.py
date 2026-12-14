@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import unicodedata
 
 import asyncio
 import logging
@@ -574,6 +575,25 @@ def _reference_content(reference) -> str:
     return json.dumps(rows, ensure_ascii=False)
 
 
+def _nfc(value):
+    if isinstance(value, str):
+        return unicodedata.normalize("NFC", value)
+    if isinstance(value, dict):
+        return {key: _nfc(member) for key, member in value.items()}
+    if isinstance(value, list):
+        return [_nfc(member) for member in value]
+    return value
+
+
+def nfc_patches(patches):
+    """Wikidata stores every string in Unicode NFC (W-443, as W-386 and W-299 for labels).
+
+    A MARC value in NFD (`Tübingen` with a combining diaeresis) is saved in NFC, so the
+    read-back after the write would differ from the plan.
+    """
+    return [_nfc(patch) for patch in patches]
+
+
 def unique_reference_patches(patches):
     """Drop a reference block that repeats another block of the same claim.
 
@@ -614,7 +634,7 @@ async def apply_planned_edits(
     verified = []
     written = {}
     for index, plan in enumerate(plans):
-        before, patches, case_ids = plan.target, unique_reference_patches(plan.patches), plan.case_ids
+        before, patches, case_ids = plan.target, unique_reference_patches(nfc_patches(plan.patches)), plan.case_ids
         qid = before["id"]
         await check()
         await progress("corpus_apply", index, len(plans), "items",

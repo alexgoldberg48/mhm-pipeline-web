@@ -5211,3 +5211,6 @@ Batch 1 of 2026-12-14 stopped on Q141175769: the plan appended to two existing P
 lobid.org (the GND service) stopped three audits on 2026-12-13 and 2026-12-14 with `ConnectTimeout`. W-385 still stops the audit when GND does not answer, but a read now waits up to 15 seconds and retries four times (2, 5, 8 and 15 seconds).
 
 Tests: `tests/unit/test_wikidata_gila_reviewed_links.py`, `tests/unit/test_wikidata_gila_people.py`.
+
+Batch 1b (2026-12-14) found two more causes. A MARC value in NFD (`Berlin-Tübingen`, U+0308) was saved by Wikidata in NFC, so the read-back after a correct edit differed. `nfc_patches` now normalizes every patch to NFC before the write, and the catalogue-number and shelfmark comparisons normalize both sides. An uncertain receipt no longer blocks an item when the planned item still has the base revision of that receipt: the write did not land (Q141175769).
+

@@ -200,3 +200,14 @@ def test_a_repeated_reference_block_is_dropped_before_the_write():
     other = {"snaks": {"P3959": [{"property": "P3959", "snaktype": "value", "datavalue": {"type": "string", "value": "990"}}]}}
     [patch] = unique_reference_patches([{"id": "Q1$1", "references": [live, copy, other]}])
     assert patch["references"] == [live, other]
+
+
+def test_patches_are_normalized_to_nfc_before_the_write():
+    import unicodedata
+
+    from app.pipeline.wikidata_gila_people_batch import nfc_patches
+
+    nfd = unicodedata.normalize("NFD", "Berlin-Tübingen 42")
+    [patch] = nfc_patches([{"mainsnak": {"property": "P528", "datavalue": {"type": "string", "value": nfd}}}])
+    value = patch["mainsnak"]["datavalue"]["value"]
+    assert value == "Berlin-Tübingen 42" and unicodedata.is_normalized("NFC", value)

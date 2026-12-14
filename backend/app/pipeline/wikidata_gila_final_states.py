@@ -246,7 +246,7 @@ def holding_passage_proof(
     marks = [str(row["value"]).strip() for row in subfields if row.get("code") == "z"]
     if len(holders) != 1 or len(marks) > 1 or not holders[0]:
         return None
-    holder, mark = _name_words(holders[0]), (marks[0] if marks else "")
+    holder, mark = _name_words(holders[0]), unicodedata.normalize("NFC", marks[0] if marks else "")
     # Rule W-432: an alternative number is published without its `(alternative)` suffix.
     mark = re.sub(r"\s*\(alternative\)\s*$", "", mark, flags=re.IGNORECASE).strip()
     from app.pipeline.wikidata_gila_reviewed_links import reviewed_holder_qid
@@ -258,7 +258,7 @@ def holding_passage_proof(
         return cited_claims(entity, pid, cn)
 
     def qualifiers(claim, pid):
-        return [_snak_text(snak) for snak in (claim.get("qualifiers") or {}).get(pid, [])]
+        return [unicodedata.normalize("NFC", _snak_text(snak)) for snak in (claim.get("qualifiers") or {}).get(pid, [])]
 
     def names_holder(claim):
         return claim_names_holder(claim, holder, holder_qid, entities)
@@ -270,7 +270,7 @@ def holding_passage_proof(
     if mark and holder_qid:
         collections = {_snak_text(claim.get("mainsnak")) for claim in active("P195")}
         for claim in active("P217"):
-            if _snak_text(claim.get("mainsnak")) == mark and holder_qid in (
+            if unicodedata.normalize("NFC", _snak_text(claim.get("mainsnak"))) == mark and holder_qid in (
                 collections | set(qualifiers(claim, "P195"))
             ):
                 return [str(claim.get("id"))]
@@ -331,12 +331,12 @@ def catalogue_number_proof(occurrence, entity, cn: str) -> list[str] | None:
     if not isinstance(subfields, list) or not isinstance(entity, Mapping):
         return None
     names = [str(row["value"]).strip() for row in subfields if row.get("code") == "a"]
-    numbers = [str(row["value"]).strip() for row in subfields if row.get("code") == "z"]
+    numbers = [unicodedata.normalize("NFC", str(row["value"]).strip()) for row in subfields if row.get("code") == "z"]
     if len(names) != 1 or not names[0].casefold().startswith("catalogue") or len(numbers) != 1:
         return None
     claims = [
         claim for claim in cited_claims(entity, "P528", cn)
-        if _snak_text(claim.get("mainsnak")) == numbers[0]
+        if unicodedata.normalize("NFC", _snak_text(claim.get("mainsnak"))) == numbers[0]
     ]
     return [str(claims[0].get("id"))] if len(claims) == 1 else None
 
