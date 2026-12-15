@@ -44,6 +44,33 @@ async def _read_record(client, identifier):
     return await client.get(url)
 
 
+async def _cached_record(client, identifier):
+    """Rule W-443: one GND read per person in 30 days; lobid.org outages stopped audits.
+
+    A cached answer is a 200 record or a 404. Without a cached answer, an unreachable
+    lobid.org still stops the audit (W-385).
+    """
+    from app.db import session_scope
+    from app.pipeline.inference_cache import cache_http_call
+
+    async def fetch():
+        response = await _read_record(client, identifier)
+        if response.status_code == 404:
+            return {"status": 404}
+        response.raise_for_status()
+        return {"status": 200, "record": response.json()}
+
+    async with session_scope() as db:
+        async def fetch_without_transaction():
+            await db.rollback()
+            return await fetch()
+
+        return await cache_http_call(
+            db, kind="authority.gnd", endpoint=f"https://lobid.org/gnd/{identifier}.json",
+            payload={"schema": "gnd-person-v1"}, fetch=fetch_without_transaction,
+        )
+
+
 async def read_gnd_sources(identifiers):
     results = {}
     async with httpx.AsyncClient(
@@ -52,11 +79,10 @@ async def read_gnd_sources(identifiers):
         for identifier in sorted(identifiers):
             if not re.fullmatch(_GND_ID, identifier):
                 continue
-            response = await _read_record(client, identifier)
-            if response.status_code == 404:
+            answer = await _cached_record(client, identifier)
+            if answer.get("status") == 404:
                 continue
-            response.raise_for_status()
-            record = response.json()
+            record = answer.get("record")
             if (
                 isinstance(record, dict)
                 and record.get("gndIdentifier") == identifier

@@ -83,6 +83,7 @@ KIND_TTL: dict[str, timedelta | None] = {
     "genre.classify":     None,
     "authority.mazal":    timedelta(days=90),   # Mazal index changes slowly
     "authority.viaf":     timedelta(days=30),   # VIAF clusters merge often
+    "authority.gnd":      timedelta(days=30),   # GND person records (lobid.org), W-443
     "authority.wikidata": timedelta(days=30),   # Wikidata is actively edited
     "authority.kima":     timedelta(days=180),  # geographic index rarely changes
     "ai_verdict":         timedelta(days=90),   # forces refresh when model changes
@@ -117,6 +118,7 @@ _REDIS_TTL_SECONDS: dict[str, int | None] = {
     "genre.classify":     None,
     "authority.mazal":    86_400,
     "authority.viaf":     86_400,
+    "authority.gnd":      86_400,
     "authority.wikidata": 86_400,
     "authority.kima":     86_400,
     "ai_verdict":         86_400 * 7,   # 7-day Redis hot window for verdicts

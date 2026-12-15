@@ -5216,3 +5216,5 @@ Batch 1b (2026-12-14) found two more causes. A MARC value in NFD (`Berlin-Tübin
 
 On 2026-12-14 the person planner also selected older reviewed role entries (former owners whose person items the community deleted, W-403; their claims are named unknown values on purpose). Wikidata rejected the edit (`modification-failed: Q141953248 not found`), so nothing was saved. `person_role_patches` and the author planner now plan only the 29 approved rows in `app/data/gila_person_links.json` (record, field, person). `changed_patches` also drops a patch that equals its live claim, because Wikidata validates it with the edit.
 
+On 2026-12-15 lobid.org stopped the verification audit of batch 5 again, after all 46 writes were verified. GND reads now go through the shared HTTP cache (`authority.gnd`, 30 days in Postgres, 24 hours in Redis, W-280): an audit reads each GND person once, and later audits use the stored answer (a record or a 404). Without a stored answer, an unreachable lobid.org still stops the audit (W-385).
+

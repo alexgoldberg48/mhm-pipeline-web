@@ -1428,3 +1428,16 @@ def test_a_translator_gets_a_role_item_and_a_signatory_its_own_property():
     (plan,), _, _ = _plan_role("חותם", _role_record("חותם"))
     assert plan.patches[0]["mainsnak"]["property"] == "P1891"
     assert set(plan.patches[0]["qualifiers"]) == {"P1932"}
+
+
+async def test_gnd_sources_use_the_cached_answer_and_skip_a_missing_record(monkeypatch):
+    from app.pipeline import wikidata_gila_gnd_evidence as gnd
+
+    person = {"gndIdentifier": "142126152", "id": "https://d-nb.info/gnd/142126152", "type": ["DifferentiatedPerson"]}
+    answers = {"142126152": {"status": 200, "record": person}, "118540238": {"status": 404}}
+
+    async def cached(client, identifier):
+        return answers[identifier]
+
+    monkeypatch.setattr(gnd, "_cached_record", cached)
+    assert await gnd.read_gnd_sources({"142126152", "118540238"}) == {"142126152": person}
