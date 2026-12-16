@@ -322,6 +322,29 @@ def catalogue_number_patches(record, manuscript, cn, build_claim) -> list:
     ]
 
 
+# Rule W-446: the user approved Judeo-Arabic on 2026-12-16 for the MARC 041 codes that have
+# no P407 case. Only the approved codes get a new language claim.
+_APPROVED_LANGUAGE_CODES = frozenset({"jrb"})
+
+
+def language_patches(record, manuscript, cn, build_claim) -> list:
+    """Rule W-446: P407 for an approved MARC 041 language code, with the record reference."""
+    from converter.wikidata.property_mapping import LANG_TO_QID
+
+    if set(_claim_values(manuscript, "P3959")) != {cn}:
+        return []
+    codes = dict.fromkeys(
+        value.strip() for row in marc.occurrences(record) if row["tag"] == "041"
+        for value in marc.values(row, "a")
+    )
+    return [
+        build_claim(WikidataStatement("P407", LANG_TO_QID[code], "item", references=nli_reference(cn)))
+        for code in codes
+        if code in _APPROVED_LANGUAGE_CODES and LANG_TO_QID.get(code)
+        and not _active(manuscript, "P407", LANG_TO_QID[code])
+    ]
+
+
 @lru_cache(maxsize=1)
 def approved_person_links() -> frozenset[tuple[str, str, str]]:
     """Rule W-438: only the person rows that the user approved on 2026-12-13 are planned."""
@@ -393,6 +416,7 @@ async def plan_reviewed_links(cases, records, *, check, build_claim, reader=None
             *inscription_patches(records[cn], manuscript, cn, build_claim),
             *access_link_patches(records[cn], manuscript, cn, build_claim),
             *catalogue_number_patches(records[cn], manuscript, cn, build_claim),
+            *language_patches(records[cn], manuscript, cn, build_claim),
         ]
         if patches:
             plans.append(PlannedEdit(manuscript, patches, [], {qid: manuscript["lastrevid"]}))

@@ -277,6 +277,17 @@ def holding_passage_proof(
     return None
 
 
+def language_passage_proof(code: str, entity, cn: str) -> list[str] | None:
+    """Return the cited P407 claim of a MARC 041 language code, or None (Rule W-446)."""
+    from converter.wikidata.property_mapping import LANG_TO_QID
+
+    qid = LANG_TO_QID.get(code)
+    if not qid or not isinstance(entity, Mapping):
+        return None
+    proof = [str(claim.get("id")) for claim in cited_claims(entity, "P407", cn) if _snak_text(claim.get("mainsnak")) == qid]
+    return proof[:1] or None
+
+
 # Rule W-422 (decision of 2026-12-11): MARC 500 note types that state no claim. The
 # user approved them after a sample review (marc500_note_types_2026-12-11.md).
 _CATALOGUE_NOTE_TYPES = (
@@ -535,6 +546,13 @@ def passage_final_states(
             code = str(passage.get("source_text") or "").strip()
             linked = [row for row in by_record[cn]
                       if row.get("property") == "P407" and str(row.get("source_value") or "") == code]
+            if not linked and entities is not None and (
+                proof := language_passage_proof(code, entities.get(str(passage.get("qid") or "")), cn)
+            ):
+                # Rule W-446: a code without a case verifies through its cited P407 claim.
+                passage.update(disposition="verified", status="verified_passage",
+                               reason="language_claim_verified", proof_statement_ids=proof)
+                continue
         if not linked and tag == "008":
             linked = fixed_field_cases(str(passage.get("source_text") or ""), by_record[cn]) or []
         if not linked and tag in {"942", "710"} and _unknown_holder(passage.get("source_occurrence")):

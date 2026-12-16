@@ -235,3 +235,32 @@ def test_a_patch_that_equals_its_live_claim_is_not_written():
     assert changed_patches(entity, [dict(live)]) == []
     changed = {**live, "rank": "preferred"}
     assert changed_patches(entity, [changed]) == [changed]
+
+
+def test_an_approved_041_language_gets_a_cited_p407_and_then_verifies_the_passage():
+    from app.pipeline.wikidata_gila_final_states import language_passage_proof
+    from app.pipeline.wikidata_gila_people_batch import repair_claim_builder
+    from app.pipeline.wikidata_gila_reviewed_links import language_patches
+
+    cn = "990000000000205171"
+    record = {"marc_occurrences": [
+        {"tag": "041", "occurrence": 1, "indicators": ["0", " "],
+         "subfields": [{"code": "a", "value": "heb"}, {"code": "a", "value": "jrb"}]},
+    ]}
+    reference = [{"snaks": {"P3959": [{"property": "P3959", "snaktype": "value",
+                                       "datavalue": {"value": cn, "type": "string"}}]}}]
+    item = {"id": "Q1", "lastrevid": 3, "claims": {
+        "P3959": [{"id": "Q1$cn", "rank": "normal", "references": [],
+                   "mainsnak": {"property": "P3959", "snaktype": "value", "datavalue": {"value": cn, "type": "string"}}}],
+        "P407": [{"id": "Q1$heb", "rank": "normal", "references": reference,
+                  "mainsnak": {"property": "P407", "snaktype": "value",
+                               "datavalue": {"value": {"entity-type": "item", "id": "Q9288"}, "type": "wikibase-entityid"}}}],
+    }}
+    patches = language_patches(record, item, cn, repair_claim_builder())
+    assert [patch["mainsnak"]["datavalue"]["value"]["id"] for patch in patches] == ["Q37733"]
+    assert language_passage_proof("jrb", item, cn) is None
+    item["claims"]["P407"].append({**patches[0], "id": "Q1$jrb", "rank": "normal", "references": reference})
+    assert language_passage_proof("jrb", item, cn) == ["Q1$jrb"]
+    assert language_patches(record, item, cn, repair_claim_builder()) == []
+    record["marc_occurrences"][0]["subfields"].append({"code": "a", "value": "lad"})
+    assert language_patches(record, item, cn, repair_claim_builder()) == []

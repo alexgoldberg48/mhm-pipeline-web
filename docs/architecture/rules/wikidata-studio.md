@@ -5240,3 +5240,12 @@ The audit of 2026-12-16 (`ea96971a`) listed 62 MARC 942 indicator-4 numbers and 
 `plan_full_corpus` now receives the passage rows (`passages`) and gives them, together with the cases, to the four planners that use the rows only to find the item of a record: former holdings (W-419), volume sets (W-427), second numbers (W-432) and the reviewed holders and titles (W-436). The planners and their proofs do not change, and the creator check before each write (W-324) stays. A local check on the live items found plans for 89 items: 54 second numbers on 53 items and the approved holder on 36 items.
 
 Tests: `tests/unit/test_wikidata_gila_second_numbers.py`.
+
+## Rule W-446 — An approved MARC 041 language without a case gets a cited P407
+
+Two records have the MARC 041 code `jrb` (Judeo-Arabic), but the build proposed no P407 for it, so their 041 passages had no case (W-435). On 2026-12-16 the user approved P407 = Judeo-Arabic (Q37733, from `LANG_TO_QID`) for these passages.
+
+- `language_patches` adds P407 with the record reference for an approved 041 code (`_APPROVED_LANGUAGE_CODES`, now only `jrb`) when the project manuscript has no active P407 for that language. Another code needs a new approval.
+- `language_passage_proof` verifies a 041 passage without a case when one P407 claim of the mapped language cites the record.
+
+Tests: `tests/unit/test_wikidata_gila_reviewed_links.py`.
