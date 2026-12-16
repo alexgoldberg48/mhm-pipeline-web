@@ -284,9 +284,13 @@ def execute(plan: list[dict[str, Any]], limit: int | None = None) -> list[dict[s
         chunk = rows[start:start + 50]
         live = read_entities([row["qid"] for row in chunk])
         for row in chunk:
-            current = plan_item(live.get(row["qid"]) or {"id": row["qid"], "missing": ""}, row["checks"])
-            current["checks"] = row["checks"]
-            if current != row:
+            entity = live.get(row["qid"]) or {"id": row["qid"], "missing": ""}
+            if row.get("override"):
+                # A reviewed row (written by hand): it holds only while the item is unchanged.
+                if entity.get("lastrevid") != row["base_revid"]:
+                    receipts.append({**row, "status": "stopped", "reason": "the live item changed after the review"})
+                    continue
+            elif {**plan_item(entity, row["checks"]), "checks": row["checks"]} != row:
                 receipts.append({**row, "status": "stopped", "reason": "the live item changed after the plan"})
                 continue
             result = writer._post_with_retry({
