@@ -93,3 +93,30 @@ def test_the_holding_label_check_accepts_a_preferred_main_shelfmark_with_its_sec
     unknown = _item("Ms. 2945", "Ms. 3001")
     unknown["claims"]["P217"][0]["rank"] = "preferred"
     assert current_holding_label(CN, record, unknown) is None
+
+
+def test_a_record_with_only_passage_rows_still_gets_its_second_numbers():
+    import asyncio
+    from contextlib import asynccontextmanager
+
+    from app.pipeline.wikidata_gila_holding_sets import plan_second_numbers
+
+    class Reader:
+        @asynccontextmanager
+        async def _public_client(self):
+            yield None
+
+        async def fetch_batch(self, client, qids):
+            return {qid: _item("Ms. 2945") for qid in qids}
+
+    async def check():
+        return None
+
+    passage = {"case_id": "passage:abc", "points": [1, 8], "qid": "Q1", "control_number": CN}
+    plans = asyncio.run(plan_second_numbers(
+        [passage], {CN: RECORD}, check=check, build_claim=repair_claim_builder(), reader=Reader(),
+    ))
+    assert [plan.target["id"] for plan in plans] == ["Q1"]
+    assert sorted(
+        patch["mainsnak"]["datavalue"]["value"] for patch in plans[0].patches if not patch.get("id")
+    ) == ["Acc. 41648", "Ms. EMC 852"]

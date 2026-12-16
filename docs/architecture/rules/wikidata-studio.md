@@ -5232,3 +5232,11 @@ The write run of 2026-12-15 added the MARC 942 indicator-4 numbers of the curren
 An indicator-6 number, an old number or a number of another holder still keeps the case open. A local check on the live items verified 60 of the 74 open holding records. The other 14 are the 10 holder conflicts and the indicator-6 cases that wait for Gila, and 2 records with only a microfilm number.
 
 Tests: `tests/unit/test_wikidata_gila_second_numbers.py`.
+
+## Rule W-445 — The holding and link planners find the item through a passage row too
+
+The audit of 2026-12-16 (`ea96971a`) listed 62 MARC 942 indicator-4 numbers and 38 MARC 710 current owners as passages without a case, although the review tables approved them. The repair job removes the passage rows before the corpus planners run, and the audit export lists no verified case. So a record whose cases are all verified had no row that named its item, and the planners never read the item.
+
+`plan_full_corpus` now receives the passage rows (`passages`) and gives them, together with the cases, to the four planners that use the rows only to find the item of a record: former holdings (W-419), volume sets (W-427), second numbers (W-432) and the reviewed holders and titles (W-436). The planners and their proofs do not change, and the creator check before each write (W-324) stays. A local check on the live items found plans for 89 items: 54 second numbers on 53 items and the approved holder on 36 items.
+
+Tests: `tests/unit/test_wikidata_gila_second_numbers.py`.

@@ -428,6 +428,7 @@ class RepairCycle:
         from app.pipeline.wikidata_gila_people_batch import apply_planned_edits, plan_people_batch
 
         cases = await asyncio.to_thread(gila_cases, audit)
+        passages = [row for row in cases if row["case_id"].startswith("passage:") and row.get("qid")]
         records = await asyncio.to_thread(gila_people_marc, audit)
         inventory = None
         planner_options = {}
@@ -569,7 +570,7 @@ class RepairCycle:
                     with paced_wikidata_evidence_reads():
                         plans = await plan_full_corpus(
                             cases, records, check=check, progress=progress, counts=counts,
-                            inventory=inventory, evidence=evidence,
+                            inventory=inventory, evidence=evidence, passages=passages,
                         )
                 except* RepairCancelled as errors:
                     raise RepairCancelled() from errors

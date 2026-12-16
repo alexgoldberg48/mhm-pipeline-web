@@ -322,7 +322,7 @@ async def plan_holding_labels(cases, records, *, check, inventory):
 
 
 
-async def plan_full_corpus(cases, records, *, check, progress, counts, inventory, evidence):
+async def plan_full_corpus(cases, records, *, check, progress, counts, inventory, evidence, passages=()):
     """Read independent evidence in parallel and combine plans before any write."""
     async def source_progress(*_):
         # The person planner reports live progress while the source reads run.
@@ -349,9 +349,12 @@ async def plan_full_corpus(cases, records, *, check, progress, counts, inventory
         [row for row in cases if row["case_id"] not in planned], records,
         check=check, build_claim=repair_claim_builder(), inventory=inventory,
     )
+    # Rule W-445: the holding and link planners also read the passage rows, only to find the
+    # item of a record whose cases are all verified (the audit then lists only its passages).
+    with_passages = [*cases, *passages]
     # Rule W-419: a former holding from MARC 942 with its old shelfmark.
     holdings = await plan_former_holdings(
-        cases, records, check=check, build_claim=repair_claim_builder(),
+        with_passages, records, check=check, build_claim=repair_claim_builder(),
     )
     # Rule W-423: a MARC 751 place of the reviewed place table.
     places = await plan_places(
@@ -359,15 +362,15 @@ async def plan_full_corpus(cases, records, *, check, progress, counts, inventory
     )
     # Rule W-427: the other shelfmarks of a set of volumes at one holder.
     volume_sets = await plan_volume_sets(
-        cases, records, check=check, build_claim=repair_claim_builder(),
+        with_passages, records, check=check, build_claim=repair_claim_builder(),
     )
     # Rule W-432: the other current numbers of the holder, as more P217 claims.
     second = await plan_second_numbers(
-        cases, records, check=check, build_claim=repair_claim_builder(),
+        with_passages, records, check=check, build_claim=repair_claim_builder(),
     )
     # Rule W-436: the approved holders and title links of the review tables.
     links = await plan_reviewed_links(
-        cases, records, check=check, build_claim=repair_claim_builder(),
+        with_passages, records, check=check, build_claim=repair_claim_builder(),
     )
     return [*plans, *named, *holdings, *places, *volume_sets, *second, *links]
 
