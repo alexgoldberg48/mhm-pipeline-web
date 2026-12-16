@@ -189,12 +189,14 @@ async def plan_volume_sets(cases, records, *, check, build_claim, reader=None):
 
 _ALTERNATIVE = re.compile(r"\s*\(alternative\)\s*$", re.IGNORECASE)
 _OLD_NUMBER = re.compile(r"\(old no\.\)\s*$", re.IGNORECASE)
+# `Ms. EMC ----` or `Ms. ?`: the catalogue does not know the number (Rule W-447).
+_PLACEHOLDER = re.compile(r"-{2,}|\?")
 
 
 def current_number(mark: str) -> str | None:
-    """The value of a current number: without `(alternative)`; None for an old number."""
+    """The value of a current number: without `(alternative)`; None for an old or unknown number."""
     mark = mark.strip()
-    if not mark or _OLD_NUMBER.search(mark):
+    if not mark or _OLD_NUMBER.search(mark) or _PLACEHOLDER.search(mark):
         return None
     return _ALTERNATIVE.sub("", mark).strip() or None
 

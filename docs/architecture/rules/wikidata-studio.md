@@ -5249,3 +5249,12 @@ Two records have the MARC 041 code `jrb` (Judeo-Arabic), but the build proposed 
 - `language_passage_proof` verifies a 041 passage without a case when one P407 claim of the mapped language cites the record.
 
 Tests: `tests/unit/test_wikidata_gila_reviewed_links.py`.
+
+## Rule W-447 — A placeholder number in MARC 942 is not a second number
+
+Batch 12 (2026-12-16) wrote `Ms. EMC ----` as a second P217 claim on Q141747252, because MARC 942 indicator 4 of record 990001028700205171 has this value. The catalogue writes dashes when it does not know the number. The value is not a shelfmark, and the holding check opened two cases for the item.
+
+- `current_number` returns None for a value with two or more dashes or a question mark (`_PLACEHOLDER`). A record with only such an indicator-4 value gets no second numbers (W-432), and the holding check (W-444) does not accept the claim.
+- The project account removes the claim that batch 12 wrote. It is a wrong value of the project, not a removal by another editor (W-402).
+
+Tests: `tests/unit/test_wikidata_gila_second_numbers.py`.

@@ -44,6 +44,18 @@ def test_the_current_numbers_skip_an_old_number_and_drop_the_alternative_suffix(
     assert numbers == ["Ms. 2945", "Ms. EMC 852", "Acc. 41648"]
 
 
+def test_a_placeholder_number_is_not_a_second_number():
+    assert current_number("Ms. EMC ----") is None
+    assert current_number("Ms. ?") is None
+    record = {"001": CN, "marc_occurrences": [
+        _field("942", 1, ("a", JTS), ("z", "Ms. 8088")),
+        _field("942", 2, ("a", JTS), ("z", "Ms. EMC ----"), indicator="4"),
+        _field("710", 1, ("a", JTS), ("e", "current owner")),
+    ]}
+    assert second_numbers(record) is None
+    assert second_number_patches(record, _item("Ms. 8088"), CN, repair_claim_builder()) == []
+
+
 def test_each_other_number_becomes_a_qualified_p217_and_the_main_one_is_preferred():
     item = _item("Ms. 2945")
     patches = second_number_patches(RECORD, item, CN, repair_claim_builder())
