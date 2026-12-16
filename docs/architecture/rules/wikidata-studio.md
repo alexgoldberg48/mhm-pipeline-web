@@ -5218,3 +5218,17 @@ On 2026-12-14 the person planner also selected older reviewed role entries (form
 
 On 2026-12-15 lobid.org stopped the verification audit of batch 5 again, after all 46 writes were verified. GND reads now go through the shared HTTP cache (`authority.gnd`, 30 days in Postgres, 24 hours in Redis, W-280): an audit reads each GND person once, and later audits use the stored answer (a record or a 404). Without a stored answer, an unreachable lobid.org still stops the audit (W-385).
 
+
+## Rule W-444 — The holding check accepts the approved second numbers of the holder
+
+The write run of 2026-12-15 added the MARC 942 indicator-4 numbers of the current holder as more P217 claims and made the main shelfmark preferred (W-432). The audit of 2026-12-16 (`7c2bb74a`) then opened the two holding cases of 60 records again, because `current_holding_label` accepted only one P217 claim.
+
+`current_holding_label` now accepts more than one P217 claim only when all of these are true:
+
+- the claim with the current shelfmark is the only preferred P217 claim, and it cites the record;
+- each other P217 value is a current number of the same holder that `second_numbers` returns for the record (indicator 4, without the `(alternative)` suffix);
+- no other claim has preferred rank.
+
+An indicator-6 number, an old number or a number of another holder still keeps the case open. A local check on the live items verified 60 of the 74 open holding records. The other 14 are the 10 holder conflicts and the indicator-6 cases that wait for Gila, and 2 records with only a microfilm number.
+
+Tests: `tests/unit/test_wikidata_gila_second_numbers.py`.

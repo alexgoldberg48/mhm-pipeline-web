@@ -76,3 +76,20 @@ def test_an_indicator_6_number_is_held_and_one_current_shelfmark_is_not_a_volume
 
     assert "Ms. 3001" not in second_numbers(RECORD)[1]
     assert volume_set(RECORD) is None
+
+
+def test_the_holding_label_check_accepts_a_preferred_main_shelfmark_with_its_second_numbers():
+    from app.pipeline.wikidata_gila_audit import current_holding_label
+
+    record = {**RECORD, "_control_number": CN}
+    label = current_holding_label(CN, record, _item("Ms. 2945"))
+    assert label == f"{JTS}, Ms. 2945"
+    item = _item("Ms. 2945", "Ms. EMC 852", "Acc. 41648")
+    assert current_holding_label(CN, record, item) is None
+    item["claims"]["P217"][0]["rank"] = "preferred"
+    assert current_holding_label(CN, record, item) == label
+    item["claims"]["P217"][1]["rank"] = "preferred"
+    assert current_holding_label(CN, record, item) is None
+    unknown = _item("Ms. 2945", "Ms. 3001")
+    unknown["claims"]["P217"][0]["rank"] = "preferred"
+    assert current_holding_label(CN, record, unknown) is None

@@ -94,12 +94,39 @@ def current_holding_label(cn, source, live) -> str | None:
         return None
     _, shelfmark, label = holding
     claims = _live_claims(live, "P217")
+    if len(claims) > 1:
+        claims = _main_shelfmark_with_second_numbers(source, live, claims, shelfmark)
     if (
         len(claims) != 1 or _text(claims[0]["value"]) != shelfmark
         or _reference_status(claims, cn, live=True) != "source_bound"
     ):
         return None
     return label
+
+
+def _main_shelfmark_with_second_numbers(source, live, claims, shelfmark):
+    """Return the main P217 claim when the other claims are its approved second numbers (Rule W-444).
+
+    The main shelfmark is the only preferred claim, and each other claim is a MARC 942
+    indicator-4 number of the same current holder (Rule W-432).
+    """
+    from app.pipeline.wikidata_gila_holding_sets import second_numbers
+
+    found = second_numbers(source)
+    if not found or found[1][0] != shelfmark:
+        return []
+    ranks = {
+        claim.get("id"): claim.get("rank")
+        for claim in ((live.get("claims") or {}).get("P217") or [])
+        if isinstance(claim, Mapping)
+    }
+    main = [claim for claim in claims if _text(claim["value"]) == shelfmark]
+    others = {_text(claim["value"]) for claim in claims if _text(claim["value"]) != shelfmark}
+    if len(main) != 1 or ranks.get(main[0]["claim_id"]) != "preferred" or not others <= set(found[1][1:]):
+        return []
+    if any(ranks.get(claim["claim_id"]) == "preferred" for claim in claims if claim is not main[0]):
+        return []
+    return main
 
 
 def build_gila_audit_report(
