@@ -13668,6 +13668,786 @@
     "url": "http://merhav.nli.org.il/primo-explore/search?query=any,contains, 997014808547005171&tab=default_tab&search_scope=RAMBI&vid=NLI_Rambi&lang=iw_IL&offset=0",
     "problem": "the MARC 856 URL contains a space and is a RAMBI search page"
    }
+  },
+  {
+   "case_id": "source:990000621640205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000621640205171",
+   "source_value": "מלינובסקי, יוסף בן מרדכי",
+   "qid": "Q141746961"
+  },
+  {
+   "case_id": "source:990000759620205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_role_without_proof_D3",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000759620205171",
+   "source_value": "קארו, יוסף בן אפרים",
+   "qid": "Q141175744"
+  },
+  {
+   "case_id": "source:990000788440205171:person:700:4:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000788440205171",
+   "source_value": "אלדבי, מאיר בן יצחק",
+   "qid": "Q141747076"
+  },
+  {
+   "case_id": "source:990000827290205171:person:700:7:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000827290205171",
+   "source_value": "פרובנצלו, אברהם בן דוד",
+   "qid": "Q141175770"
+  },
+  {
+   "case_id": "source:990000844540205171:person:700:15:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000844540205171",
+   "source_value": "שמואל בן חנניה",
+   "qid": "Q141747158"
+  },
+  {
+   "case_id": "source:990000932940205171:4",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000932940205171",
+   "qid": "Q141747198",
+   "source_value_absent": true
+  },
+  {
+   "case_id": "source:990000988150205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000988150205171",
+   "source_value": "תמרלש, יעקב בן אליעזר ליפמן",
+   "qid": "Q141747222"
+  },
+  {
+   "case_id": "source:990001041130205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001041130205171",
+   "source_value": "משתא, יוסף בן ישראל",
+   "qid": "Q141747265"
+  },
+  {
+   "case_id": "source:990001062450205171:person:700:3:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001062450205171",
+   "source_value": "משתא, יוסף בן ישראל",
+   "qid": "Q141747278"
+  },
+  {
+   "case_id": "source:990001143740205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_role_without_proof_D3",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001143740205171",
+   "source_value": "אוחנה, סולימן",
+   "qid": "Q141747434"
+  },
+  {
+   "case_id": "source:990001192130205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001192130205171",
+   "source_value": "בשירי, יחיא",
+   "qid": "Q141175793"
+  },
+  {
+   "case_id": "source:990001192250205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001192250205171",
+   "source_value": "בשירי, יחיא",
+   "qid": "Q141747472"
+  },
+  {
+   "case_id": "source:990001273580205171:person:700:2:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001273580205171",
+   "source_value": "סוסאן, יששכר בן מרדכי",
+   "qid": "Q141747598"
+  },
+  {
+   "case_id": "source:990001349520205171:evidence:856:1:1",
+   "state": "closed",
+   "reason": "auction_listing_is_catalogue_evidence_D1",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001349520205171",
+   "source_value": "https://www.sothebys.com/en/buy/auction/2024/important-judaica-2/pentateuch-with-the-commentary-of-rabbi-jacob-ben",
+   "qid": "Q141747640"
+  },
+  {
+   "case_id": "source:990001379460205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001379460205171",
+   "source_value": "מלינובסקי, יוסף בן מרדכי",
+   "qid": "Q141175804"
+  },
+  {
+   "case_id": "source:990001671470205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_role_without_proof_D3",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001671470205171",
+   "source_value": "וירגא, שלמה בן יהודה",
+   "qid": "Q141747813"
+  },
+  {
+   "case_id": "source:990001779170205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_role_without_proof_D3",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001779170205171",
+   "source_value": "וירגא, שלמה בן יהודה",
+   "qid": "Q141748087"
+  },
+  {
+   "case_id": "source:990001785780205171:person:700:6:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001785780205171",
+   "source_value": "סרוק, ישראל",
+   "qid": "Q141748092"
+  },
+  {
+   "case_id": "source:990001800810205171:person:700:4:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001800810205171",
+   "source_value": "רקנטי, מנחם",
+   "qid": "Q141748107"
+  },
+  {
+   "case_id": "source:990001865510205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_role_without_proof_D3",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001865510205171",
+   "source_value": "אוליורה, שלמה בן דוד די",
+   "qid": "Q141748163"
+  },
+  {
+   "case_id": "source:990001902100205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_role_without_proof_D3",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001902100205171",
+   "source_value": "קארו, יוסף בן אפרים",
+   "qid": "Q141748190"
+  },
+  {
+   "case_id": "source:990001921540205171:person:700:3:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001921540205171",
+   "source_value": "סוסאן, יששכר בן מרדכי",
+   "qid": "Q141748308"
+  },
+  {
+   "case_id": "source:990001922600205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001922600205171",
+   "source_value": "אפרים בן יצחק",
+   "qid": "Q141748316"
+  },
+  {
+   "case_id": "source:990001929740205171:person:700:3:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001929740205171",
+   "source_value": "חלימי, אברהם בן בנימין",
+   "qid": "Q141748321"
+  },
+  {
+   "case_id": "source:990001929740205171:person:700:5:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001929740205171",
+   "source_value": "אפרים בן יצחק",
+   "qid": "Q141748321"
+  },
+  {
+   "case_id": "source:990001950770205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001950770205171",
+   "source_value": "גלנטי, אברהם בן מרדכי",
+   "qid": "Q141748336"
+  },
+  {
+   "case_id": "source:990026898070205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990026898070205171",
+   "source_value": "בשירי, יחיא",
+   "qid": "Q141748421"
+  },
+  {
+   "case_id": "source:990026929000205171:person:700:1:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990026929000205171",
+   "source_value": "סרוק, ישראל",
+   "qid": "Q141748422"
+  },
+  {
+   "case_id": "source:990032575610205171:person:100:1:636485868971eac5",
+   "state": "closed",
+   "reason": "not_provable_role_without_proof_D3",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990032575610205171",
+   "source_value": "Aboab, Matatia de Isaac",
+   "qid": "Q141748430"
+  },
+  {
+   "case_id": "source:990034538980205171:person:700:3:0a367b92cf0b037d",
+   "state": "closed",
+   "reason": "not_provable_no_wikidata_person_item_W-405",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990034538980205171",
+   "source_value": "בשירי, יחיא",
+   "qid": "Q141748441"
+  },
+  {
+   "case_id": "fact:9a312f9b171ff06064081498986dc5c01bd258db474f664e3351ecbb62aedf20",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000610690205171",
+   "source_value": "Mantua (Italy)",
+   "qid": "Q141746950"
+  },
+  {
+   "case_id": "fact:7eb3862a3e1f4a91e06a3684c1a5116205b0522dda498843d97845c37a48a447",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000856010205171",
+   "source_value": "Jerusalem (Israel)",
+   "qid": "Q141175772"
+  },
+  {
+   "case_id": "fact:f2efffdad9a82b22e5e31715f716cd0d2055f1e58e3a7a6d9ff2bfd28333a658",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000856010205171",
+   "source_value": "Hebron (West Bank)",
+   "qid": "Q141175772"
+  },
+  {
+   "case_id": "fact:ddf65a6cbbca5d178e21a9bcdc86e6128f2b0714de773f6109222101c9a94ff5",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000856010205171",
+   "source_value": "Safed (Israel)",
+   "qid": "Q141175772"
+  },
+  {
+   "case_id": "fact:809cafdf8da49dc189e41ccbb15048a4d2b469015480f99998ec6e177c15aaab",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000856010205171",
+   "source_value": "Egypt",
+   "qid": "Q141175772"
+  },
+  {
+   "case_id": "fact:d12d57aec38fe119988767baf2ccb0ffb7fb236a81c7f9fd75fad2be01b52712",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000885680205171",
+   "source_value": "Hamburg (Germany)",
+   "qid": "Q141747170"
+  },
+  {
+   "case_id": "fact:8fd15469fb311b5e26c74c15fa96edb35680e739ae3f47f5a31a577c5a09bc47",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000885680205171",
+   "source_value": "Buchach (Ukraine)",
+   "qid": "Q141747170"
+  },
+  {
+   "case_id": "fact:be1775a40dffd2128c7531b0cd329fd11514e1fcc4fd11623ff84407c28e962f",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000932940205171",
+   "source_value": "Mayen (Germany)",
+   "qid": "Q141747198"
+  },
+  {
+   "case_id": "fact:9309322e982e2da114422c5de7a35a3a1c79a8d41b10d3fad42981c54b732086",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001861820205171",
+   "source_value": "Chełm (Lublin, Poland)",
+   "qid": "Q141748161"
+  },
+  {
+   "case_id": "fact:edb8c2ca27b9463936e33f9bc4848c157ee967decfd9bcfb00359a1bb1a851ef",
+   "state": "closed",
+   "reason": "not_provable_place_without_lc_matched_item",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990027840460205171",
+   "source_value": "Radomsko (Poland)",
+   "qid": "Q141748426"
+  },
+  {
+   "case_id": "passage:74b7256d31ea15f05e277b1e88826021bd14780e7d23938e406f1306de8850eb",
+   "state": "closed",
+   "reason": "not_provable_second_number_holder_not_resolved_W-432",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000448060205171",
+   "source_value": "Eilat Collection Israel lat 5",
+   "qid": "Q141746847"
+  },
+  {
+   "case_id": "passage:5377ca1e533ed91645b9f516be166d561b1c85516ed3718e48e750461d551144",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000571790205171",
+   "source_value": "ספר יצירה",
+   "qid": "Q141746902"
+  },
+  {
+   "case_id": "passage:5933817ad00c1ddf17e14e5517ff9573119796763a9b0affda39c1afb29cf710",
+   "state": "closed",
+   "reason": "romanized_linked_field_evidence_W-276",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000592310205171",
+   "source_value": "245-01/(B Gala ʽamiḳta (ḥeleḳ 1, 2)",
+   "qid": "Q141175740"
+  },
+  {
+   "case_id": "passage:c19f7c5347f386ed9d43734490f2dfa6ed6eecdb00418ab8a70a3b77c723f439",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000592310205171",
+   "source_value": "ספר הדרושים",
+   "qid": "Q141175740"
+  },
+  {
+   "case_id": "passage:2b614b7eb3bae4c1bd48fbd98c10262d89d4904244da42a7f8f77b9d512479c1",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000592310205171",
+   "source_value": "ספר יצירה (קטע)",
+   "qid": "Q141175740"
+  },
+  {
+   "case_id": "passage:2f075b7e498a0d37850788eabbfdd66441a726e49da53a07d834aec23c9e8b3c",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000592310205171",
+   "source_value": "יחודים",
+   "qid": "Q141175740"
+  },
+  {
+   "case_id": "passage:69b4332aaf85353c98d1a896f8bc9ecdff9e85cd988c555f9f5668cb41c995a3",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000610690205171",
+   "source_value": "ספר יצירה",
+   "qid": "Q141746950"
+  },
+  {
+   "case_id": "passage:db955cb480bd33e1511da7d735b45959ba6cdc2289bc02c5b298c402ab1feb4c",
+   "state": "closed",
+   "reason": "not_provable_owner_not_in_reviewed_holder_table_W-436",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000610690205171",
+   "source_value": "The Schocken Institute for Jewish Research Jerusalem Israel lat current owner PreferredLanguageHeading",
+   "qid": "Q141746950"
+  },
+  {
+   "case_id": "passage:9b46efede67754e50e1ad8daed6f23f509264b0da665b84c4d5c86068f730247",
+   "state": "closed",
+   "reason": "not_provable_second_number_holder_not_resolved_W-432",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000610690205171",
+   "source_value": "The Schocken Institute for Jewish Research Jerusalem Israel lat Ms. KAB 91",
+   "qid": "Q141746950"
+  },
+  {
+   "case_id": "passage:a05fa5130f0f10492f1d87c156609ca3d40faf09494d07bba77f86076c1d242f",
+   "state": "closed",
+   "reason": "not_provable_second_number_holder_not_resolved_W-432",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000611520205171",
+   "source_value": "The Schocken Institute for Jewish Research Jerusalem Israel lat Ms. SH 62",
+   "qid": "Q141746953"
+  },
+  {
+   "case_id": "passage:e5cf6c41e25b36bf62d5bda110f84e765b7fe8f230bc7b0bb802a162dbdcf180",
+   "state": "closed",
+   "reason": "not_provable_second_number_holder_not_resolved_W-432",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000638760205171",
+   "source_value": "The Jewish Museum in Prague Prague Czech Republic lat Ms. INV 18292",
+   "qid": "Q141746968"
+  },
+  {
+   "case_id": "passage:1e2c1aedcdfae823dadd76a4e4ab04724bbd1ea02784137b09480193f76d78ff",
+   "state": "closed",
+   "reason": "not_provable_second_number_holder_not_resolved_W-432",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000638790205171",
+   "source_value": "The Jewish Museum in Prague Prague Czech Republic lat Ms. INV 76692",
+   "qid": "Q141746969"
+  },
+  {
+   "case_id": "passage:e93f5e4796097de406f10d83fbbede9fccf59e7f2a4fe4b5bd32e104a4d81a66",
+   "state": "closed",
+   "reason": "not_provable_second_number_holder_not_resolved_W-432",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000672460205171",
+   "source_value": "The Schocken Institute for Jewish Research Jerusalem Israel lat Ms. KAB 5",
+   "qid": "Q141746996"
+  },
+  {
+   "case_id": "passage:89039362f7757708ecfa6a82d60a9b9b012bd8938299c95ea10b812ad14a835d",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000779510205171",
+   "source_value": "שם של ארבע אותיות",
+   "qid": "Q141747073"
+  },
+  {
+   "case_id": "passage:fafb5320b34df49dd0a3a882ba8fce16ceb9b5948f65908c32cd462fcbd213d3",
+   "state": "closed",
+   "reason": "not_provable_owner_not_in_reviewed_holder_table_W-436",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000856010205171",
+   "source_value": "Library of the Emanuel Ringelblum Jewish Historical Institute Warsaw Poland lat former owner PreferredLanguageHeading",
+   "qid": "Q141175772"
+  },
+  {
+   "case_id": "passage:3831ea2cd2b25d642c9a206e996277e131951dc918698c2b03bcd27539cb8230",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990000885680205171",
+   "source_value": "כרוניקה על גזירות תתנ\"ו (קצור)",
+   "qid": "Q141747170"
+  },
+  {
+   "case_id": "passage:cb7a66d9b78eaf902ecee4446339c9c79e93c9878145486fdd62d6e2c7554c0a",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001028160205171",
+   "source_value": "הערות בהלכה בערבית",
+   "qid": "Q141175783"
+  },
+  {
+   "case_id": "passage:baa280d0cc81a9cb0bd420e932f3fe5844b3ab9e74f0281bb6e00bf995c15f8c",
+   "state": "closed",
+   "reason": "not_provable_second_number_holder_not_resolved_W-432",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001029300205171",
+   "source_value": "The Jewish Theological Seminary of America New York, NY USA lat Acc. 03252",
+   "qid": "Q141747256"
+  },
+  {
+   "case_id": "passage:6240925decd641d7b27998902294ba02047ce5462b7e4fe31801cfec3db10dc5",
+   "state": "closed",
+   "reason": "not_provable_second_number_holder_not_resolved_W-432",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001089510205171",
+   "source_value": "The Jewish Theological Seminary of America New York, NY USA lat Acc. 1957",
+   "qid": "Q141747317"
+  },
+  {
+   "case_id": "passage:01bcb21c64501f460fd062cf7ce22eada9251094a211b5f3e8f2dd86289f37a4",
+   "state": "closed",
+   "reason": "not_provable_second_number_holder_not_resolved_W-432",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001089510205171",
+   "source_value": "The Jewish Theological Seminary of America New York, NY USA lat Acc. 4745",
+   "qid": "Q141747317"
+  },
+  {
+   "case_id": "passage:94619b050d1b6fb44cb8d0e1ae453e80c42d451eaf916e5162650cb55f2d0b9b",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001240470205171",
+   "source_value": "משנה תורה (ספר מדע)",
+   "qid": "Q141747520"
+  },
+  {
+   "case_id": "passage:bff7cd4a0d182a0c46e6f03654587fed4aa34229238d843ac877ea3404b8ee3f",
+   "state": "closed",
+   "reason": "not_provable_owner_not_in_reviewed_holder_table_W-436",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001349520205171",
+   "source_value": "Columbia University Library New York, NY USA lat current owner PreferredLanguageHeading",
+   "qid": "Q141747640"
+  },
+  {
+   "case_id": "passage:b33a7139a7de935259790827d724da765f03fac18d4bf1b6c5b630e0c3044abd",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001492570205171",
+   "source_value": "Entretenimentes Gustosos.",
+   "qid": "Q141747776"
+  },
+  {
+   "case_id": "passage:54295664343d06aae96a83ba8496809286045dd277154d55f2853aa539de7266",
+   "state": "closed",
+   "reason": "not_provable_owner_not_in_reviewed_holder_table_W-436",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001580110205171",
+   "source_value": "Private Collection Tel Aviv Israel lat current owner PreferredLanguageHeading",
+   "qid": "Q141175810"
+  },
+  {
+   "case_id": "passage:dc72929b7d0814b1ddcad4ef070464ce1f3e8f1fb290c2f19fe06ec6cdc3bc7e",
+   "state": "closed",
+   "reason": "not_provable_owner_not_in_reviewed_holder_table_W-436",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001641670205171",
+   "source_value": "Private Collection Jerusalem Israel lat current owner PreferredLanguageHeading",
+   "qid": "Q141747791"
+  },
+  {
+   "case_id": "passage:760924279e3cf5003f2492da38ed62ca39139a1dfb57feed358f7a0a938bc6e3",
+   "state": "closed",
+   "reason": "not_provable_owner_not_in_reviewed_holder_table_W-436",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001703380205171",
+   "source_value": "Private Collection Canada lat current owner PreferredLanguageHeading",
+   "qid": "Q141747942"
+  },
+  {
+   "case_id": "passage:f3bfb20953c15db58ffaa986e7d978100d7bd6519474a4703bb06603788ed073",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001761720205171",
+   "source_value": "אגרת הוכוח",
+   "qid": "Q141748076"
+  },
+  {
+   "case_id": "passage:eeaf7cdf19e341979bb40fce74ed617090bdc07ebfaf34505586549173ad2c80",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001863380205171",
+   "source_value": "באר הגולה",
+   "qid": "Q141748162"
+  },
+  {
+   "case_id": "passage:f314aee1508d6a40e81cb9aadb46867df2b5294cf931cbd461a4e31ce833df1e",
+   "state": "closed",
+   "reason": "not_provable_owner_not_in_reviewed_holder_table_W-436",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001876060205171",
+   "source_value": "Unknown Library lat current owner PreferredLanguageHeading",
+   "qid": "Q141748168"
+  },
+  {
+   "case_id": "passage:710812dac24d336f2308d34245b142dcfef550d74a63c22f5fcebe85c5e1559a",
+   "state": "closed",
+   "reason": "not_provable_owner_not_in_reviewed_holder_table_W-436",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990001983850205171",
+   "source_value": "Private Collection lat current owner PreferredLanguageHeading",
+   "qid": "Q141748402"
+  },
+  {
+   "case_id": "passage:2291fe795d8d2775d0b26f0926a1e3f751c84c12656d158b9b70078f88ee4336",
+   "state": "closed",
+   "reason": "not_provable_owner_not_in_reviewed_holder_table_W-436",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990002076280205171",
+   "source_value": "Private Collection lat current owner PreferredLanguageHeading",
+   "qid": "Q141748404"
+  },
+  {
+   "case_id": "passage:24a5fc85cfa01920830fced23010871bd5c1e8d7f9e19a09d0aa672267f5b38b",
+   "state": "closed",
+   "reason": "not_provable_owner_not_in_reviewed_holder_table_W-436",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990025843430205171",
+   "source_value": "The National Library of Israel Jerusalem Israel lat holder of copy PreferredLanguageHeading",
+   "qid": "Q141748412"
+  },
+  {
+   "case_id": "passage:0efbf4117329336e03db05a964fbfdf922b85cb4b18eeeaeaea76bb4432400b4",
+   "state": "closed",
+   "reason": "not_provable_owner_not_in_reviewed_holder_table_W-436",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990025887520205171",
+   "source_value": "Private Collection lat current owner PreferredLanguageHeading",
+   "qid": "Q141748413"
+  },
+  {
+   "case_id": "passage:3a8b33a32e742a413dea41922be336699f642d39d309012cf4edf4e57096d49e",
+   "state": "closed",
+   "reason": "not_provable_owner_not_in_reviewed_holder_table_W-436",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990026035260205171",
+   "source_value": "The Ben Zvi Institute Jerusalem Israel lat holder of copy PreferredLanguageHeading",
+   "qid": "Q141748418"
+  },
+  {
+   "case_id": "passage:b8846533f092eec5323f9950fd15c78fae14b0fae4b6209eed08d5286d9fa9b6",
+   "state": "closed",
+   "reason": "not_provable_no_work_item",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990027840460205171",
+   "source_value": "ספר הדרושים",
+   "qid": "Q141748426"
+  },
+  {
+   "case_id": "passage:bf2374f977b633d12faea74488b9fdd94696e9c9ede8b9e58d67d5de2cf101b9",
+   "state": "closed",
+   "reason": "not_provable_owner_not_in_reviewed_holder_table_W-436",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990032561810205171",
+   "source_value": "Unknown Library lat current owner PreferredLanguageHeading",
+   "qid": "Q141748429"
+  },
+  {
+   "case_id": "passage:8b46899faaaa436ee8d4b1f6ff139e2c4a7b1d8684ae370e1415a6f49e8eb863",
+   "state": "closed",
+   "reason": "not_provable_second_number_holder_not_resolved_W-432",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990034538980205171",
+   "source_value": "Eilat Collection Israel lat 25",
+   "qid": "Q141748441"
+  },
+  {
+   "case_id": "passage:7f071f57bb045d11830940bba1b9b949da79b6f8546e965e0666eb5393de82c1",
+   "state": "closed",
+   "reason": "not_provable_owner_not_in_reviewed_holder_table_W-436",
+   "reviewer": "Alexander Goldberg",
+   "date": "2026-12-16",
+   "control_number": "990035802410205171",
+   "source_value": "The National Library of Israel Jerusalem Israel lat former owner PreferredLanguageHeading",
+   "qid": "Q141748442"
   }
  ],
  "readd_after_removal": {
