@@ -32,6 +32,8 @@ def test_a_rest_that_equals_the_label_removes_the_description():
     entity = _entity(labels={"he": "פרי עץ חיים"},
                      descriptions={"he": "Linked to 2 manuscripts (1, 2). פרי עץ חיים"})
     assert repair.description_fixes(entity) == {"he": ""}
+    person = _entity(labels={"he": "נתן"}, descriptions={"he": "Linked to 2 manuscripts (1, 2). נתן ·"})
+    assert repair.description_fixes(person) == {"he": ""}
 
 
 def test_a_mazal_number_leaves_viaf_and_becomes_p296_once():

@@ -107,7 +107,10 @@ def description_fixes(entity: Mapping[str, Any]) -> dict[str, str]:
 
 
 def _same(a: str, b: str) -> bool:
-    return unicodedata.normalize("NFC", a).casefold() == unicodedata.normalize("NFC", b).casefold()
+    """Equal after NFC and case folding, without separators at the end (`נתן ·` is `נתן`)."""
+    def norm(text: str) -> str:
+        return unicodedata.normalize("NFC", text).casefold().rstrip(" ·.,;:|-–—")
+    return norm(a) == norm(b)
 
 
 def mazal_fixes(entity: Mapping[str, Any]) -> tuple[list[str], list[str]]:
