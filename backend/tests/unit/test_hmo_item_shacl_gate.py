@@ -89,6 +89,17 @@ def test_disambiguation_falls_back_to_local_id_without_cn() -> None:
     assert overrides == {"QDraft_B": {"en": "Mishnah — QDraft_B"}}
 
 
+def test_disambiguation_uses_the_own_record_number_never_a_wide_bfs_scope() -> None:
+    cn_own, cn_other = "990000612200205171", "990000403370205171"
+    a = _Entity("QDraft_A", {"he": "תורה"}, {"he": "x"}, [cn_other])
+    b = _Entity("QDraft_B", {"he": "תורה"}, {"he": "x"}, [cn_other, cn_own])
+    b.source_uri = f"https://w3id.org/mhm/ontology#Expression_תורה_in_{cn_own}"
+    c = _Entity("QDraft_C", {"he": "תורה"}, {"he": "x"}, [cn_other, cn_own])
+    overrides = compute_disambiguated_labels([a, b, c])
+    assert overrides["QDraft_B"]["he"] == f"תורה — {cn_own}"
+    assert overrides["QDraft_C"]["he"] == "תורה — QDraft_C"
+
+
 def test_disambiguation_guards_against_cn_collisions() -> None:
     a = _Entity("QDraft_A", {"en": "Mishnah"}, {"en": "x"}, ["SAME_CN"])
     b = _Entity("QDraft_B", {"en": "Mishnah"}, {"en": "x"}, ["SAME_CN"])

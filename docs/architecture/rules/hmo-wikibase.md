@@ -1274,3 +1274,12 @@ A read-only scan of the live HMO Wikibase (2026-12-16) found four defect kinds:
 `scripts/repair_hmo_entities.py` repairs the live items: a read-only plan, then one edit per item on Heroku with the server OAuth account and the planned base revision. It removes the prefix (a rest that equals the label removes the description, because Wikibase refuses it), removes the wrong VIAF claims and adds P296 except for a number disproved for that person (W-402 list), and removes the duplicate forms. It finds property IDs by their live English labels and stops when one differs. It refuses two items that would get the same label and description. It stops an item that changed after the plan and stops the run on an unknown API answer.
 
 Tests: `tests/unit/test_repair_hmo_entities.py`.
+
+## Rule W-449 — A label suffix names the item's own record number
+
+`compute_disambiguated_labels` adds ` — <record number>` when two items share a label and description. It took the first number of the W-48 BFS scope, which reached unrelated manuscripts through shared hubs: on 2026-12-16 about 1,700 Hebrew labels carried a wrong number (990000403370205171, the first manuscript in sort order, on 452 items), for example `תכלאל — 990000403370205171 (44)` on the expression of תכלאל in 990001192130205171.
+
+- `own_control_number` takes the one record number in the entity's own source URI, else the BFS scope only when it has exactly one manuscript, else nothing (the local ID is the suffix).
+- The `label` check of `scripts/repair_hmo_entities.py` replaces a wrong number with the item's own number (P293) and drops the old counter; two new labels with the same description get a new counter. The rows are bound to the live revision. An item without its own record number (mostly works) is left for a reviewed description.
+
+Tests: `tests/unit/test_hmo_item_shacl_gate.py`, `tests/unit/test_repair_hmo_entities.py`.

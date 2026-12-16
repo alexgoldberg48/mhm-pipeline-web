@@ -26,7 +26,7 @@ layer. When a shared task, workflow, or rule already exists in the pipeline
 repo, prefer the upstream version unless this repo adds an explicit web-only
 override.
 
-## Architectural rules (W-1…W-448)
+## Architectural rules (W-1…W-449)
 
 Every rule lives in a topic file under
 [docs/architecture/rules/](docs/architecture/rules/). **Read the file for the
@@ -366,6 +366,7 @@ alone; the one-line summaries are pointers, not the invariant.
 - **W-109** — HMO Studio MUST resolve AuthorityMatch ID collisions in-place
 - **W-111** — All HMO URL claims MUST strip MARC quote wrappers
 - **W-448** — HMO descriptions carry no BFS manuscript scope (`Linked to N manuscripts`); a Mazal number (987…) is never a VIAF value; `scripts/repair_hmo_entities.py` repairs the live items — see [hmo-wikibase.md](docs/architecture/rules/hmo-wikibase.md)
+- **W-449** — An HMO label suffix ` — <record number>` names the item's own record number (source URI), never the first number of a wide BFS scope — see [hmo-wikibase.md](docs/architecture/rules/hmo-wikibase.md)
 - **Rule-based verification** — deterministic (non-AI) per-rule verdicts on HMO items: advisory by default, curator-picked blocking rules, fail-closed API rules, Modal shard fan-out. Deep dive: [hmo-wikibase-studio/rule-verify.md](docs/architecture/blocks/hmo-wikibase-studio/rule-verify.md) + block rules R55–R57.
 
 ### [jobs-and-progress.md](docs/architecture/rules/jobs-and-progress.md) — Run jobs (claim, admission, progress, publish)

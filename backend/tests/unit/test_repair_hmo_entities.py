@@ -88,3 +88,31 @@ def test_the_exporter_moves_a_mazal_number_out_of_viaf():
     )
     names = [(s.property_name, s.value) for s in _move_mazal_from_viaf(draft).statements]
     assert names == [("mazal_id", "987007440949105171"), ("viaf_id", "12345678")]
+
+
+def test_a_label_suffix_gets_the_items_own_record_number():
+    own, other = "990000612200205171", "990000403370205171"
+    entity = _entity("Q27280", labels={"he": f"תורה — {other}", "en": "תורה"},
+                     P293=[f"https://w3id.org/mhm/ontology#Expression_תורה_in_{own}"])
+    assert repair.label_fixes(entity) == {"he": f"תורה — {own}"}
+    counted = _entity("Q1", labels={"he": f"תכלאל — {other} (44)"},
+                      P293=[f"https://w3id.org/mhm/ontology#Expression_תכלאל_in_{own}"])
+    assert repair.label_fixes(counted) == {"he": f"תכלאל — {own}"}
+
+
+def test_a_label_without_an_own_record_number_or_with_the_right_one_is_left():
+    own = "990000612200205171"
+    work = _entity(labels={"he": f"מלאכת שלמה — {own} (2)"}, P293=["https://w3id.org/mhm/ontology#Work_x_by_y"])
+    right = _entity(labels={"he": f"אונקלוס — {own}"}, P293=[f"https://w3id.org/mhm/ontology#Person_MS_{own}"])
+    assert repair.label_fixes(work) == {} and repair.label_fixes(right) == {}
+
+
+def test_two_new_labels_with_the_same_description_get_a_counter():
+    own, other = "990001192130205171", "990000403370205171"
+    uri = [f"https://w3id.org/mhm/ontology#Expression_תכלאל_in_{own}"]
+    a = _entity("Q1", labels={"he": f"תכלאל — {other}"}, descriptions={"he": "x"}, P293=uri)
+    b = _entity("Q2", labels={"he": f"תכלאל — {other} (2)"}, descriptions={"he": "x"}, P293=uri)
+    plan = [repair.plan_item(a, ["label"]), repair.plan_item(b, ["label"])]
+    repair.number_label_collisions(plan, {"Q1": a, "Q2": b})
+    assert plan[0]["labels"] == {"he": f"תכלאל — {own}"} and plan[1]["labels"] == {"he": f"תכלאל — {own} (2)"}
+    assert plan[0]["override"] and repair.edit_data(plan[0])["labels"]["he"]["value"] == f"תכלאל — {own}"

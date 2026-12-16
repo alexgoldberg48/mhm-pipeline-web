@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from collections.abc import Iterable
+import re
 from typing import Any
 
 BLOCKING_SEVERITIES = frozenset({"Violation", "Error"})
@@ -113,6 +114,23 @@ def compute_payload_label_keys(entity: Any) -> set[tuple[str, str, str]]:
     return keys
 
 
+_CONTROL_NUMBER = re.compile(r"99\d{16}")
+
+
+def own_control_number(entity: Any) -> str:
+    """The record number that belongs to this entity, or "" (Rule W-449).
+
+    The number in its own source URI first. Else the W-48 BFS scope only when it
+    has exactly one manuscript: a wider scope reached unrelated manuscripts through
+    shared hubs, so its first number named the wrong manuscript on ~1,700 labels.
+    """
+    found = _CONTROL_NUMBER.findall(str(getattr(entity, "source_uri", "") or ""))
+    if len(set(found)) == 1:
+        return found[0]
+    scope = [str(cn).strip() for cn in getattr(entity, "control_numbers", None) or [] if str(cn).strip()]
+    return scope[0] if len(scope) == 1 else ""
+
+
 def compute_disambiguated_labels(
     entities: Iterable[Any],
     pre_claimed: set[tuple[str, str, str]] | None = None,
@@ -153,8 +171,7 @@ def compute_disambiguated_labels(
             desc = str(descriptions.get(code) or "").strip()
             key = (code, text.strip(), desc)
             if key in claimed:
-                cn = next(iter(getattr(entity, "control_numbers", None) or []), "")
-                base = f"{text} — {str(cn).strip() or entity.local_id}"
+                base = f"{text} — {own_control_number(entity) or entity.local_id}"
                 candidate = base
                 n = 2
                 while (code, candidate.strip(), desc) in claimed:

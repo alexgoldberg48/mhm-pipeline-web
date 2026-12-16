@@ -47,7 +47,7 @@ _BASE = "https://mhm-hmo.wikibase.cloud"
 _API = f"{_BASE}/w/api.php"
 _SPARQL = f"{_BASE}/query/sparql"
 _USER_AGENT = "MHMPipeline/1.0 (HMO entity repair, Rule W-448)"
-CHECKS = ("description", "mazal", "boolean", "year")
+CHECKS = ("description", "mazal", "boolean", "year", "label")
 # Property ID → the English label it must have on the live Wikibase (fail closed).
 PROPERTIES = {
     "P272": "VIAF ID",
@@ -72,8 +72,10 @@ _CANDIDATES = {
     # A second VALUES block made the query service return millions of rows; FILTER keeps it small.
     "boolean": """SELECT DISTINCT ?i WHERE { VALUES ?p { wdt:P204 wdt:P142 } ?i ?p ?v . FILTER(STR(?v) IN ("True", "False")) }""",
     "year": """SELECT DISTINCT ?i WHERE { VALUES ?p { wdt:P77 wdt:P219 } ?i ?p ?v . FILTER(REGEX(?v, "^-?[0-9]{1,4}$")) }""",
+    "label": """SELECT DISTINCT ?i WHERE { ?i rdfs:label ?l . FILTER(REGEX(?l, " — 99[0-9]{16}")) }""",
 }
 _PREFIXES = f"""PREFIX schema: <http://schema.org/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX wdt: <{_BASE}/prop/direct/>
 """
 
@@ -149,6 +151,33 @@ def twin_fixes(entity: Mapping[str, Any], check: str) -> list[str]:
     return remove
 
 
+_LABEL_SUFFIX = re.compile(r"^(?P<base>.*?) — (?P<cn>99\d{16})(?: \(\d+\))?$")
+_RECORD_NUMBER = re.compile(r"99\d{16}")
+
+
+def own_record_number(entity: Mapping[str, Any]) -> str:
+    """The one record number in the item's own source URI (P293), or ""."""
+    found = {cn for _, uri in _string_claims(entity, "P293") for cn in _RECORD_NUMBER.findall(uri)}
+    return found.pop() if len(found) == 1 else ""
+
+
+def label_fixes(entity: Mapping[str, Any]) -> dict[str, str]:
+    """Language → the label with its own record number in the ` — <number>` suffix (Rule W-449).
+
+    The suffix named the first manuscript of the W-48 BFS scope, often another
+    manuscript. An item without its own record number is left for review.
+    """
+    own = own_record_number(entity)
+    if not own:
+        return {}
+    fixes = {}
+    for lang, row in (entity.get("labels") or {}).items():
+        match = _LABEL_SUFFIX.match((row or {}).get("value") or "")
+        if match and match["cn"] != own:
+            fixes[lang] = f"{match['base']} — {own}"
+    return fixes
+
+
 def plan_item(entity: Mapping[str, Any], checks: Iterable[str]) -> dict[str, Any]:
     checks = set(checks)
     row: dict[str, Any] = {
@@ -167,11 +196,31 @@ def plan_item(entity: Mapping[str, Any], checks: Iterable[str]) -> dict[str, Any
     for check in ("boolean", "year"):
         if check in checks:
             row["remove"] += twin_fixes(entity, check)
+    if "label" in checks:
+        row["labels"] = label_fixes(entity)
+        # A collision counter is set over the whole plan, so the row is bound to the revision.
+        row["override"] = bool(row["labels"])
     return row
 
 
 def has_work(row: Mapping[str, Any]) -> bool:
-    return bool(row["descriptions"] or row["remove"] or row["add_p296"])
+    return bool(row["descriptions"] or row["remove"] or row["add_p296"] or row.get("labels"))
+
+
+def number_label_collisions(plan: list[dict[str, Any]], entities: Mapping[str, Mapping[str, Any]]) -> None:
+    """Give a new label a ` (n)` counter when another item in the plan gets the same label and description."""
+    seen: set[tuple[str, str, str]] = set()
+    for row in plan:
+        entity = entities.get(row["qid"]) or {}
+        for lang, label in sorted((row.get("labels") or {}).items()):
+            desc = row["descriptions"].get(lang)
+            if desc is None:
+                desc = (((entity.get("descriptions") or {}).get(lang)) or {}).get("value") or ""
+            candidate, n = label, 2
+            while (lang, candidate, desc) in seen:
+                candidate, n = f"{label} ({n})", n + 1
+            row["labels"][lang] = candidate
+            seen.add((lang, candidate, desc))
 
 
 def refuse_label_conflicts(plan: list[dict[str, Any]], entities: Mapping[str, Mapping[str, Any]]) -> None:
@@ -192,6 +241,8 @@ def refuse_label_conflicts(plan: list[dict[str, Any]], entities: Mapping[str, Ma
 
 def edit_data(row: Mapping[str, Any]) -> dict[str, Any]:
     data: dict[str, Any] = {}
+    if row.get("labels"):
+        data["labels"] = {lang: {"language": lang, "value": text} for lang, text in row["labels"].items()}
     if row["descriptions"]:
         data["descriptions"] = {lang: {"language": lang, "value": text} for lang, text in row["descriptions"].items()}
     claims: list[dict[str, Any]] = [{"id": claim_id, "remove": ""} for claim_id in row["remove"]]
@@ -207,6 +258,8 @@ def edit_data(row: Mapping[str, Any]) -> dict[str, Any]:
 
 def summary(row: Mapping[str, Any]) -> str:
     parts = []
+    if row.get("labels"):
+        parts.append("use the item's own record number in the label suffix (Rule W-449)")
     if row["descriptions"]:
         parts.append("remove the wrong 'Linked to N manuscripts' description prefix")
     if row["add_p296"]:
@@ -266,6 +319,7 @@ def build_plan(checks: list[str], only: list[str] | None = None) -> list[dict[st
     plan = [plan_item(entities.get(qid) or {"id": qid, "missing": ""}, checks) for qid in qids]
     plan = [row for row in plan if has_work(row) or row["refused"]]
     refuse_label_conflicts(plan, entities)
+    number_label_collisions(plan, entities)
     for row in plan:
         row["checks"] = checks
     return plan
@@ -338,7 +392,8 @@ def main(argv: list[str] | None = None) -> int:
     print("items", len(rows), counts)
     print("descriptions", sum(len(row["descriptions"]) for row in rows),
           "claims removed", sum(len(row["remove"]) for row in rows),
-          "P296 added", sum(len(row["add_p296"]) for row in rows))
+          "P296 added", sum(len(row["add_p296"]) for row in rows),
+          "labels", sum(len(row.get("labels") or {}) for row in rows))
     return 1 if any(row.get("status") in ("stopped", "failed") for row in rows) else 0
 
 
