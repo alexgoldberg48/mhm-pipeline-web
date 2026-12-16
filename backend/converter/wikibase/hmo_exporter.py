@@ -64,7 +64,8 @@ HMO_SOURCE_URI = str(HM.hmo_source_uri)
 # Bumped whenever the export/resolve logic changes output shape, so cached
 # builds (keyed by RDF bytes + schema version) recompute. v2: auto-draft
 # ontology-declared individuals referenced as wikibase-item targets.
-EXPORTER_VERSION = "3"
+# v4: no BFS scope prefix in descriptions; Mazal numbers leave VIAF (W-448).
+EXPORTER_VERSION = "4"
 
 _ONTOLOGY_TTL = Path(__file__).resolve().parents[2] / "ontology" / "hebrew-manuscripts.ttl"
 
@@ -220,6 +221,7 @@ class HmoWikibaseExporter:
                 )
             )
 
+        drafts = [_move_mazal_from_viaf(draft) for draft in drafts]
         return _gate_global_authority_collisions(sorted(drafts, key=lambda draft: draft.local_id))
 
     def export_json(self, entities: list[WikibaseEntityDraft]) -> str:
@@ -301,6 +303,33 @@ def _gate_global_authority_collisions(drafts: list[WikibaseEntityDraft]) -> list
         statements = [statement for statement in draft.statements if _statement_authority_key(statement) not in blocked]
         gated.append(replace(draft, statements=statements, authority_evidence=evidence_rows))
     return gated
+
+
+_MAZAL_NUMBER = re.compile(r"987\d{10,}")
+_VIAF_URL_WITH_MAZAL = re.compile(r"^https?://(?:www\.)?viaf\.org/viaf/(987\d{10,})/?$", re.IGNORECASE)
+
+
+def _move_mazal_from_viaf(draft: WikibaseEntityDraft) -> WikibaseEntityDraft:
+    """A Mazal / NLI number (987…) is never a VIAF ID or a VIAF URL (Rules W-404, W-448).
+
+    The number moves to `mazal_id`; a VIAF URL made from it is dropped.
+    """
+    mazal = {str(statement.value) for statement in draft.statements if statement.property_name == "mazal_id"}
+    statements: list[WikibaseStatementDraft] = []
+    changed = False
+    for statement in draft.statements:
+        value = str(statement.value).strip()
+        if statement.property_name == "sameAs" and _VIAF_URL_WITH_MAZAL.match(value):
+            changed = True
+            continue
+        if statement.property_name == "viaf_id" and _MAZAL_NUMBER.fullmatch(value):
+            changed = True
+            if value not in mazal:
+                mazal.add(value)
+                statements.append(replace(statement, property_name="mazal_id", property_uri=str(HM.mazal_id)))
+            continue
+        statements.append(statement)
+    return replace(draft, statements=statements) if changed else draft
 
 
 def _statement_authority_key(statement: WikibaseStatementDraft) -> tuple[str, str] | None:
@@ -445,24 +474,6 @@ def _labels_for_node(graph: Graph, subject: URIRef | BNode) -> dict[str, str]:
     return sanitized
 
 
-def _enrich_description_with_control_numbers(
-    description: str,
-    control_numbers: list[str],
-) -> str:
-    """Ensure multi-manuscript entities mention their full manuscript scope."""
-    if not control_numbers:
-        return description
-    if len(control_numbers) == 1:
-        return description
-    if all(cn in description for cn in control_numbers):
-        return description
-    listed = ", ".join(control_numbers[:3])
-    if len(control_numbers) > 3:
-        listed += f", +{len(control_numbers) - 3} more"
-    prefix = f"Linked to {len(control_numbers)} manuscripts ({listed}). "
-    return _truncate(prefix + description, _MAX_DESCRIPTION_LENGTH)
-
-
 def _descriptions_for_node(
     graph: Graph, subject: URIRef | BNode, class_uri: URIRef,
 ) -> dict[str, str]:
@@ -513,8 +524,9 @@ def _descriptions_for_node(
         # a manuscript's Hebrew notes/contents would surface as Hebrew
         # embedded in an English description (Rule W-69).
         merged = texts[0] if len(texts) == 1 else " · ".join(texts)
+        # The BFS control-number scope (W-48) is verify metadata, not a public
+        # description: it reached unrelated manuscripts through shared hubs (W-448).
         merged = _dedupe_sentences(merged)
-        merged = _enrich_description_with_control_numbers(merged, control_numbers)
         # A description that IS the label (a person's own name after the
         # natural-order swap) is a self-duplicate — it reads as a different
         # person and fails the label rule. Names disambiguate nothing.

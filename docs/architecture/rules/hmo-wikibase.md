@@ -1261,3 +1261,16 @@ Unsupported metadata fails before a write.
 Time values retain their calendar and uncertainty fields.
 NLI authority evidence uses the declared `external_identifier_nli` term in the shared normalizer and graph exporter.
 An NLI authority identifier must never become a VIAF identifier.
+
+## Rule W-448 — HMO descriptions carry no BFS manuscript scope; a Mazal number is never a VIAF value
+
+A read-only scan of the live HMO Wikibase (2026-12-16) found four defect kinds:
+
+1. 6,077 items had a description that starts with `Linked to N manuscripts (…). `. The W-48 control-number BFS walks incoming edges through shared hubs, so a per-manuscript node got a wrong scope (the evidence chain Q668 of one manuscript said "Linked to 4 manuscripts"; the main codicological unit Q306 said 254). The control numbers stay on the draft for AI verify; `hmo_exporter` no longer writes them into the public description.
+2. 114 items had a Mazal / NLI number (987…) in P272 (VIAF ID) or in a P290 VIAF URL (W-404). `_move_mazal_from_viaf` moves such a `viaf_id` to `mazal_id` (P296) and drops the VIAF URL before the collision gate.
+3. 68 items had P204 or P142 as `True`/`False` next to the same value in lower case.
+4. 49 items had P77 or P219 as a plain year next to `+YYYY-00-00T00:00:00Z`.
+
+`scripts/repair_hmo_entities.py` repairs the live items: a read-only plan, then one edit per item on Heroku with the server OAuth account and the planned base revision. It removes the prefix (a rest that equals the label removes the description, because Wikibase refuses it), removes the wrong VIAF claims and adds P296 except for a number disproved for that person (W-402 list), and removes the duplicate forms. It finds property IDs by their live English labels and stops when one differs. It refuses two items that would get the same label and description. It stops an item that changed after the plan and stops the run on an unknown API answer.
+
+Tests: `tests/unit/test_repair_hmo_entities.py`.
