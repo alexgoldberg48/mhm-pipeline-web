@@ -41,6 +41,9 @@ _UNNAMED = frozenset({_name_words("Private Collection")})
 # MARC 942 first indicator: `1` the current shelfmark, `4` another number at the current
 # holder (an accession number). `6` is held for review: its meaning is not certain.
 _SHELFMARK, _OTHER_NUMBER = "1", "4"
+# Volume sets whose only P217 was the MARC 090 film number (Rule W-336). The user approved
+# on 2026-12-17 that the film P217 becomes deprecated and the 942 shelfmarks are published.
+REVIEWED_FILM_SETS = frozenset({"990001827870205171", "990001827880205171"})
 
 
 def _holders(record, roles) -> list[str]:
@@ -88,6 +91,14 @@ def volume_set_label(record, holder, marks) -> str:
     return unicodedata.normalize("NFC", manuscript_en_label(marks[0], holder, full))
 
 
+def _film_numbers(record) -> set[str]:
+    """The MARC 090 microfilm numbers of the record."""
+    return {
+        value.strip() for row in marc.occurrences(record) if row["tag"] == "090"
+        for value in marc.values(row, "a")
+    } - {""}
+
+
 def volume_set_proof(cn, record, entity) -> bool:
     """Each shelfmark is a cited P217 claim and the label uses the first shelfmark."""
     found = volume_set(record) if record and entity else None
@@ -95,7 +106,12 @@ def volume_set_proof(cn, record, entity) -> bool:
         return False
     holder, marks = found
     published = {_snak_text(claim.get("mainsnak")) for claim in cited_claims(entity, "P217", cn)}
-    return set(marks) <= published and _label(entity) == volume_set_label(record, holder, marks)
+    film = cn in REVIEWED_FILM_SETS and any(
+        claim.get("rank") != "deprecated" and _snak_text(claim.get("mainsnak")) in _film_numbers(record)
+        for claim in (entity.get("claims") or {}).get("P217", [])
+    )
+    return (set(marks) <= published and not film
+            and _label(entity) == volume_set_label(record, holder, marks))
 
 
 def unknown_holder_proof(cn, record, entity, entities) -> bool:
@@ -152,17 +168,24 @@ def volume_set_patches(record, manuscript, cn, build_claim):
     if not found or set(_claim_values(manuscript, "P3959")) != {cn}:
         return [], None
     holder, marks = found
-    active = {
-        _snak_text(claim.get("mainsnak")) for claim in (manuscript.get("claims") or {}).get("P217", [])
+    claims = [
+        claim for claim in (manuscript.get("claims") or {}).get("P217", [])
         if claim.get("rank") != "deprecated"
-    }
-    if not active <= set(marks):
+    ]
+    active = {_snak_text(claim.get("mainsnak")) for claim in claims}
+    films = _film_numbers(record) if cn in REVIEWED_FILM_SETS else set()
+    if not active <= set(marks) | films:
         # Another shelfmark form (for example a reviewed `Fond 182, no. 26`) needs a review.
         return [], None
     patches = [
         build_claim(WikidataStatement("P217", mark, "string", references=nli_reference(cn)))
         for mark in marks if mark not in active
     ]
+    for claim in claims:
+        if _snak_text(claim.get("mainsnak")) in films - set(marks):
+            film = deepcopy(claim)
+            film["rank"] = "deprecated"
+            patches.append(film)
     label = volume_set_label(record, holder, marks)
     return patches, (label if label != _label(manuscript) else None)
 

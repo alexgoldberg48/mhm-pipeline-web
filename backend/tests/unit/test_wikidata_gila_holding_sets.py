@@ -1,3 +1,4 @@
+from app.pipeline import wikidata_gila_holding_sets as holding_sets
 from app.pipeline.wikidata_gila_holding_sets import (
     unknown_holder_proof,
     volume_set,
@@ -62,6 +63,21 @@ def test_an_old_number_or_another_shelfmark_form_is_not_a_set():
     assert volume_set(old) is None
     other = _entity("x", P217=[_claim("P217", "Fond 182, no. 26")])
     assert volume_set_patches(SET, other, CN, lambda statement: statement) == ([], None)
+
+
+def test_a_reviewed_film_number_is_deprecated_and_the_shelfmarks_are_published(monkeypatch):
+    film_set = _record(*SET["marc_occurrences"], _field("090", 1, ("a", "F 32325")))
+    item = _entity("F 32325", P217=[_claim("P217", "F 32325")])
+    assert volume_set_patches(film_set, item, CN, lambda statement: statement) == ([], None)
+    monkeypatch.setattr(holding_sets, "REVIEWED_FILM_SETS", frozenset({CN}))
+    patches, label = volume_set_patches(film_set, item, CN, lambda statement: statement)
+    assert [patch.value for patch in patches[:2]] == ["Ms. 2220", "Ms. 2224"]
+    assert patches[2]["rank"] == "deprecated" and patches[2]["mainsnak"]["datavalue"]["value"] == "F 32325"
+    assert label.endswith("Ms. 2220")
+    marks = [_claim("P217", "Ms. 2220"), _claim("P217", "Ms. 2224")]
+    assert not volume_set_proof(CN, film_set, _entity(label, P217=[*marks, _claim("P217", "F 32325")]))
+    deprecated = {**_claim("P217", "F 32325"), "rank": "deprecated"}
+    assert volume_set_proof(CN, film_set, _entity(label, P217=[*marks, deprecated]))
 
 
 UNKNOWN = _record(

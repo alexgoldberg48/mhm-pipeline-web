@@ -14448,6 +14448,33 @@
    "control_number": "990035802410205171",
    "source_value": "The National Library of Israel Jerusalem Israel lat former owner PreferredLanguageHeading",
    "qid": "Q141748442"
+  },
+  {
+   "case_id": "passage:15784d2884f101de1e2b44f785caa36aba6bf8737245ab5869803ab09b5e02bb",
+   "state": "closed",
+   "reason": "catalogue_reference_without_number_D1",
+   "reviewer": "Alexander Goldberg (approved 2026-12-17)",
+   "date": "2026-12-17",
+   "control_number": "990000584750205171",
+   "source_value": "Catalogue Bernheimer, Milan Milan Italy lat 987007605987805171",
+   "qid": "Q141746930",
+   "evidence": {
+    "marc_942": "indicator 3, $a and $0 only, no $z: the catalogue reference has no number for P528"
+   }
+  },
+  {
+   "case_id": "source:990001240470205171:evidence:957:2:1",
+   "state": "closed",
+   "reason": "owner_mark_with_former_owner_claim_D1",
+   "reviewer": "Alexander Goldberg (approved 2026-12-17)",
+   "date": "2026-12-17",
+   "control_number": "990001240470205171",
+   "source_value": "בשער חותמת וחתימת \"יוסף ירא ... פירא[ר]ה\".",
+   "qid": "Q141747520",
+   "evidence": {
+    "owner_claim": "P3342 Q133260233 with the record reference (P3959 990001240470205171)",
+    "note": "a stamp and a signature on the title page are an owner mark, not a colophon"
+   }
   }
  ],
  "readd_after_removal": {
