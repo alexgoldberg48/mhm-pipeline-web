@@ -73,7 +73,9 @@ and about 75–90 passages (71 for Q4 plus their linked cases).
 Update the report and the mail with the phase A numbers. Send only the four questions. Each question
 names the items, the MARC evidence, and the proposed default decision:
 1. **Q1 — the model**: one item for the manuscript and one item for each work (WikiProject Manuscripts).
-2. **Q2 — "(ממנו)" outside a letter**: proposed default: former owner (P3342) with the record reference.
+2. **Q2 — "(ממנו)" outside a letter**: 165 MARC 700 fields in 106 records (for example `לוריא, יצחק (ממנו)`).
+   Corrected 2026-12-17: the proposed default is "the manuscript has a text by this person" — P50 on an
+   existing work item with the record reference, no claim on the manuscript. Not former owner.
 3. **Q3 — 10 label conflicts**: proposed default: the label follows the resolved current MARC 942 (W-399).
 4. **Q4 — 942 indicator 6**: proposed default: another number at the same holder, like indicator 4 (W-432).
 
