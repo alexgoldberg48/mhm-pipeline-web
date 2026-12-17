@@ -16,6 +16,7 @@ from app.pipeline.wikidata_gila_named_roles import plan_named_unknown_roles
 from app.pipeline.wikidata_gila_places import plan_places
 from app.pipeline.wikidata_gila_people_batch import PlannedEdit, _load_items, plan_people_batch, repair_claim_builder
 from app.pipeline.wikidata_gila_repairs import build_gila_repair_proposals, validate_gila_repair_proposal
+from app.pipeline.wikidata_gila_reviewed_claim_fixes import approved_claim_fix, plan_reviewed_claim_fixes
 from app.pipeline.wikidata_gila_reviewed_links import plan_reviewed_links
 from app.pipeline.wikidata_gila_sources import matching_claims, source_colophon
 from app.pipeline.wikidata_reference_reader import ReferenceItemReader
@@ -376,7 +377,9 @@ async def plan_full_corpus(cases, records, *, check, progress, counts, inventory
     links = await plan_reviewed_links(
         with_passages, records, check=check, build_claim=repair_claim_builder(),
     )
-    return [*plans, *named, *holdings, *places, *volume_sets, *second, *links]
+    # Rule W-450: the reviewed removals and language fixes of exact project claims.
+    fixes = await plan_reviewed_claim_fixes(with_passages, check=check)
+    return [*plans, *named, *holdings, *places, *volume_sets, *second, *links, *fixes]
 
 
 def _approved_text_change(old_snak, new_snak) -> bool:
@@ -400,6 +403,8 @@ def preserves_claim_evidence(plan):
         claim["id"]: claim for rows in plan.target["claims"].values() for claim in rows if claim.get("id")
     }
     for patch in plan.patches:
+        if approved_claim_fix(existing.get(patch.get("id")), patch):
+            continue  # Rule W-450: a reviewed fix of an exact project claim.
         if "remove" in patch:
             return False
         if not (claim_id := patch.get("id")):

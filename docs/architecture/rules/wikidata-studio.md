@@ -5264,3 +5264,13 @@ Batch 12 (2026-12-16) wrote `Ms. EMC ----` as a second P217 claim on Q141747252,
 - The project account removes the claim that batch 12 wrote. It is a wrong value of the project, not a removal by another editor (W-402).
 
 Tests: `tests/unit/test_wikidata_gila_second_numbers.py`.
+
+## Rule W-450 — A reviewed list removes or corrects exact wrong claims of the project account
+
+Date: 2026-12-17. The corpus repair never removes a claim: `preserves_claim_evidence` refuses each `remove` patch. Five wrong claims of the project account still blocked Gila cases: the placeholder `Ms. EMC ----` (W-447), a P6108 claim with the same Mirador URL as the cited P973 claim, a second identical P528 claim, and two P1684 claims with doubled quote marks. One more P1684 claim had an English catalogue note under the language code `he`.
+
+- `app/pipeline/wikidata_gila_reviewed_claim_fixes.py` names each claim by its ID, its property and its exact value. A row removes the claim, or changes only the language of a monolingual text. The item history shows that the project account added each claim.
+- `plan_reviewed_claim_fixes` plans a fix only for a live claim with the exact listed value, and only on items of the job scope. A claim that is already gone, or that has another value, gets no plan.
+- `preserves_claim_evidence` accepts a patch only when it is the exact reviewed fix of its live claim (`approved_claim_fix`). Every other removal still fails the job. The creator check, the revision binding and the read-back after the write do not change.
+
+Tests: `backend/tests/unit/test_wikidata_gila_reviewed_claim_fixes.py`.
