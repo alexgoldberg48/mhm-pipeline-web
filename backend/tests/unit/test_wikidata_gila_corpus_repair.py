@@ -480,6 +480,37 @@ async def test_corpus_preflight_blocks_other_creators_and_merges_the_same_source
         assert (inventory["Q1"]["status"], inventory["Q1"]["reason"]) == ("needs_review", reason)
 
 
+@pytest.mark.asyncio
+async def test_a_removed_passage_claim_is_held_and_the_other_claims_stay(monkeypatch):
+    # Q141746950: a bulk update removed the reviewed title link P1574 = Q1147199. Rule W-410
+    # holds that link; the subject, holder and colophon claims of the item stay eligible.
+    monkeypatch.setattr(corpus.ReferenceItemReader, "creator_uid", AsyncMock(return_value=GILA_CREATOR_UID))
+    target = item()
+    case = {**inscription(target), "case_id": "Q1", "qid": "Q1"}
+    source = corpus._source_patch(case, target, repair_claim_builder())
+    link = repair_claim_builder()(WikidataStatement("P1574", "Q1147199", "item", references=nli_reference(CN)))
+    holder = repair_claim_builder()(WikidataStatement("P195", "Q99756105", "item", references=nli_reference(CN)))
+    removed = [{"revid": 7, "claims": {"P1574": [{**link, "id": "Q1$old"}]}}]
+    monkeypatch.setattr(corpus.ReferenceItemReader, "revision_claims", AsyncMock(return_value=removed))
+    plans = [
+        PlannedEdit(target, [source], ["Q1"], {"Q1": 42}),
+        PlannedEdit(target, [holder, link], [], {"Q1": 42}),
+    ]
+    inventory = corpus.corpus_inventory([case])
+    (confirmed,) = await corpus.confirm_corpus_plans(
+        plans, inventory, check=AsyncMock(), progress=AsyncMock(), uncertain=set(),
+    )
+    assert [patch["mainsnak"]["property"] for patch in confirmed.patches] == ["P1684", "P195"]
+    assert inventory["Q1"]["status"] == "eligible"
+
+    # A removed claim of a plan with an audit case still holds the item (Rule W-402).
+    plans[0] = PlannedEdit(target, [source, link], ["Q1"], {"Q1": 42})
+    assert await corpus.confirm_corpus_plans(
+        plans, inventory, check=AsyncMock(), progress=AsyncMock(), uncertain=set(),
+    ) == []
+    assert inventory["Q1"]["reason"] == "removed_claim_W-402"
+
+
 def test_inscription_variant_with_the_same_scope_does_not_make_another_claim():
     target = item()
     quotation = inscription(target)

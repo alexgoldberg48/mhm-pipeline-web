@@ -5,6 +5,8 @@ MARC 710 or 700 field with the same name has the role "former owner" (the rule o
 `_extract_942_holdings`). The claim is P3342 with the role "former owner", the old
 shelfmark (P217), the credited name and the record reference (Rules W-294, W-400).
 An existing claim for the same former owner gets the shelfmark; no claim is doubled.
+A MARC 942 field with the first indicator `5` also names a former holder; when no 700 or
+710 field has its spelling, it only adds the shelfmark to an existing claim (W-419).
 """
 
 from __future__ import annotations
@@ -30,8 +32,7 @@ _FORMER = ("former owner", "בעלים קודמים")
 _CURRENT = ("current owner", "בעלים נוכחיים")
 
 
-def former_holders(record) -> set[frozenset[str]]:
-    """Return the names with the role "former owner" and without the role "current owner"."""
+def _holder_roles(record) -> tuple[set[frozenset[str]], set[frozenset[str]]]:
     former, current = set(), set()
     for row in marc.occurrences(record):
         if row["tag"] not in {"700", "710"}:
@@ -42,12 +43,29 @@ def former_holders(record) -> set[frozenset[str]]:
             current |= names
         elif any(term in roles for term in _FORMER):
             former |= names
+    return former, current
+
+
+def former_holders(record) -> set[frozenset[str]]:
+    """Return the names with the role "former owner" and without the role "current owner"."""
+    former, current = _holder_roles(record)
     return former - current - {frozenset()}
 
 
 def _shelfmark_snak(mark: str) -> dict:
     return {"snaktype": "value", "property": "P217", "datatype": "string",
             "datavalue": {"value": mark, "type": "string"}}
+
+
+def _add_shelfmark(patch: dict, mark: str) -> None:
+    if not mark:
+        return
+    shelfmarks = patch.setdefault("qualifiers", {}).setdefault("P217", [])
+    if mark not in {_snak_text(snak) for snak in shelfmarks}:
+        shelfmarks.append(_shelfmark_snak(mark))
+    order = patch.setdefault("qualifiers-order", [])
+    if "P217" not in order:
+        order.append("P217")
 
 
 def _published_shelfmarks(manuscript) -> set[str]:
@@ -68,18 +86,29 @@ def _published_shelfmarks(manuscript) -> set[str]:
 
 def former_holding_patches(record, manuscript, cn, entities, build_claim):
     """Return (patches, held reasons) for the former holdings of one record."""
-    patches, held = [], []
+    from app.pipeline.wikidata_gila_reviewed_links import reviewed_holder_qid
+
+    held = []
+    # One patch for each owner: several old shelfmarks of one holder (Sassoon `Ms. 1037` to
+    # `Ms. 1040`) are qualifiers of one claim, never two patches of the same claim.
+    by_owner: dict[object, dict] = {}
     if set(_claim_values(manuscript, "P3959")) != {cn}:
-        return patches, held
-    former = former_holders(record)
+        return [], held
+    former, current = _holder_roles(record)
     for row in marc.occurrences(record):
         if row["tag"] != "942":
             continue
         names = [value.strip() for value in marc.values(row, "a")]
         marks = [value.strip() for value in marc.values(row, "z")]
-        if len(names) != 1 or len(marks) > 1 or _name_words(names[0]) not in former:
+        if len(names) != 1 or len(marks) > 1:
             continue
         name, mark = names[0], (marks[0] if marks else "")
+        words = _name_words(name)
+        # The first indicator `5` states a former holding (W-432). Without a MARC 700 or 710
+        # field of the same spelling, it only adds the shelfmark to an existing claim.
+        by_indicator = row["indicators"][0] == "5" and words not in current
+        if words in current or not (words in former or by_indicator):
+            continue
         if holding_passage_proof(row, manuscript, cn, entities, ("P3342", "P127")):
             continue
         if mark and mark in _published_shelfmarks(manuscript):
@@ -87,11 +116,13 @@ def former_holding_patches(record, manuscript, cn, entities, build_claim):
             # holder has another spelling (Q141175885: "Kapah, Joseph" and Yosef Qafih).
             continue
         holder_qid = resolve_holder(name).qid
+        # Rule W-436: the reviewed holder table names the item of a collector, as in the proof.
+        named_qid = holder_qid or reviewed_holder_qid(name)
         owners = [
             claim for claim in cited_claims(manuscript, "P3342", cn)
             if [_snak_text(s) for s in (claim.get("qualifiers") or {}).get("P3831", [])]
             == [Q_FORMER_OWNER_ROLE]
-            and claim_names_holder(claim, _name_words(name), holder_qid, entities)
+            and claim_names_holder(claim, words, named_qid, entities)
         ]
         if len(owners) > 1 or (owners and (owners[0].get("qualifiers") or {}).get("P217")):
             held.append((marc.source_key(row), "former_owner_claim_needs_review"))
@@ -99,11 +130,13 @@ def former_holding_patches(record, manuscript, cn, entities, build_claim):
         if owners and not mark:
             continue
         if owners:
-            patch = deepcopy(owners[0])
-            patch.setdefault("qualifiers", {})["P217"] = [_shelfmark_snak(mark)]
-            if "P217" not in patch.setdefault("qualifiers-order", []):
-                patch["qualifiers-order"].append("P217")
-            patches.append(patch)
+            _add_shelfmark(by_owner.setdefault(owners[0]["id"], deepcopy(owners[0])), mark)
+            continue
+        if words not in former:
+            continue
+        key = (holder_qid, words)
+        if key in by_owner:
+            _add_shelfmark(by_owner[key], mark)
             continue
         statement = WikidataStatement(
             "P3342", holder_qid, "item" if holder_qid else "somevalue",
@@ -114,8 +147,8 @@ def former_holding_patches(record, manuscript, cn, entities, build_claim):
             ],
             references=nli_reference(cn),
         )
-        patches.append(build_claim(statement))
-    return patches, held
+        by_owner[key] = build_claim(statement)
+    return list(by_owner.values()), held
 
 
 async def plan_former_holdings(cases, records, *, check, build_claim, reader=None):

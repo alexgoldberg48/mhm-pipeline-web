@@ -342,6 +342,18 @@ def test_a_holding_with_another_shelfmark_holder_or_record_is_not_proved() -> No
         assert holding_passage_proof(field, {"claims": {"P3342": [claim]}}, "cn1", people) is None
 
 
+def test_a_shelfmark_with_a_terminal_period_is_proved_by_its_published_form() -> None:
+    # Q141746870: MARC writes `Ms. B 73 Sup.`; the ingest removes the terminal period, so
+    # the item has `Ms. B 73 Sup`.
+    from app.pipeline.wikidata_gila_final_states import holding_passage_proof
+
+    people = {"Q7": {"labels": {"en": {"value": "Nehemia Allony"}}, "aliases": {}}}
+    entity = {"claims": {"P3342": [_owner_claim("Q7", "Ms. B 73 Sup")]}}
+    assert holding_passage_proof(_holding("Allony, Nehemia", "Ms. B 73 Sup."), entity, "cn1", people) == ["Q1$owner"]
+    assert holding_passage_proof(_holding("Allony, Nehemia", "Ms. B 74 Sup."), entity, "cn1", people) is None
+    assert holding_passage_proof(_holding("Allony, Nehemia", "."), entity, "cn1", people) is None
+
+
 def test_a_proved_holding_passage_is_never_better_than_its_record_cases() -> None:
     people = {"Q7": {"labels": {"en": {"value": "Nehemia Allony"}}, "aliases": {}}}
     entities = {"Q1": {"claims": {"P3342": [_owner_claim("Q7", "Ms. 161")]}}, **people}

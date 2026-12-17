@@ -81,3 +81,41 @@ def test_a_shelfmark_on_a_claim_with_another_spelling_of_the_holder_makes_no_pat
         "P3831": [_snak(Q_FORMER_OWNER_ROLE)], "P217": [_snak("Ms. 161")],
     }}
     assert _plan(_record(), _manuscript(other_spelling)) == ([], [])
+
+
+def _marks(patch):
+    return [snak["datavalue"]["value"] for snak in patch["qualifiers"]["P217"]]
+
+
+def test_several_old_shelfmarks_of_one_holder_make_one_patch():
+    # Q141747640: Sassoon `Ms. 1037` to `Ms. 1040`. Two patches of one claim conflict, and the
+    # merge then held every claim of the item.
+    record = _record()
+    record["marc_occurrences"].append(_field("942", 3, ("a", "Allony, Nehemia"), ("z", "Ms. 162")))
+    (patch,), held = _plan(record, _manuscript(_owner("Allony, Nehemia")))
+    assert held == [] and patch["id"] == "Q1$owner"
+    assert _marks(patch) == ["Ms. 161", "Ms. 162"] and patch["qualifiers-order"].count("P217") == 1
+    (new,), _ = _plan(record, _manuscript())
+    assert "id" not in new and _marks(new) == ["Ms. 161", "Ms. 162"]
+
+
+def _stern(indicator="5"):
+    return {"001": CN, "marc_occurrences": [
+        _field("942", 1, ("a", "The Palatina Library"), ("z", "Cod. Parm. 3497")),
+        {**_field("942", 2, ("a", "Stern, Salomon Gottlieb"), ("z", "102")), "indicators": [indicator, " "]},
+        _field("710", 1, ("a", "The Palatina Library"), ("e", "current owner")),
+        _field("700", 1, ("a", "שטרן, שלמה זלמן בן גוטליב"), ("e", "בעלים קודמים")),
+    ]}
+
+
+def test_an_indicator_5_holding_adds_its_shelfmark_to_the_reviewed_holder_claim():
+    # Q141746942: MARC 700 spells the holder in Hebrew; the reviewed holder table links
+    # `Stern, Salomon Gottlieb` to Q55131124, the target of the existing claim.
+    owner = {"id": "Q1$stern", "mainsnak": _snak("Q55131124"), "qualifiers": {
+        "P1932": [_snak("שטרן, שלמה זלמן בן גוטליב")], "P3831": [_snak(Q_FORMER_OWNER_ROLE)],
+    }}
+    (patch,), held = _plan(_stern(), _manuscript(owner))
+    assert held == [] and patch["id"] == "Q1$stern" and _marks(patch) == ["102"]
+    # Without the indicator, or without an existing claim, the other spelling makes no claim.
+    assert _plan(_stern(" "), _manuscript(owner)) == ([], [])
+    assert _plan(_stern(), _manuscript()) == ([], [])

@@ -1,8 +1,10 @@
 """Prepare a complete, creator-checked repair plan before the first write."""
 
 import asyncio
+import logging
 from collections import Counter, defaultdict
 from copy import deepcopy
+from dataclasses import replace
 
 from app.pipeline import marc_occurrences as marc
 from app.pipeline.wikidata_gila_audit import current_holding_label
@@ -21,6 +23,8 @@ from app.pipeline.wikidata_source_choices import _claim_values, digest
 from app.publication.reviewed_reference_scope import GILA_CREATOR_UID
 from converter.wikidata.item_models import WikidataStatement
 from converter.wikidata.property_mapping import Q_KTIV, nli_catalog_url
+
+logger = logging.getLogger(__name__)
 
 
 def corpus_inventory(cases, points=frozenset({5, 8})):
@@ -504,6 +508,29 @@ def removed_claim_keys(plan, revisions, readd_properties=frozenset()):
     return new & seen
 
 
+def without_removed_passage_claims(group, merged, revisions, readd_properties=frozenset()):
+    """Rule W-410: hold a removed claim of a passage planner, and keep its other claims.
+
+    A plan without audit cases (former holdings, volume sets, second numbers, reviewed
+    links) finds its item through the passage rows. Its new claim that an earlier revision
+    had is not planned again, but the other claims of the item stay eligible. A removed
+    claim of a plan with audit cases still holds the item for review (W-402).
+    """
+    removed = removed_claim_keys(merged, revisions, readd_properties)
+    if not removed:
+        return merged
+    kept = []
+    for plan in group:
+        if not plan.case_ids:
+            plan = replace(plan, patches=[
+                patch for patch in plan.patches if patch.get("id") or claim_key(patch) not in removed
+            ])
+        if plan.patches or plan.en_label is not None or plan.en_description is not None:
+            kept.append(plan)
+    logger.info("Held removed claims on %s (Rule W-410): %s.", merged.target["id"], sorted(removed))
+    return _merge_group(kept) if kept else replace(merged, patches=[], case_ids=[])
+
+
 async def confirm_corpus_plans(plans, inventory, *, check, progress, uncertain):
     groups = defaultdict(list)
     for plan in plans:
@@ -540,13 +567,16 @@ async def confirm_corpus_plans(plans, inventory, *, check, progress, uncertain):
                     revisions = await reader.revision_claims(qid)
                 except (ValueError, RuntimeError):
                     revisions = None
+                if revisions is not None:
+                    merged = without_removed_passage_claims(group, merged, revisions, readd_properties)
                 if revisions is None:
                     status, reason = "needs_review", "item_history_unavailable"
-                elif removed_claim_keys(merged, revisions, readd_properties):
+                elif merged is None or removed_claim_keys(merged, revisions, readd_properties):
                     status, reason = "needs_review", "removed_claim_W-402"
                 else:
                     status, reason = "eligible", "exact_source_and_creator_verified"
-                    confirmed.append(merged)
+                    if merged.patches or merged.en_label is not None or merged.en_description is not None:
+                        confirmed.append(merged)
                 del revisions
             for plan in group:
                 for case_id in plan.case_ids:

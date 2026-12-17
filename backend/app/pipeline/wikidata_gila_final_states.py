@@ -229,6 +229,16 @@ def holder_role_properties(occurrence) -> tuple[str, ...] | None:
     return _HOLDER_ROLE_PROPERTIES.get(roles[0]) if len(roles) == 1 else None
 
 
+def _shelfmark_key(text: object) -> str:
+    """A shelfmark as the builder publishes it.
+
+    Rule W-432: an alternative number loses its `(alternative)` suffix. The MARC ingest
+    removes the terminal punctuation (`Ms. B 73 Sup.` is published as `Ms. B 73 Sup`).
+    """
+    mark = re.sub(r"\s*\(alternative\)\s*$", "", unicodedata.normalize("NFC", str(text or "")), flags=re.IGNORECASE)
+    return mark.strip().rstrip(" .,;:/-")
+
+
 def holding_passage_proof(
     occurrence, entity, cn: str, entities, properties: tuple[str, ...] = _HOLDER_PROPERTIES,
 ) -> list[str] | None:
@@ -246,9 +256,9 @@ def holding_passage_proof(
     marks = [str(row["value"]).strip() for row in subfields if row.get("code") == "z"]
     if len(holders) != 1 or len(marks) > 1 or not holders[0]:
         return None
-    holder, mark = _name_words(holders[0]), unicodedata.normalize("NFC", marks[0] if marks else "")
-    # Rule W-432: an alternative number is published without its `(alternative)` suffix.
-    mark = re.sub(r"\s*\(alternative\)\s*$", "", mark, flags=re.IGNORECASE).strip()
+    holder, mark = _name_words(holders[0]), _shelfmark_key(marks[0] if marks else "")
+    if marks and marks[0] and not mark:
+        return None
     from app.pipeline.wikidata_gila_reviewed_links import reviewed_holder_qid
 
     # Rule W-436: a holder of the approved review table proves like an audited one.
@@ -265,12 +275,12 @@ def holding_passage_proof(
 
     for pid in properties:
         for claim in active(pid):
-            if (not mark or mark in qualifiers(claim, "P217")) and names_holder(claim):
+            if (not mark or mark in map(_shelfmark_key, qualifiers(claim, "P217"))) and names_holder(claim):
                 return [str(claim.get("id"))]
     if mark and holder_qid:
         collections = {_snak_text(claim.get("mainsnak")) for claim in active("P195")}
         for claim in active("P217"):
-            if unicodedata.normalize("NFC", _snak_text(claim.get("mainsnak"))) == mark and holder_qid in (
+            if _shelfmark_key(_snak_text(claim.get("mainsnak"))) == mark and holder_qid in (
                 collections | set(qualifiers(claim, "P195"))
             ):
                 return [str(claim.get("id"))]

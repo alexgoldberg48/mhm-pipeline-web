@@ -4918,6 +4918,7 @@ The fix:
 - `cross_reference_note` rejects a title with a reference verb (`הועתק`, `נעתק`, `נכתב`, `נזכר`, `מופיע`, `ראה`, `עיין`, `עי'`, and their forms), an optional `כבר`, and `לעיל`, `להלן`, `למעלה` or `למטה`. The check runs before a known QID or a curator approval can accept the candidate. In the build snapshot of 2026-11-17 (1,408 works), it rejects only this note.
 - The link planner reads the history of each manuscript. It holds a link when any revision, by any account, removed a P1574 to the same target. A summary `wbremoveclaims-remove:1` names the target. For every other edit that can remove a claim (`wbeditentity-update…`, `wbremoveclaims-update`, a revert, a merge), the planner compares the P1574 targets of the revision and its parent. A known additive edit (`wbsetclaim-create`, a reference, qualifier, label or description edit) needs no comparison. When a revision cannot be read, the planner holds every link of the manuscript.
 - The held reason names the revision that removed the link, for review. A removal by a bulk build update (for example the updates of 2026-11-04 to 2026-11-11) is also held. A person decides whether the current source supports the link.
+- Added on 2026-12-17: in `confirm_corpus_plans`, `without_removed_passage_claims` holds only the removed claim of a plan without audit cases (former holdings, volume sets, second numbers, reviewed links), and the other claims of the item stay eligible. Before, one removed P1574 link (Q141746950 → Q1147199, removed by the bulk update of 2026-11-05) held the subject, holder and colophon claims of the item too. A removed claim of a plan with audit cases still holds the item (W-402).
 - `source-aware-works-v47` and canonical salt `hmo-wikidata-v52` invalidate the earlier builds.
 
 Tests: `tests/unit/test_wikidata_work_candidates.py`, `tests/unit/test_plan_missing_work_links.py`.
@@ -5006,6 +5007,8 @@ A record has one MARC 942 for each holder: the current holder first, then former
 
 `holding_passage_proof` in `app/pipeline/wikidata_gila_final_states.py` proves one occurrence with one holder (`$a`) and at most one shelfmark (`$z`). A claim of the manuscript proves it when the claim cites the record, has the shelfmark (as a P217 qualifier on P195, P3342, P127 or P276, or as the P217 value with the collection), and names the holder: the audited holder table (W-143) gives its target, or its credited name or a label of its target has the same words as `$a`. The passage is still never better than the holding cases of its record (W-411). On the data of 2026-12-11 the proof holds for about 410 passages, mostly current holders; a former holding without such a claim stays open.
 
+The comparison uses the shelfmark as the builder publishes it (`_shelfmark_key`): without the `(alternative)` suffix (W-432) and without the terminal punctuation that the MARC ingest removes. Thus `Ms. B 73 Sup.` in MARC is proved by the claim `Ms. B 73 Sup` (2026-12-17: three Ambrosian passages, Q141746870, Q141747220, Q141747353).
+
 Tests: `tests/unit/test_wikidata_gila_final_states.py`.
 
 ## Rule W-418 — A MARC 710 holder passage verifies through a cited claim for its role
@@ -5026,6 +5029,8 @@ About 730 MARC 942 passages name a former holder and its old shelfmark that Wiki
 - A shelfmark that an active claim of the manuscript already has (the P217 value, or P217 on P3342, P195, P127 or P276) makes no patch: the shelfmark identifies the holding. This guard was added on 2026-12-11 after one duplicate: Q141175885 had the holding of Yosef Qafih (Q2911194) with `Ms. 98`, the catalogue writes `Kapah, Joseph`, the names did not match, and the first version of the planner added a second claim.
 - Otherwise the plan adds P3342 with the role `former owner` (P3831), the credited name (P1932), the shelfmark (P217) and the record reference. The value is the item of the audited holder table (W-143), or an unknown value. No item is created.
 - `confirm_corpus_plans` checks the creator of each manuscript (W-324) and the removal history of each new claim (W-402).
+- Added on 2026-12-17: several old shelfmarks of one holder (Sassoon `Ms. 1037` to `Ms. 1040`) are P217 qualifiers of one patch. Before, each shelfmark made a separate patch of the same claim, the merge failed, and every claim of the item was held (Q141747640, Q141175789).
+- Added on 2026-12-17: a MARC 942 field with the first indicator `5` names a former holder also when MARC 700 spells the name in another script (`Stern, Salomon Gottlieb` and `שטרן, שלמה זלמן בן גוטליב`). Such a field only adds its shelfmark to the one existing cited former-owner claim that names the holder; the reviewed holder table (W-436) can name its item. It never makes a new claim (Q141746942, Q141747100).
 
 Tests: `tests/unit/test_wikidata_gila_former_holdings.py`.
 
