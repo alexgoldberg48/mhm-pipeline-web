@@ -82,3 +82,22 @@ names the items, the MARC evidence, and the proposed default decision:
 ## Phase C — apply the answers
 Write or close per answer (same write procedure), run the final audit, and confirm all 9 rows at
 `הושלם`: 0 open cases and 0 passages without proof.
+
+## Result of phase A (audit `eec5e172`, 2026-12-18)
+
+Write batches 14–15 (13 verified edits, 0 problems) and the audit fixes W-451 and the W-447 passage
+closure. Phase A is complete. Every open row waits for one of the four questions.
+
+| # | Requirement | Open cases | Passages | Waits for |
+|---|---|---:|---:|---|
+| 1 | Labels and shelfmarks | 23 | 91 | Q3 (19 cases in 10 records), Q4 (4 cases, RSL) |
+| 2 | Physical form and model | 1 | 0 | Q1 |
+| 5 | Persons and roles | 0 | 7 | Q3 (710 fields of the conflict records) |
+| 8 | Sources, bibliography, inscriptions | 2 | 92 | Q3 (Q141175772 headings) |
+| 3, 4, 6, 7 | — | 0 | 0 | — |
+| all | total | 26 | 99 | 69 passages with 942 indicator 6 and 5 with indicator 2 or 7 (Q4); 4 RSL (Q4); 19 conflict and 2 unknown-holder passages (Q3) |
+
+A passage can count for several points (1 and 8), so the point columns add up to more than 99.
+
+On 2026-12-17 Prof. Prebor edited the work Q141175530 herself (16 edits as "Gila BIU"). Her edits
+stay; the audit follows them (W-451).
