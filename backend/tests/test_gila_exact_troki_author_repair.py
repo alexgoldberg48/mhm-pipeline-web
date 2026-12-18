@@ -130,6 +130,20 @@ def test_audit_keeps_the_verified_author_case_after_the_edit():
     assert needs_evidence["disposition"] == "manual_review"
 
 
+@pytest.mark.parametrize("aliases,expected", [(["חזוק אמונה"], "verified"), ([], "manual_review")])
+def test_the_verified_author_survives_a_new_label_when_the_title_stays_an_alias(aliases, expected):
+    item = _source_work()
+    entities = _live_entities()
+    work = entities[troki.WORK_QID]
+    author = _claim({"id": troki.AUTHOR_QID}, troki.WORK_SOURCE)
+    author["qualifiers"] = {"P1932": [_snak(troki.AUTHOR_HEADING)]}
+    work["claims"]["P50"] = [author]
+    work["labels"] = {"he": {"value": "ספר חזוק ואמונה"}}
+    work["aliases"] = {"he": [{"value": value} for value in aliases]}
+    case, = audit_worker._work_author_cases([item], entities)
+    assert case["disposition"] == expected
+
+
 @pytest.mark.asyncio
 @pytest.mark.parametrize("status,revision,expected", [
     ("paused", 31, 31), ("running", 31, None), ("paused", 32, None),

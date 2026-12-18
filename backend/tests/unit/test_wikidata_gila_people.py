@@ -1295,6 +1295,28 @@ def test_marc_710_owner_audit_requires_exact_copy_role_and_live_authority(differ
         assert result["verified_matches"] == [{"value": qid, "statement_id": "Q10$owner"}]
 
 
+@pytest.mark.parametrize("second", ["Ms. 2293", "Ms. 999"])
+def test_marc_710_owner_with_each_942_shelfmark_of_the_owner_verifies(second):
+    heading = "Adler, Elkan Nathan"
+    aid = "987007257445105171"
+    fields = (
+        _field("710", ("a", heading), ("e", "former owner"))
+        + _field("942", ("a", heading), ("z", "Ms. 858"))
+        + _field("942", ("a", heading), ("z", "Ms. 2293"))
+    )
+    record = parse_nli_records(_response(_record(fields)), {CONTROL})[CONTROL]
+    person = {"id": "Q1170731", "labels": {"en": {"value": "Elkan Nathan Adler"}}, "claims": {
+        "P31": [_claim({"id": "Q5"})], "P8189": [_claim(aid)],
+    }}
+    claim = _claim({"id": "Q1170731"}, qualifiers={"P3831": {"id": Q_FORMER_OWNER_ROLE}, "P217": "Ms. 858"})
+    claim["qualifiers"]["P217"].append(_snak(second))
+    claim["id"] = "Q10$owner"
+    manuscript = {"id": "Q10", "lastrevid": 12, "claims": {"P3959": [_claim(CONTROL)], "P3342": [claim]}}
+    proof = {aid: MazalPersonAuthority(frozenset({heading}), "1861-1946")}
+    (result,) = people_role_cases(record, manuscript, {"Q1170731": person}, mazal_people=proof)
+    assert result["authority_verified"] is (second == "Ms. 2293")
+
+
 @pytest.mark.parametrize("supplied_id", [True, False])
 def test_710_uses_a_direct_person_authority_without_assuming_a_corporate_name_is_a_person(supplied_id):
     heading = "Named Owner"
@@ -1441,3 +1463,14 @@ async def test_gnd_sources_use_the_cached_answer_and_skip_a_missing_record(monke
 
     monkeypatch.setattr(gnd, "_cached_record", cached)
     assert await gnd.read_gnd_sources({"142126152", "118540238"}) == {"142126152": person}
+
+
+@pytest.mark.parametrize("aliases,expected", [(["חזוק אמונה"], "Q7"), ([], None)])
+def test_a_work_is_found_by_an_alias_after_another_editor_changes_its_title(aliases, expected):
+    from app.pipeline.wikidata_gila_people import _work_target
+
+    work = {"id": "Q7", "labels": {"he": {"value": "ספר חזוק ואמונה"}},
+            "aliases": {"he": [{"value": value} for value in aliases]},
+            "claims": {"P1476": [_claim({"text": "ספר חזוק ואמונה", "language": "he"}, refs=False)]}}
+    manuscript = {"claims": {"P1574": [_claim({"id": "Q7"})]}}
+    assert _work_target(manuscript, {"Q7": work}, "חזוק אמונה", CONTROL).get("id") == expected

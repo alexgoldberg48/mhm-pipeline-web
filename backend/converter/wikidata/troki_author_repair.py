@@ -78,13 +78,22 @@ def _references_record(claim, control_number):
     )
 
 
+def _hebrew_names(entity):
+    # Prof. Prebor set the label to the NLI authority title on 2026-12-17 and kept this title
+    # as an alias; the work stays the same.
+    return {
+        entity.get("labels", {}).get("he", {}).get("value"),
+        *(row.get("value") for row in entity.get("aliases", {}).get("he", [])),
+    }
+
+
 def work_matches(entity, *, require_missing=False):
     types = _active_claims(entity, "P31")
     authors = _values(_active_claims(entity, "P50"))
     names = _active_claims(entity, "P2093")
     return (
         entity.get("id") == WORK_QID
-        and entity.get("labels", {}).get("he", {}).get("value") == WORK_HEBREW_TITLE
+        and WORK_HEBREW_TITLE in _hebrew_names(entity)
         and _values(types) == {"Q47461344"}
         and any(_references_record(claim, WORK_SOURCE) for claim in types)
         and _values(names) == {AUTHOR_HEADING}

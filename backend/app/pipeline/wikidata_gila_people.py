@@ -212,14 +212,24 @@ def catalogue_mazal_names(records) -> set[str]:
     }
 
 
+def _work_titles(work: Mapping) -> set[str]:
+    """P1476 titles, labels and aliases: another editor can move the source title to an alias."""
+    return {
+        _work_title_key(value) for value in (
+            *(claim["value"] for claim in _live_claims(work, "P1476")),
+            *(row["value"] for row in (work.get("labels") or {}).values()),
+            *(row["value"] for rows in (work.get("aliases") or {}).values() for row in rows),
+        )
+    }
+
+
 def _work_target(manuscript: Mapping, entities: Mapping, title: str, cn: str) -> Mapping:
     if not title:
         return {}
     matches = {}
     for link in _live_claims(manuscript, "P1574"):
         target = entities.get(str(link["value"]), {})
-        titles = {_work_title_key(claim["value"]) for claim in _live_claims(target, "P1476")}
-        if title in titles and _reference_status([link], cn, live=True) == "source_bound":
+        if title in _work_titles(target) and _reference_status([link], cn, live=True) == "source_bound":
             matches[link["value"]] = target
     return next(iter(matches.values())) if len(matches) == 1 else {}
 
@@ -740,7 +750,7 @@ def _owner_710_case(record, row, variants, target, entities, authorities, contro
         shelfmarks = _qualifier_values(claim, "P217")
         matched = any(
             (not proof.qid or claim["value"] == proof.qid)
-            and (not shelfmarks or (len(shelfmarks) == 1 and shelfmarks[0] in proof.holding_shelfmarks))
+            and set(shelfmarks) <= set(proof.holding_shelfmarks or ())
             and _verified_710_identity(candidate, proof)
             for proof in proofs
         )

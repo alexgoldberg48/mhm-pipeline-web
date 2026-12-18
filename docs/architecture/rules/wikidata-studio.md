@@ -5274,3 +5274,20 @@ Date: 2026-12-17. The corpus repair never removes a claim: `preserves_claim_evid
 - `preserves_claim_evidence` accepts a patch only when it is the exact reviewed fix of its live claim (`approved_claim_fix`). Every other removal still fails the job. The creator check, the revision binding and the read-back after the write do not change.
 
 Tests: `backend/tests/unit/test_wikidata_gila_reviewed_claim_fixes.py`.
+
+## Rule W-451 — An edit by another editor and a W-419 write do not reopen a verified Gila case
+
+Date: 2026-12-18. The audit after write batches 14 and 15 opened 12 cases that the earlier audit did not have. Two causes:
+
+- On 2026-12-17 Prof. Prebor ("Gila BIU") edited the work Q141175530. She changed the Hebrew label and P1476 to the NLI authority title `ספר חזוק ואמונה` and kept `חזוק אמונה` as an alias. The work lookup compared the MARC title only with P1476, and the Troki check (W-359) compared it only with the Hebrew label. So five Troki author cases, four reviewed 650 heading cases and the work-author case lost their work.
+- The former-holding planner (W-419) puts each MARC 942 shelfmark of the owner as a P217 qualifier on the P3342 claim (two for Adler, four for Sassoon). The 710 owner check accepted one P217 qualifier only, but the claim builder accepts any subset of the proof shelfmarks.
+
+The fix:
+
+- `_work_titles` in `wikidata_gila_people.py` reads the P1476 titles, the labels and the aliases of a linked work. The manuscript link must still cite the record, and exactly one linked work must match.
+- `troki_author_repair.work_matches` accepts the Hebrew label or a Hebrew alias `חזוק אמונה`.
+- `_owner_710_case` accepts the P217 qualifiers when each value is a 942 shelfmark of the owner in the proof.
+
+We never undo the edit of another editor (W-402); the audit follows it.
+
+Tests: `backend/tests/unit/test_wikidata_gila_people.py`, `backend/tests/test_gila_exact_troki_author_repair.py`.
