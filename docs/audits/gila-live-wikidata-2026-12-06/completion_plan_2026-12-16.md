@@ -90,7 +90,7 @@ closure. Phase A is complete. Every open row waits for one of the four questions
 
 | # | Requirement | Open cases | Passages | Waits for |
 |---|---|---:|---:|---|
-| 1 | Labels and shelfmarks | 23 | 91 | Q3 (19 cases in 10 records), Q4 (4 cases, RSL) |
+| 1 | Labels and shelfmarks | 23 | 90 | Q3 (19 cases in 10 records), Q4 (4 cases, RSL) |
 | 2 | Physical form and model | 1 | 0 | Q1 |
 | 5 | Persons and roles | 0 | 7 | Q3 (710 fields of the conflict records) |
 | 8 | Sources, bibliography, inscriptions | 2 | 92 | Q3 (Q141175772 headings) |
