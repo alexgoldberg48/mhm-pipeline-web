@@ -105,3 +105,18 @@ def test_a_named_current_holder_is_not_an_unknown_holder():
     ), UNKNOWN["marc_occurrences"][3])
     owner = _claim("P3342", "Q2911194", {"P3831": [Q_FORMER_OWNER_ROLE], "P217": ["Ms. 33"]})
     assert not unknown_holder_proof(CN, named, _entity("F 31992", P3342=[owner]), {})
+
+
+def test_indicator_6_is_a_second_number_only_after_the_q4_approval(monkeypatch):
+    bodleian = "The Bodleian Libraries, University of Oxford"
+    other = _field("942", 2, ("a", bodleian), ("z", "Ms. Opp. 1007"))
+    other["indicators"] = ["6", " "]
+    record = _record(
+        _field("942", 1, ("a", bodleian), ("z", "Ms. Heb. e. 1")), other,
+        _field("710", 3, ("a", bodleian), ("e", "current owner")),
+    )
+    assert holding_sets.second_numbers(record) is None
+    found = holding_sets.second_numbers(record, {"6"})
+    assert found and found[1] == ["Ms. Heb. e. 1", "Ms. Opp. 1007"]
+    monkeypatch.setattr(holding_sets, "APPROVED_OTHER_INDICATORS", frozenset({"6"}))
+    assert holding_sets.second_numbers(record) == found

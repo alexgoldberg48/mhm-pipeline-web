@@ -41,6 +41,9 @@ _UNNAMED = frozenset({_name_words("Private Collection")})
 # MARC 942 first indicator: `1` the current shelfmark, `4` another number at the current
 # holder (an accession number). `6` is held for review: its meaning is not certain.
 _SHELFMARK, _OTHER_NUMBER = "1", "4"
+# Gila question Q4 (2026-12-17): the proposal treats indicators `6`, `2` and `7` like `4`.
+# Empty until she approves; add the approved indicators here (for example {"6", "2", "7"}).
+APPROVED_OTHER_INDICATORS: frozenset[str] = frozenset()
 # Volume sets whose only P217 was the MARC 090 film number (Rule W-336). The user approved
 # on 2026-12-17 that the film P217 becomes deprecated and the 942 shelfmarks are published.
 REVIEWED_FILM_SETS = frozenset({"990001827870205171", "990001827880205171"})
@@ -224,23 +227,25 @@ def current_number(mark: str) -> str | None:
     return _ALTERNATIVE.sub("", mark).strip() or None
 
 
-def second_numbers(record):
+def second_numbers(record, other_indicators=None):
     """Return (holder QID, numbers) for the current numbers of one audited current holder."""
+    other = {_OTHER_NUMBER, *(APPROVED_OTHER_INDICATORS if other_indicators is None else other_indicators)}
     current = _holders(record, _CURRENT)
     if len(current) != 1 or volume_set(record):
         return None
     holder = resolve_holder(current[0])
     if not holder.qid:
         return None
-    by_indicator: dict[str, list[str]] = {_SHELFMARK: [], _OTHER_NUMBER: []}
+    main: list[str] = []
+    others: list[str] = []
     for row in marc.occurrences(record):
         names, marks = marc.values(row, "a"), marc.values(row, "z")
-        if (row["tag"] == "942" and row["indicators"][0] in by_indicator
+        indicator = row["indicators"][0] if row["tag"] == "942" else None
+        if ((indicator == _SHELFMARK or indicator in other)
                 and len(names) == 1 and len(marks) == 1
                 and _name_words(names[0]) == _name_words(current[0])
                 and (number := current_number(marks[0]))):
-            by_indicator[row["indicators"][0]].append(number)
-    main, others = by_indicator[_SHELFMARK], by_indicator[_OTHER_NUMBER]
+            (main if indicator == _SHELFMARK else others).append(number)
     if len(main) != 1 or not others:
         return None
     return holder.qid, [main[0], *dict.fromkeys(number for number in others if number != main[0])]

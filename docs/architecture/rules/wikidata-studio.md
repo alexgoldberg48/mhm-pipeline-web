@@ -5136,6 +5136,8 @@ The MARC 942 first indicator separates the numbers: `1` the current shelfmark, `
 
 Tests: `tests/unit/test_wikidata_gila_final_states.py`, `tests/unit/test_wikidata_gila_second_numbers.py`, `tests/unit/test_wikidata_gila_holding_sets.py`.
 
+Addition 2026-12-18: `APPROVED_OTHER_INDICATORS` in `wikidata_gila_holding_sets.py` names more MARC 942 first indicators that count like `4` (Gila question Q4). It is empty until she approves. The planner and the audit check (W-444) both read it through `second_numbers`. A read-only preview with `{6, 2, 7}` covered 60 of 69 indicator-6 passages; 4 of the 5 indicator-2/7 numbers name another library than the current holder, so they are not second numbers of the holder.
+
 ## Rule W-433 — A MARC 740 added title verifies through one cited work link
 
 A MARC 740 field names a title in the manuscript. `added_title_proof` in `app/pipeline/wikidata_gila_final_states.py` verifies the passage when exactly one active P1574 claim of the manuscript cites the record and links a work whose label, alias or P1476 title equals the 740 `$a` (compared without cantillation marks, punctuation and case). A work in the deletion request is not a proof, and two matching works leave the passage open. Audit `c3a300ea`: 570 of 671 open 740 passages; the other 101 have no linked work with the title and wait for the work decisions. MARC 730 uniform titles are not covered (W-305: they need a reviewed work item). The same proof covers a MARC 880 romanized title whose `$6` links to 245, 246 or 740 (4 of 25 open 880 passages; the other 21 romanized titles are not on Wikidata).
