@@ -1474,3 +1474,12 @@ def test_a_work_is_found_by_an_alias_after_another_editor_changes_its_title(alia
             "claims": {"P1476": [_claim({"text": "ספר חזוק ואמונה", "language": "he"}, refs=False)]}}
     manuscript = {"claims": {"P1574": [_claim({"id": "Q7"})]}}
     assert _work_target(manuscript, {"Q7": work}, "חזוק אמונה", CONTROL).get("id") == expected
+
+
+def test_a_p1476_title_wins_over_a_label_of_another_linked_work():
+    from app.pipeline.wikidata_gila_people import _work_target
+
+    ours = {"id": "Q1", "claims": {"P1476": [_claim({"text": "חסד לאברהם", "language": "he"}, refs=False)]}}
+    other = {"id": "Q2", "labels": {"he": {"value": "חסד לאברהם"}}, "claims": {}}
+    manuscript = {"claims": {"P1574": [_claim({"id": "Q1"}), _claim({"id": "Q2"})]}}
+    assert _work_target(manuscript, {"Q1": ours, "Q2": other}, "חסד לאברהם", CONTROL)["id"] == "Q1"

@@ -212,11 +212,13 @@ def catalogue_mazal_names(records) -> set[str]:
     }
 
 
-def _work_titles(work: Mapping) -> set[str]:
-    """P1476 titles, labels and aliases: another editor can move the source title to an alias."""
+def _p1476_titles(work: Mapping) -> set[str]:
+    return {_work_title_key(claim["value"]) for claim in _live_claims(work, "P1476")}
+
+
+def _name_titles(work: Mapping) -> set[str]:
     return {
         _work_title_key(value) for value in (
-            *(claim["value"] for claim in _live_claims(work, "P1476")),
             *(row["value"] for row in (work.get("labels") or {}).values()),
             *(row["value"] for rows in (work.get("aliases") or {}).values() for row in rows),
         )
@@ -226,12 +228,17 @@ def _work_titles(work: Mapping) -> set[str]:
 def _work_target(manuscript: Mapping, entities: Mapping, title: str, cn: str) -> Mapping:
     if not title:
         return {}
-    matches = {}
-    for link in _live_claims(manuscript, "P1574"):
-        target = entities.get(str(link["value"]), {})
-        if title in _work_titles(target) and _reference_status([link], cn, live=True) == "source_bound":
-            matches[link["value"]] = target
-    return next(iter(matches.values())) if len(matches) == 1 else {}
+    links = [
+        (link["value"], entities.get(str(link["value"]), {})) for link in _live_claims(manuscript, "P1574")
+        if _reference_status([link], cn, live=True) == "source_bound"
+    ]
+    # P1476 first; labels and aliases only when no P1476 matches, because another editor can
+    # move the source title to an alias (W-451).
+    for titles in (_p1476_titles, _name_titles):
+        matches = {qid: target for qid, target in links if title in titles(target)}
+        if matches:
+            return next(iter(matches.values())) if len(matches) == 1 else {}
+    return {}
 
 
 def _qualifier_values(claim: Mapping, pid: str) -> list:

@@ -5284,7 +5284,7 @@ Date: 2026-12-18. The audit after write batches 14 and 15 opened 12 cases that t
 
 The fix:
 
-- `_work_titles` in `wikidata_gila_people.py` reads the P1476 titles, the labels and the aliases of a linked work. The manuscript link must still cite the record, and exactly one linked work must match.
+- `_work_target` in `wikidata_gila_people.py` compares the MARC title first with the P1476 titles of the linked works. Only when no work matches by P1476 does it compare the labels and aliases. The manuscript link must still cite the record, and exactly one linked work must match. (A first version compared all three at once. Then a label of another linked work, `חסד לאברהם (ספר)`, made the Azulai work ambiguous.)
 - `troki_author_repair.work_matches` accepts the Hebrew label or a Hebrew alias `חזוק אמונה`.
 - `_owner_710_case` accepts the P217 qualifiers when each value is a 942 shelfmark of the owner in the proof.
 
