@@ -472,6 +472,16 @@ def test_an_unknown_holder_passage_takes_the_state_of_the_record_holding_cases()
         assert passage["disposition"] == "not_checked"
 
 
+@pytest.mark.parametrize("mark,expected", [
+    ("Ms. EMC ----", "closed"), ("Ms. ?", "closed"), ("Ms. 3", "not_checked"), ("Ms. 3 (old no.)", "not_checked"),
+])
+def test_a_942_placeholder_shelfmark_passage_closes(mark, expected) -> None:
+    subfields = [{"code": "a", "value": "The British Library"}, {"code": "z", "value": mark}]
+    passage = {**_passage("942:1", "942"), "source_occurrence": {"tag": "942", "subfields": subfields}}
+    passage_final_states([passage], [])
+    assert passage["disposition"] == expected
+
+
 def test_the_record_place_closes_when_each_751_case_of_the_record_is_final() -> None:
     record_place = _case("p", reason="production_place_not_resolved", points=[7], source_field="751/260")
     final = _case("a", "verified", points=[7], source_field="751")

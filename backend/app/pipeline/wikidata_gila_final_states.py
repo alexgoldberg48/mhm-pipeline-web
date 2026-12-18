@@ -465,6 +465,15 @@ def _unknown_holder(occurrence) -> bool:
     )
 
 
+def _placeholder_shelfmark(occurrence) -> bool:
+    """A MARC 942 field whose only shelfmark is a placeholder such as `Ms. EMC ----` (W-447)."""
+    from app.pipeline.wikidata_gila_holding_sets import current_number
+
+    subfields = occurrence.get("subfields") if isinstance(occurrence, Mapping) else None
+    marks = [str(row["value"]) for row in subfields or [] if row.get("code") == "z"]
+    return len(marks) == 1 and "(old no.)" not in marks[0].lower() and current_number(marks[0]) is None
+
+
 def _closed_holder(occurrence):
     from app.pipeline.wikidata_gila_reviewed_links import closed_holder
 
@@ -612,6 +621,10 @@ def passage_final_states(
             approved_update := _approved_title_update(passage, occurrence, cn, tag, entities)
         ):
             update = approved_update
+        elif not linked and tag == "942" and _placeholder_shelfmark(occurrence):
+            # Rule W-447: the catalogue does not know the number, so there is no claim to prove.
+            update = {"disposition": "closed", "status": "closed_passage",
+                      "reason": "placeholder_shelfmark_W-447"}
         elif not linked and tag in {"942", "710"} and (holder := _closed_holder(occurrence)):
             update = {"disposition": "closed", "status": "closed_passage",
                       "reason": f"holder_closed_by_reviewed_table:{holder['reason']}"}

@@ -5275,6 +5275,8 @@ Date: 2026-12-17. The corpus repair never removes a claim: `preserves_claim_evid
 
 Tests: `backend/tests/unit/test_wikidata_gila_reviewed_claim_fixes.py`.
 
+Addition 2026-12-18: the audit closes a MARC 942 passage whose only `$z` is a placeholder (`placeholder_shelfmark_W-447`, `_placeholder_shelfmark` in `wikidata_gila_final_states.py`). The catalogue does not know the number, so no claim can prove it. An `(old no.)` value is a former holding (W-419) and stays open until its claim proves it.
+
 ## Rule W-451 — An edit by another editor and a W-419 write do not reopen a verified Gila case
 
 Date: 2026-12-18. The audit after write batches 14 and 15 opened 12 cases that the earlier audit did not have. Two causes:
