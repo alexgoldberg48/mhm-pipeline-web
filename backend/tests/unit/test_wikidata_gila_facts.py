@@ -18,6 +18,24 @@ def test_audit_checks_expected_physical_classes_without_treating_a_scroll_as_a_c
     assert "missing" in classes.values()
 
 
+def test_a_live_manuscript_codex_claim_proves_the_manuscript_class():
+    def p31(qid):
+        return {"id": f"Q123${qid}", "mainsnak": {"snaktype": "value", "datavalue": {"value": {"id": qid}}}}
+
+    entity = {"id": "Q123", "lastrevid": 10, "claims": {"P31": [p31("Q123172729")]}}
+
+    def classes():
+        facts = compare_gila_source_facts(
+            [{"001": "990001", "300$a": "80 leaves"}], [],
+            qids_by_cn={"990001": "Q123"}, live_entities={"Q123": entity},
+        )["facts"]
+        return {row["expected_value"]: row["live_status"] for row in facts if row["property"] == "P31"}
+
+    assert classes() == {"Q87167": "present", "Q123172729": "present"}
+    entity["claims"]["P31"] = [p31("Q1234")]
+    assert classes() == {"Q87167": "missing", "Q123172729": "missing"}
+
+
 def test_audit_exposes_a_source_bound_named_scribe_without_asserting_an_identity():
     record = {"001": "990001", "contributors": [{"role": "scribe", "name": "Example Scribe"}]}
     qualifier = {"property": "P1932", "value": "Example Scribe"}

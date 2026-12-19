@@ -5295,3 +5295,13 @@ The fix:
 We never undo the edit of another editor (W-402); the audit follows it.
 
 Tests: `backend/tests/unit/test_wikidata_gila_people.py`, `backend/tests/test_gila_exact_troki_author_repair.py`.
+
+## Rule W-452 — A live manuscript form proves the manuscript class in the Gila audit
+
+Date: 2026-12-19. For a codex the builder emits two P31 values: `manuscript` (Q87167) and `manuscript codex` (Q123172729). The Gila audit makes one physical-form case for each. On 2026-12-18 Prof. Prebor ("Gila BIU") kept only `manuscript codex` on Q141747270 (she changed the value of the Q87167 claim) and on Q141747294 (she removed the Q87167 claim). Audit ebe4e73c then opened two `repair_required` P31 cases that ask for Q87167 again.
+
+The fix: in `compare_gila_source_facts` (`wikidata_gila_facts.py`), a `physical_form` case for Q87167 with no live Q87167 claim uses the live claims for `manuscript codex`, `scroll` (Q720106) or `manuscript fragment` as its match, because each is a kind of manuscript. The provenance check still applies to that claim, so it must cite the record. A conflicting form still goes to review (`_INCOMPATIBLE_FORMS`).
+
+We never write Q87167 again on an item where another editor kept only the specific form (W-402). Whether all codices keep only `manuscript codex` waits for Prof. Prebor's answer to mail question 5a.
+
+Tests: `backend/tests/unit/test_wikidata_gila_facts.py`.

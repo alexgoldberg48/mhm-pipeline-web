@@ -36,6 +36,7 @@ from converter.wikidata.property_mapping import (
 from converter.wikidata.work_identity import reference_control_numbers
 
 _PHYSICAL_CLASSES = {Q_MANUSCRIPT, Q_MANUSCRIPT_CODEX, Q_MANUSCRIPT_FRAGMENT, Q_SCROLL, Q_PRINTED_BOOK}
+_MANUSCRIPT_FORMS = {Q_MANUSCRIPT_CODEX, Q_MANUSCRIPT_FRAGMENT, Q_SCROLL}
 _INCOMPATIBLE_FORMS = {
     Q_MANUSCRIPT: {Q_PRINTED_BOOK},
     Q_MANUSCRIPT_CODEX: {Q_SCROLL, Q_MANUSCRIPT_FRAGMENT, Q_PRINTED_BOOK},
@@ -909,6 +910,9 @@ def compare_gila_source_facts(
                 live_candidates = [{"value": live_description.get("value")}]
             proposed = [row for row in candidates if _matches(fact, row)]
             live = [row for row in live_candidates if _matches(fact, row)]
+            if fact.scope == "physical_form" and fact.value == Q_MANUSCRIPT and not live:
+                # W-452: a codex, scroll or fragment is a manuscript; an editor may keep only it.
+                live = [row for row in live_candidates if row.get("value") in _MANUSCRIPT_FORMS]
             verified_match_rows = live
             expected_value = fact.value
             if (fact.scope == "named_scribe" and len(proposed) == 1

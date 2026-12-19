@@ -26,7 +26,7 @@ layer. When a shared task, workflow, or rule already exists in the pipeline
 repo, prefer the upstream version unless this repo adds an explicit web-only
 override.
 
-## Architectural rules (W-1…W-451)
+## Architectural rules (W-1…W-452)
 
 Every rule lives in a topic file under
 [docs/architecture/rules/](docs/architecture/rules/). **Read the file for the
@@ -275,6 +275,7 @@ alone; the one-line summaries are pointers, not the invariant.
 - **W-447** — A MARC 942 value with two or more dashes or a question mark (`Ms. EMC ----`) is a placeholder, not a second number. See [wikidata-studio.md](docs/architecture/rules/wikidata-studio.md).
 - **W-450** — A reviewed list of exact claim IDs and values removes or corrects wrong claims of the project account; every other removal still fails the corpus repair. See [wikidata-studio.md](docs/architecture/rules/wikidata-studio.md).
 - **W-451** — The Gila work lookup reads P1476, labels and aliases, so another editor's title change does not reopen a case; a 710 owner claim may carry each 942 shelfmark of the owner as P217. See [wikidata-studio.md](docs/architecture/rules/wikidata-studio.md).
+- **W-452** — In the Gila audit, a live `manuscript codex`, `scroll` or `manuscript fragment` claim proves the `manuscript` (Q87167) class, so an editor who keeps only the specific form does not reopen a case. See [wikidata-studio.md](docs/architecture/rules/wikidata-studio.md).
 
 - **W-273** — Research Assistant prompt gate: every user prompt passes the local scope router AND the TypeSafe Jev model check (jev-1.13.0) before any LLM call, enforced at both the Heroku dispatch and the Modal entries (dev-stub-only gating left production ungated); all retrieved text incl. MARC notes passes the quarantine; a provider 402 humanizes and retries once on the fallback model — see [platform-infra.md](docs/architecture/rules/platform-infra.md)
 - **W-274** — Remote-agent run contract: every research-agent run emits exactly one terminal event with a machine code (`model_quota_exhausted`, `gate_refused`, `stream_ended`, `deadline_exceeded`), the SSE bridge only synthesizes a terminal when none arrived and never with a look-alike message; a run journal (research_agent_run_journal + `/research-agent/runs/{id}/debug`) records gate→dispatch→terminal; fact/count questions are answered deterministically from the DB (no LLM); the model layer is QUBRID-ONLY with a 402 circuit breaker (2026-10-17: a Modal ModuleNotFoundError surfaced as "stopped responding" and duplicated user rows) — see [platform-infra.md](docs/architecture/rules/platform-infra.md)
