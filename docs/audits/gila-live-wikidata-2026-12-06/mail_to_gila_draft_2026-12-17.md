@@ -144,5 +144,7 @@ New York Public Library (4), Bibliotheca Rosenthaliana (3) והספרייה הל
 
 עד שתשיבי לא נשנה דבר בפריטים אלה, ונשאיר את התיקונים שלך כמו שהם.
 
+הדוח המלא עם כל הפרטים: https://base-artifacts.base44.app/a/vsa5cr7ihc55
+
 תודה רבה,
 אלכסנדר
